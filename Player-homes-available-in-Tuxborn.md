@@ -99,7 +99,7 @@ While a bunch of the AE homes have display spaces for a lot of Skyrim's artifact
 
 ### Goldenhills Plantation
 
-Goldenhills gets its own section because Tuxborn's load order does alter it, courtesy of the CC Farming mod.
+Goldenhills gets its own section because Tuxborn's load order alters it significantly, courtesy of the CC Farming mod.
 
 Even if you don't use this farm as a home base, it's _very_ useful to acquire just as an income generator. Once you build it out, it includes all crafting stations, a stone quarry, and a clay deposit. So it could be an excellent secondary home base, and it's a good place to go if you need materials to build out the Legacy of the Dragonborn guildhall and outposts. It's even a short run or ride away from the location of one of the outposts!
 
@@ -216,3 +216,41 @@ Note that the tower, unlike the Dev Aveza, does _not_ hook into Safehouse storag
 This is a player home only in the very loosest sense of the word, because it's not actually a house, it's a tent. But it's a tent that comes _very_ well equipped--and it _does_ hook into Safehouse storage.
 
 You can acquire this tent as part of running the Legacy of the Dragonborn quest Tools of the Trade, which is triggered when you find Kamahl's Map on the upper floor of the Explorer's Society guildhouse. Acquiring the shelter ASAP is highly recommended, as the Tuxborn load order does not include a camping mod, and Rains' Shelter is definitely superior to the Camping functionality included in the AE.
+
+## More on Project AHO homes
+
+There are two player homes available via the Project AHO mod. Which one you get, one or the other or both, will depend on what plot choices you make when playing through that storyline.
+
+### The AHO (Aetherial Hyperspace Observatory)
+
+This is the primary player home for the mod, and is the most significant reward you get for playing it. Like the Dev Aveza, it is a _mobile_ player home. Unlike the Dev Aveza, however, it has a limited number of places it can actually land, and none of those are within easy range of any city. The places it can land are:
+
+* Alftand
+* Avanchnzel
+* Deep Folk Crossing
+* Nchardak
+* Reachwind Eyrie
+* The Tower of Mzark
+
+Note that since the AHO _can_ land at Nchardak on Solstheim, if you run Project AHO before you run Dragonborn, you can then later use the AHO to travel to and from Solstheim as you wish. Which gives you a potential easy way to store stuff on Solstheim prior to getting Severin Manor.
+
+While the AHO's landing spots are limited, it does have a large number of features worth considering. It has all expected crafting stations, as well as several custom ones. And since it's a Dwemer construction, several of its stations are in fact Dwemer machines. Two of its most notable ones are:
+
+* A machine that functions similarly to the Face Sculptor in Riften and allows you to change your appearance
+* A machine that creates bottled juices out of raw foods, which can give you significant buffs when consumed
+
+### Hla Fang
+
+Hla Fang is a house in Sadrith Kegran, the primary setting where Project AHO takes place. You will not get access to this house unless you a) play through the entire plot, and b) pay 20,000 gold to the leader of Sadrith Kegran.
+
+Project AHO does not really give you any serious reason to return to Sadrith Kegran once its plot is done. So whether it's worth it to pay the 20,000 gold to get the house is very much a matter of your opinion of the ending of the plot, how kindly disposed you are to the leaders of the settlement, and whether you're enough of a completist player to want every single house in the game!
+
+## Other mod homes
+
+### Freywyn Hall
+
+Freywyn Hall is the player home available to you on Midwood, from the Midwood Isle mod. It's similar to the Hearthfire houses in that you have to buy the land it sits on, and then do work to build it out. Like the Hearthfire houses, it has a carpenter's bench on site that you use to build out the various wings of it. It's comparable in price to the Hearthfire houses as well.
+
+However, the layout of the house is unique to it, which is neat. It has a decent amount of storage chests and almost all crafting stations, but it does _not_ include a smelter. It's only a short walk away to the nearest town, Florin, which _does_ have a decent complement of merchants, including a blacksmith with a smelter. So the lack of one in the house may or may not be a dealbreaker for you.
+
+If a home not actually physically in Skyrim does not appeal to you, its being located on Midwood may be a dealbreaker. On the upside, though, beachfront property! 🏖️

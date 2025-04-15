@@ -109,6 +109,16 @@ CC Farming rearranges the buildout of this place, adding upgrades you can make t
 
 In addition to changing the starting requirements, CC Farming also rearranges the tail end of the plot, the parts involving finding what's left of the kid. You still need to go to the well as per the vanilla version of the plot, but you will NOT be finding his remains or his toy sword there. Instead you'll find an additional journal that will point you to Rannveig's Fast. The good part of this is, it gives you an actual in character excuse to go there. 
 
+### Hendraheim
+
+Easy to get. And if you're doing stuff in the eastern parts of the Reach, it's good to have as a secondary home base, even if it's not your primary. It's subject to the general bugs all AE homes are at risk of, as noted above.
+
+The quest to acquire Hendraheim, while easy to run, is bumped up to a higher level because of the Rebalancing Anniversary Edition mod. Default level to get Hendraheim is level 10, but the RAE requirement is 25. So if you feel 25 is too a high a level and you want Hendraheim earlier than that, adjust the MCM for RAE to what you want. 
+
+You have to fight the warrior Eydvina Shield-Hearth to take control of the house. She can be a little challenging at early levels, as she has a sword that does fire damage. But if you're well-geared, have a good supporting squad of followers, or both, you should be able to take her out quickly.
+
+Hendraheim has very good storage space, with lots of weapons racks and armor mannequins. Its cellar also includes a decent assortment of displays for named artifacts. And its proximity to several important locations (Lost Valley Redoubt, Runoff Caverns, Bilegulch Mine, Fort Sungard, and Rorikstead) makes it useful to consider as a secondary home base at the very least, if not your primary. 
+
 ### Other AE homes
 
 #### Bloodchill Cavern
@@ -193,3 +203,16 @@ When all three of these are fulfilled, you can pick up a quest from Auryen to go
 
 Once you return from running Moonpath, then a few in-game days after, you will be gifted the Dev Aveza by the Khajiit that you helped out down in Elsweyr. 
 
+### Karagas' Tower
+
+[Karagas' Tower](https://legacy-of-the-dragonborn.fandom.com/wiki/Ruins_of_Rkund_-_Karagas%27_Tower) is a subset of the Ruins of Rkund. This is a vanilla location greatly expanded by Legacy of the Dragonborn, and one of the major LOTD questlines involves you doing an excavation there with your guild.
+
+You need to run the entire Rkund excavation to get access to the tower. But once you do, you can use it as a player home. You'll acquire a staff to use that will give you instant porting back to the tower if you wish, and you'll also be able to come back on the Dev Aveza.
+
+Note that the tower, unlike the Dev Aveza, does _not_ hook into Safehouse storage. So if access to the storage is important to you, that may be a dealbreaker for using the tower as your home base all by itself. If that is _not_ a dealbreaker for you, and if you also are a fan of Dwemer ruins and don't mind its location, you might consider it.
+
+### Rains' Shelter
+
+This is a player home only in the very loosest sense of the word, because it's not actually a house, it's a tent. But it's a tent that comes _very_ well equipped--and it _does_ hook into Safehouse storage.
+
+You can acquire this tent as part of running the Legacy of the Dragonborn quest Tools of the Trade, which is triggered when you find Kamahl's Map on the upper floor of the Explorer's Society guildhouse. Acquiring the shelter ASAP is highly recommended, as the Tuxborn load order does not include a camping mod, and Rains' Shelter is definitely superior to the Camping functionality included in the AE.

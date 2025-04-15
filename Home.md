@@ -1,0 +1,30 @@
+# Welcome to Tuxborn!
+
+Welcome to the Tuxborn wiki! This collection of pages includes important information about the Tuxborn modpack for Skyrim: how to install and play the modpack, the Tuxborn team, frequently asked questions, playthrough content recommendations, and other links you can consult for more info.
+
+## How to install and play
+
+The Readme provided on the [main page of this repo](https://github.com/Omni-guides/Tuxborn) provides everything you need to know to install the modpack, so please refer to that as your primary guide.
+
+## The Tuxborn team
+
+* [Ouroboros](https://github.com/Ouruboros) - List developer
+* [Omni](https://github.com/Omni-guides) - Guide creator
+* [Annathepiper](https://github.com/annathepiper) - Community helper and wiki writer
+
+## Playthrough content recommendations
+
+These pages cover some topics of interest for once your playthrough has started.
+
+* Player homes available in Tuxborn
+* Followers available in Tuxborn
+* How to start various quests
+
+## Additional links
+
+* [Discord](https://discord.gg/xRrHRsb5e9) - Aetherius Modding Discord, look for these channels for Tuxborn-related discussion and support:
+    * #txbn-general - General player discussion
+    * #txbn-support - Support channel where you can post questions or report issues to the Tuxborn developers
+* [Changelog](https://github.com/Omni-guides/Tuxborn/blob/main/Changelog.md)
+* [Mod List & Load Order](https://loadorderlibrary.com/lists/tuxborn)
+* [Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/114206) - Nexus Mods page where you can download the Tuxborn Wabbajack file

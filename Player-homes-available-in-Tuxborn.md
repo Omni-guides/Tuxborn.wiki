@@ -38,7 +38,7 @@ First up, reviewing the homes available in vanilla Skyrim, including the origina
 
 Here are the player homes confirmed available by mods in the Tuxborn load order.
 
-* The Safehouse and the Dev Aveza - Legacy of the Dragonborn
+* The Safehouse, the Dev Aveza, Karagas' Tower, and Rains' Shelter - Legacy of the Dragonborn
 * Freywyn Hall - Midwood Isle
 * Fort Valus - Wyrmstooth
 * The AHO and/or Hla Fang (depending on your plot choices) - Project AHO
@@ -49,6 +49,47 @@ Here are the player homes confirmed available by mods in the Tuxborn load order.
 * Krovaxis - In mod of same name
 * Identity Crisis - In mod of same name
 * Tenmar Forest Hideout - Moonpath to Elsweyr
+
+## More on the city homes
+
+### Breezehome
+
+Still an excellent choice for a starter home, due to being located in Whiterun and right next door to Warmaiden's. If you choose to house your family here, you can make up for the lack of a full set of crafting stations in the house by getting the Dev Aveza, or any other house to contain your crafting stations.
+
+### Honeyside
+
+Decent if you like Riften, and in particular if you want to maintain an "upright citizen" veneer for Riften-based RP, whether or not you're actually in the Thieves Guild. Two issues that may be dealbreakers for Honeyside:
+
+* No in-house forge or smelter, and Balimund's forge _also_ has no smelter
+* The fishing spot at the base of Honeyside's back stairs is buggy because of the carriage and ferry operators mod in Tuxborn. So if you plan to do fishing, that particular spot is _not_ recommended
+
+### Proudpsire
+
+Lovely, but also pricy. Useful to consider if you want Solitude to be your home base, since it gives you a place to actually house your family, and Legacy of the Dragonborn does not have a built-in way to house your family in the Safehouse.
+
+### Hjerim
+
+Large, which is nice. But not available to you unless you want to be a Stormcloak and become Ulfric's thane, _or_ unless you want to run the civil war on the side of the Imperials and become Brunwulf's thane. Either way, you also still have to run Blood on the Ice.
+
+### Vlindrel Hall
+
+Also large, with good storage space, especially for books. Worth considering if you like the overall Dwemer look. Crafting stations are limited to an enchanter table and an alchemy table, but Markarth has _two_ forges, so it's still very easy to do any smithing there.
+
+## More on the DLC homes
+
+Severin Manor is basically your option if you want to headquarter on Solstheim. The house is well-equipped with a forge, a smelter, an alchemy table, and an enchanting table. Storage space is decent for armor, weapons, and books. You do have to run three quests in order to get access to the house, though: The Final Descent, March of the Dead, and Served Cold. We recommend you knock those quests out as early as possible on Solstheim, just to take ownership of the house.
+
+The three Hearthfire homes, Lakeview Manor, Heljarchen Hall, and Windstad Manor, are still decent homes to consider as potential home bases. All of these will have the appropriate set of vanilla crafting stations once you build them out to your satisfaction (except for a staff enchanter). Once you hire a steward, that also gives you a handy source of building materials, for the quests to build the guildhall and the outposts in Legacy of the Dragonborn. And you can safely move families to them.
+
+These homes become less critical in a LOTD-based load order. But if you want to avoid playing LOTD in Tuxborn, these are still worth consideration. 
+
+For all three of the Hearthfire homes, you will need to run the appropriate quest to get the favor of the Jarl and get permission to buy the property to build on:
+
+* Kill the Bandit Leader in Falkreath
+* Kill the Giant in Dawnstar
+* Laid to Rest in Morthal
+
+You do _not_ need to be thane yet in those places to buy the land and build the houses. But if you choose to buy the land while you're working on getting the thaneship, then the houses can be a good place for you to sleep while you're doing that.
 
 ## More on the Anniversary Edition homes
 
@@ -82,7 +123,7 @@ Storage space for armor and weapons is excellent, as there are a bunch of weapon
 
 #### Dead Man’s Dread
 
-The vibe on this one is "YAAR PIRATES", which, admittedly, is awesome. But it's also another remote location and not exactly the best place to bring up adopted kids, unless you do in fact want to train them as pirates.
+The vibe on this one is "YAAR PIRATES". But it's also another remote location and not exactly the best place to bring up adopted kids, unless you do in fact want to train them as pirates.
 
 General storage space is good, but there aren't any display places for AE artifacts.
 
@@ -109,4 +150,23 @@ _Great_ vibe if you're playing a thief, the hidden loot chamber is fantastic. Al
 #### Tundra Homestead
 
 Very pretty and cozy, but also very optional if you already have Breezehome in Whiterun. Storage for weapons and armor is not as extensive as other AE homes.
+
+## More on Legacy of the Dragonborn homes
+
+Legacy of the Dragonborn has several options available as player homes: three actual homes, plus one very fancy tent that can serve as a miniature player home when you're traveling.
+
+### The Safehouse
+
+The Safehouse is by far the most important of the player homes available in LOTD. It's the player home space built into the Dragonborn Gallery, the main museum building added by the mod. It has a large variety of crafting stations, not only vanilla ones but additional custom ones as well, so it's very worth getting. It's also very customizable! See [the page for the Safehouse](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Safehouse_(SSE)) on the Legacy of the Dragonborn wiki for more information.
+
+How you get the Safehouse will depend on how you choose to start your playthrough.
+
+#### Relic Hunter Alternate Start
+
+If you want the Safehouse right out of the gate, then you should choose the Relic Hunter Alternate Start when you make your character. To do this, choose the option on the Mara statue that has you coming to Skyrim on a ship, and choose Solitude as your destination. Once you arrive on the Solitude docks, you will get an additional prompt asking you if you're coming to Solitude as the museum's relic hunter. Tell it yes, then proceed to the Dragonborn Gallery to meet Auryen. At that point, he'll give you the key to the Safehouse.
+
+#### Any other Alternate Start option
+
+If you take any other path through Alternate Start to set up your character, but you still plan to play Legacy of the Dragonborn, Auryen will give you access to the Safehouse as soon as you have 50 displays in the museum. So if you go this route, you may wish to purchase Breezehome first or the land to start building Lakeview, just so you can have a starter home while you work on the museum.
+
 

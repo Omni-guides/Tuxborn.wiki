@@ -169,4 +169,27 @@ If you want the Safehouse right out of the gate, then you should choose the Reli
 
 If you take any other path through Alternate Start to set up your character, but you still plan to play Legacy of the Dragonborn, Auryen will give you access to the Safehouse as soon as you have 50 displays in the museum. So if you go this route, you may wish to purchase Breezehome first or the land to start building Lakeview, just so you can have a starter home while you work on the museum.
 
+### The Dev Aveza
+
+This is the airship you acquire as part of the Legacy of the Dragonborn plotline, and it's likely to be where you spend a lot of your time as you travel the land throughout your playthrough. While it doesn't have all the same custom craft stations the Safehouse does, it _does_ have its own versions of all the vanilla crafting stations.
+
+There's only one safe storage chest, but given that the airship hooks into the Safehouse's on-site storage, this isn't really an issue.
+
+There is no way to house a family on board the airship, or for that matter, to assign followers to live there with you even though there are several hammocks belowdecks. Followers that have custom AI may follow you belowdecks and sandbox, or even sleep in the player bed, but that will depend on which followers you choose to use.
+
+So the Dev Aveza might serve as a complement to an on-ground home base, if a house you like doesn't include all the crafting stations you want, but is otherwise good for you.
+
+Final note about the airship: if you can arrange to go to Solstheim prior to launching Dragonborn, _do so_. Because then you'll be able to go back to Solstheim on board the Dev Aveza, which will give you an easy way to store stuff until you run the plot to get Severin Manor. 
+
+#### Requirements for getting the Dev Aveza
+
+You have to get to the appropriate point of the Legacy of the Dragonborn content in order to get the airship. This requires these milestones to be reached:
+
+* You have to complete the main quest at least up to the point of The Way of the Voice
+* You need to be at least level 18
+* You need at least 70 displays in your museum
+
+When all three of these are fulfilled, you can pick up a quest from Auryen to go get the Staff of Indarys. The NPC who has it is in the worldspace for Moonpath to Elsweyr, so you have to go run the entire Moonpath to Elsweyr plot.
+
+Once you return from running Moonpath, then a few in-game days after, you will be gifted the Dev Aveza by the Khajiit that you helped out down in Elsweyr. 
 

@@ -16,7 +16,7 @@ The Readme provided on the [main page of this repo](https://github.com/Omni-guid
 
 These pages cover some topics of interest for once your playthrough has started.
 
-* [Player homes available in Tuxborn]
+* Player homes available in Tuxborn
 * Followers available in Tuxborn
 * How to start various quests
 

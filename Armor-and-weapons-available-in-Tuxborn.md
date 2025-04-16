@@ -9,6 +9,8 @@ This page covers modded armor and weapons available in Tuxborn.
 * Legacy of the Dragonborn armor and weapons
 * Moonpath to Elsweyr armor
 * Practical Female Armor sets
+* Seasoned Traveller armor
+* Traveler's Outfit armor
 
 ## Anniversary Edition alternative armor sets
 
@@ -116,7 +118,7 @@ Tuxborn includes all available mods in the Practical Female Armor series of mods
 
 So if you lean towards playing female Dragonborns, and the LOOKIT MY CHEST ISN'T IT OBVIOUS NOW I AM PLAYING A GIRL style of vanilla armors doesn't appeal to you, all of these mods make it worth your time to take another look at the various vanilla armor options.
 
-## Seasoned Traveler armor
+## Seasoned Traveller armor
 
 This is another craftable set of gear, and it's perhaps the strongest craftable gear available early in the game. It includes:
 
@@ -136,3 +138,9 @@ The hood allows for wearing circlets underneath it, but also still counts as lig
 The pickaxe and walking stick do not appear to have any special functions. And in particular, the pickaxe doesn't seem to behave differently than a vanilla pickaxe, it just looks different. But if you haven't already gotten a pickaxe and want one, it's an option to consider just to vary things up a bit from the standard pickaxe.
 
 You will need to stock up on corundum to make items in this set. Go hunting for corundum veins, or spend some coin to buy ingots from your favorite blacksmith.
+
+## Traveler's Armor Pack
+
+The [Traveler's Armor gear](https://www.nexusmods.com/skyrimspecialedition/mods/93138) is a craftable set good to consider early in the game. Its main selling point is that it's visually upgradable, with additional refinements you can make to the pieces as you advance in your smithing. It is light armor, and slightly less powerful than the Seasoned Traveler gear. So you might want to consider stats vs. appearance on these two sets, to determine which better suits your playstyle and tastes.
+
+You can see what the gear looks like in its various stages on the Nexus link provided. To make an initial set of it, as well as do some early upgrades, you'll want to stock up on Tundra Cotton.

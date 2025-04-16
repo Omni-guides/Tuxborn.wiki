@@ -2,6 +2,7 @@ This page covers modded armor and weapons available in Tuxborn.
 
 * Anniversary Edition alternative armor sets
 * Anniversary Edition weapons
+* Carved Brink armor and weapons
 * Demon Slayer armor and weapons
 * Elmlock armor and blade
 * Immersive Armors sets
@@ -34,7 +35,9 @@ For example, the AE quest to get the Bow of Shadows will actually give you a wea
 
 Several named weapons available in the AE as part of the Ghosts of Tribunal plot, such as Hopesfire and Trueflame, will still be available in our load order even though we're running a mod that deactivates that plot, [Ghosts of the Tribunal - Reduced Cut](https://www.nexusmods.com/skyrimspecialedition/mods/67019). That patch turns off the plot, but it keeps the items available. Still, it's possible that its expectations for how you get those items may collide with LOTD's expectations. We'll document specific pointers for weapons of interest here, as we review them.
 
-## Demon Slayer Armor and Weapons
+## Carved Brink armor and weapons
+
+## Demon Slayer armor and weapons
 
 When you first start your character and reach a forge, you may notice that "Demon Slayer" items show up as things you are not able to make. You may also see the Last Whisper arrows referenced, or the Silver Fang sword.
 

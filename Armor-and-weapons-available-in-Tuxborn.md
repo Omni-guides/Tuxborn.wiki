@@ -4,6 +4,7 @@ This page covers modded armor and weapons available in Tuxborn.
 * Anniversary Edition weapons
 * Demon Slayer armor and weapons
 * Elmlock armor and blade
+* Immersive Armors sets
 * Legacy of the Dragonborn armor and weapons
 
 ## Anniversary Edition alternative armor sets
@@ -54,7 +55,7 @@ This gear is silver-based and accordingly does extra damage to undead. So it's a
 
 More info on this gear set can be found on [its page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/97731).
 
-## Elmlock Armor and Blade
+## Elmlock armor and blade
 
 The Elmlock gear is a craftable set, available to make at any forge as soon as you unlock Ebony smithing. Unlike standard vanilla Skyrim Ebony armor, the Elmlock set is actually _light_ armor, not heavy.
 
@@ -69,6 +70,12 @@ Also, once you've got a set of the standard Elmlock gear in your inventory, you 
 For more information on the gear, have a look at its [mod page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/105930). To see what the color variants look like, have a look at [the patch we're running](https://www.nexusmods.com/skyrimspecialedition/mods/107603) that adds those additional colors.
 
 The Elmlock gear in general is a strong gear set to consider for Dragonborns who favor light armor. And for female Dragonborns in particular, it's a strong set for those who prefer less skimpy armor options.
+
+## Immersive Armors sets
+
+Tuxborn includes Immersive Armors in our load order, so all armor sets available in that mod should be available in Tuxborn. Generally, look for these additional options to make at any forge. Or, you will likely see them showing up worn by NPCs, or sold by merchants.
+
+We are also running various patches that retexture these armor sets, so they won't look quite the same as the original mod renders them. Expect improved detail and coloration.
 
 ## Legacy of the Dragonborn armor and weapons
 

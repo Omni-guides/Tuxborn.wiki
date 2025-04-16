@@ -24,7 +24,7 @@ You may wish to add such spells and/or Powers to your Favorites. Steam Deck play
 
 ### Content that expects no followers
 
-There are certain points in the vanilla game, as well as in the various quest mods included in Tuxborn's load order, that expect you to _not_ have any followers with you. And since several of the followers in our load order have custom AI, they will very likely follow you into such content anyway. And your results may vary, depending on which followers you're using. This may break your RP immersion.
+There are certain points in the vanilla game, as well as in the various quest mods included in Tuxborn's load order, that expect you to _not_ have any followers with you. And since several of the followers in our load order have custom AI, they will very likely follow you into such content anyway. This may break your RP immersion.
 
 So be mindful of this, and dismiss followers as necessary when you want to run such content.
 

@@ -345,6 +345,9 @@ Being located in Bruma will possibly be the larger dealbreaker, as that is of co
 
 ## Credits
 
-Many thanks to Discord user kennyloggins for initiating the original thread on #txbn-general where I originally posted most of this information.
+Many thanks to the following users on the #txbn-general Discord channel:
+
+* kennyloggins for initiating the original thread on #txbn-general where I originally posted most of this information
+* LilBeee for additional information about Greenmore Manor
 
 Also, credit to the UESP, Legacy of the Dragonborn wiki, and the TES Mods wiki for their content linked to here.

@@ -212,6 +212,14 @@ Additionally, she has a lot of great interactions with other followers. She has 
 
 She is one of the most richly characterized followers in our load order, with a great deal you can discover about her as you interact with her. This will include a personal quest you can run with her, as well as a romance option. 
 
+<details>
+<summary>Small spoilers about Remiel's characterization:</summary>
+
+Dialogue available to you with Remiel will eventually reveal that she is canonically asexual, although that term is not used. She is not, however, aromantic. She _can_ be romanced. She's just not interested in sex.
+
+And, although again the actual term is not used, Remiel's general chatter dialogue heavily implies that she is neurodivergent, somewhere on the autism spectrum.
+</details>
+
 Remiel's personal moral compass allows for thievery. She has an amusing conversation with Auri on this very topic! So she's still a viable follower for anyone who wants to run the Thieves Guild.
 
 Remiel's creator has a [guide/FAQ document](https://docs.google.com/document/d/1JUNNalaj6alRwRiY9shqu8AE-NBmNLIR/edit?tab=t.0#heading=h.p0n7xkrlutjs) available on Google Docs, if you have issues running her that you need to solve.

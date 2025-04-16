@@ -6,6 +6,7 @@ Quests covered on this page include:
 
 * Legacy of the Dragonborn
 * Moonpath to Elsweyr
+* Wyrmstooth
 
 ## Legacy of the Dragonborn
 
@@ -41,17 +42,10 @@ The third requirement is from the unofficial patch we're using for Moonpath, wri
 
 This is a bit of a PITA if you prefer to delay running main quest stuff in your playthrough. But if you want the airship provided by Legacy of the Dragonborn, yeah, you'll have to at least do The Way of the Voice. There's no other way to get the Dev Aveza! 
 
-HOW TO START WYRMSTOOTH:
+## Wyrmstooth
 
-When you reach level 10, you'll be met by a messenger who wants you to come to the Bannered Mare in Whiterun and speak to Lurius Liore. Go do that, and he'll get you started on the main Wyrmstooth quest line. 
-annathepiper — 2/25/25, 9:50 AM
-HOW TO GET THE DEMON SLAYER ARMOR:
+When you reach level 10, you'll be met by a messenger who wants you to come to the Bannered Mare in Whiterun and speak to Lurius Liore. Go do that, and he'll get you started on the main Wyrmstooth quest line.
 
-There's no quest actually directing you to do this, you'll want to find the dungeon that contains the armor set. Running the dungeon will however give you a decent little backstory. And it's a nice crunchy dungeon to run as well, so come in well geared, and/or with however many followers you feel is appropriate.
-
-The dungeon is called Heroes Rest Crypt. It's down in the southeastern corner of the map, in the vicinity of Stendarr's Beacon and the entrance into Dayspring Canyon to get to Fort Dawnguard.
-
-Note also that the armor is designed for female characters by default, but if you're playing a male Dragonborn, you can adjust the pieces over to their male equivalents once you're at a forge. 
 HOW TO GET THE DEV AVEZA:
 
 The airship Dev Aveza, which is a feature of Legacy of the Dragonborn, is granted to you a few in-game days after you finish Moonpath to Elsweyr. See above post for requirements to run Moonpath. 

@@ -6,6 +6,7 @@ This page covers modded armor and weapons available in Tuxborn.
 * Elmlock armor and blade
 * Immersive Armors sets
 * Legacy of the Dragonborn armor and weapons
+* Moonpath to Elsweyr armor
 
 ## Anniversary Edition alternative armor sets
 
@@ -88,3 +89,9 @@ In terms of armor, there are two armor sets you can craft fairly early on in you
 You can also acquire the same armor worn by the museum guards, if you happen to want it. There are pieces of it shelved in the Hall of Heroes office, and you can also buy them from Eriana.
 
 Later in the LOTD plotline, at the end of the Shattered Legacy quest, you will be able to acquire and/or craft important gear pieces in the Visage of the Dragonborn set for armor, or the Ancient Tongues set for weapons. I won't go into detail on how you get to that point here, and for now will simply say, two words: Dragonsoul Forge.
+
+## Moonpath to Elsweyr armor
+
+There is a set of armor called Ancient Siligonder available via Moonpath to Elsweyr. This stuff is technically craftable at a forge before you run Moonpath--but you won't have access to the necessary materials for it until you do. There's a side quest in Moonpath you can run to acquire a set of this armor, and at the same time, you can pick up enough extra materials to make more copies of it later if you want to.
+
+It's potentially useful as an early game armor set, just because it gives you a significant buff to your carry weight. But even if you don't care to wear it, it's displayable in the LOTD museum.

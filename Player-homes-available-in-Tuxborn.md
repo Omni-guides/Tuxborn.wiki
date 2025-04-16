@@ -2,7 +2,7 @@
 
 Is your Dragonborn shopping for Tuxborn houses? This page is an overview of the player homes available in the modpack, to help you choose good places to live to best suit your playthrough style.
 
-Note that this list is not exhaustive! But we'll update it regularly as additional homes are reviewed in our load order.
+Note that this list may not be exhaustive, as Tuxborn's load order is very large and documenting all of the available player homes is a big ask, even for the Tuxborn team! But we've included all homes we know about here. And we'll update this page as we confirm and review other homes in the load order.
 
 ## Vanilla homes
 
@@ -304,3 +304,11 @@ While playing Moonpath to Elsweyr you get access to a home base, the Tenmar Fore
 However, VERY IMPORTANT CAVEAT: it is not possible to return to the Moonpath worldspace until you get far enough along in Legacy of the Dragonborn that you unlock access to the Ayleid Crossroads. At that point, you will have portal access back to the Tenmar Forest Hideout.
 
 Because the Hideout is really only accessible during Moonpath and after you get far enough in LOTD, it's not really a good candidate for a player home base. However, keep that portal access in mind for later, since the Hideout _does_ have a couple of displayable items for your museum (Kordir's Skooma and Firebrand Wine). And the portal will allow you to swing back and pick them up, if you forgot to do so during Moonpath's plot.
+
+### White Pine Lodge
+
+White Pine Lodge is the player home available in the worldspace for Beyond Skyrim - Bruma. You have to play all of the main Bruma plot before you get permission to buy the house. But once you get that permission, acquisition and furnishing is similar to Breezehome in Whiterun, in that you pay gold to the city steward for it.
+
+The home's quite nice, but like a few other homes on this list, lacks a smelter. But there's a working forge in the city that _does_ have a smelter, so YMMV on whether this is a dealbreaker for you for choosing a home base.
+
+Being located in Bruma will possibly be the larger dealbreaker, as that is of course outside the main Skyrim worldspace, so it is not exactly conveniently located to anything else.

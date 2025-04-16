@@ -46,7 +46,9 @@ Aviendha out of the gate is set up to respond very positively to Whiterun, and t
 
 Aviendha does not appear to have much in the way of reacting to other followers or to general game events, though. And since she's not trainable, you may find her usefulness limited once you're past the early stretches of your playthrough.
 
-If you want to give her a try, you will need to look for her just to the west of the bridge that leads into Riverwood. She should spawn coming through a portal from her world. Note that finding Aviendha will _also_ trigger the Wheel of Time mod's overall questline, so be prepared to deal with that as wlel.
+She can be romanced, although her functionality for doing so is less complex than other romance-able custom followers, so this may or may not appeal to you.
+
+If you want to give her a try, you will need to look for her just to the west of the bridge that leads into Riverwood. She should spawn coming through a portal from her world. Note that finding Aviendha will _also_ trigger the Wheel of Time mod's overall questline, so be prepared to deal with that as well.
 
 ## Auri
 

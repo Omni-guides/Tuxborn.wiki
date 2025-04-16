@@ -63,6 +63,16 @@ She's a trainable follower, with functionality that allows you to improve whatev
 
 And she does appear to have an intriguing backstory, although I personally haven't played with her long enough to pick up full details of it. Suffice to say that the "Soul Link" spell she gives you upon agreeing to be your follower winds up having unexpected ramifications, and seems to lead to you learning more about Eris than she intends!
 
+## Gore
+
+## Gorr
+
+Gorr is not to be confused with Gore, despite the similarity of their names. Gorr is a follower from Interesting NPCs, a former arena fighter from Cyrodiil. Since he hangs out in Riverwood, this makes him one of the easiest followers to get in at the start of your game, assuming you either use the vanilla start or otherwise go reasonably quickly to Riverwood.
+
+Personality-wise, Gorr is not complex; his primary interests are food and killing bandits. Most of his random commentary orients around these two things, though this does mean he has at least one good remark about eating Alduin after you kill him. :D
+
+He's most likely best used as a tank, as he's a heavy armor type, and his default gear includes a greatsword.
+
 ## Inigo
 
 Inigo is another very well-loved and popular follower, featuring considerable commentary about many aspects of the game as well as lots of interactions with other custom followers. He is a Khajiit who's a former skooma junkie, and this gives some unique aspects to his interactions with _you_. To pick him up as a follower, you can find a note he's left for you on the bar in the Bee and Barb, or you can just go directly to the jail in Riften.

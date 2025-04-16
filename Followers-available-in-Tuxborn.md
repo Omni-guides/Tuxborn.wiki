@@ -35,6 +35,14 @@ First, if you're in a hurry and you just want to know where you can find followe
 
 ## Eris
 
+Eris is a good early game follower to pick up, if you need to find one fast. Her main selling point as a follower is that she's very neutral, morally speaking, and will therefore not pass judgment on any player actions. So she may be a good follower to consider if you plan to play your Dragonborn on the wrong side of the law.
+
+Her most distinguishing characteristic is that she's blind, although this does not hinder her in combat; she's doing the trope of "blindness enhances the other senses". Also, she's very low-key in her commentary, compared to more talkative followers. But this is not to say she doesn't have commentary! She will most often actually give it to you if you talk to her directly, versus throwing it off at random as she follows you around.
+
+She's a trainable follower, with functionality that allows you to improve whatever skills you want her to focus on.
+
+And she does appear to have an intriguing backstory, although I personally haven't played with her long enough to pick up full details of it. Suffice to say that the "Soul Link" spell she gives you upon agreeing to be your follower winds up having unexpected ramifications, and seems to lead to you learning more about Eris than she intends!
+
 ## Lydia
 
 Wait, I hear you thinking, isn't Lydia a vanilla follower? In fact, your _first_ vanilla follower?

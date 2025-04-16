@@ -37,3 +37,15 @@ The patches in question cover interactions with Lucien, Inigo, and Eris.
 She is also known to react very strongly and very negatively if she thinks you're a Daedra worshipper, or if you join the Thieves Guild or the Dark Brotherhood. Plan your use of her as a follower accordingly. 
 
 Lydia has a personal side quest you can run with her, as well as an option to romance her. This romance is well set up, even accounting for the power dynamic of the Dragonborn becoming romantically involved with their own housecarl.
+
+## Remiel
+
+Remiel is currently one of the most beloved followers amongst the Tuxborn players on the Discord. She has extensive commentary on Legacy of the Dragonborn, including not only general remarks, but _also_ interactions with Legacy NPCs. She will frequently interact with the main NPCs you recruit for the Explorer's Society.
+
+She can even be set up to live at the Safehouse, and actively leaps on the chance to join the Explorer's Society, without you even needing to do much to recruit her.
+
+So she is hands down the best follower to run as your primary follower, if you want to focus on a LOTD playthrough in Tuxborn.
+
+Additionally, she has a lot of great interactions with other followers. She has very strong interactions with both Gore and Auri. So if you're inclined to have more than one follower, Remiel + Auri, Remiel + Gore, or all three of them together, are good combos to consider.
+
+She is one of the most richly characterized followers in our load order, with a great deal you can discover about her as you interact with her. This will include a personal quest you can run with her, as well as a romance option. 

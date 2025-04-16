@@ -47,10 +47,10 @@ Here are the player homes confirmed available by mods in the Tuxborn load order.
 * Fort Valus - Wyrmstooth
 * Freywyn Hall - Midwood Isle
 * House of the Arcane Arts - Carved Brink
-* White Pine Lodge - Beyond Skyrim - Bruma
-* Krovaxis - In mod of same name
 * Identity Crisis - In mod of same name
+* Krovaxis - In mod of same name
 * Tenmar Forest Hideout - Moonpath to Elsweyr
+* White Pine Lodge - Beyond Skyrim - Bruma
 
 ## More on the city homes
 
@@ -95,9 +95,9 @@ You do _not_ need to be thane yet in those places to buy the land and build the 
 
 ## More on the Anniversary Edition homes
 
-Several of the Anniversary Edition homes are known to be buggy. Bugs include objects that fall over or fall off of shelves when you enter the space, weapons racks that stop working, and also, issues with you being able to move a family into them, to the tune of those characters being at risk of vanishing from the game. So doublecheck UESP pages for any of the AE homes BEFORE you consider moving a family to them.
+Several of the Anniversary Edition homes are known to be buggy. Bugs include objects that fall over or fall off of shelves when you enter the space, weapons racks that stop working, and also, issues with you being able to move a family into them, to the tune of those characters being at risk of vanishing from the game. So doublecheck UESP pages for any of the AE homes BEFORE you consider moving a family to them. (We've provided links to the relevant UESP pages above.)
 
-While a bunch of the AE homes have display spaces for a lot of Skyrim's artifacts (vanilla/AE ones, anyway), none of them have display spaces for ALL of them. And in a load order that contains Legacy of the Dragonborn, usefulness of those displays is much reduced. However, if you explicitly want to _avoid_ running Legacy of the Dragonborn and use AE houses to store your loot instead, doublecheck which AE houses can display which artifacts and choose accordingly.
+While a bunch of the AE homes have display spaces for a lot of Skyrim's artifacts (vanilla/AE ones, anyway), none of them have display spaces for ALL of them. And in a load order that contains Legacy of the Dragonborn, usefulness of those displays is much reduced. However, if you want to skip running Legacy of the Dragonborn and use AE houses to store your loot instead, doublecheck which AE houses can display which artifacts and choose accordingly.
 
 ### Goldenhills Plantation
 
@@ -205,6 +205,8 @@ When all three of these are fulfilled, you can pick up a quest from Auryen to go
 
 Once you return from running Moonpath, then a few in-game days after, you will be gifted the Dev Aveza by the Khajiit that you helped out down in Elsweyr. 
 
+The LOTD wiki seems to indicate that the Dev Aveza is the same airship you receive as part of the Moonpath to Elsweyr questline ([source](https://legacy-of-the-dragonborn.fandom.com/wiki/Tenmar_Forest_Hideout)), as far as its canon is concerned. However, if that's the case, there's a discrepancy of names for the ship between Moonpath and LOTD, so you may wish to just headcanon that your Khajiit contacts rename it for you when they deliver it to you in Solitude.
+
 ### Karagas' Tower
 
 [Karagas' Tower](https://legacy-of-the-dragonborn.fandom.com/wiki/Ruins_of_Rkund_-_Karagas%27_Tower) is a subset of the Ruins of Rkund. This is a vanilla location greatly expanded by Legacy of the Dragonborn, and one of the major LOTD questlines involves you doing an excavation there with your guild.
@@ -284,3 +286,17 @@ The house is nicely designed and has almost all craft stations, but lacks a smel
 Still, worth having if you're playing Survival Mode, as _any_ place you can stop and sleep is helpful with that, especially if you're trying to avoid fast travel.
 
 And if you do play through the rest of Carved Brink, you'll have continued access to the portal that leads into the Carved Brink worldspace if you want to return there for whatever reason.
+
+### Identity Crisis home
+
+Details TBD, as Annathepiper, author of this wiki page, has yet to play that portion of Tuxborn.
+
+### Krovaxis
+
+More details TBD, but, briefly: this player home is very remote, in Winterhold. And will probably not be appropriate as a home base unless you are explicitly playing a vampire, and/or a follower of Molag Bal.
+
+### Tenmar Forest Hideout
+
+While playing Moonpath to Elsweyr you get access to a home base, the Tenmar Forest Hideout. This is an open-air jungle hideout, and includes all crafting stations.
+
+However, VERY IMPORTANT CAVEAT: it is not possible to return to the Moonpath worldspace until you get far enough along in Legacy of the Dragonborn that you  

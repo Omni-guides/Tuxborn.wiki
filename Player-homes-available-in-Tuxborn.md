@@ -46,6 +46,8 @@ Here are the player homes confirmed available by mods in the Tuxborn load order.
 * Clockwork Castle - Clockwork
 * Fort Valus - Wyrmstooth
 * Freywyn Hall - Midwood Isle
+* Greenmore Manor - Beyond Reach
+* Horndew Lodge - Falskaar
 * House of the Arcane Arts - Carved Brink
 * Identity Crisis - In mod of same name
 * Krovaxis - In mod of same name
@@ -219,9 +221,9 @@ Note that the tower, unlike the Dev Aveza, does _not_ hook into Safehouse storag
 
 ### Rains' Shelter
 
-This is a player home only in the very loosest sense of the word, because it's not actually a house, it's a tent. But it's a tent that comes _very_ well equipped--and it _does_ hook into Safehouse storage.
+This is a player home only in the very loosest sense of the term, because it's not actually a house, it's a tent. But it's a tent that comes _very_ well equipped--and it _does_ hook into Safehouse storage.
 
-You can acquire this tent as part of running the Legacy of the Dragonborn quest Tools of the Trade, which is triggered when you find Kamahl's Map on the upper floor of the Explorer's Society guildhouse. Acquiring the shelter ASAP is highly recommended, as the Tuxborn load order does not include a camping mod, and Rains' Shelter is definitely superior to the Camping functionality included in the AE.
+You can acquire this tent as part of running the Legacy of the Dragonborn quest Tools of the Trade, which is triggered when you find Kamahl's Map on the upper floor of the Explorer's Society guildhouse. Acquiring the shelter ASAP is highly recommended, as the Tuxborn load order does not include a camping mod, and Rains' Shelter is definitely superior to the Camping functionality included in the AE. Since Rains' Shelter is its own tiny worldspace you port into when you use the Shelter from your inventory, you can use it anywhere. Including places you can't put AE campsites!
 
 ## More on Project AHO homes
 
@@ -229,7 +231,7 @@ There are two player homes available via the Project AHO mod. Which one you get,
 
 ### The AHO (Aetherial Hyperspace Observatory)
 
-This is the primary player home for the mod, and is the most significant reward you get for playing it. Like the Dev Aveza, it is a _mobile_ player home. Unlike the Dev Aveza, however, it has a limited number of places it can actually land, and none of those are within easy range of any city. The places it can land are:
+This is the primary player home for the mod, and is the most significant reward you get for playing it. Like the Dev Aveza, it is a mobile player home. Unlike the Dev Aveza, however, it has a limited number of places it can actually land, and none of those are within easy range of any city. The places it can land are:
 
 * Alftand
 * Avanchnzel
@@ -279,6 +281,22 @@ However, the layout of the house is unique to it, which is neat. It has a decent
 
 If a home not actually physically in Skyrim does not appeal to you, its being located on Midwood may be a dealbreaker. On the upside, though, beachfront property! 🏖️
 
+### Greenmore Manor
+
+This is apparently the player home available in Beyond Reach. I have yet to actually play that.
+
+So all I know about it is that it costs 40,000 gold to get, making it the most expensive known home in Tuxborn's load order, at least if you don't count the extra money to furnish out Fort Valus in Wyrmstooth.
+
+However, BIG CAVEAT AND SPOILER WARNING:
+
+>!Test!<
+
+### Horndew Lodge
+
+This is the player home in Falskaar. I haven't personally played Falskaar yet, so all I know about this house is what's called out on [the page for it](https://tes-mods.fandom.com/wiki/Horndew_Lodge) on the TES Mods wiki.
+
+We have had issues with the Falskaar worldspace being buggy, with issues with missing assets. The team will be doublechecking that as part of our final release of the 1.0 build. Players still running the 0.5.2 build or earlier test builds, be aware that you may or may not run into trouble trying to acquire this house.
+
 ### House of the Arcane Arts
 
 This is a small, cozy house inside the Abandoned Grotto, the place you need to go to to launch Carved Brink. You do _not_ need to do all of Carved Brink to take control of the house, but you do need to do the introduction that involves fighting some nefarious Khajiit.
@@ -291,7 +309,7 @@ And if you do play through the rest of Carved Brink, you'll have continued acces
 
 ### Identity Crisis home
 
-Details TBD, as Annathepiper, author of this wiki page, has yet to play that portion of Tuxborn.
+Details TBD, as I have yet to play that portion of Tuxborn.
 
 ### Krovaxis
 

@@ -110,6 +110,16 @@ He is _particularly_ entertaining if you're also running Lucien, as the two of t
 
 One detail about him which may or may not appeal to you, YMMV: he takes strong issue with the player's absorbing dragon souls, treating that very similarly to skooma addiction. Given that the Dragonborn can't exactly _not_ absorb dragon souls, Inigo's scolding you about this can't be stopped, and he does eventually get very stringent about it.
 
+## Jesper
+
+Jesper is a Whiterun guard you can find hanging out in the Bannered Mare. He is hands down the easiest follower to recruit: you just ask him to follow you, and he does.
+
+He runs the exact same follower code as Lucien, as his creator worked with Lucien's creator to set Jesper up. So if you're familiar with how Lucien works, Jesper will work the same way.
+
+Character-wise, this boy is not exactly well-looked-on by his fellow guards, and appears to really want to be a bard at heart. You'll hear him singing at random points in the Bannered Mare, even before you recruit him, and the guy _does_ have pipes!
+
+But he also seems to be a very simple sort of character, and very much a cinnamon roll. If this appeals to you, or if you like the idea of maybe helping him achieve becoming a bard, consider picking him up.
+
 ## Lucien
 
 Lucien is yet another well-loved follower. He is _very_ reactive, with a wide array of commentary all over Skyrim. His creator, Joseph Russell, documents what Lucien is set up to react to [on this page on the Lucien site](https://josephrussellauthor.com/Lucien_Quests.php).
@@ -151,6 +161,12 @@ She is also known to react very strongly and very negatively if she thinks you'r
 Lydia has a personal side quest you can run with her, as well as an option to romance her. This romance is well set up, even accounting for the power dynamic of the Dragonborn becoming romantically involved with their own housecarl.
 
 You still have to start the main quest and acquire Lydia in the vanilla plot flow. But once you get her, you'll see right out of the gate how her dialogue and characterization have changed!
+
+## Melana
+
+Melana's big selling point as a follower is that she evolves, starting off as a fragile maiden you rescue from bandits, and eventually becoming a warrior in her own right. Be advised that her "fragile maiden" stage is very, _very_ fragile, so YMMV on whether this works for you.
+
+The quest to find her will auto-launch as soon as you enter Dead Man's Drink in Falkreath; you can't avoid that. So if you want to avoid picking her up as a follower, you might consider just ignoring that quest objective, and staying away from Bannermist Tower.
 
 ## Ralya and Runs-With-Sticks
 

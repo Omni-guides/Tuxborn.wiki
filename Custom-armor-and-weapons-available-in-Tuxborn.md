@@ -1,6 +1,7 @@
 This page covers custom modded armor and weapons available in Tuxborn.
 
 * Demon Slayer Armor and Weapons
+* Elmlock Armor and Blade
 
 ## Demon Slayer Armor and Weapons
 
@@ -23,3 +24,19 @@ The arrows for Last Whisper are craftable. And the recipe for this, in fact, is 
 This gear is silver-based and accordingly does extra damage to undead. So it's a really good option to consider as alternate gear to wear while running Dawnguard, if the Dawnguard gear is not to your tastes.
 
 More info on this gear set can be found on [its page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/97731).
+
+## Elmlock Armor and Blade
+
+The Elmlock gear is a craftable set, available to make at any forge as soon as you unlock Ebony smithing. Unlike standard vanilla Skyrim Ebony armor, the Elmlock set is actually _light_ armor, not heavy.
+
+Which is why it's also important to note that if you want to make the armor, you actually need to look under "Stalhrim" on your forge menu, not under "Ebony"! _This is not actually a bug_, it is intended behavior from the mod. As per the mod's creators, the reason they did this is because they wanted to make a light armor set that still has Ebony-like stats, and the only way they were able to do this was to classify it as "Stalhrim" in the forge UI.
+
+This also means that if you try to smelt any piece of Elmlock armor at a forge, you will get back stalhrim, not ebony. And since you are able to make this gear as soon as you have Ebony smithing unlocked, this is a sneaky backdoor way to build up a stock of stalhrim if you feel the need.
+
+However, this ebony vs. stalhrim discrepancy does _not_ apply to the associated weapon. The Elmlock blade is a greatsword, and you will find it available under "Ebony" as expected at the forge. If you are normally not a fan of greatswords, the Elmlock blade might still appeal to you as it has a faster swing speed than a standard Ebony greatsword.
+
+Also, once you've got a set of the standard Elmlock gear in your inventory, you will also see additional options to create color variants of it on your forge, as long as you have sufficient mats.
+
+For more information on the gear, have a look at its [mod page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/105930). To see what the color variants look like, have a look at [the patch we're running](https://www.nexusmods.com/skyrimspecialedition/mods/107603) that adds those additional colors.
+
+The Elmlock gear in general is a strong gear set to consider for Dragonborns who favor light armor. And for female Dragonborns in particular, it's a strong set for those who prefer less skimpy armor options.

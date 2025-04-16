@@ -130,6 +130,8 @@ Note that Katana is armed with a rifle. This is not exactly lore-friendly from a
 
 Katana is very reactive to events in the game, as well as your own personal state. She will frequently comment if you're overloaded with inventory, or if your health is low.
 
+She _cannot_ be romanced. As per her creator, she is canonically partnered with Megara. However, once you meet Shale, he _is_ a romance option.
+
 Once you recruit her, she will give you a Mystical Feather which grants you a power on your Powers menu that you can use to summon her, if you and she get separated.
 
 ## Lucien

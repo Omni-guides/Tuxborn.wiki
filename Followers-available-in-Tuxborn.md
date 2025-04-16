@@ -46,6 +46,8 @@ Aviendha out of the gate is set up to respond very positively to Whiterun, and t
 
 Aviendha does not appear to have much in the way of reacting to other followers or to general game events, though. And since she's not trainable, you may find her usefulness limited once you're past the early stretches of your playthrough.
 
+If you want to give her a try, you will need to look for her just to the west of the bridge that leads into Riverwood. She should spawn coming through a portal from her world. Note that finding Aviendha will _also_ trigger the Wheel of Time mod's overall questline, so be prepared to deal with that as wlel.
+
 ## Auri
 
 Auri is a Bosmer archer who's a devout follower of the Green Pact. Players familiar with that lore, especially players of Elder Scrolls Online, will recognize a lot of what you can learn about her! Players _not_ familiar with the Green Pact will still be able to pick up a lot about it just by talking to her, and there are also additional conversations about the Green Pact which will trigger if you're also using Remiel as a follower. And, sneak preview: yes, this does in fact mean Auri follows the Bosmer practice of eating enemies defeated in battle. You won't ever see her do this on camera, but she _will_ make several comments about this. Some of them are even jokes. ;)

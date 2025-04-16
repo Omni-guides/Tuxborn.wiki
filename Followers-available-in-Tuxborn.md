@@ -51,7 +51,7 @@ Wait, I hear you thinking, isn't Lydia a vanilla follower? In fact, your _first_
 
 Yes. Yes she is. But Tuxborn is running the Improved Follower Dialogue - Lydia mod, so for our purposes, she actually counts as a mod follower.
 
-This version of Lydia has much more in-depth characterization. She reacts to a lot more of Skyrim's main quest, and additionally to significant vanilla side quests as well.
+This version of Lydia has much more in-depth characterization. She reacts to a lot more of Skyrim's main quest, and additionally to significant vanilla side quests as well. Note that she is scripted to deliver her main quest commentary in response to your reaching important milestones in the main quest plot. In most cases she will automatically trigger these responses. But if she doesn't, try to talk to her and take any unusual dialogue options you see. This will keep her commentary triggering at the appropriate points.
 
 She will also react to events in both Legacy of the Dragonborn and Wyrmstooth.
 

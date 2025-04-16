@@ -148,6 +148,8 @@ General storage space is good, but there aren't any display places for AE artifa
 
 Maybe not the best choice for most playthroughs, but would well suit a necromancer build, especially if you're not intending to put a family there.
 
+Two notable features in the house are an altar that will convert Greater or Grand Soul Gems to Black Soul Gems, and the skeleton forge which creates permanent skeleton followers.
+
 #### Myrwatch
 
 Good as a secondary home base if you're doing stuff in the vicinity of Morthal. Excellent vibe for mages.
@@ -382,5 +384,6 @@ Many thanks to the following users on the #txbn-general Discord channel:
 * kennyloggins for initiating the original thread on #txbn-general where I originally posted most of this information
 * LilBeee for additional information about Greenmore Manor, and for pointing out the player home available in The Gray Cowl of Nocturnal - 10th anniversary
 * locoron for the tip about Rains' Shelter existing in the world prior to beginning LOTD
+* Kok0 for the additional details about Gallows Hall
 
 Also, credit to the UESP, Legacy of the Dragonborn wiki, and the TES Mods wiki for their content linked to here.

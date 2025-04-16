@@ -139,6 +139,8 @@ The pickaxe and walking stick do not appear to have any special functions. And i
 
 You will need to stock up on corundum to make items in this set. Go hunting for corundum veins, or spend some coin to buy ingots from your favorite blacksmith.
 
+You can see what the gear looks like on [its page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/70222).
+
 ## Traveler's Armor Pack
 
 The [Traveler's Armor gear](https://www.nexusmods.com/skyrimspecialedition/mods/93138) is a craftable set good to consider early in the game. Its main selling point is that it's visually upgradable, with additional refinements you can make to the pieces as you advance in your smithing. It is light armor, and slightly less powerful than the Seasoned Traveler gear. So you might want to consider stats vs. appearance on these two sets, to determine which better suits your playstyle and tastes.

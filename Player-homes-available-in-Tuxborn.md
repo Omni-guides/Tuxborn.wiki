@@ -231,6 +231,8 @@ This is a player home only in the very loosest sense of the term, because it's n
 
 You can acquire this tent as part of running the Legacy of the Dragonborn quest Tools of the Trade, which is triggered when you find Kamahl's Map on the upper floor of the Explorer's Society guildhouse. Acquiring the shelter ASAP is highly recommended, as the Tuxborn load order does not include a camping mod, and Rains' Shelter is definitely superior to the Camping functionality included in the AE. Since Rains' Shelter is its own tiny worldspace you port into when you use the Shelter from your inventory, you can use it anywhere. Including places you can't put AE campsites!
 
+**Important note: Rains' Shelter technically exists in the world even prior to you signing on with the museum, so if you know where to look, it's possible to pick it up and use it even before you begin Legacy of the Dragonborn. However, for RP purposes, this is counter to the purpose of the Tools of the Trade quest, a scavenger hunt to find all of those various useful items. So I will not be documenting its location here, in the name of preserving a bit of a sense of surprise and exploration.**
+
 ## More on Project AHO homes
 
 There are two player homes available via the Project AHO mod. Which one you get, one or the other or both, will depend on what plot choices you make when playing through that storyline.

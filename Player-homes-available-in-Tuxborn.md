@@ -2,33 +2,35 @@
 
 Is your Dragonborn shopping for Tuxborn houses? This page is an overview of the player homes available in the modpack, to help you choose good places to live to best suit your playthrough style.
 
-Note that this list is not exhaustive! But we'll update it regularly as additional homes are confirmed in our load order.
+Note that this list is not exhaustive! But we'll update it regularly as additional homes are reviewed in our load order.
 
 ## Vanilla homes
 
 First up, reviewing the homes available in vanilla Skyrim, including the original game, the official DLCs, and the Anniversary Edition. All of these are available in Tuxborn as per regular Skyrim gameplay. _Most_ of them are available via the vanilla means. We'll go into further detail on the exceptions further down the page.
 
+All links in this section are off to the pages for these various homes on the UESP. Consult those links for further information about these homes, especially any known bugs that still exist for them.
+
 ### City homes
-* Breezehome - Whiterun
-* Honeyside - Riften
-* Vlindrel Hall - Markarth
-* Hjerim - Windhelm
-* Proudspire Manor - Solitude
+* [Breezehome](https://en.uesp.net/wiki/Skyrim:Breezehome) - Whiterun
+* [Hjerim](https://en.uesp.net/wiki/Skyrim:Hjerim) - Windhelm
+* [Honeyside](https://en.uesp.net/wiki/Skyrim:Honeyside) - Riften
+* [Proudspire Manor](https://en.uesp.net/wiki/Skyrim:Proudspire_Manor) - Solitude
+* [Vlindrel Hall](https://en.uesp.net/wiki/Skyrim:Vlindrel_Hall) - Markarth
 
 ### Dragonborn DLC homes
-* Severin Manor - Raven Rock on Solstheim
+* [Severin Manor](https://en.uesp.net/wiki/Skyrim:Severin_Manor) - Raven Rock on Solstheim
 
 ### Hearthfire DLC homes
-* Lakeview Manor - Falkreath
-* Windstad Manor - Hjaalmarch
-* Heljarchen Hall - The Pale
+* [Heljarchen Hall](https://en.uesp.net/wiki/Skyrim:Heljarchen_Hall) - The Pale
+* [Lakeview Manor](https://en.uesp.net/wiki/Skyrim:Lakeview_Manor) - Falkreath
+* [Windstad Manor](https://en.uesp.net/wiki/Skyrim:Windstad_Manor) - Hjaalmarch
 
 ### Anniversary Edition homes
-* Bloodchill Cavern/Bloodchill Manor - Winterhold
+* [Bloodchill Cavern/Bloodchill Manor](https://en.uesp.net/wiki/Skyrim:Bloodchill_Cavern) - Winterhold
 * [Dead Man’s Dread](https://en.uesp.net/wiki/Skyrim:Dead_Man%27s_Dread_(place)) - Blackbone Isle in the Sea of Ghosts
-* Gallows Hall - Eastmarch
-* Goldenhills Plantation - Whiterun Hold
-* Hendraheim - The Reach
+* [Gallows Hall](https://en.uesp.net/wiki/Skyrim:Gallows_Hall_(place)) - Eastmarch
+* [Goldenhills Plantation](https://en.uesp.net/wiki/Skyrim:Goldenhills_Plantation) - Whiterun Hold
+* [Hendraheim](https://en.uesp.net/wiki/Skyrim:Hendraheim_(place)) - The Reach
 * [Myrwatch](https://en.uesp.net/wiki/Skyrim:Myrwatch_(place)) - Hjaalmarch
 * [Nchuanthumz](https://en.uesp.net/wiki/Skyrim:Nchuanthumz) - Eastmarch
 * [Shadowfoot Sanctum](https://en.uesp.net/wiki/Skyrim:Shadowfoot_Sanctum_(place)) - The Ratway in Riften
@@ -39,9 +41,9 @@ First up, reviewing the homes available in vanilla Skyrim, including the origina
 Here are the player homes confirmed available by mods in the Tuxborn load order.
 
 * The Safehouse, the Dev Aveza, Karagas' Tower, and Rains' Shelter - Legacy of the Dragonborn
+* The AHO and/or Hla Fang (depending on your plot choices) - Project AHO
 * Freywyn Hall - Midwood Isle
 * Fort Valus - Wyrmstooth
-* The AHO and/or Hla Fang (depending on your plot choices) - Project AHO
 * House of the Arcane Arts - Carved Brink
 * Clockwork Castle - Clockwork
 * White Pine Lodge - Beyond Skyrim - Bruma
@@ -56,6 +58,10 @@ Here are the player homes confirmed available by mods in the Tuxborn load order.
 
 Still an excellent choice for a starter home, due to being located in Whiterun and right next door to Warmaiden's. If you choose to house your family here, you can make up for the lack of a full set of crafting stations in the house by getting the Dev Aveza, or any other house to contain your crafting stations.
 
+### Hjerim
+
+Large, which is nice. But not available to you unless you want to be a Stormcloak and become Ulfric's thane, _or_ unless you want to run the civil war on the side of the Imperials and become Brunwulf's thane. Either way, you also still have to run Blood on the Ice.
+
 ### Honeyside
 
 Decent if you like Riften, and in particular if you want to maintain an "upright citizen" veneer for Riften-based RP, whether or not you're actually in the Thieves Guild. Two issues that may be dealbreakers for Honeyside:
@@ -63,13 +69,9 @@ Decent if you like Riften, and in particular if you want to maintain an "upright
 * No in-house forge or smelter, and Balimund's forge _also_ has no smelter
 * The fishing spot at the base of Honeyside's back stairs is buggy because of the carriage and ferry operators mod in Tuxborn. So if you plan to do fishing, that particular spot is _not_ recommended
 
-### Proudpsire
+### Proudspire Manor
 
 Lovely, but also pricy. Useful to consider if you want Solitude to be your home base, since it gives you a place to actually house your family, and Legacy of the Dragonborn does not have a built-in way to house your family in the Safehouse.
-
-### Hjerim
-
-Large, which is nice. But not available to you unless you want to be a Stormcloak and become Ulfric's thane, _or_ unless you want to run the civil war on the side of the Imperials and become Brunwulf's thane. Either way, you also still have to run Blood on the Ice.
 
 ### Vlindrel Hall
 

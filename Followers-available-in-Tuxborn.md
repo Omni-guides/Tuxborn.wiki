@@ -49,3 +49,5 @@ So she is hands down the best follower to run as your primary follower, if you w
 Additionally, she has a lot of great interactions with other followers. She has very strong interactions with both Gore and Auri. So if you're inclined to have more than one follower, Remiel + Auri, Remiel + Gore, or all three of them together, are good combos to consider.
 
 She is one of the most richly characterized followers in our load order, with a great deal you can discover about her as you interact with her. This will include a personal quest you can run with her, as well as a romance option. 
+
+Remiel's creator has a [guide/FAQ document](https://docs.google.com/document/d/1JUNNalaj6alRwRiY9shqu8AE-NBmNLIR/edit?tab=t.0#heading=h.p0n7xkrlutjs) available on Google Docs, if you have issues running her that you need to solve.

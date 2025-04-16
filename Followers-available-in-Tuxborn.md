@@ -120,6 +120,8 @@ Character-wise, this boy is not exactly well-looked-on by his fellow guards, and
 
 But he also seems to be a very simple sort of character, and very much a cinnamon roll. If this appeals to you, or if you like the idea of maybe helping him achieve becoming a bard, consider picking him up. He'll probably work best for Dragonborns who are likewise good guys/girls, or perhaps "rogues with hearts of gold" type Dragonborns. More nefarious Dragonborns, or even players who just don't like the idea of having walking Golden Retriever Puppy type lads as followers, may go from zero to "I will stab this guy the next time he opens his mouth" very quickly. ;D
 
+He's a good option to consider, though, if you're trying to put together a posse to help you go take out Mirmulnir at the watchtower. If you do recruit him, be sure to give him weapons. His fellow guards have saddled him with a wooden sword, and until he has actual weapons, he won't be very useful to you.
+
 ## Lucien
 
 Lucien is yet another well-loved follower. He is _very_ reactive, with a wide array of commentary all over Skyrim. His creator, Joseph Russell, documents what Lucien is set up to react to [on this page on the Lucien site](https://josephrussellauthor.com/Lucien_Quests.php).

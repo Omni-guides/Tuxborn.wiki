@@ -118,7 +118,7 @@ He runs the exact same follower code as Lucien, as his creator worked with Lucie
 
 Character-wise, this boy is not exactly well-looked-on by his fellow guards, and appears to really want to be a bard at heart. You'll hear him singing at random points in the Bannered Mare, even before you recruit him, and the guy _does_ have pipes!
 
-But he also seems to be a very simple sort of character, and very much a cinnamon roll. If this appeals to you, or if you like the idea of maybe helping him achieve becoming a bard, consider picking him up. He'll probably work best for Dragonborns who are likewise good guys/girls, or perhaps "rogues with hearts of gold" type Dragonborns. More nefarious Dragonborns may go from zero to "I will stab this guy the next time he opens his mouth" very quickly. ;D
+But he also seems to be a very simple sort of character, and very much a cinnamon roll. If this appeals to you, or if you like the idea of maybe helping him achieve becoming a bard, consider picking him up. He'll probably work best for Dragonborns who are likewise good guys/girls, or perhaps "rogues with hearts of gold" type Dragonborns. More nefarious Dragonborns, or even players who just don't like the idea of having walking Golden Retriever Puppy type lads as followers, may go from zero to "I will stab this guy the next time he opens his mouth" very quickly. ;D
 
 ## Lucien
 

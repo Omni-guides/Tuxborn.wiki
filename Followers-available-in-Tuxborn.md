@@ -1,3 +1,5 @@
+**THIS PAGE IS A WORK IN PROGRESS, AND SUBJECT TO CHANGE WITHOUT NOTICE.**
+
 This page covers all the known custom followers available in the Tuxborn modpack, including commentary on how well they react to various quests, and how well they interact with other followers.
 
 Overall, there are a whole lot of custom followers available in Tuxborn, several via their own standalone mods, and many more available via Interesting NPCs.
@@ -25,7 +27,7 @@ First, if you're in a hurry and you just want to know where you can find followe
     - Aviendha (a short distance to the west of the Riverwood bridge)
     - Gorr (usually wandering around the town or in the Sleeping Giant)
 * Rorikstead:
-    - Nessa (in the inn)
+    - Nessa (at the Frostfruit Inn)
 * Solitude:
     - Katana (upstairs in the Winking Skeever)
 * Whiterun:

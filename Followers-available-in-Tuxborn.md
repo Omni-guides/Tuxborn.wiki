@@ -118,7 +118,7 @@ You still have to start the main quest and acquire Lydia in the vanilla plot flo
 
 ## Lucien
 
-Lucien is a well-loved follower, and Tuxborn does include him. He is _very_ reactive, with a wide array of commentary all over Skyrim. His creator, Joseph Russell, documents what Lucien is set up to react to [on this page on the Lucien site](https://josephrussellauthor.com/Lucien_Quests.php).
+Lucien is yet another well-loved follower. He is _very_ reactive, with a wide array of commentary all over Skyrim. His creator, Joseph Russell, documents what Lucien is set up to react to [on this page on the Lucien site](https://josephrussellauthor.com/Lucien_Quests.php).
 
 His ability to react to AE/CC stuff is not complete. But he _does_ react to a lot of AE content, and some of it is absolutely delightful. I heartily recommend taking him to run Forgotten Seasons, at Runoff Caverns. He's splendid to have with you in any Dwemer ruins. And his geeking out over acquiring the Elder Scroll in Alftand is charming.
 
@@ -126,10 +126,10 @@ Lucien is _not_ set up to respond to Dawnguard events, or to interact with Seran
 
 He is not set up to respond to Dragonborn events, either. However, he does have significant personal quest action on Solstheim. And he does have a few general Solstheim-related lines.
 
-In terms of mod content, as per Joseph Russell's own page, Lucien's range there is somewhat limited. He reacts to:
+In terms of mod content, as per Joseph's page, Lucien's range there is somewhat limited. He reacts to:
 
 * Beyond Skyrim - Bruma (not surprisingly, as he is an Imperial and a historian to boot)
-* Moonpath to Elsweyr (also not surprisingly, as Joseph Russell created the unofficial bugfix patch for Moonpath in Tuxborn's load order)
+* Moonpath to Elsweyr (also not surprisingly, as Joseph created the unofficial bugfix patch for Moonpath in Tuxborn's load order)
 * Moon and Star
 
 And that's it. Lucien does _not_ react to Legacy of the Dragonborn, unfortunately. Since the Dragonborn Gallery should in theory be very, very relevant to Lucien's interests, we'll all have to hope that his creator will eventually be able to deliver a Lucien update that'll let him do that!
@@ -137,6 +137,10 @@ And that's it. Lucien does _not_ react to Legacy of the Dragonborn, unfortunatel
 Meanwhile, though, he does also have a lot of entertaining commentary with various other custom followers. He is _hilarious_ paired up with Inigo. And I can also confirm he has fun interaction with Auri.
 
 Lucien is trainable, so you can customize however you want him to behave in combat. By default he leans towards being a mage, but if you want him to use melee or ranged weapons, or specialize in specific armor types, you can train him on that, too. You can also teach him additional spells if you have extra spellbooks (though this may only work on spells available in vanilla content).
+
+## Ralya and Runs-With-Sticks
+
+These two followers are additional NPCs added to Cidhna Mine by the mod Tuxborn is running to expand that location and plot. You can recruit them for help in breaking out of the mine, which can be very useful if you don't want to side with Madanach. Neither of them are very complex; they appear to just use vanilla follower code. But they are perfectly acceptable if all you need out of them is to be additional fighters. Once you run Cidhna Mine, you might consider using them as stewards for the Hearthfire houses.
 
 ## Remiel
 

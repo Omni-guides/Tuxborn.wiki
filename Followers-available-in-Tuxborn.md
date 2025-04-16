@@ -160,6 +160,8 @@ Katana is technically a package deal--because if you recruit her, her initial qu
 
 Note that Katana is armed with a rifle. This is not exactly lore-friendly from a vanilla perspective, but as Tuxborn's load order also includes guns available via Glenmoril, consider Tuxborn an AU where guns exist, but are very rare. With that in mind, Katana's rifle is _not_ acquirable by the player, or craftable.
 
+When she enters combat, she will frequently teleport to the nearest opponent to deliver a sneak attack. While this is not an ability available in regular Skyrim, ESO Nightblade players should find this very familiar.
+
 Katana is very reactive to events in the game, as well as your own personal state. She will frequently comment if you're overloaded with inventory, or if your health is low.
 
 She _cannot_ be romanced. As per her creator, she is canonically partnered with Megara. However, once you meet Shale, he _is_ a romance option.

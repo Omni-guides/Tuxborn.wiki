@@ -95,7 +95,7 @@ You do _not_ need to be thane yet in those places to buy the land and build the 
 
 ## More on the Anniversary Edition homes
 
-Several of the Anniversary Edition homes are known to be buggy. Bugs include objects that fall over or fall off of shelves when you enter the space, weapons racks that stop working, and also, issues with you being able to move a family into them, to the tune of those characters being at risk of vanishing from the game. So doublecheck UESP pages for any of the AE homes BEFORE you consider moving a family to them. (We've provided links to the relevant UESP pages above.)
+Several of the Anniversary Edition homes are known to be buggy. Bugs include objects that fall over or fall off of shelves when you enter the space, weapons racks that stop working, and also, issues with you being able to move a family into them, to the tune of those characters being at risk of vanishing from the game. So doublecheck UESP pages for any of the AE homes _before_ you consider moving a family to them. (We've provided links to the relevant UESP pages above.)
 
 While a bunch of the AE homes have display spaces for a lot of Skyrim's artifacts (vanilla/AE ones, anyway), none of them have display spaces for ALL of them. And in a load order that contains Legacy of the Dragonborn, usefulness of those displays is much reduced. However, if you want to skip running Legacy of the Dragonborn and use AE houses to store your loot instead, doublecheck which AE houses can display which artifacts and choose accordingly.
 
@@ -105,11 +105,13 @@ Goldenhills gets its own section because Tuxborn's load order alters it signific
 
 Even if you don't use this farm as a home base, it's _very_ useful to acquire just as an income generator. Once you build it out, it includes all crafting stations, a stone quarry, and a clay deposit. So it could be an excellent secondary home base, and it's a good place to go if you need materials to build out the Legacy of the Dragonborn guildhall and outposts. It's even a short run or ride away from the location of one of the outposts!
 
-Requirements for getting Goldenhills Plantations are altered in Tuxborn. The mod that impacts the farm is CC Farming. The husband and wife will still be _alive_ when you first visit the location! In order to trigger the plot, you have to be at least level 15, and ask an innkeeper in either Rorikstead or Whiterun if they have any problems that need handling. Given you can buy crops from Urval, and his wife Jonquil can sell you alchemy stuff _and_ train you in Alchemy up to level 50, you may want to choose wisely as to when to kick off that plot. When the plot concludes, you then must buy the farm from Proventus in Dragonsreach.
+In terms of CC Farming's changes, an important first note here is that the husband and wife will still be _alive_ when you first visit the location! In order to trigger the plot, you have to be at least level 15, and ask an innkeeper in either Rorikstead or Whiterun if they have any problems that need handling. Given you can buy crops from Urval, and his wife Jonquil can sell you alchemy stuff _and_ train you in Alchemy up to level 50, you may want to choose wisely as to when to kick off that plot.
 
-CC Farming rearranges the buildout of this place, adding upgrades you can make to the available planting space, as well as bumping up the number of farmhands you can hire. Of note is that if you hire beggars to work for you here, you can ALSO give them extra gold to buy themselves actual clothes to wear, instead of rags. You can hire guards to watch over the place as well.
+In addition to changing the starting requirements, CC Farming also rearranges the tail end of the plot, the parts involving finding what's left of the kid. You still need to go to the well as per the vanilla version of the plot, but you will _not_ find his remains or his toy sword there. Instead you'll find an additional journal that will point you to Rannveig's Fast. The good part of this is, it gives you an actual in character excuse to go there. 
 
-In addition to changing the starting requirements, CC Farming also rearranges the tail end of the plot, the parts involving finding what's left of the kid. You still need to go to the well as per the vanilla version of the plot, but you will NOT be finding his remains or his toy sword there. Instead you'll find an additional journal that will point you to Rannveig's Fast. The good part of this is, it gives you an actual in character excuse to go there. 
+When the plot concludes, you then must buy the farm from Proventus in Dragonsreach.
+
+CC Farming rearranges the buildout of Goldenhills as well, adding upgrades you can make to the available planting space, as well as bumping up the number of farmhands you can hire. Of note is that if you hire beggars to work for you here, you can also give them extra gold to buy themselves actual clothes to wear, instead of rags. And you can hire guards to watch over the place.
 
 ### Hendraheim
 
@@ -299,4 +301,6 @@ More details TBD, but, briefly: this player home is very remote, in Winterhold. 
 
 While playing Moonpath to Elsweyr you get access to a home base, the Tenmar Forest Hideout. This is an open-air jungle hideout, and includes all crafting stations.
 
-However, VERY IMPORTANT CAVEAT: it is not possible to return to the Moonpath worldspace until you get far enough along in Legacy of the Dragonborn that you  
+However, VERY IMPORTANT CAVEAT: it is not possible to return to the Moonpath worldspace until you get far enough along in Legacy of the Dragonborn that you unlock access to the Ayleid Crossroads. At that point, you will have portal access back to the Tenmar Forest Hideout.
+
+Because the Hideout is really only accessible during Moonpath and after you get far enough in LOTD, it's not really a good candidate for a player home base. However, keep that portal access in mind for later, since the Hideout _does_ have a couple of displayable items for your museum (Kordir's Skooma and Firebrand Wine). And the portal will allow you to swing back and pick them up, if you forgot to do so during Moonpath's plot.

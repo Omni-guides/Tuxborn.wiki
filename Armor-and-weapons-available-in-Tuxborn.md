@@ -1,6 +1,7 @@
 This page covers modded armor and weapons available in Tuxborn.
 
 * Anniversary Edition alternative armor sets
+* Anniversary Edition weapons
 * Demon Slayer armor and weapons
 * Elmlock armor and blade
 * Legacy of the Dragonborn armor and weapons
@@ -22,6 +23,14 @@ Three: We are running various patches that do retextures of all these armor sets
 For more information on the Alternative Armor sets, if you're not already familiar with them, look at the [Creation Club](https://en.uesp.net/wiki/Skyrim:Creation_Club) page on the UESP, and scroll down that page for any of the Creations with "Alternative Armor" in their titles.
 
 For more information on the Rebalancing Anniversary Edition mod, consult [its mod page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/61004). For more information on On a Crimson Trail, have a look at [its Nexus page](https://www.nexusmods.com/skyrimspecialedition/mods/52647).
+
+## Anniversary Edition weapons
+
+Like Legacy of the Dragonborn, the Anniversary Edition made a strong effort to bring artifacts from earlier Elder Scrolls games into Skyrim. But since the Tuxborn load order does contain Legacy of the Dragonborn, in some places there will be conflicts between how the AE handles them, and how LOTD does. In general these conflicts should be patched by our load order, but they do mean that how you get various weapons may differ from what you're used to, if you're only familiar with the AE. And in some cases, the weapon you get off of an AE quest may be replaced by a weapon with a different name.
+
+For example, the AE quest to get the Bow of Shadows will actually give you a weapon called the Bow of Obfuscation instead, since LOTD has its own requirements for getting the Bow of Shadows, and LOTD's requirements take precedence in our patches.
+
+Several named weapons available in the AE as part of the Ghosts of Tribunal plot, such as Hopesfire and Trueflame, will still be available in our load order even though we're running a mod that deactivates that plot, [Ghosts of the Tribunal - Reduced Cut](https://www.nexusmods.com/skyrimspecialedition/mods/67019). That patch turns off the plot, but it keeps the items available. Still, it's possible that its expectations for how you get those items may collide with LOTD's expectations. We'll document specific pointers for weapons of interest here, as we review them.
 
 ## Demon Slayer Armor and Weapons
 

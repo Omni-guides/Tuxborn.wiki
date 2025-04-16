@@ -20,7 +20,7 @@ Three: We are running various patches that do retextures of all these armor sets
 
 For more information on the Alternative Armor sets, if you're not already familiar with them, look at the [Creation Club](https://en.uesp.net/wiki/Skyrim:Creation_Club) page on the UESP, and scroll down that page for any of the Creations with "Alternative Armor" in their titles.
 
-For more information on the Rebalancing Anniversary Edition mod, consult [its mod page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/61004).
+For more information on the Rebalancing Anniversary Edition mod, consult [its mod page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/61004). For more information on On a Crimson Trail, have a look at [its Nexus page](https://www.nexusmods.com/skyrimspecialedition/mods/52647).
 
 ## Demon Slayer Armor and Weapons
 

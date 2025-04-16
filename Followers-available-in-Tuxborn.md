@@ -70,7 +70,7 @@ So far amongst the Tuxborn playerbase, Gore ranks very, very highly in popularit
 
 Gore is on record as responding to main quest events as well as side quests. If he is following you when you run Cidhna Mine, he _will_ port in there with you, and additionally behave as if he's been thrown into the mine alongside you. So for RP purposes, that's neat.
 
-He's also on record as having _very_ strong reactions to the House of Horrors plot in Markarth.
+He's also on record as having _very_ strong reactions to the House of Horrors plot in Markarth, and he will rage-quit following you if you join the Dark Brotherhood.
 
 And he is one of the few followers actively set up to respond to events in Vigilant. If you choose to run that mod, plan your timing of when to run it cautiously, not only in general (because Vigilant is best run as end-game content), but also specifically if you have Gore as a follower. I won't go into it more here to avoid spoilers; suffice to say that Vigilant has the potential to wreck Gore considerably.
 

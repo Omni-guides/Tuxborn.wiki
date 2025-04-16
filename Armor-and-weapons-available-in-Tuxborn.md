@@ -18,6 +18,10 @@ The armor sets associated with the Crimson Dirks quests will come in two forms: 
 
 Three: We are running various patches that do retextures of all these armor sets. So while they will still look familiar to players who know the AE, expect there to be differences in coloration and such.
 
+For more information on the Alternative Armor sets, if you're not already familiar with them, look at the [Creation Club](https://en.uesp.net/wiki/Skyrim:Creation_Club) page on the UESP, and scroll down that page for any of the Creations with "Alternative Armor" in their titles.
+
+For more information on the Rebalancing Anniversary Edition mod, consult [its mod page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/61004).
+
 ## Demon Slayer Armor and Weapons
 
 When you first start your character and reach a forge, you may notice that "Demon Slayer" items show up as things you are not able to make. You may also see the Last Whisper arrows referenced, or the Silver Fang sword.

@@ -48,7 +48,7 @@ Aviendha does not appear to have much in the way of reacting to other followers 
 
 She can be romanced, although her functionality for doing so is less complex than other romance-able custom followers, so this may or may not appeal to you.
 
-If you want to give her a try, you will need to look for her just to the west of the bridge that leads into Riverwood. She should spawn coming through a portal from her world. Note that finding Aviendha will _also_ trigger the Wheel of Time mod's overall questline, so be prepared to deal with that as well.
+If you want to give her a try, you will need to look for her just to the west of the bridge that leads into Riverwood, on the north bank of the river. She should spawn coming through a portal from her world. Note that finding Aviendha will _also_ trigger the Wheel of Time mod's overall questline, so be prepared to deal with that as well.
 
 ## Auri
 
@@ -121,6 +121,16 @@ Character-wise, this boy is not exactly well-looked-on by his fellow guards, and
 But he also seems to be a very simple sort of character, and very much a cinnamon roll. If this appeals to you, or if you like the idea of maybe helping him achieve becoming a bard, consider picking him up. He'll probably work best for Dragonborns who are likewise good guys/girls, or perhaps "rogues with hearts of gold" type Dragonborns. More nefarious Dragonborns, or even players who just don't like the idea of having walking Golden Retriever Puppy type lads as followers, may go from zero to "I will stab this guy the next time he opens his mouth" very quickly. ;D
 
 He's a good option to consider, though, if you're trying to put together a posse to help you go take out Mirmulnir at the watchtower. If you do recruit him, be sure to give him weapons. His fellow guards have saddled him with a wooden sword, and until he has actual weapons, he won't be very useful to you.
+
+## Katana
+
+Katana is technically a package deal--because if you recruit her, her initial quest will eventually lead you to picking up Megara and Shale as additional followers. But at least right out of the gate, _particularly_ if you start your playthrough in Solitude (for example, if you do the Relic Hunter start), she's a very strong early game follower to pick up.
+
+Note that Katana is armed with a rifle. This is not exactly lore-friendly from a vanilla perspective, but as Tuxborn's load order also includes guns available via Glenmoril, consider Tuxborn an AU where guns exist, but are very rare. With that in mind, Katana's rifle is _not_ acquirable by the player, or craftable.
+
+Katana is very reactive to events in the game, as well as your own personal state. She will frequently comment if you're overloaded with inventory, or if your health is low.
+
+Once you recruit her, she will give you a Mystical Feather which grants you a power on your Powers menu that you can use to summon her, if you and she get separated.
 
 ## Lucien
 

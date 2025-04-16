@@ -65,6 +65,20 @@ And she does appear to have an intriguing backstory, although I personally haven
 
 ## Gore
 
+So far amongst the Tuxborn playerbase, Gore ranks very, very highly in popularity. He has rich characterization, a detailed backstory with several connecting quests to run, and high responsiveness both to general game events and to other followers. He's one of the most talkative followers in Tuxborn's available set, with a whole lot of random poetic commentary he'll make about Skyrim's environment in particular. While this does a great job at showing that Gore is surprisingly poetic-minded for a dude whose name is "Gore", he doesn't seem to have a way to adjust how often he makes random commentary. So be prepared for him to talk a lot if you run him.
+
+Gore is on record as responding to main quest events as well as side quests. If he is following you when you run Cidhna Mine, he _will_ port in there with you, and additionally behave as if he's been thrown into the mine alongside you. So for RP purposes, that's neat.
+
+He's also on record as having _very_ strong reactions to the House of Horrors plot in Markarth.
+
+And he is one of the few followers actively set up to respond to events in Vigilant. If you choose to run that mod, plan your timing of when to run it cautiously, not only in general (because Vigilant is best run as end-game content), but also specifically if you have Gore as a follower. I won't go into it more here to avoid spoilers; suffice to say that Vigilant has the potential to wreck Gore considerably.
+
+He has splendid commentary with Auri and Remiel. With Remiel in particular, he even has a running subplot involving Remiel teaching him to read, which is fun to watch play out. (Although, if you're running him with Remiel, he shows one character flaw involving getting very arrogant to shopkeepers. Be on the lookout for that, and consider whether this is a dealbreaker for you on running him.)
+
+He's definitely best used as a heavy armor/two-handed weapons tank, although he'll use a bow if you give him one.
+
+Recruiting Gore requires you to go to Peak's Shade Tower, where you'll need to run a short quest to save him from some Thalmor.
+
 ## Gorr
 
 Gorr is not to be confused with Gore, despite the similarity of their names. Gorr is a follower from Interesting NPCs, a former arena fighter from Cyrodiil. Since he hangs out in Riverwood, this makes him one of the easiest followers to get in at the start of your game, assuming you either use the vanilla start or otherwise go reasonably quickly to Riverwood.

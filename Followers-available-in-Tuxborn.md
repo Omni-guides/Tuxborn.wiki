@@ -1,10 +1,40 @@
 This page covers all the known custom followers available in the Tuxborn modpack, including commentary on how well they react to various quests, and how well they interact with other followers.
 
-## Followers available in Whiterun
+Overall, there are a whole lot of custom followers available in Tuxborn, several via their own standalone mods, and many more available via Interesting NPCs.
 
-### Eris
+This list is _definitely_ not exhaustive, and won't go into huge detail in particular on the followers from Interesting NPCs. More detail about those followers can be found on [3dnpc.com's page on followers](https://3dnpc.com/wiki/interesting-npcs/followers/), and also on [TES Mod's page on Interesting NPCs](https://tes-mods.fandom.com/wiki/Interesting_NPCs).
 
-### Lydia
+## Followers by location
+
+First, if you're in a hurry and you just want to know where you can find followers fast, here's a rough list of good places to look. In all cases, the followers will be either in these locations, or within easy range of them.
+
+* Falkreath:
+    - Auri (at her pod northwest-ish of Falkreath)
+    - Gore (at Peak's Shade Tower
+    - Lucien (at Dead Man's Drink)
+* Markarth:
+    - Remiel (in the Silver-Blood Inn)
+    - Ralya (in Cidhna Mine)
+    - Runs-With-Sticks (also in Cidhna Mine)
+* Riften:
+    - Inigo (Riften jail)
+    - Xelzaz (at the gate to Morrowind near Dayspring Canyon's entrance)
+* Riverwood:
+    - Aviendha (a short distance to the west of the Riverwood bridge)
+    - Gorr (usually wandering around the town or in the Sleeping Giant)
+* Rorikstead:
+    - Nessa (in the inn)
+* Solitude:
+    - Katana (upstairs in the Winking Skeever)
+* Whiterun:
+    - Eris (at the Bannered Mare)
+    - Jesper (also at the Bannered Mare)
+    - Lydia (via vanilla plot flow)
+
+
+## Eris
+
+## Lydia
 
 Wait, I hear you thinking, isn't Lydia a vanilla follower? In fact, your _first_ vanilla follower?
 
@@ -45,7 +75,6 @@ In terms of mod content, as per Joseph Russell's own page, Lucien's range there 
 And that's it. Lucien does _not_ react to Legacy of the Dragonborn, unfortunately. Since the Dragonborn Gallery should in theory be very, very relevant to Lucien's interests, we'll all have to hope that his creator will eventually be able to deliver a Lucien update that'll let him do that!
 
 Meanwhile, though, he does also have a lot of entertaining commentary with various other custom followers. He is _hilarious_ paired up with Inigo. And I can also confirm he has fun interaction with Auri.
-
 
 ## Remiel
 

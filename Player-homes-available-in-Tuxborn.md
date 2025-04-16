@@ -94,7 +94,7 @@ For all three of the Hearthfire homes, you will need to run the appropriate ques
 * Kill the Giant in Dawnstar
 * Laid to Rest in Morthal
 
-You do _not_ need to be thane yet in those places to buy the land and build the houses. But if you choose to buy the land while you're working on getting the thaneship, then the houses can be a good place for you to sleep while you're doing that.
+You do _not_ need to be thane yet in those places to buy the land and build the houses. But if you choose to buy the land while you're working on getting the thaneship, then the houses can be good places for you to sleep while you're doing that.
 
 ## More on the Anniversary Edition homes
 

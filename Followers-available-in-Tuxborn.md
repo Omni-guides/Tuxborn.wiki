@@ -8,6 +8,18 @@ This list is _definitely_ not exhaustive, and won't go into huge detail in parti
 
 ## A few general best practices for custom followers
 
+### Follower framework
+
+Tuxborn's only follower framework is UMF, which is by and large only really applicable to vanilla followers. Adding custom followers to it is _not_ recommended.
+
+### Summoning followers to you if they get lost
+
+Just about all of the custom followers in Tuxborn have their own custom AIs. Methods vary on how to summon a custom follower back to you, if they get separated from you.
+
+Generally, however, this will be either a spell you can cast, or a power you can invoke from your Powers menu. This page will try to note the appropriate method to summon a follower, if the method to do so for specific followers is known.
+
+You may wish to add such spells and/or Powers to your Favorites. Steam Deck players in particular may wish to assign the resulting Favorite hotkeys to any available back button, _or_ set up a radial menu to be launched off a trackpad.
+
 ### Content that expects no followers
 
 There are certain points in the vanilla game, as well as in the various quest mods included in Tuxborn's load order, that expect you to _not_ have any followers with you. And since several of the followers in our load order have custom AI, they will very likely follow you into such content anyway. And your results may vary, depending on which followers you're using. This may break your RP immersion.

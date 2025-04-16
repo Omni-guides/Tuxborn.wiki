@@ -60,7 +60,7 @@ It's a crunchy dungeon, with a lot of draugr mobs, so it may be challenging for 
 
 The dungeon is called Heroes Rest Crypt. It's down in the southeastern corner of the map, in the vicinity of Stendarr's Beacon and the entrance into Dayspring Canyon to get to Fort Dawnguard. So queuing that up as an objective to run in parallel with starting Dawnguard, or perhaps finding the follower Xelzaz, is possibly a good plan.
 
-Note also that the armor is designed for female characters by default, but if you're playing a male Dragonborn, you can adjust the pieces over to their male equivalents once you're at a forge. This is _why_ these items show up on the forge.
+Note also that the armor is designed for female characters by default, but if you're playing a male Dragonborn, you can adjust the pieces over to their male equivalents once you're at a forge. This is _why_ these items show up on the forge. Also, both the female and male versions have a few different variations on each piece, so take the time to experiment with the forge options so you can see which ones you like the best.
 
 The Demon Slayer armor is heavy armor, but it's some of the nicest designed heavy armor I've ever personally seen in Skyrim. So if you normally avoid heavy armor because it looks clunky, give this gear a look.
 

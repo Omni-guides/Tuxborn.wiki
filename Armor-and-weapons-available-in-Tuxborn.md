@@ -8,6 +8,7 @@ This page covers modded armor and weapons available in Tuxborn.
 * Immersive Armors sets
 * Legacy of the Dragonborn armor and weapons
 * Moonpath to Elsweyr armor
+* Practical Female Armor sets
 
 ## Anniversary Edition alternative armor sets
 
@@ -108,3 +109,30 @@ Later in the LOTD plotline, at the end of the Shattered Legacy quest, you will b
 There is a set of armor called Ancient Siligonder available via Moonpath to Elsweyr. This stuff is technically craftable at a forge before you run Moonpath--but you won't have access to the necessary materials for it until you do. There's a side quest in Moonpath you can run to acquire a set of this armor, and at the same time, you can pick up enough extra materials to make more copies of it later if you want to.
 
 It's potentially useful as an early game armor set, just because it gives you a significant buff to your carry weight. But even if you don't care to wear it, it's displayable in the LOTD museum.
+
+## Practical Female Armor sets
+
+Tuxborn includes all available mods in the Practical Female Armor series of mods. These all basically tweak the look of armor sets in the vanilla content, making corrections that let these armor sets be more realistic in terms of providing protection to female warriors. By extension, this will generally mean a bunch of the vanilla armor will be less skimpy. In the case of heavy armor, it also de-emphasizes the chest area.
+
+So if you lean towards playing female Dragonborns, and the LOOKIT MY CHEST ISN'T IT OBVIOUS NOW I AM PLAYING A GIRL style of vanilla armors doesn't appeal to you, all of these mods make it worth your time to take another look at the various vanilla armor options.
+
+## Seasoned Traveler armor
+
+This is another craftable set of gear, and it's perhaps the strongest craftable gear available early in the game. It includes:
+
+* A hood
+* A chest piece that you can make in a few different colors
+* Gloves
+* Boots
+* A backpack you can make in the same colors available for the chest piece
+* Swords in one-handed and two-handed varieties
+* A pickaxe
+* A walking stick
+
+The backpacks in this gear set give +100 to carry weight, so they're better than the craftable AE backpacks. Definitely worth it to make yourself one of those, even before making any of the rest of the gear.
+
+The hood allows for wearing circlets underneath it, but also still counts as light armor, so you can improve it at a forge if you wish.
+
+The pickaxe and walking stick do not appear to have any special functions. And in particular, the pickaxe doesn't seem to behave differently than a vanilla pickaxe, it just looks different. But if you haven't already gotten a pickaxe and want one, it's an option to consider just to vary things up a bit from the standard pickaxe.
+
+You will need to stock up on corundum to make items in this set. Go hunting for corundum veins, or spend some coin to buy ingots from your favorite blacksmith.

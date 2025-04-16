@@ -42,7 +42,7 @@ Auri is a Bosmer archer who's a devout follower of the Green Pact. Players famil
 
 Be advised that Auri specializes with the bow in combat. It's possible to get her to use other weapons if she runs out of arrows, but she will _not_ do that by default, and you have to explicitly set her up to do that. Otherwise, if she runs out of arrows, she'll start trying to punch opponents.
 
-By extension, this also means that you have to keep her regularly equipped with arrows. Her mod includes a special crafting recipe for the bone arrows she prefers, which you can make at a tanning rack. But she will not restrict herself to those arrows; you can give her any arrows you have available. Just be aware that she has _two_ inventories, one for stuff you might need her to carry, and one that controls what gear you're actually using. Make sure you put the arrows in the right inventory.
+By extension, this also means that you have to keep her regularly equipped with arrows. Her mod includes a special crafting recipe for the bone arrows she prefers, which you can make at a tanning rack. But she will not restrict herself to those arrows; you can give her any arrows you have available. Just be aware that she has _two_ inventories, one for stuff you might need her to carry, and one that controls what gear she's actually using. Make sure you put the arrows in the right inventory.
 
 As per the FAQ on [her mod page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/11278), the way you do this is to take the dialogue option "Let's talk about traveling together" --> "Let me check your gear."
 

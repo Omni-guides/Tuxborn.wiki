@@ -36,6 +36,16 @@ First, if you're in a hurry and you just want to know where you can find followe
     - Jesper (also at the Bannered Mare)
     - Lydia (via vanilla plot flow)
 
+## Aviendha
+
+This is the follower added to Skyrim by the Wheel of Time mod, which does what you'd probably expect from that name: it sets up crossover content between Skyrim and the world of the Wheel of Time books by Robert Jordan. Aviendha appears as a character in those books, and how well this version of her adheres to her portrayal in the series is outside the scope of this wiki page (as I haven't actually read those books). Players who _have_ read them will need to judge for themselves how accurate the mod's portrayal of her is.
+
+In terms of her usefulness as a follower, however, I'll say this: she's a decent early game follower, with a focus on archery and the use of her spear. (She is less interesting as an archer than Auri, however, so if you want an archer, I recommend you get Auri instead.)
+
+Aviendha out of the gate is set up to respond very positively to Whiterun, and to make friends with Ysolda and Adrianne there. She will also _very strongly_ advocate to the player that you take on Ysolda as a romantic interest, which you may or may not find annoying, so be on the lookout for that if you choose to run her.
+
+Aviendha does not appear to have much in the way of reacting to other followers or to general game events, though. And since she's not trainable, you may find her usefulness limited once you're past the early stretches of your playthrough.
+
 ## Auri
 
 Auri is a Bosmer archer who's a devout follower of the Green Pact. Players familiar with that lore, especially players of Elder Scrolls Online, will recognize a lot of what you can learn about her! Players _not_ familiar with the Green Pact will still be able to pick up a lot about it just by talking to her, and there are also additional conversations about the Green Pact which will trigger if you're also using Remiel as a follower. And, sneak preview: yes, this does in fact mean Auri follows the Bosmer practice of eating enemies defeated in battle. You won't ever see her do this on camera, but she _will_ make several comments about this. Some of them are even jokes. ;)

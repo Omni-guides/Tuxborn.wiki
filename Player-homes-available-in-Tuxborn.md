@@ -287,9 +287,11 @@ This is apparently the player home available in Beyond Reach. I have yet to actu
 
 So all I know about it is that it costs 40,000 gold to get, making it the most expensive known home in Tuxborn's load order, at least if you don't count the extra money to furnish out Fort Valus in Wyrmstooth.
 
-However, BIG CAVEAT AND SPOILER WARNING:
+<details>
+<summary>However, BIG CAVEAT AND SPOILER WARNING:</summary>
 
->!Test!<
+[This Reddit post](https://www.reddit.com/r/skyrimmods/comments/14h5zzd/beyond_reach_player_homes_spoilers_for_brs_main/) says that this home is DESTROYED depending on the choices you make in the Beyond Reach plot. So this is probably NOT a good candidate for a primary home base for your Dragonborn.
+</details>
 
 ### Horndew Lodge
 

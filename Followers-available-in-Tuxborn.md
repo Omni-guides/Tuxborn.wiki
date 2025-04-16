@@ -170,6 +170,18 @@ Melana's big selling point as a follower is that she evolves, starting off as a 
 
 The quest to find her will auto-launch as soon as you enter Dead Man's Drink in Falkreath; you can't avoid that. So if you want to avoid picking her up as a follower, you might consider just ignoring that quest objective, and staying away from Bannermist Tower.
 
+## Nessa
+
+Nessa is a follower by the same creator who did Eris. She is a _very_ good follower to consider if you're a thief, because that is in fact her profession. And she has a highly unusual backstory, involving an attempted heist on Artaeum, the island of the Psijic Order, that went very, very wrong. You will learn from her very quickly that Nessa has suffered a very unusual magical after-effect of that incident, which has resulted in her _not being able to die_.
+
+So if you're planning to run the Thieves Guild, if you like the Psijic Order, or both, she's a very good option to consider.
+
+HOWEVER: be advised that Nessa's personal questline is known to be buggy. So if you run her, be aware you'll probably need to check [her page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/77337) for known issues and what to do about them.
+
+Also be advised that due to the aforementioned state she's in, it is _very_ difficult to keep her equipped with gear. Due to how her resurrection code works, if she dies, any additional gear you give her _will be wiped out_. She will also then be in a state where you can't give her any _new_ gear, until you dismiss her and then immediately recruit her again, to get her dialogue option for trading back.
+
+Nessa is not really able to be romanced _per se_, but she can _absolutely_ be (shall we say) a follower _with benefits_. This aspect of her is very SFW. If you decide to take her up on said benefits, you'll simply have a discreet fade-to-black, with a few lines of dialogue after.
+
 ## Ralya and Runs-With-Sticks
 
 These two followers are additional NPCs added to Cidhna Mine by the mod Tuxborn is running to expand that location and plot. You can recruit them for help in breaking out of the mine, which can be very useful if you don't want to side with Madanach. Neither of them are very complex; they appear to just use vanilla follower code. But they are perfectly acceptable if all you need out of them is to be additional fighters. Once you run Cidhna Mine, you might consider using them as stewards for the Hearthfire houses.

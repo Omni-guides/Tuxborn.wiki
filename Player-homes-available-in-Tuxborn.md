@@ -40,7 +40,7 @@ All links in this section are off to the pages for these various homes on the UE
 
 Here are the player homes confirmed available in mods in the Tuxborn load order.
 
-* The Safehouse, the Dev Aveza, Karagas' Tower, and Rains' Shelter - Legacy of the Dragonborn
+* The Safehouse, the Dev Aveza, Karagas' Tower, the Explorer's Society Outposts, and Rains' Shelter - Legacy of the Dragonborn
 * The AHO and/or Hla Fang (depending on your plot choices) - Project AHO
 * Arcane Grotto - The Midden - Expanded
 * Clockwork Castle - Clockwork
@@ -51,6 +51,7 @@ Here are the player homes confirmed available in mods in the Tuxborn load order.
 * House of the Arcane Arts - Carved Brink
 * Identity Crisis - In mod of same name
 * Krovaxis - In mod of same name
+* Shanta Filibb - The Gray Cowl of Nocturnal - 10th anniversary
 * Tenmar Forest Hideout - Moonpath to Elsweyr
 * White Pine Lodge - Beyond Skyrim - Bruma
 
@@ -169,7 +170,7 @@ Very pretty and cozy, but also very optional if you already have Breezehome in W
 
 ## More on Legacy of the Dragonborn homes
 
-Legacy of the Dragonborn has several options available as player homes: three actual homes, plus one very fancy tent that can serve as a miniature player home when you're traveling.
+Legacy of the Dragonborn has several options available as player homes: two actual homes, one airship, three outposts, and one very fancy tent that can serve as a miniature player home when you're traveling.
 
 ### The Safehouse
 
@@ -225,13 +226,26 @@ You need to run the entire Rkund excavation to get access to the tower. But once
 
 Note that the tower, unlike the Dev Aveza, does _not_ hook into Safehouse storage. So if access to the storage is important to you, that may be a dealbreaker for using the tower as your home base all by itself. If that is _not_ a dealbreaker for you, and if you also are a fan of Dwemer ruins and don't mind its location, you might consider it.
 
+### The Explorer's Society outposts
+
+Through the course of the LOTD plotline, if you trigger the correct circumstances, you can receive side quests to build outposts for your Explorer's Society. These are intended to serve as waystations where members of your guild can restock when they're in the field.
+
+The three outposts are all structured the same way, and include a couple of beds as well as all critical crafting stations. Additionally, each one should come with a merchant NPC who will have access to the same inventory carried by Eriana in the main guildhouse. Since they are all very basic, you wouldn't want to use them as primary home bases. But they are excellent places to stop, sleep, and restock if you need to.
+
+Requirements to build these outposts are:
+
+* You need to have fully launched your guild, so that you have Marassi available to give you the outpost quests.
+* To build the outpost near Saarthal, you have to complete The Eye of Magnus in the College of Winterhold questline.
+* To build the outpost near Rorikstead, at least a week of game time has to pass after the first outpost is built, and you must also complete No One Escapes From Cidhna Mine.
+* To build the outpost near Fort Amol, you should have a similar short delay since building the second outpost, and you must also complete the acquisition of the Gauldur Amulet.
+
 ### Rains' Shelter
 
 This is a player home only in the very loosest sense of the term, because it's not actually a house, it's a tent. But it's a tent that comes _very_ well equipped--and it _does_ hook into Safehouse storage.
 
 You can acquire this tent as part of running the Legacy of the Dragonborn quest Tools of the Trade, which is triggered when you find Kamahl's Map on the upper floor of the Explorer's Society guildhouse. Acquiring the shelter ASAP is highly recommended, as the Tuxborn load order does not include a camping mod, and Rains' Shelter is definitely superior to the Camping functionality included in the AE. Since Rains' Shelter is its own tiny worldspace you port into when you use the Shelter from your inventory, you can use it anywhere. Including places you can't put AE campsites!
 
-**Important note: Rains' Shelter technically exists in the world even prior to you signing on with the museum, so if you know where to look, it's possible to pick it up and use it even before you begin Legacy of the Dragonborn. However, for RP purposes, this is counter to the purpose of the Tools of the Trade quest, a scavenger hunt to find all of those various useful items. So I will not be documenting its location here, in the name of preserving a bit of a sense of surprise and exploration.**
+**Important note: Rains' Shelter technically exists in the world even prior to you signing on with the museum, so if you know where to look, it's possible to pick it up and use it even before you begin Legacy of the Dragonborn. However, for RP purposes, this is counter to the purpose of the Tools of the Trade quest, a scavenger hunt to find all of those various useful items. So I will not be documenting its location here, in the name of preserving a bit of a sense of surprise and exploration. And if you _don't_ know where to look, Kamahl's Map _will_ give you quest markers.**
 
 ## More on Project AHO homes
 
@@ -335,6 +349,12 @@ Details TBD, as I have yet to play that portion of Tuxborn.
 
 More details TBD, but, briefly: this player home is very remote, in Winterhold. And will probably not be appropriate as a home base unless you are explicitly playing a vampire, and/or a follower of Molag Bal.
 
+### Shanta Filibb
+
+This is the player home available in the 10th anniversary edition of The Gray Cowl of Nocturnal, which Tuxborn includes in its load order. Since this version of the mod is still very new, and it was only added to Tuxborn as part of the 1.0 test builds, our playerbase doesn't have much information on this home yet. What we know so far is that you can acquire it as the result of a quest, and then furnish it out. We'll note more here as we know it.
+
+Additionally, there is a shack in Ben Arai known to be usable as a home.
+
 ### Tenmar Forest Hideout
 
 While playing Moonpath to Elsweyr you get access to a home base, the Tenmar Forest Hideout. This is an open-air jungle hideout, and includes all crafting stations.
@@ -356,6 +376,7 @@ Being located in Bruma will possibly be the larger dealbreaker, as that is of co
 Many thanks to the following users on the #txbn-general Discord channel:
 
 * kennyloggins for initiating the original thread on #txbn-general where I originally posted most of this information
-* LilBeee for additional information about Greenmore Manor
+* LilBeee for additional information about Greenmore Manor, and for pointing out the player home available in The Gray Cowl of Nocturnal - 10th anniversary
+* locoron for the tip about Rains' Shelter existing in the world prior to beginning LOTD
 
 Also, credit to the UESP, Legacy of the Dragonborn wiki, and the TES Mods wiki for their content linked to here.

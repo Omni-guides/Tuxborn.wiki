@@ -332,3 +332,9 @@ White Pine Lodge is the player home available in the worldspace for Beyond Skyri
 The home's quite nice, but like a few other homes on this list, lacks a smelter. But there's a working forge in the city that _does_ have a smelter, so YMMV on whether this is a dealbreaker for you for choosing a home base.
 
 Being located in Bruma will possibly be the larger dealbreaker, as that is of course outside the main Skyrim worldspace, so it is not exactly conveniently located to anything else.
+
+## Credits
+
+Many thanks to Discord user kennyloggins for initiating the original thread on #txbn-general where I originally posted most of this information.
+
+Also, credit to the UESP, Legacy of the Dragonborn wiki, and the TES Mods wiki for their content linked to here.

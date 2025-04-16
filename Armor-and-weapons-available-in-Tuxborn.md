@@ -66,7 +66,7 @@ The Demon Slayer armor is heavy armor, but it's some of the nicest designed heav
 
 Likewise, the Silver Fang sword is a two-hander by default, but if you prefer one-handed swords, you can also convert Silver Fang at a forge.
 
-The arrows for Last Whisper are craftable. And the recipe for this, in fact, is also craftable. Look for it on a tanning rack.
+The arrows for Last Whisper are craftable. And the recipe for this is also craftable. Look for it on a tanning rack.
 
 This gear is silver-based and accordingly does extra damage to undead. So it's a really good option to consider as alternate gear to wear while running Dawnguard, if the Dawnguard gear is not to your tastes.
 

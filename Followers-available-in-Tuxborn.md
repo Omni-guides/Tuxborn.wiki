@@ -14,8 +14,9 @@ First, if you're in a hurry and you just want to know where you can find followe
     - Zora Fair-Child
 * Falkreath:
     - Auri (at her pod northwest-ish of Falkreath)
-    - Gore (at Peak's Shade Tower
+    - Gore (at Peak's Shade Tower)
     - Lucien (at Dead Man's Drink)
+    - Melana (at Bannermist Tower)
 * Markarth:
     - Remiel (in the Silver-Blood Inn)
     - Ralya (in Cidhna Mine)

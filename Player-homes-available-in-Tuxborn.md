@@ -183,7 +183,9 @@ If you want the Safehouse right out of the gate, then you should choose the Reli
 
 #### Getting the Safehouse via any other Alternate Start option
 
-If you take any other path through Alternate Start to set up your character, but you still plan to play Legacy of the Dragonborn, Auryen will give you access to the Safehouse as soon as you have 50 displays in the museum. So if you go this route, you may wish to purchase Breezehome first or the land to start building Lakeview, just so you can have a starter home while you work on the museum.
+If you take any other path through Alternate Start to set up your character, but you still plan to play Legacy of the Dragonborn, Auryen will give you access to the Safehouse as soon as you have 50 displays in the museum. He will do this by sending you a courier with a letter and a key, who will find you in the first city you enter after hitting the 50 display mark. (Note: if you're in Solitude when you reach 50 displays, the courier may not show. If he doesn't, go to any other city instead.)
+
+So if you go this route, you may wish to purchase Breezehome first or the land to start building Lakeview, just so you can have a starter home while you work on the museum.
 
 ### The Dev Aveza
 

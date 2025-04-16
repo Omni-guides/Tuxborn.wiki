@@ -42,12 +42,12 @@ Here are the player homes confirmed available by mods in the Tuxborn load order.
 
 * The Safehouse, the Dev Aveza, Karagas' Tower, and Rains' Shelter - Legacy of the Dragonborn
 * The AHO and/or Hla Fang (depending on your plot choices) - Project AHO
-* Freywyn Hall - Midwood Isle
-* Fort Valus - Wyrmstooth
-* House of the Arcane Arts - Carved Brink
-* Clockwork Castle - Clockwork
-* White Pine Lodge - Beyond Skyrim - Bruma
 * Arcane Grotto - The Midden - Expanded
+* Clockwork Castle - Clockwork
+* Fort Valus - Wyrmstooth
+* Freywyn Hall - Midwood Isle
+* House of the Arcane Arts - Carved Brink
+* White Pine Lodge - Beyond Skyrim - Bruma
 * Krovaxis - In mod of same name
 * Identity Crisis - In mod of same name
 * Tenmar Forest Hideout - Moonpath to Elsweyr
@@ -173,11 +173,11 @@ The Safehouse is by far the most important of the player homes available in LOTD
 
 How you get the Safehouse will depend on how you choose to start your playthrough.
 
-#### Relic Hunter Alternate Start
+#### Getting the Safehouse via Relic Hunter Alternate Start
 
 If you want the Safehouse right out of the gate, then you should choose the Relic Hunter Alternate Start when you make your character. To do this, choose the option on the Mara statue that has you coming to Skyrim on a ship, and choose Solitude as your destination. Once you arrive on the Solitude docks, you will get an additional prompt asking you if you're coming to Solitude as the museum's relic hunter. Tell it yes, then proceed to the Dragonborn Gallery to meet Auryen. At that point, he'll give you the key to the Safehouse.
 
-#### Any other Alternate Start option
+#### Getting the Safehouse via any other Alternate Start option
 
 If you take any other path through Alternate Start to set up your character, but you still plan to play Legacy of the Dragonborn, Auryen will give you access to the Safehouse as soon as you have 50 displays in the museum. So if you go this route, you may wish to purchase Breezehome first or the land to start building Lakeview, just so you can have a starter home while you work on the museum.
 
@@ -249,6 +249,24 @@ Project AHO does not really give you any serious reason to return to Sadrith Keg
 
 ## Other mod homes
 
+### The Arcane Grotto
+
+The Arcane Grotto (not to be confused with the Abandoned Grotto) is down in the Midden, underneath the College of Winterhold. It's added in by The Midden - Expanded. So if you're playing a mage build, this may be a good choice for you. There's some plot mileage you need to play through before you can take control of the place, but your only blocker to that is taking out the mod's primary boss.
+
+### Clockwork Castle
+
+Clockwork Castle is one of the contenders for an alternate home base, if you don't want to headquarter yourself in the Safehouse in LOTD. You do have to play through the whole Clockwork plot before you can take control of it, though, and that mod is not to everyone's tastes.
+
+It's large and _very_ well appointed, with a unique look to it, and some very nice custom storage systems. It's also upgradeable, with a few small quests you can run to clean up various problems with it.
+
+The remote location is problematic RP-wise, but it also includes a fancy Dwemer machine that'll let you port into all Skyrim cities. And you also get a Recall spell to port back into it.
+
+### Fort Valus
+
+Fort Valus is available via a simple side quest on Wyrmstooth, but it is also _hugely_ expensive. 30,000 gold to initially buy it, then you need to pay more to get all its upgrades. That said, its upgrade are _very_ thorough. It's a large space and you'll get a couple of onsite merchants, a blacksmith and a gardener/alchemist, as well as several guards. If you have the money to spare for this, it's another possible contender for an alternative to the Safehouse. 
+
+It's also a possible good place to headquarter followers, if you have a large number of them, and they have AI that allows you to assign them to custom homes.
+
 ### Freywyn Hall
 
 Freywyn Hall is the player home available to you on Midwood, from the Midwood Isle mod. It's similar to the Hearthfire houses in that you have to buy the land it sits on, and then do work to build it out. Like the Hearthfire houses, it has a carpenter's bench on site that you use to build out the various wings of it. It's comparable in price to the Hearthfire houses as well.
@@ -256,3 +274,13 @@ Freywyn Hall is the player home available to you on Midwood, from the Midwood Is
 However, the layout of the house is unique to it, which is neat. It has a decent amount of storage chests and almost all crafting stations, but it does _not_ include a smelter. It's only a short walk away to the nearest town, Florin, which _does_ have a decent complement of merchants, including a blacksmith with a smelter. So the lack of one in the house may or may not be a dealbreaker for you.
 
 If a home not actually physically in Skyrim does not appeal to you, its being located on Midwood may be a dealbreaker. On the upside, though, beachfront property! 🏖️
+
+### House of the Arcane Arts
+
+This is a small, cozy house inside the Abandoned Grotto, the place you need to go to to launch Carved Brink. You do _not_ need to do all of Carved Brink to take control of the house, but you do need to do the introduction that involves fighting some nefarious Khajiit.
+
+The house is nicely designed and has almost all craft stations, but lacks a smelter and any kind of a shrine. It's also not located anywhere particularly useful. So this works pretty well as a starter home, but is not really a contender for a home base.
+
+Still, worth having if you're playing Survival Mode, as _any_ place you can stop and sleep is helpful with that, especially if you're trying to avoid fast travel.
+
+And if you do play through the rest of Carved Brink, you'll have continued access to the portal that leads into the Carved Brink worldspace if you want to return there for whatever reason.

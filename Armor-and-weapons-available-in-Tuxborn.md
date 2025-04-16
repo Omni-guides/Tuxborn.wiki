@@ -3,6 +3,7 @@ This page covers modded armor and weapons available in Tuxborn.
 * Anniversary Edition alternative armor sets
 * Demon Slayer armor and weapons
 * Elmlock armor and blade
+* Legacy of the Dragonborn armor and weapons
 
 ## Anniversary Edition alternative armor sets
 
@@ -59,3 +60,9 @@ Also, once you've got a set of the standard Elmlock gear in your inventory, you 
 For more information on the gear, have a look at its [mod page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/105930). To see what the color variants look like, have a look at [the patch we're running](https://www.nexusmods.com/skyrimspecialedition/mods/107603) that adds those additional colors.
 
 The Elmlock gear in general is a strong gear set to consider for Dragonborns who favor light armor. And for female Dragonborns in particular, it's a strong set for those who prefer less skimpy armor options.
+
+## Legacy of the Dragonborn armor and weapons
+
+LOTD is such a huge mod that it's impossible to list all of the various weapons and armor sets it makes available to the player. Suffice to say that LOTD adds a _lot_ of weapons, several of which actually overlap with artifacts in the AE, but many of which do _not_. Players familiar with earlier Elder Scrolls games, particularly Morrowind or Oblivion, may well recognize a lot of the artifact weapons LOTD adds to Skyrim.
+
+Take a stroll around the Hall of Heroes in your museum, and you can get an idea of the various weapons and armor you can display there. Anything you want to learn more about, you can look up on the [Legacy of the Dragonborn wiki](https://legacy-of-the-dragonborn.fandom.com/wiki/Legacy_of_the_Dragonborn_Wiki).

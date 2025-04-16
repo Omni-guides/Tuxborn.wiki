@@ -174,6 +174,8 @@ Lydia has a personal side quest you can run with her, as well as an option to ro
 
 You still have to start the main quest and acquire Lydia in the vanilla plot flow. But once you get her, you'll see right out of the gate how her dialogue and characterization have changed!
 
+**Important Lydia note: if your personal preferences lean towards not starting the main quest immediately, be advised that this may make interacting with Lydia once you do finally get her a little weird. You may need to work through a backlog of her scripted responses before she catches up to where you actually are in your game.**
+
 ## Melana
 
 Melana's big selling point as a follower is that she evolves, starting off as a fragile maiden you rescue from bandits, and eventually becoming a warrior in her own right. Be advised that her "fragile maiden" stage is very, _very_ fragile, so YMMV on whether this works for you.

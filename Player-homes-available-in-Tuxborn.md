@@ -247,7 +247,7 @@ You can acquire this tent as part of running the Legacy of the Dragonborn quest 
 
 **Important note: Rains' Shelter technically exists in the world even prior to you signing on with the museum, so if you know where to look, it's possible to pick it up and use it even before you begin Legacy of the Dragonborn. However, for RP purposes, this is counter to the purpose of the Tools of the Trade quest, a scavenger hunt to find all of those various useful items. So I will not be documenting its location here, in the name of preserving a bit of a sense of surprise and exploration. And if you _don't_ know where to look, Kamahl's Map _will_ give you quest markers.**
 
-**Also, similarly to turning on the Stash Supplies spell in the LOTD settings, Rains' Shelter can give you access to the Safehouse storage even if you don't actually have the Safehouse yet. Players should be cautious in taking advantage of this, as any weapons or armor you stash this way will _not be available to you_ until you actually acquire the Safehouse.**
+**Also, similarly to turning on the Stash Supplies spell in the LOTD settings, Rains' Shelter can give you access to the Safehouse storage even if you don't actually have the Safehouse yet. Players should be cautious in taking advantage of this. Any weapons, armor, jewelry, or clothing you stash this way will _not be available to you_ until you actually acquire the Safehouse. So if you have an item in any of these categories that you wish to sell, temper, or enchant so that you can use it, _do not stash it_ until you get the Safehouse.**
 
 ## More on Project AHO homes
 

@@ -66,3 +66,9 @@ The Elmlock gear in general is a strong gear set to consider for Dragonborns who
 LOTD is such a huge mod that it's impossible to list all of the various weapons and armor sets it makes available to the player. Suffice to say that LOTD adds a _lot_ of weapons, several of which actually overlap with artifacts in the AE, but many of which do _not_. Players familiar with earlier Elder Scrolls games, particularly Morrowind or Oblivion, may well recognize a lot of the artifact weapons LOTD adds to Skyrim.
 
 Take a stroll around the Hall of Heroes in your museum, and you can get an idea of the various weapons and armor you can display there. Anything you want to learn more about, you can look up on the [Legacy of the Dragonborn wiki](https://legacy-of-the-dragonborn.fandom.com/wiki/Legacy_of_the_Dragonborn_Wiki).
+
+In terms of armor, there are two armor sets you can craft fairly early on in your game, and which are faction armor for your Explorer's Society. This armor comes in a light and a heavy version, and each set involves only a chest piece, gloves, and boots; there is no associated helmet. Also, you can buy pieces of this armor from Eriana, once you have recruited her to the guild, if you don't want to make them yourself. Note these this armor is also displayable, so you'll want to get at least one set of each to display, even if you don't use it.
+
+You can also acquire the same armor worn by the museum guards, if you happen to want it. There are pieces of it shelved in the Hall of Heroes office, and you can also buy them from Eriana.
+
+Later in the LOTD plotline, at the end of the Shattered Legacy quest, you will be able to acquire and/or craft important gear pieces in the Visage of the Dragonborn set for armor, or the Ancient Tongues set for weapons. I won't go into detail on how you get to that point here, and for now will simply say, two words: Dragonsoul Forge.

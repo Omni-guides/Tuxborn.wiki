@@ -59,7 +59,7 @@ Eris is a good early game follower to pick up, if you need to find one fast. Her
 
 Her most distinguishing characteristic is that she's blind, although this does not hinder her in combat; she's doing the trope of "blindness enhances the other senses". Also, she's very low-key in her commentary, compared to more talkative followers. But this is not to say she doesn't have commentary! She will most often actually give it to you if you talk to her directly, versus throwing it off at random as she follows you around.
 
-She's a trainable follower, with functionality that allows you to improve whatever skills you want her to focus on.
+She's a trainable follower, with functionality that allows you to improve whatever skills you want her to focus on. This includes the ability to teach her new spells, though this is likely to work only on spells available in vanilla Skyrim and the AE.
 
 And she does appear to have an intriguing backstory, although I personally haven't played with her long enough to pick up full details of it. Suffice to say that the "Soul Link" spell she gives you upon agreeing to be your follower winds up having unexpected ramifications, and seems to lead to you learning more about Eris than she intends!
 
@@ -111,7 +111,7 @@ And that's it. Lucien does _not_ react to Legacy of the Dragonborn, unfortunatel
 
 Meanwhile, though, he does also have a lot of entertaining commentary with various other custom followers. He is _hilarious_ paired up with Inigo. And I can also confirm he has fun interaction with Auri.
 
-Lucien is trainable, so you can customize however you want him to behave in combat. 
+Lucien is trainable, so you can customize however you want him to behave in combat. By default he leans towards being a mage, but if you want him to use melee or ranged weapons, or specialize in specific armor types, you can train him on that, too. You can also teach him additional spells if you have extra spellbooks (though this may only work on spells available in vanilla content).
 
 ## Remiel
 

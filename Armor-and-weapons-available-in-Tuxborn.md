@@ -1,7 +1,20 @@
-This page covers custom modded armor and weapons available in Tuxborn.
+This page covers modded armor and weapons available in Tuxborn.
 
-* Demon Slayer Armor and Weapons
-* Elmlock Armor and Blade
+* Anniversary Edition alternative armor sets
+* Demon Slayer armor and weapons
+* Elmlock armor and blade
+
+## Anniversary Edition alternative armor sets
+
+Since Tuxborn has the Anniversary Edition as a hard requirement, this will mean by extension that a Tuxborn install will have all the extra armor sets from the Anniversary Edition available to the player.
+
+A couple of important notes about this gear:
+
+One: Tuxborn is running the Rebalancing Anniversary Edition mod, which changes a lot of the requirements for the various AE content, including the armors. Its requirements are configurable in its MCM. So if you want any particular armor set from the AE, and you can't get to it when you think you should be, the RAE mod will be why. Consult its MCM to see what its default settings are, and adjust any of them that you don't like.
+
+And two: a bunch of the AE armor sets are all tied together in a loose assortment of quests surrounding a group of bandits called the Crimson Dirks. We are also running a mod that impacts this, called On a Crimson Trail, which does some changes to how all those quests work to tie them together more coherently.
+
+The armor sets associated with the Crimson Dirks quests will come in two forms: the enchanted versions that are actual quest rewards, and non-enchanted ones that you can actually craft yourself. Note that the non-enchanted versions of this armor _will_ be displayable in the LOTD museum. So even if you don't want to wear those armor sets yourself, it's worth making at least one set of each one, just to add to your museum.
 
 ## Demon Slayer Armor and Weapons
 

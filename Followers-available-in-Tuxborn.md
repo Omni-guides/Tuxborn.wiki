@@ -8,6 +8,8 @@ This list is _definitely_ not exhaustive, and won't go into huge detail in parti
 
 First, if you're in a hurry and you just want to know where you can find followers fast, here's a rough list of good places to look. In all cases, the followers will be either in these locations, or within easy range of them.
 
+* Brittleshin Pass:
+    - Zora Fair-Child
 * Falkreath:
     - Auri (at her pod northwest-ish of Falkreath)
     - Gore (at Peak's Shade Tower
@@ -31,7 +33,6 @@ First, if you're in a hurry and you just want to know where you can find followe
     - Jesper (also at the Bannered Mare)
     - Lydia (via vanilla plot flow)
 
-
 ## Eris
 
 ## Lydia
@@ -54,9 +55,7 @@ Lydia has a personal side quest you can run with her, as well as an option to ro
 
 You still have to start the main quest and acquire Lydia in the vanilla plot flow. But once you get her, you'll see right out of the gate how her dialogue and characterization have changed!
 
-## Followers available in Falkreath
-
-### Lucien
+## Lucien
 
 Lucien is a well-loved follower, and Tuxborn does include him. He is _very_ reactive, with a wide array of commentary all over Skyrim. His creator, Joseph Russell, documents what Lucien is set up to react to [on this page on the Lucien site](https://josephrussellauthor.com/Lucien_Quests.php).
 

@@ -201,7 +201,7 @@ The airship can go anywhere on the map you've already discovered, and for which 
 
 Here's a usage tip for the airship: if you tell it to use the fast travel marker for the Dragonborn Gallery to return there for relic dropoff or a stop in the Safehouse, then the Dev Aveza will drop a ladder down near the museum's front gate. If you want it to dock behind the Explorer's Society Guildhouse, you can't do that off the airship's main navigation. You need to go belowdecks, to the console that shows the maps, in the bow of the ship. Look immediately to the left of the maps, and there should be an activator there to tell the ship to return to the museum and dock.
 
-**Final important note: since the Dev Aveza requires fast travel to be active in order to work, if you are playing Survival Mode, be sure to leave fast travel active _even though you can turn it off in the INI file for Starfrost_. If you turn off fast travel, the airship _will not function_. This is not an issue Tuxborn can fix; it's based in a conflict between how LOTD handles the airship, and how Starfrost handles turning off fast travel.**
+**And here's a very important word of warning: The Dev Aveza requires fast travel to be active in order to work. If you are playing Survival Mode, be sure to leave fast travel active _even though you can turn it off in the INI file for Starfrost_. If you turn off fast travel, the airship _will not function_. This is not an issue Tuxborn can fix; it's based in a conflict between how LOTD handles the airship, and how Starfrost handles turning off fast travel.**
 
 #### Requirements for getting the Dev Aveza
 

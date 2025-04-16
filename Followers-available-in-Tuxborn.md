@@ -8,6 +8,8 @@ This list is _definitely_ not exhaustive, and won't go into huge detail in parti
 
 ## A few general best practices for custom followers
 
+Let's start with a few notes on general best practices with followers.
+
 ### Follower framework
 
 Tuxborn's only follower framework is UMF, which is by and large only really applicable to vanilla followers. Adding custom followers to it is _not_ recommended.
@@ -36,7 +38,7 @@ Content known to be a risk of this includes:
 
 ## Followers by location
 
-First, if you're in a hurry and you just want to know where you can find followers fast, here's a rough list of good places to look. In all cases, the followers will be either in these locations, or within easy range of them.
+Next, if you're in a hurry and you just want to know where you can find followers fast, here's a rough list of good places to look. In all cases, the followers will be either in these locations, or within easy range of them.
 
 * Brittleshin Pass:
     - Zora Fair-Child

@@ -6,6 +6,21 @@ Overall, there are a whole lot of custom followers available in Tuxborn, several
 
 This list is _definitely_ not exhaustive, and won't go into huge detail in particular on the followers from Interesting NPCs. More detail about those followers can be found on [3dnpc.com's page on followers](https://3dnpc.com/wiki/interesting-npcs/followers/), and also on [TES Mod's page on Interesting NPCs](https://tes-mods.fandom.com/wiki/Interesting_NPCs).
 
+## A few general best practices for custom followers
+
+### Content that expects no followers
+
+There are certain points in the vanilla game, as well as in the various quest mods included in Tuxborn's load order, that expect you to _not_ have any followers with you. And since several of the followers in our load order have custom AI, they will very likely follow you into such content anyway. And your results may vary, depending on which followers you're using. This may break your RP immersion.
+
+So be mindful of this, and dismiss followers as necessary when you want to run such content.
+
+Content known to be a risk of this includes:
+
+* Most of Dawnguard: If you have a vanilla follower with you when you take Serana to Castle Volkihar to search for her mother, Serana will refuse to follow you. She will not, however, be aware of any custom followers.
+* Cidhna Mine: Gore and Remiel are both known to react to you being thrown into Cidhna Mine and behave as if they're arrested and thrown in with you. Other followers may just port in to join you, which can be extremely weird if you're supposed to be a prisoner and you wind up having multiple armed and armored followers with you!
+* Forgotten City: Without getting into spoilers, this mod very, very much expects you to be alone, and one big part of it towards the end in particular makes little sense if you have anyone at all following you.
+* Project AHO: Again, avoiding spoilers, this mod's entire point is pretty much built around you being by yourself. You can't trigger Project AHO in Tuxborn by accident, you have to go looking for it. So since you have that opportunity, dismiss followers appropriately _first_ before you launch this mod.
+
 ## Followers by location
 
 First, if you're in a hurry and you just want to know where you can find followers fast, here's a rough list of good places to look. In all cases, the followers will be either in these locations, or within easy range of them.

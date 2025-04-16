@@ -174,7 +174,9 @@ Legacy of the Dragonborn has several options available as player homes: two actu
 
 ### The Safehouse
 
-The Safehouse is by far the most important of the player homes available in LOTD. It's the player home space built into the Dragonborn Gallery, the main museum building added by the mod. It has a large variety of crafting stations, not only vanilla ones but additional custom ones as well, so it's very worth getting. It's also very customizable! See [the page for the Safehouse](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Safehouse_(SSE)) on the Legacy of the Dragonborn wiki for more information.
+The Safehouse is by far the most important of the player homes available in LOTD. It's the player home space built into the Dragonborn Gallery, the main museum building added by the mod. It has a large variety of crafting stations, not only vanilla ones but additional custom ones as well. It has a very thorough storage system for many types of items, a storage system you can access from the Dev Aveza, from Rains' Shelter, and from the Stash Supplies spell. And it has a Sell Cart you can use to sell off excess loot that you don't want to have to personally haul to a merchant. It's also very customizable! In short, it's extremely worth getting.
+
+See [the page for the Safehouse](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Safehouse_(SSE)) on the Legacy of the Dragonborn wiki for more information.
 
 How you get the Safehouse will depend on how you choose to start your playthrough.
 

@@ -108,6 +108,8 @@ She's a trainable follower, with functionality that allows you to improve whatev
 
 And she does appear to have an intriguing backstory, although I personally haven't played with her long enough to pick up full details of it. Suffice to say that the "Soul Link" spell she gives you upon agreeing to be your follower winds up having unexpected ramifications, and seems to lead to you learning more about Eris than she intends!
 
+If you wish to recruit Eris, look for her upstairs in the Bannered Mare. She's on the little balcony accessible via the room you sleep in, if you rent a bed there.
+
 ## Gore
 
 So far amongst the Tuxborn playerbase, Gore ranks very, very highly in popularity. He has rich characterization, a detailed backstory with several connecting quests to run, and high responsiveness both to general game events and to other followers. He's one of the most talkative followers in Tuxborn's available set, with a whole lot of random poetic commentary he'll make about Skyrim's environment in particular. While this does a great job at showing that Gore is surprisingly poetic-minded for a dude whose name is "Gore", he doesn't seem to have a way to adjust how often he makes random commentary. So be prepared for him to talk a lot if you run him.

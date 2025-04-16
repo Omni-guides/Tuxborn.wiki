@@ -199,7 +199,7 @@ So the Dev Aveza might serve as a complement to an on-ground home base, if a hou
 
 The airship can go anywhere on the map you've already discovered, and for which there is a fast travel marker. This includes alternate worldspaces, such as Wyrmstooth, Solstheim, and Midwood. For Solstheim in particular, if you can arrange to go there prior to launching Dragonborn, do so! Because then, you'll be able to use the Dev Aveza to return to Solstheim later, and that will give you a very handy way to store loot and craft supplies until you run the plot to get Severin Manor.
 
-*Final important note: since the Dev Aveza requires fast travel to be active in order to work, if you are playing Survival Mode, be sure to leave fast travel active _even though you can turn it off in the INI file for Starfrost_. If you turn off fast travel, the airship _will not function_. This is not an issue Tuxborn can fix; it's based in a conflict between how LOTD handles the airship, and how Starfrost handles turning off fast travel.*
+**Final important note: since the Dev Aveza requires fast travel to be active in order to work, if you are playing Survival Mode, be sure to leave fast travel active _even though you can turn it off in the INI file for Starfrost_. If you turn off fast travel, the airship _will not function_. This is not an issue Tuxborn can fix; it's based in a conflict between how LOTD handles the airship, and how Starfrost handles turning off fast travel.**
 
 #### Requirements for getting the Dev Aveza
 

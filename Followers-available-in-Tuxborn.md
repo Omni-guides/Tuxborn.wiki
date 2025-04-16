@@ -180,7 +180,9 @@ HOWEVER: be advised that Nessa's personal questline is known to be buggy. So if 
 
 Also be advised that due to the aforementioned state she's in, it is _very_ difficult to keep her equipped with gear. Due to how her resurrection code works, if she dies, any additional gear you give her _will be wiped out_. She will also then be in a state where you can't give her any _new_ gear, until you dismiss her and then immediately recruit her again, to get her dialogue option for trading back.
 
-Nessa is not really able to be romanced _per se_, but she can _absolutely_ be (shall we say) a follower _with benefits_. This aspect of her is very SFW. If you decide to take her up on said benefits, you'll simply have a discreet fade-to-black, with a few lines of dialogue after.
+Nessa is not really able to be romanced per se, but she can absolutely be (shall we say) a follower _with benefits_. This aspect of her is very SFW. If you decide to take her up on said benefits, you'll simply have a discreet fade-to-black, with a few lines of dialogue after.
+
+If you want to give Nessa a try despite her known bugginess, she can be found at the Frostfruit Inn. Note that if you get within range of her, her initial encounter _will_ auto-trigger; you can't escape it. So expect to encounter her in general if you go to that inn.
 
 ## Ralya and Runs-With-Sticks
 

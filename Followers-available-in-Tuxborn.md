@@ -66,20 +66,6 @@ Next, if you're in a hurry and you just want to know where you can find follower
     - Jesper (also at the Bannered Mare)
     - Lydia (via vanilla plot flow)
 
-## Aviendha
-
-This is the follower added to Skyrim by the Wheel of Time mod, which does what you'd probably expect from that name: it sets up crossover content between Skyrim and the world of the Wheel of Time books by Robert Jordan. Aviendha appears as a character in those books, and how well this version of her adheres to her portrayal in the series is outside the scope of this wiki page (as I haven't actually read those books). Players who _have_ read them will need to judge for themselves how accurate the mod's portrayal of her is.
-
-In terms of her usefulness as a follower, however, I'll say this: she's a decent early game follower, with a focus on archery and the use of her spear. (She is less interesting as an archer than Auri, however, so if you want an archer, I recommend you get Auri instead.)
-
-Aviendha out of the gate is set up to respond very positively to Whiterun, and to make friends with Ysolda and Adrianne there. She will also _very strongly_ advocate to the player that you take on Ysolda as a romantic interest, which you may or may not find annoying, so be on the lookout for that if you choose to run her.
-
-Aviendha does not appear to have much in the way of reacting to other followers or to general game events, though. And since she's not trainable, you may find her usefulness limited once you're past the early stretches of your playthrough.
-
-She can be romanced, although her functionality for doing so is less complex than other romance-able custom followers, so this may or may not appeal to you.
-
-If you want to give her a try, you will need to look for her just to the west of the bridge that leads into Riverwood, on the north bank of the river. She should spawn coming through a portal from her world. Note that finding Aviendha will _also_ trigger the Wheel of Time mod's overall questline, so be prepared to deal with that as well.
-
 ## Auri
 
 Auri is a Bosmer archer who's a devout follower of the Green Pact. Players familiar with that lore, especially players of Elder Scrolls Online, will recognize a lot of what you can learn about her! Players _not_ familiar with the Green Pact will still be able to pick up a lot about it just by talking to her, and there are also additional conversations about the Green Pact which will trigger if you're also using Remiel as a follower. And, sneak preview: yes, this does in fact mean Auri follows the Bosmer practice of eating enemies defeated in battle. You won't ever see her do this on camera, but she _will_ make several comments about this. Some of them are even jokes. ;)
@@ -97,6 +83,20 @@ She is a good follower to consider if you're wanting to run the Thieves Guild, s
 To recruit her, you need to find her in her pod (a Bosmer-style house, grown from a tree). Her mod page says it should be automatically visible on your map, but in Tuxborn so far, this has not been the case. If you have trouble finding her pod, the nearest vanilla landmarks are Evergreen Grove and Roadside Ruins. Auri's pod is a short distance almost due south from Evergreen Grove, and it's roughly northwest of Roadside Ruins.
 
 She can be romanced! Although be advised, it is not the wisest choice in the world to ask her to live in a house made of wood. ;D
+
+## Aviendha
+
+This is the follower added to Skyrim by the Wheel of Time mod, which does what you'd probably expect from that name: it sets up crossover content between Skyrim and the world of the Wheel of Time books by Robert Jordan. Aviendha appears as a character in those books, and how well this version of her adheres to her portrayal in the series is outside the scope of this wiki page (as I haven't actually read those books). Players who _have_ read them will need to judge for themselves how accurate the mod's portrayal of her is.
+
+In terms of her usefulness as a follower, however, I'll say this: she's a decent early game follower, with a focus on archery and the use of her spear. (She is less interesting as an archer than Auri, however, so if you want an archer, I recommend you get Auri instead.)
+
+Aviendha out of the gate is set up to respond very positively to Whiterun, and to make friends with Ysolda and Adrianne there. She will also _very strongly_ advocate to the player that you take on Ysolda as a romantic interest, which you may or may not find annoying, so be on the lookout for that if you choose to run her.
+
+Aviendha does not appear to have much in the way of reacting to other followers or to general game events, though. And since she's not trainable, you may find her usefulness limited once you're past the early stretches of your playthrough.
+
+She can be romanced, although her functionality for doing so is less complex than other romance-able custom followers, so this may or may not appeal to you.
+
+If you want to give her a try, you will need to look for her just to the west of the bridge that leads into Riverwood, on the north bank of the river. She should spawn coming through a portal from her world. Note that finding Aviendha will _also_ trigger the Wheel of Time mod's overall questline, so be prepared to deal with that as well.
 
 ## Eris
 
@@ -126,6 +126,8 @@ He's definitely best used as a heavy armor/two-handed weapons tank, although he'
 
 Recruiting Gore requires you to go to Peak's Shade Tower, where you'll need to run a short quest to save him from some Thalmor.
 
+Gore has a dialogue option you can take regarding getting separated, which will set up a Summon Gore power for you.
+
 ## Gorr
 
 Gorr is not to be confused with Gore, despite the similarity of their names. Gorr is a follower from Interesting NPCs, a former arena fighter from Cyrodiil. Since he hangs out in Riverwood, this makes him one of the easiest followers to get in at the start of your game, assuming you either use the vanilla start or otherwise go reasonably quickly to Riverwood.
@@ -141,6 +143,8 @@ Inigo is another very well-loved and popular follower, featuring considerable co
 He is _particularly_ entertaining if you're also running Lucien, as the two of them have great comedic chemistry with each other. And he's also an excellent follower to have with you if you're running Moonpath to Elsweyr, just to hear him taunting the Thalmor.
 
 One detail about him which may or may not appeal to you, YMMV: he takes strong issue with the player's absorbing dragon souls, treating that very similarly to skooma addiction. Given that the Dragonborn can't exactly _not_ absorb dragon souls, Inigo's scolding you about this can't be stopped, and he does eventually get very stringent about it.
+
+Inigo has a custom "whistle" ability you can use if you get separated from him.
 
 ## Jesper
 
@@ -192,7 +196,7 @@ Lucien is trainable, so you can customize however you want him to behave in comb
 
 ## Lydia
 
-Wait, I hear you thinking, isn't Lydia a vanilla follower? In fact, your _first_ vanilla follower?
+Wait, I hear you thinking, isn't Lydia a vanilla follower? In fact, your _first_ major vanilla follower?
 
 Yes. Yes she is. But Tuxborn is running the Improved Follower Dialogue - Lydia mod, so for our purposes, she actually counts as a mod follower.
 
@@ -231,6 +235,8 @@ Also be advised that due to the aforementioned state she's in, it is _very_ diff
 Nessa is not really able to be romanced per se, but she can absolutely be (shall we say) a follower _with benefits_. This aspect of her is very SFW. If you decide to take her up on said benefits, you'll simply have a discreet fade-to-black, with a few lines of dialogue after.
 
 If you want to give Nessa a try despite her known bugginess, she can be found at the Frostfruit Inn. Note that if you get within range of her, her initial encounter _will_ auto-trigger; you can't escape it. So expect to encounter her in general if you go to that inn.
+
+Nessa will give you a Lucky Coin that you can use to control various aspects of her code. This includes summoning her, if you and she get separated.
 
 ## Ralya and Runs-With-Sticks
 

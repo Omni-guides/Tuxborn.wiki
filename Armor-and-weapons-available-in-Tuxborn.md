@@ -78,7 +78,7 @@ The Elmlock gear is a craftable set, available to make at any forge as soon as y
 
 Which is why it's also important to note that if you want to make the armor, you actually need to look under "Stalhrim" on your forge menu, not under "Ebony"! _This is not actually a bug_, it is intended behavior from the mod. As per the mod's creators, the reason they did this is because they wanted to make a light armor set that still has Ebony-like stats, and the only way they were able to do this was to classify it as "Stalhrim" in the forge UI.
 
-This also means that if you try to smelt any piece of Elmlock armor at a forge, you will get back stalhrim, not ebony. And since you are able to make this gear as soon as you have Ebony smithing unlocked, this is a sneaky backdoor way to build up a stock of stalhrim if you feel the need.
+This also means that if you try to deconstruct any piece of Elmlock armor at a smelter, you will get back stalhrim, not ebony. And since you are able to make this gear as soon as you have Ebony smithing unlocked, this is a sneaky backdoor way to build up a stock of stalhrim if you feel the need.
 
 However, this ebony vs. stalhrim discrepancy does _not_ apply to the associated weapon. The Elmlock blade is a greatsword, and you will find it available under "Ebony" as expected at the forge. If you are normally not a fan of greatswords, the Elmlock blade might still appeal to you as it has a faster swing speed than a standard Ebony greatsword.
 

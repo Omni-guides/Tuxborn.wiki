@@ -35,6 +35,18 @@ First, if you're in a hurry and you just want to know where you can find followe
     - Jesper (also at the Bannered Mare)
     - Lydia (via vanilla plot flow)
 
+## Auri
+
+Auri is a Bosmer archer who's a devout follower of the Green Pact. Players familiar with that lore, especially players of Elder Scrolls Online, will recognize a lot of what you can learn about her! Players _not_ familiar with the Green Pact will still be able to pick up a lot about the Green Pact just by talking to her, and there are also additional conversations about the Green Pact which will trigger if you're also using Remiel as a follower. And, sneak preview: yes, this does in fact mean Auri follows the Bosmer practice of eating enemies defeated in battle. You won't ever see her do this on camera, but she _will_ make several comments about this. Some of them are even jokes. ;)
+
+Be advised that Auri specializes with the bow in combat. It's possible to get her to use other weapons if she runs out of arrows, but she will _not_ do that by default, and you have to explicitly set her up to do that. Otherwise, if she runs out of arrows, she'll start trying to punch opponents.
+
+By extension, this also means that you have to keep her regularly equipped with arrows. Her mod includes a special crafting recipe for the bone arrows she prefers, which you can make at a tanning rack. But she will not restrict herself to those arrows; you can give her any arrows you have available. Just be aware that she has _two_ inventories, one for stuff you might need her to carry, and one that controls what gear you're actually using. Make sure you put the arrows in the right inventory.
+
+As per the FAQ on [her mod page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/11278), the way you do this is to take the dialogue option "Let's talk about traveling together" --> "Let me check your gear."
+
+Auri has great commentary with Remiel, Gore, and Lucien. She's not as reactive as more talkative followers to current events, but she will periodically respond to important main quest details. And she'll get particularly snarky in battle if she's going up against another Bosmer.
+
 ## Eris
 
 Eris is a good early game follower to pick up, if you need to find one fast. Her main selling point as a follower is that she's very neutral, morally speaking, and will therefore not pass judgment on any player actions. So she may be a good follower to consider if you plan to play your Dragonborn on the wrong side of the law.
@@ -44,6 +56,14 @@ Her most distinguishing characteristic is that she's blind, although this does n
 She's a trainable follower, with functionality that allows you to improve whatever skills you want her to focus on.
 
 And she does appear to have an intriguing backstory, although I personally haven't played with her long enough to pick up full details of it. Suffice to say that the "Soul Link" spell she gives you upon agreeing to be your follower winds up having unexpected ramifications, and seems to lead to you learning more about Eris than she intends!
+
+## Inigo
+
+Inigo is another very well-loved and popular follower, featuring considerable commentary about many aspects of the game as well as lots of interactions with other custom followers. He is a Khajiit who's a former skooma junkie, and this gives some unique aspects to his interactions with _you_. To pick him up as a follower, you can find a note he's left for you on the bar in the Bee and Barb, or you can just go directly to the jail in Riften.
+
+He is _particularly_ entertaining if you're also running Lucien, as the two of them have great comedic chemistry with each other. And he's also an excellent follower to have with you if you're running Moonpath to Elsweyr, just to hear him taunting the Thalmor.
+
+One detail about him which may or may not appeal to you, YMMV: he takes strong issue with the player's absorbing dragon souls, treating that very similarly to skooma addiction. Given that the Dragonborn can't exactly _not_ absorb dragon souls, Inigo's scolding you about this can't be stopped, and he does eventually get very stringent about it.
 
 ## Lydia
 

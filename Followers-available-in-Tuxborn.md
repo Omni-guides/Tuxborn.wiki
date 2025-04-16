@@ -37,7 +37,7 @@ First, if you're in a hurry and you just want to know where you can find followe
 
 ## Auri
 
-Auri is a Bosmer archer who's a devout follower of the Green Pact. Players familiar with that lore, especially players of Elder Scrolls Online, will recognize a lot of what you can learn about her! Players _not_ familiar with the Green Pact will still be able to pick up a lot about the Green Pact just by talking to her, and there are also additional conversations about the Green Pact which will trigger if you're also using Remiel as a follower. And, sneak preview: yes, this does in fact mean Auri follows the Bosmer practice of eating enemies defeated in battle. You won't ever see her do this on camera, but she _will_ make several comments about this. Some of them are even jokes. ;)
+Auri is a Bosmer archer who's a devout follower of the Green Pact. Players familiar with that lore, especially players of Elder Scrolls Online, will recognize a lot of what you can learn about her! Players _not_ familiar with the Green Pact will still be able to pick up a lot about it just by talking to her, and there are also additional conversations about the Green Pact which will trigger if you're also using Remiel as a follower. And, sneak preview: yes, this does in fact mean Auri follows the Bosmer practice of eating enemies defeated in battle. You won't ever see her do this on camera, but she _will_ make several comments about this. Some of them are even jokes. ;)
 
 Be advised that Auri specializes with the bow in combat. It's possible to get her to use other weapons if she runs out of arrows, but she will _not_ do that by default, and you have to explicitly set her up to do that. Otherwise, if she runs out of arrows, she'll start trying to punch opponents.
 
@@ -46,6 +46,12 @@ By extension, this also means that you have to keep her regularly equipped with 
 As per the FAQ on [her mod page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/11278), the way you do this is to take the dialogue option "Let's talk about traveling together" --> "Let me check your gear."
 
 Auri has great commentary with Remiel, Gore, and Lucien. She's not as reactive as more talkative followers to current events, but she will periodically respond to important main quest details. And she'll get particularly snarky in battle if she's going up against another Bosmer.
+
+She is a good follower to consider if you're wanting to run the Thieves Guild, since she is actively pro-thievery and will regularly whisper to you about distracting shopkeepers while she snatches goods. (She has an amusing thievery-related conversation with Remiel, for that matter.)
+
+To recruit her, you need to find her in her pod (a Bosmer-style house, grown from a tree). Her mod page says it should be automatically visible on your map, but in Tuxborn so far, this has not been the case. If you have trouble finding her pod, the nearest vanilla landmarks are Evergreen Grove and Roadside Ruins. Auri's pod is a short distance almost due south from Evergreen Grove, and it's roughly northwest of Roadside Ruins.
+
+She can be romanced! Although be advised, it is not the wisest choice in the world to ask her to live in a house made of wood. ;D
 
 ## Eris
 
@@ -105,6 +111,8 @@ And that's it. Lucien does _not_ react to Legacy of the Dragonborn, unfortunatel
 
 Meanwhile, though, he does also have a lot of entertaining commentary with various other custom followers. He is _hilarious_ paired up with Inigo. And I can also confirm he has fun interaction with Auri.
 
+Lucien is trainable, so you can customize however you want him to behave in combat. 
+
 ## Remiel
 
 Remiel is currently one of the most beloved followers amongst the Tuxborn players on the Discord. She has extensive commentary on Legacy of the Dragonborn, including not only general remarks, but _also_ interactions with Legacy NPCs. She will frequently interact with the main NPCs you recruit for the Explorer's Society.
@@ -116,5 +124,7 @@ So she is hands down the best follower to run as your primary follower, if you w
 Additionally, she has a lot of great interactions with other followers. She has very strong interactions with both Gore and Auri. So if you're inclined to have more than one follower, Remiel + Auri, Remiel + Gore, or all three of them together, are good combos to consider.
 
 She is one of the most richly characterized followers in our load order, with a great deal you can discover about her as you interact with her. This will include a personal quest you can run with her, as well as a romance option. 
+
+Remiel's personal moral compass allows for thievery. She has an amusing conversation with Auri on this very topic! So she's still a viable follower for anyone who wants to run the Thieves Guild.
 
 Remiel's creator has a [guide/FAQ document](https://docs.google.com/document/d/1JUNNalaj6alRwRiY9shqu8AE-NBmNLIR/edit?tab=t.0#heading=h.p0n7xkrlutjs) available on Google Docs, if you have issues running her that you need to solve.

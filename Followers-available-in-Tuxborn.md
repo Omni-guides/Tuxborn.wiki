@@ -136,6 +136,8 @@ Personality-wise, Gorr is not complex; his primary interests are food and killin
 
 He's most likely best used as a tank, as he's a heavy armor type, and his default gear includes a greatsword.
 
+I include Gorr separately from other Interesting NPC followers here because I _have_ actually run him. Also, since he's in Riverwood to start with, he's a good option for recruiting early followers to do the dragon fight at the watchtower, and I wanted to document that here.
+
 ## Inigo
 
 Inigo is another very well-loved and popular follower, featuring considerable commentary about many aspects of the game as well as lots of interactions with other custom followers. He is a Khajiit who's a former skooma junkie, and this gives some unique aspects to his interactions with _you_. To pick him up as a follower, you can find a note he's left for you on the bar in the Bee and Barb, or you can just go directly to the jail in Riften.

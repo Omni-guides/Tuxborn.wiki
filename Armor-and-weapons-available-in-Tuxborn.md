@@ -23,7 +23,7 @@ One: Tuxborn is running the Rebalancing Anniversary Edition mod, which changes a
 
 Two: a bunch of the AE armor sets are all tied together in a loose assortment of quests surrounding a group of bandits called the Crimson Dirks. We are also running a mod that impacts this, called On a Crimson Trail, which does some changes to how all those quests work to tie them together more coherently.
 
-The armor sets associated with the Crimson Dirks quests will come in two forms: the enchanted versions that are actual quest rewards, and non-enchanted ones that you can actually craft yourself. Note that the non-enchanted versions of this armor _will_ be displayable in the LOTD museum. So even if you don't want to wear those armor sets yourself, it's worth making at least one set of each one, just to add to your museum.
+The armor sets associated with the Crimson Dirks quests will come in two forms: the enchanted versions that are quest rewards, and non-enchanted ones that you can craft yourself. Note that the non-enchanted versions of this armor _will_ be displayable in the LOTD museum. So even if you don't want to wear those armor sets yourself, it's worth making at least one set of each one, just to add to your museum.
 
 Three: We are running various patches that do retextures of all these armor sets. So while they will still look familiar to players who know the AE, expect there to be differences in coloration and such.
 

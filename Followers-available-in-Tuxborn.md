@@ -339,5 +339,5 @@ If you immediately take Xelzaz to the border of Hammerfell, and your Speech and/
 Many thanks to the following players on #txbn-general on the Discord for:
 
 * Arlemy, for commentary about Xelzaz, Gore, and Daumbra
-* LilBee, for the tip about where to find Jesper's spellbook in the Bannered Mare, and additional Gore, Melana, and Xelzaz commentary
+* LilBeee, for the tip about where to find Jesper's spellbook in the Bannered Mare, and additional Gore, Melana, and Xelzaz commentary
 

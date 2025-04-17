@@ -291,7 +291,9 @@ Tuxborn players have reported that Remiel has a habit of disappearing for no app
 
 ## Xelzaz
 
-Here's another follower highly recommended amongst the Tuxborn playerbase. If you ever say to yourself, "gosh, I wish Skyrim had more Argonian followers available," then [Xelzaz](https://www.nexusmods.com/skyrimspecialedition/mods/62893) is here to solve that problem for you! Given his connection to House Telvanni in Morrowind, this may also make him interesting to fans of that part of Tamriel.
+Here's another follower highly recommended amongst the Tuxborn playerbase. If you ever say to yourself, "gosh, I wish Skyrim had more Argonian followers available," then [Xelzaz](https://www.nexusmods.com/skyrimspecialedition/mods/62893) is here to solve that problem for you!
+
+Given his connection to House Telvanni in Morrowind, this may also make him interesting to fans of that part of Tamriel. Particularly if you take him to Solstheim while running Dragonborn. He'll interact a _lot_ with Neloth in Tel Mithryn.
 
 He is another highly reactive follower, with known commentary to much of the vanilla Skyrim content. And he's also is on record as pairing very well both Remiel and Lucien.
 

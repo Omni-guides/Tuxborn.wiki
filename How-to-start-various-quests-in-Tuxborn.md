@@ -5,6 +5,7 @@ Some of this information duplicates what's on the [[Player homes available in Tu
 Quests covered on this page include:
 
 * Anniversary Edition quests for armor, homes, or weapons
+* Beyond Skyrim: Bruma
 * Carved Brink
 * Clockwork
 * Legacy of the Dragonborn
@@ -17,9 +18,29 @@ Quests covered on this page include:
 
 ## Anniversary Edition quests for armor, homes, or weapons
 
-Tuxborn is running Rebalancing Anniversary Edition, which bumps up the level requirements for just about all the homes and armor sets in the AE. So if you're expecting an AE quest to kick off and you haven't seen it do so yet, this is probably why (exception: the quest to get Goldenhills Plantation, see below for more on that). Check the MCM for this mod and adjust any level requirements you feel appropriate.
+Tuxborn is running Rebalancing Anniversary Edition, which bumps up the level requirements for just about all the homes and armor sets in the AE. So if you're expecting an AE quest to kick off and you haven't seen it do so yet, this is probably why (exception: the quest to get Goldenhills Plantation, see below for more on that).
 
 Also, be aware that some of the very best AE armor sets have had their level requirements bumped up significantly. Example: you will not get the Studded Dragonscale Armor to spawn at Yorgrim Overlook until you're at least level 50. 
+
+Check the MCM for this mod and adjust any level requirements you feel appropriate.
+
+## Beyond Skyrim: Bruma
+
+There's no quest to auto-start this, you basically just need to go to Bruma and start looking for stuff to do. You'll find the main Bruma quest in fairly short order once you actually reach the city.
+
+In order to get down into Cyrodiil, you have a few options:
+
+1. Go to Pale Pass and convince Legate Centos Durius to let you through.
+2. Take the smuggler route through Serpent's Trail, which straddles the border between Skyrim and Cyrodiil. This entrance is not too far from Pale Pass, if you decide for whatever reason you don't want to go through the guarded gate.
+3. There's a secret passage to Cyrodiil inside Gromm's Pass, added in by a synergy patch for Bruma and the AE. You may stumble across this by accident if you're running the quest Blue in the Face! But it's an option if you want to get into Cyrodiil and aren't near either of the previous two options.
+
+Once you're actually in Cyrodiil, then you need to go to Bruma itself to begin the main plot. You'll want to talk to the captain of the city guards, Adius Vilius. 
+
+This is one of the few mods that actually has a bit of info about it up on the UESP wiki, so you can use that as a reference source for basic facts about the worldspace.
+
+Be advised that Beyond Skyrim: Bruma is a working prototype for the eventual release of Beyond Skyrim: Cyrodiil. As such, certain things that happen in Bruma's main plotline, depending on your choices, may or may not actually have proper resolutions. One very major plot point does _not_ have a resolution in Bruma, but _will_ once BS: Cyrodiil finally drops, according to their devs.
+
+It is possible that Auryen might send you to Bruma to get random relics for the museum, if you need an in-character excuse to go down there. 
 
 ## Carved Brink
 
@@ -138,24 +159,6 @@ Lastly, to take control of the farm, you have to buy the land from Proventus in 
 
 When you reach level 10, you'll be met by a messenger who wants you to come to the Bannered Mare in Whiterun and speak to Lurius Liore. Go do that, and he'll get you started on the main Wyrmstooth quest line.
 
-HOW TO START BEYOND SKYRIM: BRUMA
-
-There's no quest to auto-start this, you basically just need to go to Bruma and start looking for stuff to do. You'll find the main Bruma quest in fairly short order once you actually reach the city.
-
-In order to get down into Cyrodiil, you have a few options:
-
-Go to Pale Pass and convince Legate Centos Durius to let you through.
-You can take the smuggler route through Serpent's Trail, which straddles the border between Skyrim and Cyrodiil. This entrance is not too far from Pale Pass, if you decide for whatever reason you don't want to go through the guarded gate into Cyrodiil.
-There's a secret passage to Cyrodiil inside Gromm's Pass, added in by a synergy patch for Bruma and the AE. You may stumble across this by accident if you're running the quest Blue in the Face! But it's an option if you want to get into Cyrodiil and aren't near either of the previous two options.
-
-Once you're actually in Cyrodiil, then you need to go to Bruma itself to begin the main plot. You'll want to talk to the captain of the city guards, Adius Vilius. 
-
-This is one of the few mods that actually has a bit of info about it up on the UESP wiki, so you can use that as a reference source for basic facts about the worldspace.
-
-Be advised that Beyond Skyrim: Bruma is a working prototype for the eventual release of Beyond Skyrim: Cyrodiil. As such, certain things that happen in Bruma's main plotline, depending on your choices, may or may not actually have proper resolutions. One very major plot point does NOT have a resolution in Bruma, but WILL once BS: Cyrodiil finally drops, according to their devs.
-
-It is possible that Auryen might send you to Bruma to get relics for the museum, if you need an in-character excuse to go down there. 
-annathepiper — 3/3/25, 10:12 PM
 HOW TO RUN THE ANNIVERSARY EDITION QUEST "FAN FAVORITE" FOR THE DWARVEN MAIL ARMOR
 
 "Fan Favorite" is an Anniversary Edition quest that's supposed let you get an enchanted set of Dwarven Mail armor. However, this quest is known to be buggy, even in the vanilla AE. So you will probably also see it being buggy in Tuxborn.

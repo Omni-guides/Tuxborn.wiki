@@ -288,3 +288,24 @@ Remiel's creator has a [guide/FAQ document](https://docs.google.com/document/d/1
 To recruit Remiel, you will need to look for her in the Silver-Blood Inn in Markarth. She has an intro quest involving helping her out by running Nchuand-Zel, and doing this is recommended. It will do the initial setup with her that lets her build her pet automaton Scrap, and it'll get her to the point of being actively recruitable as a follower.
 
 Tuxborn players have reported that Remiel has a habit of disappearing for no apparent reason. If you've gone through her intro quest, however, you should have a miscellaneous objective available in your journal to turn on and track her position. You should also have a spell you can use to summon her back to you.
+
+## Xelzaz
+
+Here's another follower highly recommended amongst the Tuxborn playerbase. If you ever say to yourself, "gosh, I wish Skyrim had more Argonian followers available," then [Xelzaz](https://www.nexusmods.com/skyrimspecialedition/mods/62893) is here to solve that problem for you! Given his connection to House Telvanni in Morrowind, this may also make him interesting to fans of that part of Tamriel.
+
+He is another highly reactive follower, with known commentary to much of the vanilla Skyrim content. And he's also is on record as pairing very well both Remiel and Lucien.
+
+If you want to run the Thieves Guild and/or the Dark Brotherhood, Xel does not approve of either, but neither is he overtly hostile to them. He will not leave you if you choose to join either of those factions. He has been reported, however, to be hostile to your siding with the vampires in Dawnguard. So if you want to run that plot path, expect him to likely leave you.
+
+It is recommended to pick up Xel early in your playthrough if you want to run him, specifically because he does have so much available commentary on game events. And because of this, allow yourself a few extra seconds after notable game events to see if Xelzaz has something to say! You may miss out on commentary if you try to proceed too quickly, go through a door into another zone, etc.
+
+We don't yet have a confirmation on how Xelzaz deals with your being a werewolf, if you choose to join the Compamnions.
+
+Also, it is _not_ recommended to launch his personal quest immediately after recruiting him. The reason for this is a spoiler, so...
+
+<details>
+<summary>Why you shouldn't do Xelzax's personal quest too quickly...</summary>
+If you immediately take Xelzaz to the border of Hammerfell, and your Speech and/or rapport with him isn't yet high enough, he _will_ permanently leave your game.
+</details>
+
+

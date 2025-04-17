@@ -289,6 +289,12 @@ To recruit Remiel, you will need to look for her in the Silver-Blood Inn in Mark
 
 Tuxborn players have reported that Remiel has a habit of disappearing for no apparent reason. If you've gone through her intro quest, however, you should have a miscellaneous objective available in your journal to turn on and track her position. You should also have a spell you can use to summon her back to you.
 
+## Wyrmstooth followers
+
+When you run the Wyrmstooth main plot, you will partner with a group of mercenaries: Athir, Daenlit, Elmera, and Shargam. Each of these characters has a favor quest you can run which will then let you recruit them as a follower after.
+
+There is also a side quest you can run on the island which will result in your acquiring a wolf, Faelor, as an animal follower. She can be useful in combat, and will follow you back to Skyrim, although she will never enter any buildings.
+
 ## Xelzaz
 
 Here's another follower highly recommended amongst the Tuxborn playerbase. If you ever say to yourself, "gosh, I wish Skyrim had more Argonian followers available," then [Xelzaz](https://www.nexusmods.com/skyrimspecialedition/mods/62893) is here to solve that problem for you!

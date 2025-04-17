@@ -60,7 +60,7 @@ Next, if you're in a hurry and you just want to know where you can find follower
 * Solitude:
     - Katana (upstairs in the Winking Skeever)
 * Whiterun:
-    - Jesper (also at the Bannered Mare)
+    - Jesper (at the Bannered Mare)
     - Lydia (via vanilla plot flow)
 
 ## Auri
@@ -156,6 +156,16 @@ Katana is very reactive to events in the game, as well as your own personal stat
 She _cannot_ be romanced. As per her creator, she is canonically partnered with Megara. However, once you meet Shale, he _is_ a romance option.
 
 Once you recruit her, she will give you a Mystical Feather which grants you a power on your Powers menu that you can use to summon her, if you and she get separated.
+
+## Legacy of the Dragonborn followers
+
+All five of the NPCs you recruit for the Explorer's Society can also be recruited as followers. This includes [Marassi](https://legacy-of-the-dragonborn.fandom.com/wiki/Professor_Patero_Marassi), [Eriana](https://legacy-of-the-dragonborn.fandom.com/wiki/Eriana), [Latoria](https://legacy-of-the-dragonborn.fandom.com/wiki/Latoria), [Kyre](https://legacy-of-the-dragonborn.fandom.com/wiki/Kyre_Oldenson), and [Madras](https://legacy-of-the-dragonborn.fandom.com/wiki/Madras).
+
+How useful they'd actually be as followers, however, is open to debate. At the very least, for RP purposes, keep in mind that all five of these people are in Legacy's story as _relic hunters_, not necessarily as _warriors_. They can and do engage in combat when LOTD's story needs them to, but it's not their main point. And stats-wise, especially as you proceed into middle and later stages of your playthrough, you will very likely be able to do better with other followers.
+
+But still, they are an option to consider. Each of their pages on the LOTD wiki has a little detail of unique things they can do if you happen to use them as followers. In particular, Latoria is described on her page as a capable Destruction mage, so that might be worth considering.
+
+**BE ADVISED**: the linked pages here for Marassi and Kyre _do contain major spoilers for the overall Legacy plot_. Do NOT scroll down too far on their pages if you want to avoid those spoilers. Fortunately, you don't need to to see the info about using them as followers.
 
 ## Lucien
 

@@ -77,7 +77,7 @@ By extension, this also means that you have to keep her regularly equipped with 
 
 As per the FAQ on [her mod page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/11278), the way you do this is to take the dialogue option "Let's talk about traveling together" --> "Let me check your gear."
 
-Auri has great commentary with Remiel, Gore, and Lucien. She's not as reactive as more talkative followers to current events, but she will periodically respond to important main quest details. And she'll get particularly snarky in battle if she's going up against another Bosmer.
+Auri has great commentary with Remiel, Gore, Inigo, and Lucien. She's not as reactive as more talkative followers to current events, but she will periodically respond to important main quest details. And she'll get particularly snarky in battle if she's going up against another Bosmer.
 
 She is a good follower to consider if you're wanting to run the Thieves Guild, since she is actively pro-thievery and will regularly whisper to you about distracting shopkeepers while she snatches goods. (She has an amusing thievery-related conversation with Remiel, for that matter.)
 
@@ -101,7 +101,7 @@ If you want to give her a try, you will need to look for her just to the west of
 
 ## Gore
 
-So far amongst the Tuxborn playerbase, Gore ranks very, very highly in popularity. He has rich characterization, a detailed backstory with several connecting quests to run, and high responsiveness both to general game events and to other followers. He's one of the most talkative followers in Tuxborn's available set, with a whole lot of random poetic commentary he'll make about Skyrim's environment in particular. While this does a great job at showing that Gore is surprisingly poetic-minded for a dude whose name is "Gore", he doesn't seem to have a way to adjust how often he makes random commentary. So be prepared for him to talk a lot if you run him.
+So far amongst the Tuxborn playerbase, Gore ranks very highly in popularity. He has rich characterization, a detailed backstory with several connecting quests to run, and high responsiveness both to general game events and to other followers. He's one of the most talkative followers in Tuxborn's available set, with a whole lot of random poetic commentary he'll make about Skyrim's environment in particular. While this does a great job at showing that Gore is surprisingly poetic-minded for a dude whose name is "Gore", he doesn't seem to have a way to adjust how often he makes random commentary. So be prepared for him to talk a lot if you run him.
 
 Gore is on record as responding to main quest events as well as side quests. If he is following you when you run Cidhna Mine, he _will_ port in there with you, and additionally behave as if he's been thrown into the mine alongside you. So for RP purposes, that's neat.
 
@@ -109,13 +109,22 @@ He's also on record as having _very_ strong reactions to the House of Horrors pl
 
 And he is one of the few followers actively set up to respond to events in Vigilant. If you choose to run that mod, plan your timing of when to run it cautiously, not only in general (because Vigilant is best run as end-game content), but also specifically if you have Gore as a follower. I won't go into it more here to avoid spoilers; suffice to say that Vigilant has the potential to wreck Gore considerably.
 
-He has splendid commentary with Auri and Remiel. With Remiel in particular, he even has a running subplot involving Remiel teaching him to read, which is fun to watch play out. (Although, if you're running him with Remiel, he shows one character flaw involving getting very arrogant to shopkeepers. Be on the lookout for that, and consider whether this is a dealbreaker for you on running him.)
+He has splendid commentary with Auri and Remiel. With Remiel in particular, he even has a running subplot involving Remiel teaching him to read, which is fun to watch play out.
 
 He's definitely best used as a heavy armor/two-handed weapons tank, although he'll use a bow if you give him one.
 
 Recruiting Gore requires you to go to Peak's Shade Tower, where you'll need to run a short quest to save him from some Thalmor.
 
 Gore has a dialogue option you can take regarding getting separated, which will set up a Summon Gore power for you.
+
+Lastly, note that while Gore is a very well-developed character, he also has certain known character flaws which may or may not be dealbreakers for you if you choose to run him.
+
+<details>
+<summary>Known problematic Gore behavior...</summary>
+1. He has misogynist commentary about the women in Solitude.
+2. If you are running him with Remiel, there is a scene between the two of them that can trigger if they both follow you into a shop. It involves Remiel trying to buy corundum ore, and blanking on what it's actually called. Gore tries to help her out, but his idea of "help" involves being abusive to whatever shopkeeper is involved.
+3. He has a habit of calling each and every opponent he faces in combat "freaks", whether they are bandits, draugr, necromancers, creatures, Daedra, or whatever.
+</details>
 
 ## Gorr
 

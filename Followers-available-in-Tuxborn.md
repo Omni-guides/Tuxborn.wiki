@@ -140,7 +140,7 @@ More detail on these followers can be found at these links:
 * [3dnpc.com's page on followers](https://3dnpc.com/wiki/interesting-npcs/followers/)
 * [TES Mod's page on Interesting NPCs](https://tes-mods.fandom.com/wiki/Interesting_NPCs)
 
-Note that Interesting NPCs has two general categories of followers, "regular" and "super". Followers in the "super" category will be more complex characters and have more commentary, character development, and quests. Consult the 3dnpc.com link given here for further information, and on which followers from the mod fall into which category.
+Note that Interesting NPCs has two general categories of followers, "regular" and "super". "Regular" followers are comparable in complexity and reaction lines to vanilla followers. Followers in the "super" category will be more complex characters and have more commentary, character development, and quests. Consult the 3dnpc.com link given here for further information, and on which followers from the mod fall into which category.
 
 So far amongst the Tuxborn playerbase, the most mentioned followers from this mod have been Zora Fair-Child and Rumarin, both of whom are classed as "super" followers.
 

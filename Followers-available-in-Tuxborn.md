@@ -307,7 +307,7 @@ Also, it is _not_ recommended to launch his personal quest immediately after rec
 
 <details>
 <summary>Why you shouldn't do Xelzax's personal quest too quickly...</summary>
-If you immediately take Xelzaz to the border of Hammerfell, and your Speech and/or rapport with him isn't yet high enough, he _will_ permanently leave your game.
+If you immediately take Xelzaz to the border of Hammerfell, and your Speech and/or rapport with him isn't yet high enough, he <i>will</i> permanently leave your game.
 </details>
 
 

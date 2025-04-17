@@ -144,7 +144,7 @@ Note that Interesting NPCs has two general categories of followers, "regular" an
 
 So far amongst the Tuxborn playerbase, the most mentioned followers from this mod have been Zora Fair-Child and Rumarin, both of whom are classed as "super" followers.
 
-To the best of my knowledge, followers from this mod still use the vanilla follower code, even if they are considered "super" followers. I'll update this page if any exceptions to this are reported.
+To the best of my knowledge, followers from this mod still use the vanilla follower code, even if they are considered "super" followers. By extension, this also means there are no known ways to summon these followers to you, but you should in theory be able to add them to UMF and summon them that way. I'll update this page if any exceptions to this are reported.
 
 ## Jesper
 

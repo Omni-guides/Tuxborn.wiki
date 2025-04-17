@@ -277,7 +277,7 @@ There are two followers available via Project AHO: Snippy and, depending on your
 
 Of the two, Snippy is the more important one. He's a Dwemer automation with several unique functions that could help you out in your gameplay, including a toggleable light, the ability to pick locks, and the ability to charge your soul gems.
 
-Star Wars fans will most likely clue in instantly that Snippy is heavily inspired by BB-8, and basically looks and sounds like a Dwemer version of that droid. He does ride a pretty hard line between "fun" and "immersion breaking". But the good news is, if the idea of a blatantly Star-Wars-inspired automaton is a bit too much for your immersion preferences, you cannot find him by accident, you do have to explicitly look for him.
+Star Wars fans will most likely clue in instantly that Snippy is heavily inspired by BB-8, and basically looks and sounds like a Dwemer version of that droid. He does ride a pretty thin line between "fun" and "immersion breaking". But the good news is, if the idea of a blatantly Star-Wars-inspired automaton is a bit too much for your immersion preferences, you cannot find him by accident, you do have to explicitly look for him.
 
 To get Snippy if you want him, you will need to run the side quest [Crack'n'Chirp](https://tes-mods.fandom.com/wiki/Crack%27n%27Chirp).
 

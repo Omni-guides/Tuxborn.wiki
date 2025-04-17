@@ -121,9 +121,11 @@ Lastly, note that while Gore is a very well-developed character, he also has cer
 
 <details>
 <summary>Known problematic Gore behavior...</summary>
-1. He has misogynist commentary about the women in Solitude.
-2. If you are running him with Remiel, there is a scene between the two of them that can trigger if they both follow you into a shop. It involves Remiel trying to buy corundum ore, and blanking on what it's actually called. Gore tries to help her out, but his idea of "help" involves being abusive to whatever shopkeeper is involved.
-3. He has a habit of calling each and every opponent he faces in combat "freaks", whether they are bandits, draugr, necromancers, creatures, Daedra, or whatever.
+<ol>
+<li>He has misogynist commentary about the women in Solitude.
+<li>If you are running him with Remiel, there is a scene between the two of them that can trigger if they both follow you into a shop. It involves Remiel trying to buy corundum ore, and blanking on what it's actually called. Gore tries to help her out, but his idea of "help" involves being abusive to whatever shopkeeper is involved. So if this bothers you, and you want to run him and Remiel anyway, just make sure not to take them both into any shop.
+<li>He has a habit of calling each and every opponent he faces in combat "freaks", whether they are bandits, draugr, necromancers, creatures, Daedra, or whatever.
+</ol>
 </details>
 
 ## Gorr

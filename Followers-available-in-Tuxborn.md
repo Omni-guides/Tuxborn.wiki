@@ -144,6 +144,8 @@ Note that Interesting NPCs has two general categories of followers, "regular" an
 
 So far amongst the Tuxborn playerbase, the most mentioned followers from this mod have been Zora Fair-Child and Rumarin, both of whom are classed as "super" followers.
 
+To the best of my knowledge, followers from this mod still use the vanilla follower code, even if they are considered "super" followers. I'll update this page if any exceptions to this are reported.
+
 ## Jesper
 
 Jesper is a Whiterun guard you can find hanging out in the Bannered Mare. He is hands down the easiest follower to recruit: you just ask him to follow you, and he does.
@@ -155,6 +157,8 @@ Character-wise, this boy is not exactly well-looked-on by his fellow guards, and
 But he also seems to be a very simple sort of character, and very much a cinnamon roll. If this appeals to you, or if you like the idea of maybe helping him achieve becoming a bard, consider picking him up. He'll probably work best for Dragonborns who are likewise good guys/girls, or perhaps "rogues with hearts of gold" type Dragonborns. More nefarious Dragonborns, or even players who just don't like the idea of having walking Golden Retriever Puppy type lads as followers, may go from zero to "I will stab this guy the next time he opens his mouth" very quickly. ;D
 
 He's a good option to consider, though, if you're trying to put together a posse to help you go take out Mirmulnir at the watchtower. If you do recruit him, be sure to give him weapons. His fellow guards have saddled him with a wooden sword, and until he has actual weapons, he won't be very useful to you.
+
+Jesper does come with a spell you can use to summon him, although he is not carrying it on his person, and does not mention it when you recruit him. The spellbook, however, is easily acquired. Check around on the left side of Dragonsreach, and you will find the spellbook and a wooden sword on one of the rocks there.
 
 ## Katana
 

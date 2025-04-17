@@ -1,0 +1,3 @@
+Some of you will want to play this list across multiple systems, in particular those who have both handheld and powerful desktop. You can do this for the most part and even use a more graphical intense profile if you so desire, as long as you remember two rules. 1: Saves Tuxborn and TuxBFCO profiles don’t work with each other. 2: Only Handheld and Desktop saves work with each other, Deck doesn’t. Alternatively you can look at the images below, if they are with the same color they are safe compatible.
+
+![](https://raw.githubusercontent.com/Omni-guides/Tuxborn/refs/heads/main/images/Savesafe.png)

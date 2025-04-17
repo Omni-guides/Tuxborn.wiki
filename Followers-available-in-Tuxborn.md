@@ -57,12 +57,9 @@ Next, if you're in a hurry and you just want to know where you can find follower
 * Riverwood:
     - Aviendha (a short distance to the west of the Riverwood bridge)
     - Gorr (usually wandering around the town or in the Sleeping Giant)
-* Rorikstead:
-    - Nessa (at the Frostfruit Inn)
 * Solitude:
     - Katana (upstairs in the Winking Skeever)
 * Whiterun:
-    - Eris (at the Bannered Mare)
     - Jesper (also at the Bannered Mare)
     - Lydia (via vanilla plot flow)
 
@@ -97,18 +94,6 @@ Aviendha does not appear to have much in the way of reacting to other followers 
 She can be romanced, although her functionality for doing so is less complex than other romance-able custom followers, so this may or may not appeal to you.
 
 If you want to give her a try, you will need to look for her just to the west of the bridge that leads into Riverwood, on the north bank of the river. She should spawn coming through a portal from her world. Note that finding Aviendha will _also_ trigger the Wheel of Time mod's overall questline, so be prepared to deal with that as well.
-
-## Eris
-
-Eris is a good early game follower to pick up, if you need to find one fast. Her main selling point as a follower is that she's very neutral, morally speaking, and will therefore not pass judgment on any player actions. So she may be a good follower to consider if you plan to play your Dragonborn on the wrong side of the law.
-
-Her most distinguishing characteristic is that she's blind, although this does not hinder her in combat; she's doing the trope of "blindness enhances the other senses". Also, she's very low-key in her commentary, compared to more talkative followers. But this is not to say she doesn't have commentary! She will most often actually give it to you if you talk to her directly, versus throwing it off at random as she follows you around.
-
-She's a trainable follower, with functionality that allows you to improve whatever skills you want her to focus on. This includes the ability to teach her new spells, though this is likely to work only on spells available in vanilla Skyrim and the AE.
-
-And she does appear to have an intriguing backstory, although I personally haven't played with her long enough to pick up full details of it. Suffice to say that the "Soul Link" spell she gives you upon agreeing to be your follower winds up having unexpected ramifications, and seems to lead to you learning more about Eris than she intends!
-
-If you wish to recruit Eris, look for her upstairs in the Bannered Mare. She's on the little balcony accessible via the room you sleep in, if you rent a bed there.
 
 ## Gore
 
@@ -221,22 +206,6 @@ You still have to start the main quest and acquire Lydia in the vanilla plot flo
 Melana's big selling point as a follower is that she evolves, starting off as a fragile maiden you rescue from bandits, and eventually becoming a warrior in her own right. Be advised that her "fragile maiden" stage is very, _very_ fragile, so YMMV on whether this works for you.
 
 The quest to find her will auto-launch as soon as you enter Dead Man's Drink in Falkreath; you can't avoid that. So if you want to avoid picking her up as a follower, you might consider just ignoring that quest objective, and staying away from Bannermist Tower.
-
-## Nessa
-
-Nessa is a follower by the same creator who did Eris. She is a _very_ good follower to consider if you're a thief, because that is in fact her profession. And she has a highly unusual backstory, involving an attempted heist on Artaeum, the island of the Psijic Order, that went very, very wrong. You will learn from her very quickly that Nessa has suffered a very unusual magical after-effect of that incident, which has resulted in her _not being able to die_.
-
-So if you're planning to run the Thieves Guild, if you like the Psijic Order, or both, she's a very good option to consider.
-
-HOWEVER: be advised that Nessa's personal questline is known to be buggy. So if you run her, be aware you'll probably need to check [her page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/77337) for known issues and what to do about them.
-
-Also be advised that due to the aforementioned state she's in, it is _very_ difficult to keep her equipped with gear. Due to how her resurrection code works, if she dies, any additional gear you give her _will be wiped out_. She will also then be in a state where you can't give her any _new_ gear, until you dismiss her and then immediately recruit her again, to get her dialogue option for trading back.
-
-Nessa is not really able to be romanced per se, but she can absolutely be (shall we say) a follower _with benefits_. This aspect of her is very SFW. If you decide to take her up on said benefits, you'll simply have a discreet fade-to-black, with a few lines of dialogue after.
-
-If you want to give Nessa a try despite her known bugginess, she can be found at the Frostfruit Inn. Note that if you get within range of her, her initial encounter _will_ auto-trigger; you can't escape it. So expect to encounter her in general if you go to that inn.
-
-Nessa will give you a Lucky Coin that you can use to control various aspects of her code. This includes summoning her, if you and she get separated.
 
 ## Ralya and Runs-With-Sticks
 

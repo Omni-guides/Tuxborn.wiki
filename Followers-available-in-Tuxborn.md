@@ -191,7 +191,7 @@ She will also react to events in both Legacy of the Dragonborn and Wyrmstooth.
 
 This Lydia is custom voiced. However, Tuxborn's load order also includes a few patches to give her interactions with certain other custom followers. It's important to note that these patches assume Lydia has her original voice! So depending on what other followers you're running, you may hear Lydia deliver lines that sound like her original voice actress. This is not a matter of her mod being broken, it's simply a matter of the patches not accounting for Lydia not having her original voice.
 
-The patches in question cover interactions with Lucien, Inigo, and Eris.
+The patches in question cover interactions with Lucien and Inigo.
 
 She is also known to react very strongly and very negatively if she thinks you're a Daedra worshipper, or if you join the Thieves Guild or the Dark Brotherhood. Plan your use of her as a follower accordingly. 
 

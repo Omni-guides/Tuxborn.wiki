@@ -6,11 +6,11 @@ Quests covered on this page include:
 
 * Carved Brink
 * Clockwork
-* The Unquiet Dead (Goldenhills Plantation quest)
 * Legacy of the Dragonborn
 * Moonpath to Elsweyr
 * Midwood Isle
 * Tools of the Trade
+* The Unquiet Dead (Goldenhills Plantation quest)
 * Wyrmstooth
 
 ## Carved Brink
@@ -81,6 +81,12 @@ There isn't a hard level requirement on AHO, but I don't recommend trying to sta
 
 AHO will auto-dismiss any followers you're running who are powered by vanilla follower code. But it is _not_ likely to dismiss any custom followers you're running, and it will break immersion with AHO's plot if they port in with you. So I recommend that to be safe, for RP purposes, dismiss all followers before you launch AHO. Invent whatever headcanon is appropriate for your playthrough for why you do this.
 
+## Thieves Guild
+
+Tuxborn is running a Thieves Guild Requirements mod which changes the conditions under which Brynjolf approaches you in Riften. In our load order, he will not talk to you until you've actually done some thieving on your own. So if you want to get Brynjolf's attention, start yourself a crime spree!
+
+There are requirements for how good your Sneak has to be, how many pockets you've picked, and how many items you've stolen. Check the MCM for the default settings, and adjust them as you prefer.
+
 ## Tools of the Trade
 
 This is a side quest in Legacy of the Dragonborn that can get you access to a whole bunch of tasty useful tools, which are all special Easter eggs that are tributes to various contributors to the mod. Note that the quest is _not_ required to find the items; you do not need to launch it if you already know where to look for them.
@@ -105,30 +111,25 @@ The map will give you quest markers for all 16 tools covered by the quest, and a
 
 More info on the various items can be found on [LOTD's wiki page for the quest](https://legacy-of-the-dragonborn.fandom.com/wiki/Tools_of_the_Trade) if you don't mind the spoilers for the object locations.
 
-## Wyrmstooth
-
-When you reach level 10, you'll be met by a messenger who wants you to come to the Bannered Mare in Whiterun and speak to Lurius Liore. Go do that, and he'll get you started on the main Wyrmstooth quest line.
-
-HOW TO LAUNCH THE QUEST TO GET GOLDENHILLS PLANTATION:
+## The Unquiet Dead (Goldenhills Plantation)
 
 The Goldenhills Plantation farm, which is part of the AE, is modified in Tuxborn. Normally you show up on this farm and find it haunted, and you have to find out what happened to it.
 
-We're running a mod called CC Farming, which makes some significant changes to that plot. Initially, you will find the family ALIVE. Be aware that you can sell crops to the husband if you want, and the wife is actually an Alchemy trainer! So if either of these is useful to you, choose wisely as to when you want to launch the plot.
+We're running a mod called CC Farming, which makes some significant changes to that plot. Initially, you will find the family _alive_. Be aware that you can sell crops to the husband if you want, and the wife is actually an Alchemy trainer! So if either of these is useful to you, choose wisely as to when you want to launch the plot.
 
 Kicking off the plot requires:
 
-You have to be at least level 15, although this is customizable if you want.
-Speak to the innkeeper in either Rorikstead or Whiterun, and ask them if if there any problems around town that need handling. This will then give you the pointer to proceed to the farm, and you'll find the family dead as per the vanilla start of the plot.
+1. You have to be at least level 15, although this is customizable if you want.
+2. Speak to the innkeeper in either Rorikstead or Whiterun, and ask them if if there any problems around town that need handling. This will then give you the pointer to proceed to the farm, and you'll find the family dead as per the vanilla start of the plot.
 
 Be aware also that the end of the plot is tweaked a bit, you will have different requirements to track down the remains of the son. Expect to be pointed at Rannveig's Fast, rather than just finding the skeleton at the well.
 
 Lastly, to take control of the farm, you have to buy the land from Proventus in Dragonsreach. 
-HOW TO GET STARTED WITH THE THIEVES GUILD:
 
-Tuxborn is running a Thieves Guild Requirements mod which changes the conditions under which Brynjolf approaches you in Riften. In our load order, he will not talk to you until you've actually done some thieving on your own. So if you want to get Brynjolf's attention, start yourself a crime spree!
+## Wyrmstooth
 
-There are requirements for how good your Sneak has to be, how many pockets you've picked, and how many items you've stolen. Check the MCM for the default settings, and adjust them as you prefer.
-annathepiper — 2/25/25, 10:49 AM
+When you reach level 10, you'll be met by a messenger who wants you to come to the Bannered Mare in Whiterun and speak to Lurius Liore. Go do that, and he'll get you started on the main Wyrmstooth quest line.
+
 HOW TO GET VARIOUS PLAYER HOMES OR ARMOR SETS FROM THE ANNIVERSARY EDITION:
 
 Tuxborn is running Rebalancing Anniversary Edition, which bumps up the level requirements for just about all the homes and armor sets in the AE.

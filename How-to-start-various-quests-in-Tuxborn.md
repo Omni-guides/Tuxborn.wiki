@@ -5,6 +5,7 @@ Some of this information duplicates what's on the [[Player homes available in Tu
 Quests covered on this page include:
 
 * Carved Brink
+* Clockwork
 * The Unquiet Dead (Goldenhills Plantation quest)
 * Legacy of the Dragonborn
 * Moonpath to Elsweyr
@@ -19,6 +20,16 @@ Carved Brink is one of our quest mods that will not auto-launch for you, you hav
 Talk to these Khajiit. Expect it to go badly, and yes, you will need to fight them. They may be challenging for lower level characters, so you may wish to go up against them with a good squad of followers.
 
 Once you confront them, this will lead you into a nearby cave called the Abandoned Grotto. That's where Carved Brink content really starts properly, since the Khajiit aren't relevant to anything else once you defeat them. Explore the house inside that cave to launch the main plot.
+
+## Clockwork
+
+Round about level 5, a guy will run up to you and attack you for no apparent reason. The difference between him and the vanilla Skyrim NPCs that ALSO attack you for no apparent reason is, this guy will have a note on him from someone named Camilla. (_Not_ to be confused with the Camilla in Riverwood.) Camilla will have told this guy to come find her in a particular ruin, and get the best possible gear he can get his hands on, even if he has to attack someone to do it.
+
+Reading her note will get you the initial quest pointer to go run Clockwork.
+
+Be mindful that once you're in Clockwork's quest, you will _not_ be able to return to the main Skyrim worldspace until you're done. Plan accordingly.
+
+Also, highly recommend you have Dwarven Smithing unlocked on your skills tree, if you're running the 0.5.2 build. Or, Journeyman Smithing if you're running any build after that. This will make a certain objective in the latter part of Clockwork's plot much less crazymaking.
 
 ## Legacy of the Dragonborn
 
@@ -88,15 +99,6 @@ More info on the various items can be found on [LOTD's wiki page for the quest](
 
 When you reach level 10, you'll be met by a messenger who wants you to come to the Bannered Mare in Whiterun and speak to Lurius Liore. Go do that, and he'll get you started on the main Wyrmstooth quest line.
 
-HOW TO START CLOCKWORK:
-
-Round about level 5, you'll have a guy run up to you and attack you for no apparent reason. The difference between him and the vanilla Skyrim NPCs that ALSO attack you for no apparent reason is, this guy will have a note on him from someone named Camilla. (NOT to be confused with the Camilla in Riverwood.) Camilla will have told this guy to come find her in a particular ruin, and get the best possible gear he can get his hands on, even if he has to attack someone to do it.
-
-Reading her note will get you the initial quest pointer to go run Clockwork.
-
-Be mindful that once you're in Clockwork's quest, you will NOT be able to return to the main Skyrim worldspace until you're done. Plan accordingly.
-
-Also, highly recommend you have Dwarven Smithing unlocked on your skills tree, if you're running the 0.5.2 build. Or, Journeyman Smithing if you're running the 1.0t build. This will make a certain objective in the latter part of Clockwork's plot much less crazymaking. 
 HOW TO START PROJECT AHO:
 
 Tuxborn has the patch to allow for Project AHO to launch whenever YOU want it to, versus being forced into it. You need to speak to the innkeeper at the inn in Kynesgrove to get the pointer to kick off this quest.

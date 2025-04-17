@@ -103,11 +103,11 @@ If you want to give her a try, you will need to look for her just to the west of
 
 So far amongst the Tuxborn playerbase, Gore ranks very highly in popularity. He has rich characterization, a detailed backstory with several connecting quests to run, and high responsiveness both to general game events and to other followers. He's one of the most talkative followers in Tuxborn's available set, with a whole lot of random poetic commentary he'll make about Skyrim's environment in particular. While this does a great job at showing that Gore is surprisingly poetic-minded for a dude whose name is "Gore", he doesn't seem to have a way to adjust how often he makes random commentary. So be prepared for him to talk a lot if you run him.
 
-Gore is on record as responding to main quest events as well as side quests. If he is following you when you run Cidhna Mine, he _will_ port in there with you, and additionally behave as if he's been thrown into the mine alongside you. So for RP purposes, that's neat.
+Gore responds to main quest events as well as side quests. If he is following you when you run Cidhna Mine, he _will_ port in there with you, and additionally behave as if he's been thrown into the mine alongside you. So for RP purposes, that's neat.
 
 He's also on record as having _very_ strong reactions to the House of Horrors plot in Markarth, and he will rage-quit following you if you join the Dark Brotherhood.
 
-And he is one of the few followers actively set up to respond to events in Vigilant. If you choose to run that mod, plan your timing of when to run it cautiously, not only in general (because Vigilant is best run as end-game content), but also specifically if you have Gore as a follower. I won't go into it more here to avoid spoilers; suffice to say that Vigilant has the potential to wreck Gore considerably.
+And he is our only known custom follower compatible with running Vigilant. If you choose to run that mod, plan your timing of when to run it cautiously, not only in general (because Vigilant is best run as end-game content), but also specifically if you have Gore as a follower. I won't go into it more here to avoid spoilers; suffice to say that Vigilant has the potential to wreck Gore considerably.
 
 He has splendid commentary with Auri and Remiel. With Remiel in particular, he even has a running subplot involving Remiel teaching him to read, which is fun to watch play out.
 

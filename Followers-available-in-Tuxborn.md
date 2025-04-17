@@ -4,7 +4,7 @@ This page covers all the known custom followers available in the Tuxborn modpack
 
 Overall, there are a whole lot of custom followers available in Tuxborn, several via their own standalone mods, and many more available via Interesting NPCs.
 
-This list is _definitely_ not exhaustive, and won't go into huge detail in particular on the followers from Interesting NPCs. More detail about those followers can be found on [3dnpc.com's page on followers](https://3dnpc.com/wiki/interesting-npcs/followers/), and also on [TES Mod's page on Interesting NPCs](https://tes-mods.fandom.com/wiki/Interesting_NPCs).
+This list is _definitely_ not exhaustive, but I'll try to keep it as up to date as possible.
 
 ## A few general best practices for custom followers
 
@@ -130,6 +130,19 @@ He is _particularly_ entertaining if you're also running Lucien, as the two of t
 One detail about him which may or may not appeal to you, YMMV: he takes strong issue with the player's absorbing dragon souls, treating that very similarly to skooma addiction. Given that the Dragonborn can't exactly _not_ absorb dragon souls, Inigo's scolding you about this can't be stopped, and he does eventually get very stringent about it.
 
 Inigo has a custom "whistle" ability you can use if you get separated from him.
+
+## Interesting NPCs followers
+
+There are a _huge_ number of followers available via the Interesting NPCs mod, too many to go into detail on on this page. 
+
+More detail on these followers can be found at these links:
+
+* [3dnpc.com's page on followers](https://3dnpc.com/wiki/interesting-npcs/followers/)
+* [TES Mod's page on Interesting NPCs](https://tes-mods.fandom.com/wiki/Interesting_NPCs)
+
+Note that Interesting NPCs has two general categories of followers, "regular" and "super". Followers in the "super" category will be more complex characters and have more commentary, character development, and quests. Consult the 3dnpc.com link given here for further information, and on which followers from the mod fall into which category.
+
+So far amongst the Tuxborn playerbase, the most mentioned followers from this mod have been Zora Fair-Child and Rumarin, both of whom are classed as "super" followers.
 
 ## Jesper
 

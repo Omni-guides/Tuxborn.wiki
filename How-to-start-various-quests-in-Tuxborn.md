@@ -4,6 +4,7 @@ Some of this information duplicates what's on the [[Player homes available in Tu
 
 Quests covered on this page include:
 
+* Anniversary Edition quests for armor, homes, or weapons
 * Carved Brink
 * Clockwork
 * Legacy of the Dragonborn
@@ -13,6 +14,12 @@ Quests covered on this page include:
 * Tools of the Trade
 * The Unquiet Dead (Goldenhills Plantation quest)
 * Wyrmstooth
+
+## Anniversary Edition quests for armor, homes, or weapons
+
+Tuxborn is running Rebalancing Anniversary Edition, which bumps up the level requirements for just about all the homes and armor sets in the AE. So if you're expecting an AE quest to kick off and you haven't seen it do so yet, this is probably why (exception: the quest to get Goldenhills Plantation, see below for more on that). Check the MCM for this mod and adjust any level requirements you feel appropriate.
+
+Also, be aware that some of the very best AE armor sets have had their level requirements bumped up significantly. Example: you will not get the Studded Dragonscale Armor to spawn at Yorgrim Overlook until you're at least level 50. 
 
 ## Carved Brink
 
@@ -131,14 +138,6 @@ Lastly, to take control of the farm, you have to buy the land from Proventus in 
 
 When you reach level 10, you'll be met by a messenger who wants you to come to the Bannered Mare in Whiterun and speak to Lurius Liore. Go do that, and he'll get you started on the main Wyrmstooth quest line.
 
-HOW TO GET VARIOUS PLAYER HOMES OR ARMOR SETS FROM THE ANNIVERSARY EDITION:
-
-Tuxborn is running Rebalancing Anniversary Edition, which bumps up the level requirements for just about all the homes and armor sets in the AE.
-
-So if you're expecting an AE quest to kick off and you haven't seen it do so yet, this is probably why. Check the MCM for this mod and adjust any level requirements you feel appropriate.
-
-Also, be aware that some of the very best AE armor sets have had their level requirements bumped up significantly. Example: you will not get the Studded Dragonscale Armor to spawn at Yorgrim Overlook until you're at least level 50. 
-annathepiper — 2/25/25, 1:59 PM
 HOW TO START BEYOND SKYRIM: BRUMA
 
 There's no quest to auto-start this, you basically just need to go to Bruma and start looking for stuff to do. You'll find the main Bruma quest in fairly short order once you actually reach the city.

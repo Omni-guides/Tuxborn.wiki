@@ -1,13 +1,24 @@
 This page covers how to start various important quests available in the Tuxborn modpack.
 
-Some of this information duplicates what's on the [[Player homes available in Tuxborn]] page, but on that page, I've tried to only provide enough detail necessary to get any player home. Here, I'll focus more on the aspect of starting quests.
+Some of this information duplicates what's on the [[Player homes available in Tuxborn]] page, but since those cases are relevant on both pages, I've called them out on both.
 
 Quests covered on this page include:
 
+* Carved Brink
+* The Unquiet Dead (Goldenhills Plantation quest)
 * Legacy of the Dragonborn
 * Moonpath to Elsweyr
 * Midwood Isle
+* Tools of the Trade
 * Wyrmstooth
+
+## Carved Brink
+
+Carved Brink is one of our quest mods that will not auto-launch for you, you have to go out of your way to find and start it. This requires you to find a camp of Khajiit, Baandari peddlers, who are camped by the river near Hillgrund's Tomb, just past the huge tree being used as a bridge across it.
+
+Talk to these Khajiit. Expect it to go badly, and yes, you will need to fight them. They may be challenging for lower level characters, so you may wish to go up against them with a good squad of followers.
+
+Once you confront them, this will lead you into a nearby cave called the Abandoned Grotto. That's where Carved Brink content really starts properly, since the Khajiit aren't relevant to anything else once you defeat them. Explore the house inside that cave to launch the main plot.
 
 ## Legacy of the Dragonborn
 
@@ -77,11 +88,6 @@ More info on the various items can be found on [LOTD's wiki page for the quest](
 
 When you reach level 10, you'll be met by a messenger who wants you to come to the Bannered Mare in Whiterun and speak to Lurius Liore. Go do that, and he'll get you started on the main Wyrmstooth quest line.
 
-HOW TO START CARVED BRINK:
-
-This is not going to auto-launch for you, you have to specifically find a camp of three Khajiit and talk to them before you can kick off this quest line. They're camped out of the way, right by the river near Hillgrund's Tomb, just past the huge tree being used as a bridge across the river.
-
-Talk to these Khajiit. Expect it to go badly. 😉 This will lead you into a nearby cave called the Abandoned Grotto, and that's where Carved Brink content really starts properly, since the Khajiit aren't relevant to anything else in the Carved Brink plot.
 HOW TO START CLOCKWORK:
 
 Round about level 5, you'll have a guy run up to you and attack you for no apparent reason. The difference between him and the vanilla Skyrim NPCs that ALSO attack you for no apparent reason is, this guy will have a note on him from someone named Camilla. (NOT to be confused with the Camilla in Riverwood.) Camilla will have told this guy to come find her in a particular ruin, and get the best possible gear he can get his hands on, even if he has to attack someone to do it.

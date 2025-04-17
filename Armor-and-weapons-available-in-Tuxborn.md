@@ -9,6 +9,7 @@ This page covers modded armor and weapons available in Tuxborn.
 * Legacy of the Dragonborn armor and weapons
 * Moonpath to Elsweyr armor
 * Practical Female Armor sets
+* Project AHO armor and weapons
 * Seasoned Traveller armor
 * Traveler's Outfit armor
 
@@ -117,6 +118,16 @@ It's potentially useful as an early game armor set, just because it gives you a 
 Tuxborn includes all available mods in the Practical Female Armor series of mods. These all basically tweak the look of armor sets in the vanilla content, making corrections that let these armor sets be more realistic in terms of providing protection to female warriors. By extension, this will generally mean a bunch of the vanilla armor will be less skimpy. In the case of heavy armor, it also de-emphasizes the chest area.
 
 So if you lean towards playing female Dragonborns, and the LOOKIT MY CHEST ISN'T IT OBVIOUS NOW I AM PLAYING A GIRL style of vanilla armors doesn't appeal to you, all of these mods make it worth your time to take another look at the various vanilla armor options.
+
+## Project AHO armor and weapons
+
+When you run Project AHO, as part of that mod's plot, you can get a side quest that will let you learn how to craft a Telvanni Bow, as long as you have the Elven smithing perk. (Or in the case of Tuxborn's load order, the equivalent perk that unlocks Elven smithing.)
+
+There are two tiers to this weapon, the regular one, and the Aetherium Telvanni Bow. Both of them are craftable with the appropriate materials, and the Aetherium one is the superior of the two. Both have better stats than other common bows you can find early on in the game, so they're worth crafting at least until you get better end-game bows. Also, the Aetherium version of this bow is a displayable LOTD museum artifact.
+
+You will also be able to acquire Ancient Dwarven Swords and Ancient Dwarven Greatswords as part of loot drops during the latter stages of the mod. These are not craftable, but they have better stats than standard Dwarven weapons. So you might consider them if you favor swords.
+
+Lastly, Telvanni Hybrid Armor and Boots are available as displayable museum artifacts, if you don't want to wear them. They are similar in style to Telvanni robes, only more armor-like. These can be found either on board the AHO once you acquire it, or inside Hla Fang if you buy that house.
 
 ## Seasoned Traveller armor
 

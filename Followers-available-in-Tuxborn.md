@@ -214,17 +214,15 @@ This version of Lydia has much more in-depth characterization. She reacts to a l
 
 She will also react to events in both Legacy of the Dragonborn and Wyrmstooth.
 
-This Lydia is custom voiced. However, Tuxborn's load order also includes a few patches to give her interactions with certain other custom followers. It's important to note that these patches assume Lydia has her original voice! So depending on what other followers you're running, you may hear Lydia deliver lines that sound like her original voice actress. This is not a matter of her mod being broken, it's simply a matter of the patches not accounting for Lydia not having her original voice.
+This Lydia is custom voiced. However, Tuxborn's load order also includes two patches to give her interactions with Lucien and Inigo. It's important to note that these patches assume Lydia has her original voice! So if you're running Lucien, Inigo, or both, you may hear Lydia deliver lines that sound like her original voice actress. This is not a matter of her mod being broken, it's simply a matter of the patches not accounting for Lydia not having her original voice.
 
-The patches in question cover interactions with Lucien and Inigo.
+She is known to react very strongly and very negatively if she thinks you're a Daedra worshipper, or if you join the Thieves Guild or the Dark Brotherhood. The mod author outright says on the Nexus page that his intention with this version of Lydia is that she's best used on a "good guy" playthrough, so this is absolutely intentional. Plan your use of her as a follower accordingly. 
 
-She is also known to react very strongly and very negatively if she thinks you're a Daedra worshipper, or if you join the Thieves Guild or the Dark Brotherhood. Plan your use of her as a follower accordingly. 
-
-Lydia has a personal side quest you can run with her, as well as an option to romance her. This romance is well set up, even accounting for the power dynamic of the Dragonborn becoming romantically involved with their own housecarl.
+Lydia has a personal side quest, as well as an option to romance her. This romance is well set up, even accounting for the power dynamic of the Dragonborn becoming romantically involved with their own housecarl.
 
 You still have to start the main quest and acquire Lydia in the vanilla plot flow. But once you get her, you'll see right out of the gate how her dialogue and characterization have changed!
 
-**Important Lydia note: if your personal preferences lean towards not starting the main quest immediately, be advised that this may make interacting with Lydia once you do finally get her a little weird. You may need to work through a backlog of her scripted responses before she catches up to where you actually are in your game.**
+**Important Lydia note: if your personal preferences lean towards not starting the main quest immediately, or if you dismiss Lydia and then re-recruit her later, be advised that this may make interacting with her a little weird. You may need to work through a backlog of her scripted responses before she catches up to where you actually are in your game.**
 
 ## Melana
 

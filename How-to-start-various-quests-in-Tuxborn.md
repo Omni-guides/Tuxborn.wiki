@@ -73,14 +73,11 @@ However, if you want to stick closer to the original intended flow of this quest
 
 Some known console solutions you can try instead are:
 
-1. Use the console command <setstage ccBGSSSE062_Quest 10> to jump straight to the objective to go find the Orc, and bypass needing to care about the Arena Fan's body at all. Or,
-If you really want to see the Arena Fan's Note, you can use the console to spawn yourself a copy of it into your inventory. Its refID will most likely be FE02D81B. Then you can read the note and proceed to the same quest stage as in option 1. The  console command would be player.additem FE02D81B 1.
+1. Use the console command `setstage ccBGSSSE062_Quest 10` to jump straight to the objective to go find the Orc, and bypass needing to care about the Arena Fan's body at all.
+2. If you really want to see the Arena Fan's Note, you can use the console to spawn yourself a copy of it into your inventory. Its refID will most likely be FE02D81B. Then you can read the note and proceed to the same quest stage as in option 1. The console command would be `player.additem FE02D81B 1`.
+3. If the body hasn't spawned, it's possible it's actually clipped somewhere beneath the ground. So you can try using the `tcl` command in the console to disable collision, so that you can move beneath the ground to look for him. Once you're done with that, make sure you're placed aboveground again, and then turn collision back on using the same command.
 
-NOTE: the enchanted items worn by the Orc you kill as part of this quest are NOT displayable at the LOTD museum. So this quest is mostly useful if you're a completist, OR if you want the enchanted armor pieces for yourself or a light-armor-using follower. You should be able to just straight up craft Dwarven Mail armor yourself, for purposes of museum display.
-
-More info on this quest here at the UESP: https://en.uesp.net/wiki/Skyrim:Fan_Favorite 
-Skyrim:Fan Favorite
-[Skyrim:Fan Favorite](https://en.uesp.net/wiki/Skyrim:Fan_Favorite)
+Final note: the enchanted items worn by the Orc you kill as part of this quest are _not_ displayable at the LOTD museum. So this quest is mostly useful if you're a completist, _or_ if you want the enchanted armor pieces for yourself or a light-armor-using follower. You should be able to just straight up craft Dwarven Mail armor yourself, for purposes of museum display.
 
 ## Legacy of the Dragonborn
 

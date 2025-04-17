@@ -301,7 +301,7 @@ If you want to run the Thieves Guild and/or the Dark Brotherhood, Xel does not a
 
 It is recommended to pick up Xel early in your playthrough if you want to run him, specifically because he does have so much available commentary on game events. And because of this, allow yourself a few extra seconds after notable game events to see if Xelzaz has something to say! You may miss out on commentary if you try to proceed too quickly, go through a door into another zone, etc.
 
-We don't yet have a confirmation on how Xelzaz deals with your being a werewolf, if you choose to join the Compamnions.
+We don't yet have a confirmation on how Xelzaz deals with your being a werewolf, if you choose to join the Companions.
 
 Also, it is _not_ recommended to launch his personal quest immediately after recruiting him. The reason for this is a spoiler, so...
 

@@ -134,6 +134,12 @@ Lastly, note that while Gore is a very well-developed character, he also has cer
 </ol>
 </details>
 
+It is worth noting, however, that even his more problematic behaviors do seem to be intentional on the part of his creator.
+
+As per a blurb from his page on Nexus:
+
+> "That being said, I am not Gore. Gore is not me. He is not a self-insert, but rather a vessel meant to convey a message that victims should not be expected to be perfect people."
+
 ## Gorr
 
 Gorr is not to be confused with Gore, despite the similarity of their names. Gorr is a follower from Interesting NPCs, a former arena fighter from Cyrodiil. Since he hangs out in Riverwood, this makes him one of the easiest followers to get in at the start of your game, assuming you either use the vanilla start or otherwise go reasonably quickly to Riverwood.

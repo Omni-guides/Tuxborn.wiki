@@ -113,7 +113,7 @@ He has splendid commentary with Auri and Remiel. With Remiel in particular, he e
 
 He's definitely best used as a heavy armor/two-handed weapons tank, although he'll use a bow if you give him one.
 
-Recruiting Gore requires you to go to Peak's Shade Tower, where you'll need to run a short quest to save him from some Thalmor.
+Recruiting Gore requires you to go to Peak's Shade Tower, where you'll need to run a short quest to save him from some Thalmor. Choose your dialogue options at this point with care, as it _is_ possible to kill Gore as part of this encounter! (Although, for some players, this may actually be a feature. 🤣)
 
 Gore has a dialogue option you can take regarding getting separated, which will set up a Summon Gore power for you.
 

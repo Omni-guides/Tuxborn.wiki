@@ -297,7 +297,9 @@ Given his connection to House Telvanni in Morrowind, this may also make him inte
 
 He is another highly reactive follower, with known commentary to much of the vanilla Skyrim content. And he's also is on record as pairing very well both Remiel and Lucien.
 
-If you want to run the Thieves Guild and/or the Dark Brotherhood, Xel does not approve of either, but neither is he overtly hostile to them. He will not leave you if you choose to join either of those factions. He has been reported, however, to be hostile to your siding with the vampires in Dawnguard. So if you want to run that plot path, expect him to likely leave you.
+If you want to run the Thieves Guild and/or the Dark Brotherhood, Xel does not approve of either, but neither is he overtly hostile to them. He will not leave you if you choose to join either of those factions. He will, however, have some tart opinions about your relationship to Nocturnal once you get to that point of the Thieves Guild plot.
+
+Meanwhile, he _has_ been reported to be hostile to your siding with the vampires in Dawnguard. So if you want to run that plot path, expect him to likely leave you.
 
 It is recommended to pick up Xel early in your playthrough if you want to run him, specifically because he does have so much available commentary on game events. And because of this, allow yourself a few extra seconds after notable game events to see if Xelzaz has something to say! You may miss out on commentary if you try to proceed too quickly, go through a door into another zone, etc.
 

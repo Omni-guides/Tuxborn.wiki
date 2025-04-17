@@ -312,4 +312,9 @@ Also, it is _not_ recommended to launch his personal quest immediately after rec
 If you immediately take Xelzaz to the border of Hammerfell, and your Speech and/or rapport with him isn't yet high enough, he <i>will</i> permanently leave your game.
 </details>
 
+## Credits
+
+Many thanks to the following players on #txbn-general on the Discord for:
+
+* Arlemy, for commentary about Xelzaz, Gore, and Daumbra
 

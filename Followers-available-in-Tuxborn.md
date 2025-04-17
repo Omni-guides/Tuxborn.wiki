@@ -12,9 +12,11 @@ Let's start with a few notes on general best practices with followers.
 
 ### Follower framework
 
-Tuxborn's only follower framework is UMF, which is by and large only really applicable to vanilla followers. Adding custom followers to it is _not_ recommended.
+Tuxborn's follower framework is UMF, [Underwhelming Multiple Followers](https://www.nexusmods.com/skyrimspecialedition/mods/25745), which is by and large only really applicable to vanilla followers. Adding custom followers to it is _not_ recommended.
 
 However, UMF could be employed to manage any vanilla followers, _or_ any mod followers that are known to use the vanilla code. For example, any Interesting NPCs followers. This includes the ability to summon followers UMF knows about. Please note that UMF maxes out at three vanilla or vanilla-compatible followers, so choose and manage your followers appropriately.
+
+Consult the provided Nexus link for more info on how UMF works.
 
 ### Summoning followers to you if they get lost
 

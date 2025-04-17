@@ -257,6 +257,14 @@ Melana's big selling point as a follower is that she evolves, starting off as a 
 
 The quest to find her will auto-launch as soon as you enter Dead Man's Drink in Falkreath; you can't avoid that. So if you want to avoid picking her up as a follower, you might consider just ignoring that quest objective, and staying away from Bannermist Tower.
 
+To get Melana to progress, you can spar with her to try to train her in weaponry. Be advised, however, that sparring with Melana may make any other followers you have with you interpret this as her attacking you! Which can result in a real fight breaking out between your followers.
+
+To avoid this, you may wish to make other followers wait in one location, while you take Melana somewhere else to spar with her.
+
+Alternately, the sparring is not actually required to make her progress; she will also pick up experience just by following you into combat. This will, however, be slower than training her directly.
+
+Also, note that while Melana is trainable, her focus is so far known to be on melee combat. So you shouldn't expect her to be useful for ranged or magical fighting.
+
 ## Ralya and Runs-With-Sticks
 
 These two followers are additional NPCs added to Cidhna Mine by the mod Tuxborn is running to expand that location and plot. You can recruit them for help in breaking out of the mine, which can be very useful if you don't want to side with Madanach. Neither of them are very complex; they appear to just use vanilla follower code. But they are perfectly acceptable if all you need out of them is to be additional fighters. Once you run Cidhna Mine, you might consider using them as stewards for the Hearthfire houses.

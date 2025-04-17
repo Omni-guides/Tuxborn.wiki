@@ -71,6 +71,16 @@ The third requirement is from the unofficial patch we're using for Moonpath, wri
 
 This is a bit of a PITA if you prefer to delay running main quest stuff in your playthrough. But if you want the airship provided by Legacy of the Dragonborn, yeah, you'll have to at least do The Way of the Voice. There's no other way to get the Dev Aveza! 
 
+## Project AHO
+
+Tuxborn has the patch to allow for Project AHO to launch whenever _you_ want it to, versus being forced into it. You need to speak to the innkeeper at the inn in Kynesgrove to get the pointer to kick off this quest.
+
+This is another one that will restrict you to the mod worldspace until a certain milestone is reached. You'll also be deprived of all your gear. (However, if you turn on the Stash Supplies spell in Legacy of the Dragonborn's settings, you can totally work around that!)
+
+There isn't a hard level requirement on AHO, but I don't recommend trying to start it until you're at least level 25 or so. There's a very crunchy Dwemer ruin to run in the latter part of AHO's plot, and that will be very, very challenging if you're a lower level character.
+
+AHO will auto-dismiss any followers you're running who are powered by vanilla follower code. But it is _not_ likely to dismiss any custom followers you're running, and it will break immersion with AHO's plot if they port in with you. So I recommend that to be safe, for RP purposes, dismiss all followers before you launch AHO. Invent whatever headcanon is appropriate for your playthrough for why you do this.
+
 ## Tools of the Trade
 
 This is a side quest in Legacy of the Dragonborn that can get you access to a whole bunch of tasty useful tools, which are all special Easter eggs that are tributes to various contributors to the mod. Note that the quest is _not_ required to find the items; you do not need to launch it if you already know where to look for them.
@@ -99,18 +109,6 @@ More info on the various items can be found on [LOTD's wiki page for the quest](
 
 When you reach level 10, you'll be met by a messenger who wants you to come to the Bannered Mare in Whiterun and speak to Lurius Liore. Go do that, and he'll get you started on the main Wyrmstooth quest line.
 
-HOW TO START PROJECT AHO:
-
-Tuxborn has the patch to allow for Project AHO to launch whenever YOU want it to, versus being forced into it. You need to speak to the innkeeper at the inn in Kynesgrove to get the pointer to kick off this quest.
-
-This is another one that will restrict you to the mod worldspace until a certain milestone is reached. You'll also be deprived of all your gear.
-
-However, if you turn on the Stash Supplies spell in Legacy of the Dragonborn's settings, you can totally work around that. 😉
-
-I don't think there's a level requirement on AHO, but I don't recommend trying to start it until you're at least level 25 or so. There's a very crunchy Dwemer ruin to run in the latter part of AHO's plot, and that will be very, very challenging if you're a lower level character.
-
-Also, if you're running followers that have the ability to catch up with you when you get ahead of them, you might want to consider dismissing them. Otherwise they will very possibly port into AHO's worldspace along with you. And this will make no narrative sense whatsoever.
-annathepiper — 2/25/25, 10:25 AM
 HOW TO LAUNCH THE QUEST TO GET GOLDENHILLS PLANTATION:
 
 The Goldenhills Plantation farm, which is part of the AE, is modified in Tuxborn. Normally you show up on this farm and find it haunted, and you have to find out what happened to it.

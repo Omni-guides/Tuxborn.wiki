@@ -9,6 +9,7 @@ Quests covered on this page include:
 * Legacy of the Dragonborn
 * Moonpath to Elsweyr
 * Midwood Isle
+* Thieves Guild
 * Tools of the Trade
 * The Unquiet Dead (Goldenhills Plantation quest)
 * Wyrmstooth

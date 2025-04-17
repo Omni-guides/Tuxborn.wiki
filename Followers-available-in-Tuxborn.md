@@ -163,7 +163,9 @@ All five of the NPCs you recruit for the Explorer's Society can also be recruite
 
 How useful they'd actually be as followers, however, is open to debate. At the very least, for RP purposes, keep in mind that all five of these people are in Legacy's story as _relic hunters_, not necessarily as _warriors_. They can and do engage in combat when LOTD's story needs them to, but it's not their main point. And stats-wise, especially as you proceed into middle and later stages of your playthrough, you will very likely be able to do better with other followers.
 
-But still, they are an option to consider. Each of their pages on the LOTD wiki has a little detail of unique things they can do if you happen to use them as followers. In particular, Latoria is described on her page as a capable Destruction mage, so that might be worth considering.
+But still, they are an option to consider. Each of their pages on the LOTD wiki has a little detail of unique things they can do if you happen to use them as followers. In particular, Latoria is described on her page as a capable Destruction mage, so that might be helpful for lower level characters.
+
+At least a couple of these NPCs (Eriana, Latoria) are listed on the LOTD wiki as leveling with the player, as well, without a specified level cap.
 
 **BE ADVISED**: the linked pages here for Marassi and Kyre _do contain major spoilers for the overall Legacy plot_. Do NOT scroll down too far on their pages if you want to avoid those spoilers. Fortunately, you don't need to to see the info about using them as followers.
 

@@ -181,7 +181,7 @@ But he also seems to be a very simple sort of character, and very much a cinnamo
 
 He's a good option to consider, though, if you're trying to put together a posse to help you go take out Mirmulnir at the watchtower. If you do recruit him, be sure to give him weapons. His fellow guards have saddled him with a wooden sword, and until he has actual weapons, he won't be very useful to you.
 
-Jesper does come with a spell you can use to summon him, although he is not carrying it on his person, and does not mention it when you recruit him. The spellbook, however, is easily acquired. Check around on the left side of Dragonsreach, and you will find the spellbook and a wooden sword on one of the rocks there.
+Jesper does come with a spell you can use to summon him, although he is not carrying it on his person, and does not mention it when you recruit him. The spellbook, however, is easily acquired. Check around on the left side of Dragonsreach, and you will find the spellbook and a wooden sword on one of the rocks there. You can also find a copy of the spellbook in the Bannered Mare, behind the counter.
 
 ## Katana
 
@@ -323,4 +323,5 @@ If you immediately take Xelzaz to the border of Hammerfell, and your Speech and/
 Many thanks to the following players on #txbn-general on the Discord for:
 
 * Arlemy, for commentary about Xelzaz, Gore, and Daumbra
+* LilBee, for the tip about where to find Jesper's spellbook in the Bannered Mare
 

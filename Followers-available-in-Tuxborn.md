@@ -14,7 +14,7 @@ Let's start with a few notes on general best practices with followers.
 
 Tuxborn's only follower framework is UMF, which is by and large only really applicable to vanilla followers. Adding custom followers to it is _not_ recommended.
 
-However, UMF could be employed to manage any vanilla followers, _or_ any mod followers that are known to use the vanilla code. For example, any Interesting NPCs followers. This includes the ability to summon followers UMF knows about.
+However, UMF could be employed to manage any vanilla followers, _or_ any mod followers that are known to use the vanilla code. For example, any Interesting NPCs followers. This includes the ability to summon followers UMF knows about. Please note that UMF maxes out at three vanilla or vanilla-compatible followers, so choose and manage your followers appropriately.
 
 ### Summoning followers to you if they get lost
 
@@ -23,6 +23,8 @@ Just about all of the custom followers in Tuxborn have their own custom AIs. Met
 Generally, however, this will be either a spell you can cast, or a power you can invoke from your Powers menu. This page will try to note the appropriate method to summon a follower, if the method to do so for specific followers is known.
 
 You may wish to add such spells and/or Powers to your Favorites. Steam Deck players in particular may wish to assign the resulting Favorite hotkeys to any available back button, _or_ set up a radial menu to be launched off a trackpad.
+
+UMF includes a "Check" command that should port any missing followers to you. And the MCM for UMF allows for assigning a hotkey to that command. So as with the various custom follower means of summons, having that on a hotkey means you can put it on your Favorites.
 
 ### Content that expects no followers
 

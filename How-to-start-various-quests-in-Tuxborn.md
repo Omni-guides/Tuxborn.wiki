@@ -8,6 +8,7 @@ Quests covered on this page include:
 * Beyond Skyrim: Bruma
 * Carved Brink
 * Clockwork
+* Fan Favorite (Dwarven Mail AE armor)
 * Legacy of the Dragonborn
 * Moonpath to Elsweyr
 * Midwood Isle
@@ -59,6 +60,27 @@ Reading her note will get you the initial quest pointer to go run Clockwork.
 Be mindful that once you're in Clockwork's quest, you will _not_ be able to return to the main Skyrim worldspace until you're done. Plan accordingly.
 
 Also, highly recommend you have Dwarven Smithing unlocked on your skills tree, if you're running the 0.5.2 build. Or, Journeyman Smithing if you're running any build after that. This will make a certain objective in the latter part of Clockwork's plot much less crazymaking.
+
+## Fan Favorite (Dwarven Mail AE armor)
+
+"Fan Favorite" is an Anniversary Edition quest that's supposed let you get an enchanted set of Dwarven Mail armor. However, this quest is known to be buggy, even in the vanilla AE. So you will probably also see it being buggy in Tuxborn. Further complicating the matter, this quest is impacted by On a Crimson Trail, the mod in the Tuxborn load order in charge of coordinating the various Crimson Dirks armor quests.
+
+The way this plot is intended to work is this: just south of Ivarstead, there's a camp with a dead Wood Elf identified as "Arena Fan". He's supposed to have a note on him that will direct you to Bthalft, a bit further south. There, you'll find an Orc you need to kill, from whom you can get the armor.
+
+Thanks to the On a Crimson Trail changes, you can basically go straight to Bthalft and kill the Orc without ever having to find the dead Arena Fan.
+
+However, if you want to stick closer to the original intended flow of this quest and you want to look for Arena Fan's body, be aware that it has issues spawning correctly. If you get to his camp and his body is actually there, he may or may not actually have the necessary note on him. Or, the body may not spawn at all. The UESP wiki page for this quest suggests you try to re-enable the Arena Fan's body by its refID, but so far, no Tuxborn player has reported getting this to work.
+
+Some known console solutions you can try instead are:
+
+1. Use the console command <setstage ccBGSSSE062_Quest 10> to jump straight to the objective to go find the Orc, and bypass needing to care about the Arena Fan's body at all. Or,
+If you really want to see the Arena Fan's Note, you can use the console to spawn yourself a copy of it into your inventory. Its refID will most likely be FE02D81B. Then you can read the note and proceed to the same quest stage as in option 1. The  console command would be player.additem FE02D81B 1.
+
+NOTE: the enchanted items worn by the Orc you kill as part of this quest are NOT displayable at the LOTD museum. So this quest is mostly useful if you're a completist, OR if you want the enchanted armor pieces for yourself or a light-armor-using follower. You should be able to just straight up craft Dwarven Mail armor yourself, for purposes of museum display.
+
+More info on this quest here at the UESP: https://en.uesp.net/wiki/Skyrim:Fan_Favorite 
+Skyrim:Fan Favorite
+[Skyrim:Fan Favorite](https://en.uesp.net/wiki/Skyrim:Fan_Favorite)
 
 ## Legacy of the Dragonborn
 
@@ -158,24 +180,3 @@ Lastly, to take control of the farm, you have to buy the land from Proventus in 
 ## Wyrmstooth
 
 When you reach level 10, you'll be met by a messenger who wants you to come to the Bannered Mare in Whiterun and speak to Lurius Liore. Go do that, and he'll get you started on the main Wyrmstooth quest line.
-
-HOW TO RUN THE ANNIVERSARY EDITION QUEST "FAN FAVORITE" FOR THE DWARVEN MAIL ARMOR
-
-"Fan Favorite" is an Anniversary Edition quest that's supposed let you get an enchanted set of Dwarven Mail armor. However, this quest is known to be buggy, even in the vanilla AE. So you will probably also see it being buggy in Tuxborn.
-
-Just south of Ivarstead, there's a camp with a dead Wood Elf identified as "Arena Fan". He's supposed to have a note on him that will direct you to Bthalft, a bit further south. There, you'll find an Orc you need to kill, from whom you can get the armor.
-
-The problem is, though, that the body of the Arena Fan has issues spawning correctly. If you get to his camp and his body is actually there, he may or may not actually have the necessary note on him.
-
-Or, the body may not spawn at all. The UESP wiki page for this quest suggests you try to re-enable the Arena Fan's body by its refID, but so far, no Tuxborn player has reported getting this to work.
-
-Two known solutions you can try instead are:
-
-Use the console command setstage ccBGSSSE062_Quest 10 to jump straight to the objective to go find the Orc, and bypass needing to care about the Arena Fan's body at all. Or,
-If you really want to see the Arena Fan's Note, you can use the console to spawn yourself a copy of it into your inventory. Its refID will most likely be FE02D81B. Then you can read the note and proceed to the same quest stage as in option 1. The  console command would be player.additem FE02D81B 1.
-
-NOTE: the enchanted items worn by the Orc you kill as part of this quest are NOT displayable at the LOTD museum. So this quest is mostly useful if you're a completist, OR if you want the enchanted armor pieces for yourself or a light-armor-using follower. You should be able to just straight up craft Dwarven Mail armor yourself, for purposes of museum display.
-
-More info on this quest here at the UESP: https://en.uesp.net/wiki/Skyrim:Fan_Favorite 
-Skyrim:Fan Favorite
-[Skyrim:Fan Favorite](https://en.uesp.net/wiki/Skyrim:Fan_Favorite)

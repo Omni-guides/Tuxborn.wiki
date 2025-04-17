@@ -307,6 +307,8 @@ If you want to run the Thieves Guild and/or the Dark Brotherhood, Xel does not a
 
 Meanwhile, he _has_ been reported to be hostile to your siding with the vampires in Dawnguard. So if you want to run that plot path, expect him to likely leave you.
 
+He is not trainable per se, but he has a wide variety of options to influence his behavior, and he can make certain valuable items for you.
+
 It is recommended to pick up Xel early in your playthrough if you want to run him, specifically because he does have so much available commentary on game events. And because of this, allow yourself a few extra seconds after notable game events to see if Xelzaz has something to say! You may miss out on commentary if you try to proceed too quickly, go through a door into another zone, etc.
 
 We don't yet have a confirmation on how Xelzaz deals with your being a werewolf, if you choose to join the Companions.
@@ -323,5 +325,5 @@ If you immediately take Xelzaz to the border of Hammerfell, and your Speech and/
 Many thanks to the following players on #txbn-general on the Discord for:
 
 * Arlemy, for commentary about Xelzaz, Gore, and Daumbra
-* LilBee, for the tip about where to find Jesper's spellbook in the Bannered Mare
+* LilBee, for the tip about where to find Jesper's spellbook in the Bannered Mare, and additional Xelzaz commentary
 

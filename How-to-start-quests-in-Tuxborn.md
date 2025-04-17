@@ -6,6 +6,7 @@ Quests covered on this page include:
 
 * Legacy of the Dragonborn
 * Moonpath to Elsweyr
+* Midwood Isle
 * Wyrmstooth
 
 ## Legacy of the Dragonborn
@@ -26,6 +27,12 @@ Also, this path does not give you instant access to the Safehouse.
 
 Choose whichever route you want.
 
+## Midwood Isle
+
+Midwood is another quest that'll require you to finish The Way of the Voice. Once you do that, you should get a courier with a letter from an unidentified sender, who'll ask you to come to the Frozen Hearth in Winterhold.
+
+Go do that, and you'll kick off Midwood's main quest.
+
 ## Moonpath to Elsweyr
 
 Moonpath to Elsweyr is bundled with Legacy of the Dragonborn; you cannot run it independently in our load order. So beginning the LOTD questline and making a bit of progress into it is a hard requirement for running Moonpath.
@@ -42,38 +49,34 @@ The third requirement is from the unofficial patch we're using for Moonpath, wri
 
 This is a bit of a PITA if you prefer to delay running main quest stuff in your playthrough. But if you want the airship provided by Legacy of the Dragonborn, yeah, you'll have to at least do The Way of the Voice. There's no other way to get the Dev Aveza! 
 
+## Tools of the Trade
+
+This is a side quest in Legacy of the Dragonborn that can get you access to a whole bunch of tasty useful tools, which are all special Easter eggs that are tributes to various contributors to the mod. Note that the quest is _not_ required to find the items; you do not need to launch it if you already know where to look for them.
+
+However, since Tools of the Trade basically is a scavenger hunt, players not already familiar with it are encouraged to run it at least once to have the RP experience. I will _not_ be calling out the specific locations to look here, to preserve a bit of surprise.
+
+The requirements to launch this quest are:
+
+* Launch Legacy of the Dragonborn and sign on with Auryen as his relic hunter
+* Build the Explorer's Society guildhall, which you can do by talking to Auryen once you have 150 displays in your museum
+* Recruit the primary NPCs for your guild
+* Look for Kamahl's Map to spawn on the upper floor of the guildhall
+* Use the map to start the quest
+
+LOTD's wiki says that you need to recruit all five members of the guild, but in actual practice, all five of them do not appear to actually be required. I've successfully spawned the map after recruiting Marassi and Eriana. Try to look for the map after recruiting Marassi, and if that doesn't work, keep recruiting the rest of the members until the map shows up.
+
+The map will give you quest markers for all 16 tools covered by the quest, and a few of them in particular are highly recommended:
+
+* Rains' Shelter - portable mini-home you can use as a tent, and which also hooks into the Safehouse storage
+* Deano's Bag - green backpack which gives you +200 to carry weight, very useful if you're a loot goblin
+* Picky's Beacon and Picky's Resonator - these two items will allow you to actually remote control the Dev Aveza and bring it to you, but you have to go to Solstheim to get both of them
+
+More info on the various items can be found on [LOTD's wiki page for the quest](https://legacy-of-the-dragonborn.fandom.com/wiki/Tools_of_the_Trade) if you don't mind the spoilers for the object locations.
+
 ## Wyrmstooth
 
 When you reach level 10, you'll be met by a messenger who wants you to come to the Bannered Mare in Whiterun and speak to Lurius Liore. Go do that, and he'll get you started on the main Wyrmstooth quest line.
 
-HOW TO GET THE DEV AVEZA:
-
-The airship Dev Aveza, which is a feature of Legacy of the Dragonborn, is granted to you a few in-game days after you finish Moonpath to Elsweyr. See above post for requirements to run Moonpath. 
-HOW TO START MIDWOOD ISLE:
-
-This is another quest that will require you to finish The Way of the Voice. Once you do that, you should get a courier asking you to come speak to unidentified persons at the Frozen Hearth in Winterhold. Go do that, and you'll kick off Midwood's main quest. 
-annathepiper — 2/25/25, 9:58 AM
-HOW TO START TOOLS OF THE TRADE:
-
-This is a side quest in Legacy of the Dragonborn that can get you access to a whole bunch of tasty useful tools. Requirements to do this are:
-
-Build the Explorers Society guildhall. You can trigger the quest for this by talking to Auryen once you have 150 displays in your museum.
-Find and recruit all five of the Explorers Society NPCs: Marassi, Latoria, Kyre, Eriana, and Madras.
-Once you have all five of them, a map will spawn on the table on the second floor of the guildhall, right by the stairs. Get this map!
-The map will kick off the Tools of the Trade quest, which will point you at locations for a total of 16 very useful tools.
-
-HIGHLY recommended to do this to get, at the very minimum:
-
-Rains' Shelter - portable mini-home you can use as a tent, and which also hooks into the Safehouse storage
-Deano's Bag - green backpack which gives you +200 to carry weight, very useful if you're a loot goblin
-Picky's Beacon and Picky's Resonator - these two items will allow you to actually remote control the Dev Aveza and bring it to you, but you have to go to Solstheim to get both of them
-
-More info on the various items can be found on LOTD's wiki here: https://legacy-of-the-dragonborn.fandom.com/wiki/Tools_of_the_Trade 
-Legacy of the Dragonborn
-[Tools of the Trade](https://legacy-of-the-dragonborn.fandom.com/wiki/Tools_of_the_Trade)
-After picking up Kamahl's Map from the Explorer's Society Guild House, the Dragonborn is given the location of a number of relics previously owned by great explorers and is tasked to find them...
-Tools of the Trade
-annathepiper — 2/25/25, 10:15 AM
 HOW TO START CARVED BRINK:
 
 This is not going to auto-launch for you, you have to specifically find a camp of three Khajiit and talk to them before you can kick off this quest line. They're camped out of the way, right by the river near Hillgrund's Tomb, just past the huge tree being used as a bridge across the river.

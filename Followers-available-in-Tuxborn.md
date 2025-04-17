@@ -271,6 +271,18 @@ Alternately, the sparring is not actually required to make her progress; she wil
 
 Also, note that while Melana is trainable, her focus is so far known to be on melee combat. So you shouldn't expect her to be useful for ranged or magical fighting.
 
+## Project AHO followers
+
+There are two followers available via Project AHO: Snippy and, depending on your plot choices, Slyboots.
+
+Of the two, Snippy is the more important one. It is a Dwemer automation with several unique functions that could help you out in your gameplay, including a toggleable light, the ability to pick locks, and the ability to charge your soul gems.
+
+Star Wars fans will most likely clue in instantly that Snippy is heavily inspired by BB-8, and basically looks and sounds like a Dwemer version of that droid.
+
+To get Snippy if you want him, you will need to run the side quest [Crack'n'Chirp](https://tes-mods.fandom.com/wiki/Crack%27n%27Chirp).
+
+Slyboots is involved with the side quest [Be Aware of Darkness](https://tes-mods.fandom.com/wiki/Be_Aware_of_Darkness). Whether you get Slyboots as a follower will depend on your choices in that quest.
+
 ## Ralya and Runs-With-Sticks
 
 These two followers are additional NPCs added to Cidhna Mine by the mod Tuxborn is running to expand that location and plot. You can recruit them for help in breaking out of the mine, which can be very useful if you don't want to side with Madanach. Neither of them are very complex; they appear to just use vanilla follower code. But they are perfectly acceptable if all you need out of them is to be additional fighters. Once you run Cidhna Mine, you might consider using them as stewards for the Hearthfire houses.

@@ -24,7 +24,7 @@ Generally, however, this will be either a spell you can cast, or a power you can
 
 You may wish to add such spells and/or Powers to your Favorites. Steam Deck players in particular may wish to assign the resulting Favorite hotkeys to any available back button, _or_ set up a radial menu to be launched off a trackpad.
 
-UMF includes a "Check" command that should port any missing followers to you. And the MCM for UMF allows for assigning a hotkey to that command. So as with the various custom follower means of summons, having that on a hotkey means you can put it on your Favorites.
+UMF includes a "Check" command that should port any missing followers it knows about to you. And the MCM for UMF allows for assigning a hotkey to that command. So as with the various custom follower means of summons, having that on a hotkey means you can put it on your Favorites.
 
 ### Content that expects no followers
 

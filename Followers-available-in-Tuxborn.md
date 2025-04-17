@@ -138,7 +138,7 @@ It is worth noting, however, that even his more problematic behaviors do seem to
 
 As per a blurb from his page on Nexus:
 
-> "That being said, I am not Gore. Gore is not me. He is not a self-insert, but rather a vessel meant to convey a message that victims should not be expected to be perfect people."
+> "This mod touches on some personal subjects that may upset you. His personal quests are optional, and you can avoid any of this by not pursuing them. I am not a writer, I was blessed with the gift of drawing on my own experiences to shape his story, meaning it was a bit easier for me to make him believable. That being said, I am not Gore. Gore is not me. He is not a self-insert, but rather a vessel meant to convey a message that victims should not be expected to be perfect people. I drew inspiration from my experience as a veteran, a CSA survivor, and other shitty experiences that shaped my life, but I also drew from Eden's experiences as well as others. Despite the heavy themes, this is a story of healing, kinship, and blood. the metaphorical kind, specifically. Chosen family, and its validity. This mod was for trans people first and foremost. It's for people whose family has let them down. It's a story about finding that acceptance and love with your chosen kin, and it's a story about finding happiness."
 
 ## Gorr
 

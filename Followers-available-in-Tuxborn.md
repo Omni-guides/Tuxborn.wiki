@@ -14,7 +14,7 @@ Let's start with a few notes on general best practices with followers.
 
 Tuxborn's only follower framework is UMF, which is by and large only really applicable to vanilla followers. Adding custom followers to it is _not_ recommended.
 
-However, UMF could be employed to manage any vanilla followers, _or_ any mod followers that are known to use the vanilla code. For example, any Interesting NPCs followers.
+However, UMF could be employed to manage any vanilla followers, _or_ any mod followers that are known to use the vanilla code. For example, any Interesting NPCs followers. This includes the ability to summon followers UMF knows about.
 
 ### Summoning followers to you if they get lost
 

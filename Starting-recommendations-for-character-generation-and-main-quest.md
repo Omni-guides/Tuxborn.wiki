@@ -70,7 +70,17 @@ If you choose Solitude, once you land on the docks, you should get an additional
 
 ### Patron At An Inn
 
-This is a very easy one to take. It's a useful one to consider if you want easy immediate access to Whiterun for a close-to-vanilla start. Or, if you want to do a mage-focused build, dropping yourself into Winterhold for immediate access to the College of Winterhold.
+This is a very easy one to take. It's a useful one to consider if you want immediate access to:
+
+* Falkreath, to find Lucien, Auri, or Gore as followers
+* Markarth, if you want to recruit Remiel
+* Riften, if you want to join the Thieves Guild
+* Riverwood, for a close-to-vanilla start
+* Solitude, for quick access to the museum (maybe for a non-Relic Hunter start), or if you want to do the Bards College very early
+* Whiterun for a close-to-vanilla start, or if you want to join the Companions
+* Winterhold, if you want to join the mage college
+
+Keep in mind that starting in locations along the northern half of the map, or in Markarth, will put you up against opponents more likely to be challenging for starting characters, once you try to start combat with anything. You may need extra time to equip and train your character up a bit, before trying to fight anything. Plan wisely.
 
 ### Camping In the Woods
 

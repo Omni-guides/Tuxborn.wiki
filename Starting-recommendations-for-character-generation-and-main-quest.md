@@ -99,6 +99,7 @@ If you do happen to spawn on Solstheim, a few tips for how to survive that:
 <summary>OHNOEZ I AM ON SOLSTHEIM HAAAAALP...</summary>
 <ol>
 <li>Depending on where you are on on the island, make a mad dash for Raven Rock or the Skaal village, whichever one is closer.
+<li>It is very likely you'll get killed by something, bears or nix-hounds or even ash spawn. If you haven't turned off Shades of Mortality, this will also mean you'll take the nerf off that mod's death mechanic, and you'll need to either get potions of Cure Disease to fix it, or else find somewhere safe to sleep it off.
 <li>Do anything in your power to get gear ASAP, as you won't have much on you.
 <li>If you have the coin for it, consider recruiting Teldryn Sero as a follower at the Retching Netch, because he <i>will</i> help keep you from getting killed. He'll be the fastest follower you can acquire on Solstheim.
 <li>Do any favor quests you can find to raise coin. Also, hunt around the shore for any black pearls you can find, because those are expensive and easy to sell to get coin fast!

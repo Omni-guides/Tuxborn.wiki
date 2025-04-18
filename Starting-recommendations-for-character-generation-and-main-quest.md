@@ -41,4 +41,4 @@ In-depth advice on what race you should play is outside the scope of this doc, b
 
 There are two loose groups of profiles in Tuxborn's install: the profiles that use the BFCO combat system, and the profiles that do not. In the latter set, the combat system provided is Blade and Blunt.
 
-Players not familiar with either combat system might wish to play with both sets of profiles to see which one you prefer. However, follow the recommendations on the [[Save-safe]] page if you want to do such testing. As that page advises, you cannot safely switch between BFCO and not-BFCO on the same save file. 
+Players not familiar with either combat system might wish to play with both sets of profiles to see which one you prefer. However, follow the recommendations on the [Save-safe](https://github.com/Omni-guides/Tuxborn/wiki/Save%E2%80%90safe) page if you want to do such testing. As that page advises, you cannot safely switch between BFCO and not-BFCO on the same save file. 

@@ -112,3 +112,13 @@ If you do happen to spawn on Solstheim, a few tips for how to survive that:
 This one is likewise challenging, for the same reasons. You can spawn in a large variety of places all over the map, including Solstheim. So you may need to run at top speed for the nearest known settlement! (And see previous section's notes for where you're likely to spawn, and what to do if your spawn point is in fact Solstheim.)
 
 But this one, and the previous, are potentially fun to consider for inventing a backstory for your character.
+
+<details>
+<summary>Strategy tips and a spoiler alert, if you spawn near Steamcrag Camp near Eastmarch...</summary>
+<ol>
+<li>You'll be very near the wrecked wagon that normally appears in vanilla Skyrim at this location. In Tuxborn's load order, since we're running Interesting NPCs, there will be a seemingly wounded Khajiit by that wagon.
+<li>I say seemingly, because she is of course setting a trap for unwary travelers, and she <i>will</i> attack you. And she is likely to kill you very quickly, since you're a starting character.
+<li>However, you are also very near to the giant camp. So a handy way to deal with this Khajiit is to run over near the giant camp and get the giant's attention! Then turn around and run in <i>any other direction</i>, to get out of the giant's way.
+<li>Let the giant kill the Khajiit <i>for you</i>. Then wait for the giant to stomp off about his business, loot the Khajiit's body, and voila, you have gear.
+</ol>
+</details>

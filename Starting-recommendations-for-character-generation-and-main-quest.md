@@ -109,6 +109,6 @@ If you do happen to spawn on Solstheim, a few tips for how to survive that:
 
 ### Attacked and Left for Dead
 
-This one is likewise challenging, for the same reasons. You can spawn in a large variety of places all over the map, including Solstheim. (See previous note re: this _probably_ being restricted to vanilla game locations.) So you may need to run at top speed for the nearest known settlement!
+This one is likewise challenging, for the same reasons. You can spawn in a large variety of places all over the map, including Solstheim. So you may need to run at top speed for the nearest known settlement! (And see previous section's notes for where you're likely to spawn, and what to do if your spawn point is in fact Solstheim.)
 
 But this one, and the previous, are potentially fun to consider for inventing a backstory for your character.

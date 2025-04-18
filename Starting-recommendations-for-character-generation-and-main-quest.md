@@ -22,6 +22,12 @@ You will need to manually place any such files you want to use in the following 
 
 You should place such files _before_ starting the game, so that RaceMenu will actually see them.
 
+### Saving a new preset
+
+Once you get your character design the way you want it, if you want to do so, you can save out a new preset with that design for later use.
+
+Deck/Handheld/Controller players, you can do that on the RaceMenu Presets tab with your right stick.
+
 ### Finishing and naming your character
 
 Our main install guide already warns you about additional steps you should take to make RaceMenu work correctly if you're going to run a BFCO profile. Be sure to follow the guide's recommendations on that.

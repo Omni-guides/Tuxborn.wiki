@@ -62,7 +62,9 @@ This one lets you proceed to break out of the cell you're in. Once you do, you w
 
 ### Arrived By Ship
 
-This is the option you should specifically use if you want to do the Relic Hunter start with Legacy of the Dragonborn, in which case you should specifically choose Solitude as your destination. You can take any other option as well, if you do not want to do the Relic Hunter start.
+This is the option you should specifically use if you want to do the Relic Hunter start with Legacy of the Dragonborn, in which case you should choose Solitude as your destination. You can take any other option as well, if you do not want to do the Relic Hunter start.
+
+If you choose Solitude, once you land on the docks, you should get an additional prompt asking you if you want to be the museum relic hunter. Choose whichever option you prefer.
 
 ### Patron At An Inn
 

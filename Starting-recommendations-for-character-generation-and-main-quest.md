@@ -32,7 +32,13 @@ Steam Deck players in particular: if you are _not_ running a BFCO profile, and y
 
 ## Suggestions for character race selection
 
-In-depth advice on what race you should play is outside the scope of this doc, but I _will_ note that the Tuxborn load order does include several mods which influences racial buffs, so this may well play into your build choices. Players may wish to do a little preliminary research on the following mods, to see what these buffs are:
+In-depth advice on what race you should play is outside the scope of this doc, but I _will_ note that the Tuxborn load order includes mods which influences racial buffs, so this may play into your build choices. Players may wish to do a little preliminary research on the following mods, to see what these buffs are:
 
 * [Freyr - Integrated Standing Stones of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/88043)
 * [Mannaz - Integrated Races of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/87219)
+
+## Which combat system to use
+
+There are two loose groups of profiles in Tuxborn's install: the profiles that use the BFCO combat system, and the profiles that do not. In the latter set, the combat system provided is Blade and Blunt.
+
+Players not familiar with either combat system might wish to play with both sets of profiles to see which one you prefer. However, follow the recommendations on the [[Save-safe]] page if you want to do such testing. As that page advises, you cannot safely switch between BFCO and not-BFCO on the same save file. 

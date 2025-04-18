@@ -157,7 +157,7 @@ However, be aware that there are three different mods that _do_ expect you to pr
 
 So take this into consideration if you want to plan how your playthrough should go.
 
-If you don't specifically _want_ to delay running the main quest, we do recommend you launch it as early as possible, if nothing else to unlock the ability to get Shouts, as well as Lydia as an early follower. We're running the Improved Follower Dialogue - Lydia mod, which is a Lydia overhaul, and adds a lot more characterization to her! So that's worth doing at least once, if you're not already familiar with that mod, just to experience its changes to everybody's first housecarl. (See the Lydia section of the [[Followers available in Tuxborn]] section for a more in-depth look at her changes.)
+If you don't specifically _want_ to delay running the main quest, we do recommend you launch it as early as possible, if nothing else to unlock the ability to get Shouts, as well as Lydia as an early follower. We're running the Improved Follower Dialogue - Lydia mod, which is a Lydia overhaul, and adds a lot more characterization to her! So that's worth doing at least once, if you're not already familiar with that mod, just to experience its changes to everybody's first housecarl. (See the Lydia section of the [[Followers available in Tuxborn]] page for a more in-depth look at her changes.)
 
 ## Credits
 

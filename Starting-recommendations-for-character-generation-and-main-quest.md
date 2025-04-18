@@ -72,7 +72,7 @@ This one lets you proceed to break out of the cell you're in. Why you're in that
 
 ### Arrived By Ship
 
-This is the option you should specifically use if you want to do the Relic Hunter start with Legacy of the Dragonborn, in which case you should choose Solitude as your destination. You can take any other option as well, if you do not want to do the Relic Hunter start.
+This is the option you should use if you want to do the Relic Hunter start with Legacy of the Dragonborn, in which case you should choose Solitude as your destination. You can take any other option as well, if you do not want to do the Relic Hunter start.
 
 If you choose Solitude, once you land on the docks, you should get an additional prompt asking you if you want to be the museum relic hunter. Choose whichever option you prefer.
 
@@ -91,9 +91,13 @@ This is a very easy one to take. It's a useful one to consider if you want immed
 
 Keep in mind that starting in locations along the northern half of the map, or in Markarth, will put you up against opponents more likely to be challenging for starting characters, once you try to start combat with anything. You may need extra time to equip and train your character up a bit, before trying to fight anything. Plan wisely.
 
+It's worth considering this option if you want to do Survival Mode, just to put yourself somewhere reasonably easy to start with, and give yourself an opportunity to stock up on supplies before you begin adventuring.
+
 ### Camping In the Woods
 
 This one is good for an easy way to get near to Helgen for purposes of launching the main quest. May also be appropriate if you want to play a hunter type character, or perhaps a Bosmer.
+
+This one could be a start choice for a Survival Mode run, too. You'll have a starting camp, a campfire if the weather is poor, and enough gear on you that you should be able to hunt for food.
 
 ### Shipwrecked Off the Coast
 

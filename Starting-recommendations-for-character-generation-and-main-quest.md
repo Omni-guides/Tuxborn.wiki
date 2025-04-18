@@ -49,3 +49,36 @@ If you want more in-depth detail on how both systems work, here are the mods to 
 
 * [Blade and Blunt - A Combat Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/34549)
 * [BFCO - Attack Behavior Framework](https://www.nexusmods.com/skyrimspecialedition/mods/117052)
+
+## Beginning Alternate Start
+
+Once you get out of RaceMenu, as per how Alternate Start works, you will then find yourself in a prison cell that contains a statue of Mara. You should interact with that statue to choose the start method you want.
+
+Please note that Tuxborn's selection of Alternate Start options is smaller than the standard set. We have limited the number of available options for performance and stability reasons. What options we do include are:
+
+### Escape My Cell
+
+This one lets you proceed to break out of the cell you're in. Once you do, you will find that you're in a vanilla Skyrim location, the [Abandoned Prison](https://en.uesp.net/wiki/Skyrim:Abandoned_Prison) near Fort Amol. This prison is haunted and contains several angry ghosts, which are very likely to kill you quickly as a new character. Do your best to sneak by them.
+
+### Arrived By Ship
+
+This is the option you should specifically use if you want to do the Relic Hunter start with Legacy of the Dragonborn, in which case you should specifically choose Solitude as your destination. You can take any other option as well, if you do not want to do the Relic Hunter start.
+
+### Patron At An Inn
+
+This is a very easy one to take. It's a useful one to consider if you want easy immediate access to Whiterun for a close-to-vanilla start. Or, if you want to do a mage-focused build, dropping yourself into Winterhold for immediate access to the College of Winterhold.
+
+### Camping In the Woods
+
+This one is good for an easy way to get near to Helgen for purposes of launching the main quest. May also be appropriate if you want to play a hunter type character, or perhaps a Bosmer.
+
+### Shipwrecked Off the Coast
+
+This one can be challenging. "Off the coast" in Skyrim basically means "along the Sea of Ghosts or on Solstheim", and any location in that range is likely to present tough challenges to a starting character. _Especially_ if you want to run Survival Mode. If you're feeling adventurous, go for it, but plan accordingly. ;D
+
+* Attacked and Left for Dead
+
+This one is likewise challenging, for the same reasons. You can spawn in a large variety of places all over the map, and this _does_ include Solstheim. So you may need to run at top speed for the nearest known settlement!
+
+But this one, and the previous, are potentially fun to consider for backstory purposes.
+

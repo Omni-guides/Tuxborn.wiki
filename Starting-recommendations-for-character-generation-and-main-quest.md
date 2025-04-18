@@ -145,6 +145,16 @@ Initial startup of the game needs to take several extra minutes to generate a bu
 
 And you actually do need to dismiss this alert, so you can't miss it. So hang out in the starting cell until you can see and dismiss this alert. Then you should be able to use the bed in the cell to proceed with your chosen start option, or, lockpick your way out of the cell if you want to go that route.
 
+## When you should start the main quest
+
+It is a common player preference to hold off on running Skyrim's main quest line, and that _is_ possible in Tuxborn.
+
+However, be aware that there are three different mods that _do_ expect you to proceed through the main quest at least to the point of finishing Way of the Voice, when you have your first visit to the Greybeards. These mods are:
+
+* Legacy of the Dragonborn. You do not need to launch the main quest in order to run LOTD in general, but you do need to play through Way of the Voice as a requirement for getting the Dev Aveza. See the [[Player homes available in Tuxborn]] page for more specific details on that.
+* Midwood Isle, in order to receive the courier letter that kicks off that mod's main quest.
+* Wyrmstooth, in order to find the messenger who will ask you to find a particular NPC in Whiterun to launch that mod's main quest.
+
 ## Credits
 
 Thanks to the following players on #txbn-general:

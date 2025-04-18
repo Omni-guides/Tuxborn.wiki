@@ -135,6 +135,16 @@ But this one, and the previous, are potentially fun to consider for inventing a 
 </ol>
 </details>
 
+## How long you should wait in the starting cell
+
+We mention this on the main starting guide, but I'm going to call it out again here because it's important:
+
+Initial startup of the game needs to take several extra minutes to generate a bunch of lists used by Legacy of the Dragonborn. We strongly recommend that you hang out in the starting cell until you receive the alert that the list generation is complete. The alert you're looking for will read:
+
+`Museum list building complete.`
+
+And you actually do need to dismiss this alert, so you can't miss it. So hang out in the starting cell until you can see and dismiss this alert. Then you should be able to use the bed in the cell to proceed with your chosen start option, or, lockpick your way out of the cell if you want to go that route.
+
 ## Credits
 
 Thanks to the following players on #txbn-general:

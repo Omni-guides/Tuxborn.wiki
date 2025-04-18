@@ -52,6 +52,7 @@ Here are the player homes confirmed available in mods in the Tuxborn load order.
 * Identity Crisis - In mod of same name
 * Krovaxis - In mod of same name
 * Shanta Filibb - The Gray Cowl of Nocturnal - 10th anniversary
+* Shadowdrift Estate - Warden of the Coast
 * Tenmar Forest Hideout - Moonpath to Elsweyr
 * White Pine Lodge - Beyond Skyrim - Bruma
 
@@ -361,6 +362,10 @@ This is the player home available in the 10th anniversary edition of The Gray Co
 
 Additionally, there is a shack in Ben Arai known to be usable as a home.
 
+### Shadowdrift Estate
+
+This is the player home you acquire as part of completing Warden of the Coast. It's not upgradeable, but it is full and large. And, a notable feature of it is that any and all followers you acquire during the mod's story will sandbox there.
+
 ### Tenmar Forest Hideout
 
 While playing Moonpath to Elsweyr you get access to a home base, the Tenmar Forest Hideout. This is an open-air jungle hideout, and includes all crafting stations.
@@ -382,7 +387,7 @@ Being located in Bruma will possibly be the larger dealbreaker, as that is of co
 Many thanks to the following users on the #txbn-general Discord channel:
 
 * kennyloggins for initiating the original thread on #txbn-general where I originally posted most of this information
-* LilBeee for additional information about Greenmore Manor, and for pointing out the player home available in The Gray Cowl of Nocturnal - 10th anniversary
+* LilBeee for additional information about Greenmore Manor, for pointing out the player home available in The Gray Cowl of Nocturnal - 10th anniversary, and for reporting in on Shadowdrift Estate
 * locoron for the tip about Rains' Shelter existing in the world prior to beginning LOTD
 * Kok0 for the additional details about Gallows Hall
 

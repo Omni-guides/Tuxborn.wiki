@@ -61,9 +61,9 @@ Please note that Tuxborn's selection of Alternate Start options is smaller than 
 This one lets you proceed to break out of the cell you're in. Why you're in that prison to begin with could be an intriguing question to consider for your character's backstory and RP choices.
 
 <details>
-<summary>Strategy and spoilers for how to handle this option:</summary>
+<summary>Strategy and spoilers for how to handle this option...</summary>
 <ol>
-<li>You will find yourself in a vanilla Skyrim location, the [Abandoned Prison](https://en.uesp.net/wiki/Skyrim:Abandoned_Prison) near Fort Amol.
+<li>You will find yourself in a vanilla Skyrim location, the <a href="https://en.uesp.net/wiki/Skyrim:Abandoned_Prison">Abandoned Prison</a> near Fort Amol.
 <li>This prison is haunted and contains several angry ghosts. They <i>will</i> kill you if they see you, and as a starting character, you will most likely die very quickly. So your best strategy is to sneak past these ghosts.
 <li>Once you lockpick your way out of your cell, you will see a short corridor that leads forward to six cells. Creep carefully forward, and grab a few potentially useful items off the nearby table.
 <li>On the UESP link given here, you can find details about the layout of the place. Paragraphs four and five of the "Abandoned Prison" section of that page will give you some details on routes you can take to sneak out of the prison. Keep in mind that they're written from the standpoint of you coming into the area from the opposite direction, so take a few moments to account for that when deciding your escape route!

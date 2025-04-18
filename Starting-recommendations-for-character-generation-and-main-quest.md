@@ -32,10 +32,6 @@ Deck/Handheld/Controller players, you can do that on the RaceMenu Presets tab wi
 
 Our main install guide already warns you about additional steps you should take to make RaceMenu work correctly if you're going to run a BFCO profile. Be sure to follow the guide's recommendations on that.
 
-Steam Deck players in particular: if you are _not_ running a BFCO profile, and you have problems finishing the chargen and naming your character, you may need to force-quit the game and try again to get it to work correctly. If it continues to be an issue, you can also try the same recommendation given to BFCO users, for adding this string to your launcher settings:
-
-`steamdeck=0 %command%`
-
 ## Suggestions for character race selection
 
 In-depth advice on what race you should play is outside the scope of this doc, but I _will_ note that the Tuxborn load order includes mods which influences racial buffs, so this may play into your build choices. Players may wish to do a little preliminary research on the following mods, to see what these buffs are:
@@ -71,8 +67,8 @@ This one lets you proceed to break out of the cell you're in. Why you're in that
 <details>
 <summary>Strategy and spoilers for how to handle this option...</summary>
 <ol>
-<li>You will find yourself in a vanilla Skyrim location, the <a href="https://en.uesp.net/wiki/Skyrim:Abandoned_Prison">Abandoned Prison</a> near Fort Amol.
-<li>This prison is haunted and contains several angry ghosts. They <i>will</i> kill you if they see you, and as a starting character, you will most likely die very quickly. So your best strategy is to sneak past these ghosts.
+<li>You will find yourself in the <a href="https://en.uesp.net/wiki/Skyrim:Abandoned_Prison">Abandoned Prison</a> near Fort Amol.
+<li>This prison is haunted and contains several angry ghosts. They <i>will</i> kill you if they see you, and as a starting character, you will die very quickly. So your best strategy is to sneak past these ghosts.
 <li>Once you lockpick your way out of your cell, you will see a short corridor that leads forward to six cells. Creep carefully forward, and grab a few potentially useful items off the nearby table.
 <li>On the UESP link given here, you can find details about the layout of the place. Paragraphs four and five of the "Abandoned Prison" section of that page will give you some details on routes you can take to sneak out of the prison. Keep in mind that they're written from the standpoint of you coming into the area from the opposite direction, so take a few moments to account for that when deciding your escape route!
 </ol>
@@ -97,15 +93,15 @@ This is a very easy one to take. It's a useful one to consider if you want immed
 * Windhelm, if you want to join the Stormcloaks
 * Winterhold, if you want to join the mage college
 
-Keep in mind that starting in locations along the northern half of the map, or in Markarth, will put you up against opponents more likely to be challenging for starting characters, once you try to start combat with anything. You may need extra time to equip and train your character up a bit, before trying to fight anything. Plan wisely.
+Keep in mind that starting in locations along the northern half of the map, or in Markarth, will put you up against opponents more likely to be challenging for starting characters. You may need extra time to equip and train your character up a bit, before trying to fight anything. Plan wisely.
 
-It's worth considering this option if you want to do Survival Mode, just to put yourself somewhere reasonably easy to start with, and give yourself an opportunity to stock up on supplies before you begin adventuring.
+It's worth considering this option if you want to do Survival Mode, just to put yourself somewhere reasonably easy to start with, and to stock up on supplies before you begin adventuring.
 
 ### Camping In the Woods
 
-This one is good for an easy way to get near to Helgen for purposes of launching the main quest. May also be appropriate if you want to play a hunter type character, or perhaps a Bosmer.
+This one is good for an easy way to get near Helgen for purposes of launching the main quest. May also be appropriate if you want to play a hunter type character, or perhaps a Bosmer.
 
-This one could be a start choice for a Survival Mode run, too. You'll have a starting camp, a campfire if the weather is poor, and enough gear on you that you should be able to hunt for food.
+This could be a start choice for a Survival Mode run, too. You'll have a starting camp, a campfire if the weather is poor, and enough gear on you that you should be able to hunt for food.
 
 ### Shipwrecked Off the Coast
 
@@ -143,7 +139,7 @@ But this one, and the previous, are potentially fun to consider for inventing a 
 
 ## How long you should wait in the starting cell
 
-We mention this on the main starting guide, but I'm going to call it out again here because it's important:
+We mention this on the main starting guide, but I'm going to call it out again here because it's important.
 
 Initial startup of the game needs to take several extra minutes to generate a bunch of lists used by Legacy of the Dragonborn. We strongly recommend that you hang out in the starting cell until you receive the alert that the list generation is complete. The alert you're looking for will read:
 
@@ -155,15 +151,49 @@ And you actually do need to dismiss this alert, so you can't miss it. So hang ou
 
 It is a common player preference to hold off on running Skyrim's main quest line, and that _is_ possible in Tuxborn.
 
-However, be aware that there are three different mods that _do_ expect you to proceed through the main quest at least to the point of finishing Way of the Voice, when you have your first visit to the Greybeards. These mods are:
+However, be aware that there are three different mods that expect you to proceed through the main quest at least to the point of finishing Way of the Voice, when you have your first visit to the Greybeards. These mods are:
 
 * Legacy of the Dragonborn. You do not need to launch the main quest in order to run LOTD in general, but you do need to play through Way of the Voice as a requirement for getting the Dev Aveza. See the [[Player homes available in Tuxborn]] page for more specific details on that.
 * Midwood Isle, in order to receive the courier letter that kicks off that mod's main quest.
 * Wyrmstooth, in order to find the messenger who will ask you to find a particular NPC in Whiterun to launch that mod's main quest.
 
-So take this into consideration if you want to plan how your playthrough should go.
+So take this into consideration when planning how your playthrough should go.
 
 If you don't specifically _want_ to delay running the main quest, we do recommend you launch it as early as possible, if nothing else to unlock the ability to get Shouts, as well as Lydia as an early follower. We're running the Improved Follower Dialogue - Lydia mod, which is a Lydia overhaul, and adds a lot more characterization to her! So that's worth doing at least once, if you're not already familiar with that mod, just to experience its changes to everybody's first housecarl. (See the Lydia section of the [[Followers available in Tuxborn]] page for a more in-depth look at her changes.)
+
+## Starting the main quest and going to Helgen
+
+Assuming you start the main quest at the beginning of your run, then here are some recommendations for how to handle that.
+
+No matter which option you choose in Alternate Start, you'll have an objective in your journal that won't go away until you do finally go to Helgen, so there's another reason to get it done early.
+
+You have a few options for going to Helgen:
+
+1. The camping start option will put you right near Helgen, so you'll see Alduin immediately, and can investigate Helgen as he flies off.
+2. If you take the Relic Hunter option for Legacy of the Dragonborn, once you meet Auryen, he'll include Helgen in a list of places he asks you to go to get some initial relics. (Note: of course Helgen will be destroyed when you get there; you are not expected to actually FIND the relic Auryen asks for. This is just LOTD's way of giving you an excuse to go there.)
+3. Ask the nearest innkeeper about rumors, and you should learn about Imperial activity near Helgen, and get an objective to go check it out.
+
+Note: Alternate Start adds in a few new lines that are _not_ voiced. You will need to have subtitles activated in order to see the lines in question! These include the rumor line from innkeepers, as well as dialogue with Hadvar and Ralof once you investigate Helgen, if you choose to go looking for them in the cave.
+
+It is not critical for you to go talk to innkeepers, though, or to look for Hadvar or Ralof. If you don't want subtitles on and want to skip those bits so you don't have to worry about unvoiced lines, you can take the camping approach or the Relic Hunter approach. And once you finish investigating, you can also go straight to Riverwood to warn them about the dragon.
+
+## Level recommendations for Bleak Falls Barrow and fighting Mirmulnir at the watchtower
+
+Starting the main quest early in your playthrough also means you'll want to think about Bleak Falls Barrow as well as fighting Mirmulnir at the watchtower. In a vanilla game, you could charge all the way through killing Mirmulnir in your very first session. With Tuxborn, though, you should take at least a bit more time than that.
+
+First and foremost: Tuxborn's load order and configuration makes things more difficult by default than in vanilla Skyrim. Both of the available combat overhauls make combat more difficult, no matter which profile you want to play. Roughly speaking, you should expect each level of difficulty in vanilla Skyrim to map to the next highest tier in Tuxborn. So for our load order, the default "Adept" Difficulty will actually be "Apprentice" in our load order.
+
+If you want to see the actual numbers for these difficulty levels, you can do so in the MCM for Custom Difficulty UI, under System -> Mod Configuration -> Custom Difficulty UI. In that same location, you can also adjust those numbers if you want to.
+
+You should also go into System Menu -> Settings -> Gameplay, and make sure the vanilla Difficulty setting is where you want it to be. In a default clean install of Tuxborn, it should still say "Adept" since that's the default for vanilla Skyrim. Change it at this point if you want it to be something else.
+
+Second: once you're comfortable with your difficulty settings, then assuming you're on Novice or Apprentice, I personally recommend you target somewhere in the 5-8 range for level before you try to take on Bleak Falls Barrow, and especially before you try to fight Mirmulnir at the watchtower. I've been able to take out Mirmulnir at level 8 in one go in Tuxborn. Adjust that range higher if you want to play at higher difficulty levels, to give yourself more time to get appropriate gear and training of your skills.
+
+Alternately, consider recruiting one or more followers. Having good backup will help your chances of taking out Mirmulnir faster, especially if your squad has bows and/or Destruction magic. This could help you keep the level range for the fight a bit lower, even if you're on higher difficulty levels.
+
+So balance out a) how much difficulty you want, b) how many followers you feel like running, and c) how much time you want to spend on leveling up and getting gear before you want to take on the dragon.
+
+There are several followers easily recruitable within range of Whiterun, to help you make that call. Look on the [[Followers available in Tuxborn]] page for more details.
 
 ## Credits
 

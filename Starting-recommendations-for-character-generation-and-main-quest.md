@@ -60,6 +60,8 @@ Please note that Tuxborn's selection of Alternate Start options is smaller than 
 
 This one lets you proceed to break out of the cell you're in. Once you do, you will find that you're in a vanilla Skyrim location, the [Abandoned Prison](https://en.uesp.net/wiki/Skyrim:Abandoned_Prison) near Fort Amol. This prison is haunted and contains several angry ghosts, which are very likely to kill you quickly as a new character. Do your best to sneak by them.
 
+Why you're in that prison to begin with could be an intriguing question to consider for your character's backstory and RP choices.
+
 ### Arrived By Ship
 
 This is the option you should specifically use if you want to do the Relic Hunter start with Legacy of the Dragonborn, in which case you should choose Solitude as your destination. You can take any other option as well, if you do not want to do the Relic Hunter start.

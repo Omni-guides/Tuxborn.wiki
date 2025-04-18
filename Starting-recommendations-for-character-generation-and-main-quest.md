@@ -100,7 +100,7 @@ If you do happen to spawn on Solstheim, a few tips for how to survive that:
 <ol>
 <li>Depending on where you are on on the island, make a mad dash for Raven Rock or the Skaal village, whichever one is closer.
 <li>Do anything in your power to get gear ASAP, as you won't have much on you.
-<li>If you have the coin for it, consider recruiting Teldryn Sero as a follower at the Retching Netch, because he _will_ help keep you from getting killed.
+<li>If you have the coin for it, consider recruiting Teldryn Sero as a follower at the Retching Netch, because he <i>will</i> help keep you from getting killed.
 <li>Do any favor quests you can find to raise coin. Also, hunt around the shore for any black pearls you can find, because those are expensive and easy to sell to get coin fast!
 <li>Get back to the Skyrim mainland ASAP, once you have enough coin to pay for passage back to Windhelm.
 </ol>

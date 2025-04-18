@@ -76,8 +76,10 @@ This one is good for an easy way to get near to Helgen for purposes of launching
 
 This one can be challenging. "Off the coast" in Skyrim basically means "along the Sea of Ghosts or on Solstheim", and any location in that range is likely to present tough challenges to a starting character. _Especially_ if you want to run Survival Mode. If you're feeling adventurous, go for it, but plan accordingly. ;D
 
+(To the best of our knowledge, your range of places you could spawn _should_ just be the vanilla Skyrim map, including Solstheim. You shouldn't spawn in any worldspaces provided by mods. But we will update this page if we find out otherwise!)
+
 ### Attacked and Left for Dead
 
-This one is likewise challenging, for the same reasons. You can spawn in a large variety of places all over the map, and this _does_ include Solstheim. So you may need to run at top speed for the nearest known settlement!
+This one is likewise challenging, for the same reasons. You can spawn in a large variety of places all over the map, including Solstheim. (See previous note re: this _probably_ being restricted to vanilla game locations.) So you may need to run at top speed for the nearest known settlement!
 
 But this one, and the previous, are potentially fun to consider for inventing a backstory for your character.

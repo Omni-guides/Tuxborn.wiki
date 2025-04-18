@@ -114,7 +114,7 @@ This one is likewise challenging, for the same reasons. You can spawn in a large
 But this one, and the previous, are potentially fun to consider for inventing a backstory for your character.
 
 <details>
-<summary>Strategy tips and a spoiler alert, if you spawn near Steamcrag Camp near Eastmarch...</summary>
+<summary>Strategy tips and a spoiler alert, if you spawn near Steamcrag Camp in Eastmarch...</summary>
 <ol>
 <li>You'll be very near the wrecked wagon that normally appears in vanilla Skyrim at this location. In Tuxborn's load order, since we're running Interesting NPCs, there will be a seemingly wounded Khajiit by that wagon.
 <li>I say seemingly, because she is of course setting a trap for unwary travelers, and she <i>will</i> attack you. And she is likely to kill you very quickly, since you're a starting character.

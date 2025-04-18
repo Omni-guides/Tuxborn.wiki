@@ -45,6 +45,8 @@ Players not familiar with either combat system might wish to play with both sets
 
 Doing at least a little bit of research and/or testing of the available profiles is recommended, as this, too, may influence your build choices.
 
+Note that BFCO is not recommended for players who prefer first-person play, and Skyrim's AI may sometimes have issues with its provided set of moves. However, if you prefer third-person play or if you are familiar with and like the combat system in Elden Ring, BFCO may appeal to you.
+
 If you want more in-depth detail on how both systems work, here are the mods to look up on Nexus:
 
 * [Blade and Blunt - A Combat Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/34549)
@@ -132,3 +134,9 @@ But this one, and the previous, are potentially fun to consider for inventing a 
 <li>Let the giant kill the Khajiit <i>for you</i>. Then wait for the giant to stomp off about his business, loot the Khajiit's body, and voila, you have gear.
 </ol>
 </details>
+
+## Credits
+
+Thanks to the following players on #txbn-general:
+
+* TSP, for commentary on BFCO

@@ -93,6 +93,19 @@ This one can be challenging. "Off the coast" in Skyrim basically means "along th
 
 (To the best of our knowledge, your range of places you could spawn _should_ just be the vanilla Skyrim map, including Solstheim. You shouldn't spawn in any worldspaces provided by mods. But we will update this page if we find out otherwise!)
 
+If you do happen to spawn on Solstheim, a few tips for how to survive that:
+
+<details>
+<summary>OHNOEZ I AM ON SOLSTHEIM HAAAAALP...</summary>
+<ol>
+<li>Depending on where you are on on the island, make a mad dash for Raven Rock or the Skaal village, whichever one is closer.
+<li>Do anything in your power to get gear ASAP, as you won't have much on you.
+<li>If you have the coin for it, consider recruiting Teldryn Sero as a follower at the Retching Netch, because he _will_ help keep you from getting killed.
+<li>Do any favor quests you can find to raise coin. Also, hunt around the shore for any black pearls you can find, because those are expensive and easy to sell to get coin fast!
+<li>Get back to the Skyrim mainland ASAP, once you have enough coin to pay for passage back to Windhelm.
+</ol>
+</details>
+
 ### Attacked and Left for Dead
 
 This one is likewise challenging, for the same reasons. You can spawn in a large variety of places all over the map, including Solstheim. (See previous note re: this _probably_ being restricted to vanilla game locations.) So you may need to run at top speed for the nearest known settlement!

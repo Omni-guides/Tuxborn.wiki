@@ -82,7 +82,7 @@ This is a very easy one to take. It's a useful one to consider if you want immed
 
 * Falkreath, to find Lucien, Auri, or Gore as followers
 * Markarth, if you want to recruit Remiel
-* Riften, if you want to join the Thieves Guild
+* Riften, if you want to join the Thieves Guild, or be in range of finding Xelzaz
 * Riverwood, for a close-to-vanilla start
 * Solitude, for quick access to the museum (maybe for a non-Relic Hunter start), if you want to do the Bards College very early, or if you want to join the Imperial Legion
 * Whiterun for a close-to-vanilla start, or if you want to join the Companions

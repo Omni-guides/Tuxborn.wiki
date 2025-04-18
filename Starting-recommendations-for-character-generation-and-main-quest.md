@@ -101,10 +101,8 @@ This one can be challenging. "Off the coast" in Skyrim basically means "along th
 
 (To the best of our knowledge, your range of places you could spawn _should_ just be the vanilla Skyrim map, including Solstheim. You shouldn't spawn in any worldspaces provided by mods. But we will update this page if we find out otherwise!)
 
-If you do happen to spawn on Solstheim, a few tips for how to survive that:
-
 <details>
-<summary>OHNOEZ I AM ON SOLSTHEIM HAAAAALP...</summary>
+<summary>Strategy for if you spawn on Solstheim...</summary>
 <ol>
 <li>Depending on where you are on on the island, make a mad dash for Raven Rock or the Skaal village, whichever one is closer.
 <li>It is very likely you'll get killed by something, bears or nix-hounds or even ash spawn. If you haven't turned off Shades of Mortality, this will also mean you'll take the nerf off that mod's death mechanic, and you'll need to either get potions of Cure Disease to fix it, or else find somewhere safe to sleep it off.

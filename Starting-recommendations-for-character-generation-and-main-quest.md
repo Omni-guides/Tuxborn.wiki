@@ -109,7 +109,7 @@ This one can be challenging. If you choose this start, you will spawn in the Wre
 
 Once free of the wreck, you will be in visual range of the ruin Yngvild. Depending on which direction you decide to take to get back to shore, you may also be within range of the island where Warden of the Coast takes place. If you go ashore onto that island, though, you most likely will not be able to do anything of interest--that mod requires you to play up through Way of the Voice before its quest will launch.
 
-If you take this start, and you intend to use Starfrost to play Survival Mode, you might wish to adjust its settings to your liking BEFORE you leave the chargen cell, to reduce the risk of hypothermia as you try to swim to safety!
+If you take this start, and you intend to use Starfrost to play Survival Mode, you might wish to adjust its settings to your liking before you leave the chargen cell, to reduce the risk of hypothermia as you try to swim to safety!
 
 ### Attacked and Left for Dead
 

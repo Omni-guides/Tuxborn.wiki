@@ -113,7 +113,7 @@ If you take this start, and you intend to use Starfrost to play Survival Mode, y
 
 ### Attacked and Left for Dead
 
-This one is likewise challenging, for the same reasons. You can spawn in a large variety of places all over the map, including Solstheim. So you may need to run at top speed for the nearest known settlement! (And see previous section's notes for where you're likely to spawn, and what to do if your spawn point is in fact Solstheim.)
+This one is likewise challenging. You can spawn in a large variety of places all over the map, including Solstheim. So you may need to run at top speed for the nearest known settlement!
 
 But this one, and the previous, are potentially fun to consider for inventing a backstory for your character.
 

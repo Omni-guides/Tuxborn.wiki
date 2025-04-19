@@ -105,21 +105,11 @@ This could be a start choice for a Survival Mode run, too. You'll have a startin
 
 ### Shipwrecked Off the Coast
 
-This one can be challenging. "Off the coast" in Skyrim basically means "along the Sea of Ghosts or on Solstheim", and any location in that range is likely to present tough challenges to a starting character. _Especially_ if you want to run Survival Mode. If you're feeling adventurous, go for it, but plan accordingly. ;D
+This one can be challenging. If you choose this start, you will spawn in the Wreck of the Skinny Horker, which went down in the Sea of Ghosts roughly at the center of the very top of the map. You will need to find your way out of the shipwreck, and this will require you to dive a time or two before you can finally find a hole in the hull large enough to escape through. Be sure to take any items you can find as you flee.
 
-(To the best of our knowledge, your range of places you could spawn _should_ just be the vanilla Skyrim map, including Solstheim. You shouldn't spawn in any worldspaces provided by mods. But we will update this page if we find out otherwise!)
+Once free of the wreck, you will be in visual range of the ruin Yngvild. Depending on which direction you decide to take to get back to shore, you may also be within range of the island where Warden of the Coast takes place. If you go ashore onto that island, though, you most likely will not be able to do anything of interest--that mod requires you to play up through Way of the Voice before its quest will launch.
 
-<details>
-<summary>Strategy for if you spawn on Solstheim...</summary>
-<ol>
-<li>Depending on where you are on on the island, make a mad dash for Raven Rock or the Skaal village, whichever one is closer.
-<li>It is very likely you'll get killed by something, bears or nix-hounds or even ash spawn. If you haven't turned off Shades of Mortality, this will also mean you'll take the nerf off that mod's death mechanic, and you'll need to either get potions of Cure Disease to fix it, or else find somewhere safe to sleep it off.
-<li>Do anything in your power to get gear ASAP, as you won't have much on you.
-<li>If you have the coin for it, consider recruiting Teldryn Sero as a follower at the Retching Netch, because he <i>will</i> help keep you from getting killed. He'll be the fastest follower you can acquire on Solstheim.
-<li>Do any favor quests you can find to raise coin. Also, hunt around the shore for any black pearls you can find, because those are expensive and easy to sell to get coin fast!
-<li>Get back to the Skyrim mainland ASAP, once you have enough coin to pay for passage back to Windhelm.
-</ol>
-</details>
+If you take this start, and you intend to use Starfrost to play Survival Mode, you might wish to adjust its settings to your liking BEFORE you leave the chargen cell, to reduce the risk of hypothermia as you try to swim to safety!
 
 ### Attacked and Left for Dead
 
@@ -137,6 +127,18 @@ But this one, and the previous, are potentially fun to consider for inventing a 
 </ol>
 </details>
 
+<details>
+<summary>Strategy for if you spawn on Solstheim...</summary>
+<ol>
+<li>Depending on where you are on on the island, make a mad dash for Raven Rock or the Skaal village, whichever one is closer.
+<li>It is very likely you'll get killed by something, bears or nix-hounds or even ash spawn. If you haven't turned off Shades of Mortality, this will also mean you'll take the nerf off that mod's death mechanic, and you'll need to either get potions of Cure Disease to fix it, or else find somewhere safe to sleep it off.
+<li>Do anything in your power to get gear ASAP, as you won't have much on you.
+<li>If you have the coin for it, consider recruiting Teldryn Sero as a follower at the Retching Netch, because he <i>will</i> help keep you from getting killed. He'll be the fastest follower you can acquire on Solstheim.
+<li>Do any favor quests you can find to raise coin. Also, hunt around the shore for any black pearls you can find, because those are expensive and easy to sell to get coin fast!
+<li>Get back to the Skyrim mainland ASAP, once you have enough coin to pay for passage back to Windhelm.
+</ol>
+</details>
+
 ## How long you should wait in the starting cell
 
 We mention this on the main starting guide, but I'm going to call it out again here because it's important.
@@ -151,11 +153,12 @@ And you actually do need to dismiss this alert, so you can't miss it. So hang ou
 
 It is a common player preference to hold off on running Skyrim's main quest line, and that _is_ possible in Tuxborn.
 
-However, be aware that there are three different mods that expect you to proceed through the main quest at least to the point of finishing Way of the Voice, when you have your first visit to the Greybeards. These mods are:
+However, be aware that several of our mods expect you to proceed through the main quest at least to the point of finishing Way of the Voice, when you have your first visit to the Greybeards. These mods are:
 
 * Legacy of the Dragonborn. You do not need to launch the main quest in order to run LOTD in general, but you do need to play through Way of the Voice as a requirement for getting the Dev Aveza. See the [[Player homes available in Tuxborn]] page for more specific details on that.
-* Midwood Isle, in order to receive the courier letter that kicks off that mod's main quest.
-* Wyrmstooth, in order to find the messenger who will ask you to find a particular NPC in Whiterun to launch that mod's main quest.
+* Midwood Isle
+* Warden of the Coast
+* Wyrmstooth
 
 So take this into consideration when planning how your playthrough should go.
 
@@ -163,11 +166,9 @@ If you don't specifically _want_ to delay running the main quest, we do recommen
 
 ## Starting the main quest and going to Helgen
 
-Assuming you start the main quest at the beginning of your run, then here are some recommendations for how to handle that.
+No matter which option you choose in Alternate Start, you'll have an objective in your journal that won't go away until you do finally go to Helgen, so there's another reason to get that done early.
 
-No matter which option you choose in Alternate Start, you'll have an objective in your journal that won't go away until you do finally go to Helgen, so there's another reason to get it done early.
-
-You have a few options for going to Helgen:
+You have a few ways to do this:
 
 1. The camping start option will put you right near Helgen, so you'll see Alduin immediately, and can investigate Helgen as he flies off.
 2. If you take the Relic Hunter option for Legacy of the Dragonborn, once you meet Auryen, he'll include Helgen in a list of places he asks you to go to get some initial relics. (Note: of course Helgen will be destroyed when you get there; you are not expected to actually FIND the relic Auryen asks for. This is just LOTD's way of giving you an excuse to go there.)

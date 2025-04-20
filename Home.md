@@ -2,17 +2,19 @@
 
 Welcome to the Tuxborn wiki! This collection of pages includes important information about the Tuxborn modpack for Skyrim: how to install and play the modpack, the Tuxborn team, frequently asked questions, playthrough content recommendations, and other links you can consult for more info.
 
-## How to install and play
+## Installation and config guides
 
 The Readme provided on the [main page of this repo](https://github.com/Omni-guides/Tuxborn) provides everything you need to know to install the modpack, so please refer to that as your primary guide.
+
+Other relevant links:
+
+** [[Other PC Handhelds]]
 
 ## The Tuxborn team
 
 * [Ouroboros](https://github.com/Ouruboros) - List developer
 * [Omni](https://github.com/Omni-guides) - Guide creator
 * [Annathepiper](https://github.com/annathepiper) - Community helper and wiki writer
-
-## Installation and config guides
 
 ## Content and quests guides
 

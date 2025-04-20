@@ -22,7 +22,7 @@ Legacy of the Dragonborn adds a museum to Solitude, and has the following notabl
 
 We have taken explicit steps to make LOTD perform well in all our supported platforms, especially the Steam Deck. Our load order has been curated with this specific goal in mind. As part of our first formal release, we playtested LOTD up through 300 displays in the museum, and running the Night At the Museum quest. We're reasonably confident of its stability.
 
-So don't be afraid to give it a try! But also, if you do run into performance issues, _please inform us, so that we can work to address them for a future release.
+So don't be afraid to give it a try! But also, if you do run into performance issues, _please inform us_, so that we can work to address them for a future release.
 
 ## "Do I have to run Legacy of the Dragonborn in Tuxborn? What will I miss if I don't?"
 

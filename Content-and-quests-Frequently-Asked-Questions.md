@@ -1,12 +1,14 @@
 This page covers general Frequently Asked Questions not covered by other guides pages.
 
-## "Can I play Tuxborn without being the Dragonborn?"
+## Main quest
+### "Can I play Tuxborn without being the Dragonborn?"
 
 Technically, yes. But be aware that several of our mods actively expect you to be the Dragonborn. And at minimum, to play through the main quest up through finishing The Way of The Voice. So if you don't launch the main quest, you'll be blocked out of some content, and other content may make much less narrative sense even if you can launch it.
 
 Thus, playing without ever launching the main quest is not recommended. For some additional recommendations on when to start the main quest, consult that section of the [[Starting recommendations for character generation and main quest]] page.
 
-## "I've never run Legacy of the Dragonborn before. What's this mod about?"
+## Legacy of the Dragonborn 
+### "I've never run Legacy of the Dragonborn before. What's this mod about?"
 
 Legacy of the Dragonborn adds a museum to Solitude, and has the following notable features:
 
@@ -18,7 +20,7 @@ Legacy of the Dragonborn adds a museum to Solitude, and has the following notabl
 * An airship, the Dev Aveza, which you'll receive after running Moonpath to Elsweyr
 * A wide variety of artifacts brought in from previous Elder Scrolls games
 
-## "I want to run Legacy of the Dragonborn, but I'm concerned about its performance. How does it perform in Tuxborn?"
+### "I want to run Legacy of the Dragonborn, but I'm concerned about its performance. How does it perform in Tuxborn?"
 
 Legacy of the Dragonborn performance is a top goal of this modpack, and we have curated the load order with that goal explicitly in mind. It should perform well on all of our supported platforms, especially the Steam Deck. As part of our first formal release, we playtested LOTD up through 300 displays in the museum, and running the Night At the Museum quest. We're reasonably confident of its stability.
 
@@ -26,16 +28,17 @@ So don't be afraid to give it a try! But also, if you do run into performance is
 
 For best Steam Deck performance, we recommend that Deck players choose the Tuxborn - Deck or TuxBFCO - Deck profiles.
 
-## "Do I have to run Legacy of the Dragonborn in Tuxborn? What will I miss if I don't?"
+### "Do I have to run Legacy of the Dragonborn in Tuxborn? What will I miss if I don't?"
 
 LOTD is a core feature of our modpack, but it is _not_ required. If you don't take direct steps to launch Legacy of the Dragonborn yourself (such as via the Relic Hunter Alternate Start), Auryen, the museum curator, will send you a letter inviting you to contact him if you sell any item displayable at the museum to any merchant. You are, however, free to ignore this if you don't want to play the mod.
 
 LOTD is almost entirely self-contained, aside from its support for many other mods to give them display space in the museum. So aside from the features listed above, the only other thing you'd miss out on by not running it is additional commentary available through two of the followers in our load order: the modded Lydia, and Remiel.
 
-## "I want to play Moonpath to Elsweyr, but I don't see it in your load order...?"
+### "I want to play Moonpath to Elsweyr, but I don't see it in your load order...?"
 
 Moonpath _is_ actually in our load order, but not as a standalone mod. It's included with Legacy of the Dragonborn. You'll need to run LOTD if you want to run Moonpath.
 
+## Other mods
 ## "I don't like the Clockwork mod in your load order. Do I have to play it?"
 
 This mod auto-starts, and there's no way around that. You'll be attacked out of the blue by an NPC named Isidor at level 5. He'll have a note on him from another NPC named Camilla (not the one in Riverwood, an NPC unique to this mod).
@@ -70,11 +73,13 @@ Mods known to be in this category are:
 * Wheels of Lull
 * Wyrmstooth
 
+## Armor and weapons
 ## "Is there a way to hide my helmet in Tuxborn?"
 
 Not at this time.
 
-## "How can I change between first and third person view?"
+## Game functionality
+### "How can I change between first and third person view?"
 
 If you are playing on a non-BFCO profile, standard Skyrim functionality should work for this. If you are playing on a PC and using a keyboard and mouse, that means your F key. If you play with a controller on PC, or are playing on a Steam Deck or any other handheld device, click your right thumbstick.
 
@@ -98,11 +103,12 @@ The same way you would normally do so in vanilla Skyrim, but _hold down_ on the 
 
 If you're on a PC and playing with keyboard and mouse, this means your E key. If you're playing with a controller or on a handheld device, this means your A button.
 
-## "Why can't I find or craft potions or create enchantments to fortify Blacksmithing, Alchemy, or Enchanting?"
+## Crafting
+### "Why can't I find or craft potions or create enchantments to fortify Blacksmithing, Alchemy, or Enchanting?"
 
 These are removed by the Simonrim mods we're running.
 
-## "But I really like crafting! Are there any other ways to fortify my skill at that?"
+### "But I really like crafting! Are there any other ways to fortify my skill at that?"
 
 Two known ways that you can still use to fortify crafting skills are:
 

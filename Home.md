@@ -8,7 +8,7 @@ The Readme provided on the [main page of this repo](https://github.com/Omni-guid
 
 Other relevant links:
 
-** [[Other PC Handhelds]]
+* [[Other PC Handhelds]]
 
 ## The Tuxborn team
 

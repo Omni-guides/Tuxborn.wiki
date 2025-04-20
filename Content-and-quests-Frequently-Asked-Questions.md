@@ -66,6 +66,7 @@ Mods known to be in this category are:
 * Midwood Isle
 * Vigilant
 * Warden of the Coast
+* Wheels of Lull
 * Wyrmstooth
 
 ## "Is there a way to hide my helmet in Tuxborn?"
@@ -112,3 +113,4 @@ Two known ways that you can still use to fortify that skill are:
 Thanks to the following users on #txbn-general for suggestions as to what to add to this page:
 
 * TSP, for the info about LOTD performance
+* Arlemy, for suggesting expanding the data on how to avoid running Clockwork

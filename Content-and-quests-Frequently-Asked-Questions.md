@@ -9,7 +9,7 @@ Thus, playing without ever launching the main quest is not recommended. For some
 
 ### "If I can't really avoid running the main quest, can I at least delay it?"
 
-Yes. Given that Tuxborn does raise the general difficulty level of the game, this might even be desirable. You might want to doublecheck what mods you're interested in require you to run through The Way of the Voice, and what their other requirements are, and take that into account as you plan your playthrough. See the [[Starting various quests in Tuxborn]] page for further details.
+Yes. Given that Tuxborn does raise the general difficulty level of the game, this might even be desirable. You might want to doublecheck what mods you're interested in require you to run through The Way of the Voice, and what their other requirements are, and take that into account as you plan your playthrough. See the [[How to start various quests in Tuxborn]] page for further details.
 
 ## Legacy of the Dragonborn 
 ### "I've never run Legacy of the Dragonborn before. What's this mod about?"

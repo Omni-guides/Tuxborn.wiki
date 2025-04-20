@@ -6,22 +6,6 @@ Technically, yes. But be aware that several of our mods actively expect you to b
 
 Thus, playing without ever launching the main quest is not recommended. For some additional recommendations on when to start the main quest, consult that section of the [[Starting recommendations for character generation and main quest]] page.
 
-## "An Anniversary Edition quest I'm familiar with isn't starting when I expect it to, what's happening?"
-
-Tuxborn is running the mod Rebalancing Anniversary Edition, which changes the requirements to launch a bunch of the Anniversary Edition content. This includes the player homes, the Alternative Armors, and artifact weapons.
-
-Consult the MCM for that mod in your System -> Mod Configuration menu in your game. Or, consult [the mod's page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/61004) for more info.
-
-Also, consult our [Player homes available in Tuxborn] page for more information in particular on how to get Hendraheim and Goldenhills Planation.
-
-## "Wait, Goldenhills Plantation isn't haunted! And the family is alive!"
-
-The CC Farming mod changes Goldenhills Plantation significantly, so yes, the family at the farm will be alive to start. See the [[Player homes available in Tuxborn]] page for more info.
-
-## "I want to run the Thieves Guild. Why won't Brynjolf talk to me?"
-
-We're running the mod Thieves Guild Requirements, which sets some requirements for when Brynjolf decides to approach you. Check the [[How to start various quests in Tuxborn]] page for more information.
-
 ## "I've never run Legacy of the Dragonborn before. What's this mod about?"
 
 Legacy of the Dragonborn adds a museum to Solitude, and has the following notable features:
@@ -42,31 +26,9 @@ So don't be afraid to give it a try! But also, if you do run into performance is
 
 For best Steam Deck performance, we recommend that Deck players choose the Tuxborn - Deck or TuxBFCO - Deck profiles.
 
-## "Where is the Legacy of the Dragonborn museum?"
-
-As noted above, it's in Solitude, next door to the Blue Palace. If you're looking in the direction of the Blue Palace, the museum is on the right. Look for the gate with the huge dragon head over it.
-
-## "How do I know which objects are displayable in the LOTD museum?"
-
-Many objects in the game will have an extra symbol displayed on them in your inventory, or when you view the item directly. This symbol looks like a dragon head, and it signals that the item is one you can display in the museum.
-
-There are a few variations of this symbol:
-
-* Dragon head with a blue plus sign: this is a displayable object you haven't seen before.
-* Dragon head with a yellow dot: this is a displayable object you've seen before, but you haven't displayed it yet, or displayed another of the same type of object. This will commonly happen on any displayable, non-unique object.
-* Dragon head with a green checkmark: this is a displayable object, but you already have one like it on display. Or, you're actually looking at the object in its display.
-
-## "I know for a fact I already displayed a particular object in the museum, but I'm still seeing a dragon head with a yellow dot on it, what gives?"
-
-This is a LOTD-side bug that sometimes occurs with certain objects, typically ones where there are known variations of the object, but only one display spot for them in the museum.
-
-For example, the craftable backpacks from the Anniversary Edition Camping functionality each have two visual variations, with and without a bedroll. The museum will let you display either version in the designated spot. But it can sometimes fail to track that if you display variation A of an object, variation B should therefore then also be marked as displayed.
-
-Since this is an LOTD-side issue, though, Tuxborn can't fix it. Just be mindful that you may sometimes see this happen. If you do, it's safe to disregard. Your display count should still get incremented when you display any variation of such an object.
-
 ## "Do I have to run Legacy of the Dragonborn in Tuxborn? What will I miss if I don't?"
 
-LOTD is a core feature of our modpack, but it is _not_ required. If you don't take direct steps to launch Legacy of the Dragonborn yourself, Auryen, the museum curator, will send you a letter inviting you to contact him as soon as you sell any museum-displayable object to any merchant. You are, however, free to ignore this if you don't want to play the mod. If this is the case, then when you get that letter, just don't read it to avoid launching the starting LOTD quest.
+LOTD is a core feature of our modpack, but it is _not_ required. If you don't take steps to launch Legacy of the Dragonborn yourself (such as via the Relic Hunter Alternate Start), Auryen, the museum curator, will eventually send you a letter inviting you to contact him. You are, however, free to ignore this if you don't want to play the mod.
 
 Aside from the Legacy features listed above, the only other thing you'd miss out on by not running it is additional commentary available through two of the followers in our load order, the modded Lydia, and Remiel.
 
@@ -74,15 +36,19 @@ Aside from the Legacy features listed above, the only other thing you'd miss out
 
 Moonpath _is_ actually in our load order, but not as a standalone mod. It's included with Legacy of the Dragonborn. You'll need to run LOTD if you want to run Moonpath.
 
-## "Where's the Orc I need to talk to launch Project AHO? I don't see him by Mixwater Mill?"
+## "I don't like the Clockwork mod in your load order. Do I have to play it?"
 
-We have the mod that adjusts the start of Project AHO. You will need to go talk to the innkeeper in Kynesgrove to launch it, and get a pointer to find the suspicious Orc lurking in the area.
+This mod auto-starts, and there's no way around that. You'll be attacked out of the blue by an NPC named Isidor at level 5. He'll have a note on him from another NPC named Camilla (not the one in Riverwood, an NPC unique to this mod).
 
-## "I'm not a fan of a specific mod in your load order. Do I have to play it?"
+You'll get an objective to read that note. If you do, you'll get the objective to go find the ruins that will lead you to the Clockwork worldspace.
+
+But if you don't want to play the mod, you should either just not read the note, or disregard the objective to go find the ruins if you forget and read the note anyway. Unfortunately we do not have a way for you to cancel or hide either of those objectives once you have them, sorry.
+
+## "I'm not a fan of some other mod in your load order. Do I have to play it?"
 
 Some of our mods will not start automatically, and therefore they are easy to avoid if you don't want to run them.
 
-Others, however, do have automatic starts. For mods in that category, unfortunately, we do not have a way for you to avoid those starts. Our best recommendation for you at this time is to not play past the automatic start point. In some cases, this will simply mean ignoring a courier or other messenger that comes looking for you. In others, it may mean you'll have to play through an initial scene or confrontation.
+Others do have automatic starts (such as Clockwork, noted above). For mods in that category, unfortunately, we do not have a way for you to avoid those starts. Our best recommendation for you at this time is to not play past the automatic start point. In some cases, this will simply mean ignoring a courier or other messenger that comes looking for you. In others, it may mean you'll have to play through an initial scene or confrontation.
 
 Either way this will, unfortunately, mean you'd have a permanently unfinished objective in your journal, and we do not have a way for you to hide or remove an unfinished objective at this time.
 
@@ -114,29 +80,19 @@ The same way you would normally do so in vanilla Skyrim, but _hold down_ on the 
 
 If you're on a PC and playing with keyboard and mouse, this means your E key. If you're playing with a controller or on a handheld device, this means your A button.
 
-## "How do I adjust the first person FOV settings?"
+## "Why can't I find or craft potions or create enchantments to fortify Blacksmithing, Alchemy, or Enchanting?"
 
-Look in the "Tuxborn - Settings" section of MO2 for SSEDisplayTweaks.ini and adjust the relevant value in that file. You need that copy of the file specifically, not the one in the mod's own directory. The one in Tuxborn - Settings takes precedence.
+These are removed by the Simonrim mods we're running.
 
-## "How do I remove the FPS cap?"
+## "But I really like Smithing! Are there any other ways to fortify my skill at that?"
 
-See previous question. You want SSEDisplayTweaks.ini for this, too.
+Two known ways that you can still use to fortify that skill are:
 
-## "Is there a camping mod in Tuxborn?"
-
-Since Tuxborn requires the Anniversary Edition Skyrim content, we include the Camping Creation that comes with that. We do not have any other standalone camping mod.
-
-So if you want to make campsites as part of your playthrough, the AE Camping functionality is your initial option. This will allow you to make camping supplies at any forge, if you have a piece of leather and three pieces of firewood. Camping supplies can then be activated in many places in the world, and using them will create a campsite for you that includes a lean-to shelter you can sleep in, a crate to sit on, and a campfire. Your campsite will also be given a fast travel marker you can use to return to it, if needed.
-
-You can then break camp whenever you need to.
-
-Note that camping supplies are one use only. As soon as you use a set of camping supplies to make a camp, any previous camp you might have set up will be removed. So you will need to keep making new camping supplies. Players running Survival Mode, keep in mind that camping supplies are _heavy_, so if your Survival Mode includes limiting your carry weight, account for this.
-
-A much better camping option is available, however, via Legacy of the Dragonborn. See the "Rains' Shelter" section of the [[Player homes available in Tuxborn]] page for more details.
+* The Deck of Builders in Legacy of the Dragonborn, which will give you +10 to Smithing, Alchemy, and Enchanting
+* The Forgemaster's Fingers, which in many circumstances you'll need to retrieve in order to become Blood-Kin to the Orcs
 
 ## Credits
 
 Thanks to the following users on #txbn-general for suggestions as to what to add to this page:
 
 * TSP, for the info about LOTD performance
-* Arlemy, for suggesting the Anniversary Edition and Thieves Guild requirement questions

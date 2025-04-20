@@ -1,1 +1,1 @@
-**Content and Quests Guides:** [[Armor and weapons available in Tuxborn]] | [[Followers available in Tuxborn]] | [[Player homes available in Tuxborn]]
+**Content and Quests Guides:** [[Armor and weapons available in Tuxborn]] | [[Followers available in Tuxborn]] | [[Player homes available in Tuxborn]] | [[Starting recommendations for character generation and main quest]]

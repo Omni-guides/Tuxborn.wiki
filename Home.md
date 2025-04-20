@@ -12,6 +12,8 @@ The Readme provided on the [main page of this repo](https://github.com/Omni-guid
 * [Omni](https://github.com/Omni-guides) - Guide creator
 * [Annathepiper](https://github.com/annathepiper) - Community helper and wiki writer
 
+## Installation and config guides
+
 ## Content and quests guides
 
 These pages cover some topics of interest for once your playthrough has started.

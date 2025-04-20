@@ -1,0 +1,19 @@
+This page covers general Frequently Asked Questions not covered by other guides pages.
+
+## "I've never run Legacy of the Dragonborn before. What's this mod about?"
+
+Legacy of the Dragonborn adds a museum to Solitude, and has the following notable features:
+
+* A museum to Solitude that you can use to display your loot and artifacts acquired through the course of your playthrough, including places to display items from several of the other mods in our load order
+* Its own multi-part questline, which proceeds as you fill your museum with displays
+* Several NPCs you'll work with as the museum develops
+* A player home attached to the museum, with a full suite of crafting stations, as well as its own custom storage system accessible from elsewhere in the game
+* Bundling with Moonpath to Elsweyr
+* An airship, the Dev Aveza, which you'll receive after running Moonpath to Elsweyr
+* A wide variety of artifacts brought in from previous Elder Scrolls games
+
+## "I'm not interested in running Legacy of the Dragonborn. Do I have to run it in Tuxborn? What will I miss if I don't?"
+
+No. Legacy is a core feature of our modlist, but it is _not_ required. If you don't take steps to launch Legacy of the Dragonborn yourself (such as via the Relic Hunter Alternate Start), Auryen, the museum curator, will eventually send you a letter inviting you to contact him. You are, however, free to ignore this if you don't want to play the mod.
+
+Aside from the Legacy features listed above, the only other thing you'd miss out on by not running it is additional commentary available through two of the followers in our load order, the modded Lydia, and Remiel.

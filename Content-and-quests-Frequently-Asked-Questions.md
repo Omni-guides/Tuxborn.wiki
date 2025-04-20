@@ -6,6 +6,14 @@ Technically, yes. But be aware that several of our mods actively expect you to b
 
 Thus, playing without ever launching the main quest is not recommended. For some additional recommendations on when to start the main quest, consult that section of the [[Starting recommendations for character generation and main quest]] page.
 
+## "An Anniversary Edition quest I'm familiar with isn't starting when I expect it to, what's happening?"
+
+Tuxborn is running the mod Rebalancing Anniversary Edition, which changes the requirements to launch a bunch of the Anniversary Edition content. This includes the player homes, the Alternative Armors, and artifact weapons.
+
+Consult the MCM for that mod in your System -> Mod Configuration menu in your game. Or, consult [the mod's page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/61004) for more info.
+
+Also, consult our [Player homes available in Tuxborn] page for more information in particular on how to get Hendraheim and Goldenhills Planation.
+
 ## "I've never run Legacy of the Dragonborn before. What's this mod about?"
 
 Legacy of the Dragonborn adds a museum to Solitude, and has the following notable features:

@@ -178,3 +178,9 @@ Lastly, to take control of the farm, you have to buy the land from Proventus in 
 ## Wyrmstooth
 
 When you reach level 10, you'll be met by a messenger who wants you to come to the Bannered Mare in Whiterun and speak to Lurius Liore. Go do that, and he'll get you started on the main Wyrmstooth quest line.
+
+## Credits
+
+Thank you to the following players on #txbn-general:
+
+* Arlemy, for bringing to my attention that the Thieves Guild Requirements mod wants you to steal one thing worth 250 septims, not 250 things

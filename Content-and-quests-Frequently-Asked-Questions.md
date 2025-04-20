@@ -12,15 +12,15 @@ Tuxborn is running the mod Rebalancing Anniversary Edition, which changes the re
 
 Consult the MCM for that mod in your System -> Mod Configuration menu in your game. Or, consult [the mod's page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/61004) for more info.
 
-Also, consult our [Player homes available in Tuxborn] page for more information in particular on how to get Hendraheim and Goldenhills Planation. (That page also covers why you will not find Goldenhills Plantation haunted yet the first time you show up.)
+Also, consult our [Player homes available in Tuxborn] page for more information in particular on how to get Hendraheim and Goldenhills Planation.
+
+## "Wait, Goldenhills Plantation isn't haunted! And the family is alive!"
+
+The CC Farming mod changes Goldenhills Plantation significantly, so yes, the family at the farm will be alive to start. See the [Player homes available in Tuxborn] page for more info.
 
 ## "I want to run the Thieves Guild. Why won't Brynjolf talk to me?"
 
-We're running the mod Thieves Guild Requirements. This sets a few preliminary requirements you have to match before Brynjolf will make his pitch to you to get that plotline started. The intention here is to make it a bit more realistic that Brynjolf decides to approach you. This way, you can play it as if Brynjolf and his spies have noted you are a potentially promising thief!
-
-You can see the requirements in the mod's MCM under System -> Mod Configuration in your game menu. You should see three settings, one for how high your Sneak needs to be, one for pickpocketing, and one for stealing. These can all be adjusted if you aren't content with the default values.
-
-Note also that the requirement for stealing is set to 250, but that means "an item worth 250 septims", not "250 items".
+We're running the mod Thieves Guild Requirements, which sets some requirements for when Brynjolf decides to approach you. Check the [How to start various quests in Tuxborn] page for more information.
 
 ## "I've never run Legacy of the Dragonborn before. What's this mod about?"
 

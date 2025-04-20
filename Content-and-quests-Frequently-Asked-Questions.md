@@ -120,7 +120,7 @@ This mod is considered optional in the Tuxborn load order. So if you decide you 
 
 ### "How can I get rid of the nerf from Shades of Mortality?"
 
-You have two ways:
+The nerf from Shades of Mortality is _not_ permanent, but it won't go away on its own, you have to cure it. There are two ways to do this:
 
 1. Quaff a Cure Disease potion. This must be a potion you buy, _not_ a potion you craft. The reason for this is that the debuff from the mod is technically a "disease" in the game code, even though you're not really diseased, you're seriously injured. So you need a Cure Disease potion to get rid of it. And it has to specifically be a purchased potion, because the mod assigns a keyword to the ID of that specific potion type to allow it to get rid of the debuff. Crafted potions won't work because they don't have the same ID.
 2. Sleep it off. By default, you can sleep in any safe location for 8+ hours, and that should cure the debuff.

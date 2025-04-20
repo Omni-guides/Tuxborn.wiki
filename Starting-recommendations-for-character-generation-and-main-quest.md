@@ -32,7 +32,7 @@ Look in this location for your newly saved preset file:
 
 `/overwrite/SKSE/Plugins/CharGen/Presets`
 
-It is recommended that you move or at least copy the file out of that location, to whatever other directory you like, so that you have a backup copy for your later use.
+It is recommended that you move or at least copy the file out of that location, to whatever other directory you like, so that you have a backup copy if you need one.
 
 ### Finishing and naming your character
 

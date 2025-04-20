@@ -54,7 +54,7 @@ If you are playing on a BFCO profile, the same methods should work, but you have
 
 ## "How do I get my horse to stop following me everywhere? Or summon it?"
 
-We use the Simplest Horses mod to let you manage your horse, and it has a hotkey that controls several basic functions for your horse. This hotkey is set to H by default.
+We use the Simplest Horses mod to let you manage your horse, and it has a hotkey that controls several basic functions for it. This hotkey is set to H by default.
 
 If you use the hotkey while you are _not_ looking at your horse, it will toggle the horse between Wait and Follow. If your horse is not actually near you at the time, and you are toggling to the Follow state, this doubles as a way to summon it to you. It will run to come find you.
 

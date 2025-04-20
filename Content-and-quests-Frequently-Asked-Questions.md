@@ -72,6 +72,7 @@ Mods known to be in this category are:
 * Legacy of the Dragonborn
 * Meridia's Order
 * Midwood Isle
+* Moon and Star
 * Vigilant
 * Warden of the Coast
 * Wheels of Lull

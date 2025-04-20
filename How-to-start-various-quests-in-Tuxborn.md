@@ -80,7 +80,7 @@ Final note: the enchanted items worn by the Orc you kill as part of this quest a
 
 ## Legacy of the Dragonborn
 
-You have two options for this.
+You have a few options for this.
 
 ### Relic Hunter start
 

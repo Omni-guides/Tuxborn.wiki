@@ -90,7 +90,7 @@ Note: you are not actually expected to get the relic in Helgen! Because of cours
 
 ### Non-Relic Hunter start
 
-If you do _not_ want to run the Relic Hunter start, then you have a few different options for launching the initial LOTD quest.
+If you do _not_ want to run the Relic Hunter start, then any of these methods will let you start LOTD:
 
 1. You should see notices from Auryen available in inns, typically at the counter where the innkeeper will be, labeled "Seeking treasure hunters". You can pick up one of these notices to get the pointer to go talk to Auryen.
 2. Auryen will send you a letter directly inviting you to come speak to him, if you sell any museum-displayable object to a merchant. This is not level-dependent.

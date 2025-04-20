@@ -12,13 +12,14 @@ The Readme provided on the [main page of this repo](https://github.com/Omni-guid
 * [Omni](https://github.com/Omni-guides) - Guide creator
 * [Annathepiper](https://github.com/annathepiper) - Community helper and wiki writer
 
-## Content and quests recommendations
+## Content and quests guides
 
 These pages cover some topics of interest for once your playthrough has started.
 
+* [[Armor and weapons available in Tuxborn]]
 * [[Player homes available in Tuxborn]]
 * [[Followers available in Tuxborn]]
-* How to start various quests
+* [[How to start various quests in Tuxborn]]
 
 ## Additional links
 

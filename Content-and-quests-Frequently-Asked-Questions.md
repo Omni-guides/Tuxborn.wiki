@@ -27,3 +27,25 @@ Aside from the Legacy features listed above, the only other thing you'd miss out
 ## "I want to play Moonpath to Elsweyr, but I don't see it in your load order...?"
 
 Moonpath _is_ actually in our load order, but not as a standalone mod. It's included with Legacy of the Dragonborn. You'll need to run LOTD if you want to run Moonpath.
+
+## "Is there a way to hide my helmet in Tuxborn?"
+
+## "How can I change between first and third person view?"
+
+If you are playing on a non-BFCO profile, standard Skyrim functionality should work for this. If you are playing on a PC and using a keyboard and mouse, that means your F key. If you play with a controller on PC, or are playing on a Steam Deck or any other handheld device, click your right thumbstick.
+
+If you are playing on a BFCO profile, the same methods should work, but you have to hold down on the key or thumbstick, rather than just clicking them. A short press will lock onto a target, a longer press will change your camera view.
+
+## "How do I get my horse to stop following me everywhere?"
+
+We use the Simplest Horses mod to let you manage your horse, and it has a hotkey that controls several basic functions for your horse. This hotkey is set to H by default.
+
+If you use the hotkey while you are _not_ looking at your horse, it will toggle the horse between Wait and Follow. If your horse is not actually near you at the time, this doubles as a way to summon it to you. It will run to come find you.
+
+If you play on a Steam Deck or other handheld, we recommend you map H to one of your available buttons. If your device is capable of letting you do so, we also recommend setting up a custom menu that you can use to include such hotkeys. Steam Deck players may wish to set up a menu to be triggered off one or the other of the Deck's two trackpads.
+
+## "How do I dismount from my horse?"
+
+The same way you would normally do so in vanilla Skyrim, but _hold down_ on the button or key, rather than just clicking it.
+
+If you're on a PC and playing with keyboard and mouse, this means your E key. If you're playing with a controller or on a handheld device, this means your A button.

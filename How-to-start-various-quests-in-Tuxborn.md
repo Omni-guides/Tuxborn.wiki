@@ -134,6 +134,8 @@ Tuxborn is running a Thieves Guild Requirements mod which changes the conditions
 
 There are requirements for how good your Sneak has to be, how many pockets you've picked, and how many items you've stolen. Check the MCM for the default settings, and adjust them as you prefer.
 
+Note also that the requirement for stealing is set to 250, but that means "an item worth 250 septims", not "250 items".
+
 ## Tools of the Trade
 
 This is a side quest in Legacy of the Dragonborn that can get you access to a whole bunch of tasty useful tools, which are all special Easter eggs that are tributes to various contributors to the mod. Note that the quest is _not_ required to find the items; you do not need to launch it if you already know where to look for them.

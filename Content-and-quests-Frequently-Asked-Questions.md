@@ -51,6 +51,7 @@ Some of our mods will not start automatically, and therefore they are easy to av
 * Carved Brink
 * Falskaar
 * Project AHO
+* The Wheel of Time
 
 Others do have automatic starts (such as Clockwork, noted above). As with Clockwork, we do not have a way for you to avoid those starts. Our best recommendation for you at this time is to not play past the automatic start point. In some cases, this will simply mean ignoring a courier or other messenger that comes looking for you. In others, it may mean you'll have to play through an initial scene or confrontation.
 

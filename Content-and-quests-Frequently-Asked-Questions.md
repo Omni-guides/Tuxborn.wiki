@@ -30,7 +30,7 @@ For best Steam Deck performance, we recommend that Deck players choose the Tuxbo
 
 LOTD is a core feature of our modpack, but it is _not_ required. If you don't take direct steps to launch Legacy of the Dragonborn yourself (such as via the Relic Hunter Alternate Start), Auryen, the museum curator, will send you a letter inviting you to contact him if you sell any item displayable at the museum to any merchant. You are, however, free to ignore this if you don't want to play the mod.
 
-Aside from the Legacy features listed above, the only other thing you'd miss out on by not running it is additional commentary available through two of the followers in our load order, the modded Lydia, and Remiel.
+LOTD is almost entirely self-contained, aside from its support for many other mods to give them display space in the museum. So aside from the features listed above, the only other thing you'd miss out on by not running it is additional commentary available through two of the followers in our load order: the modded Lydia, and Remiel.
 
 ## "I want to play Moonpath to Elsweyr, but I don't see it in your load order...?"
 

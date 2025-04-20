@@ -30,6 +30,8 @@ Moonpath _is_ actually in our load order, but not as a standalone mod. It's incl
 
 ## "Is there a way to hide my helmet in Tuxborn?"
 
+Not at this time.
+
 ## "How can I change between first and third person view?"
 
 If you are playing on a non-BFCO profile, standard Skyrim functionality should work for this. If you are playing on a PC and using a keyboard and mouse, that means your F key. If you play with a controller on PC, or are playing on a Steam Deck or any other handheld device, click your right thumbstick.

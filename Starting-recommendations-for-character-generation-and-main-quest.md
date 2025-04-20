@@ -201,4 +201,4 @@ There are several followers easily recruitable within range of Whiterun, to help
 Thanks to the following players on #txbn-general:
 
 * TSP, for commentary on BFCO
-* LilBeee, for corrections on how the Shipwreck Victim Alternate Start works
+* LilBeee, for corrections on how the Shipwrecked Off the Coast Alternate Start works

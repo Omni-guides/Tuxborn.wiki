@@ -107,7 +107,7 @@ This could be a start choice for a Survival Mode run, too. You'll have a startin
 
 This one can be challenging. If you choose this start, you will spawn in the Wreck of the Skinny Horker, which went down in the Sea of Ghosts roughly at the center of the very top of the map. You will need to find your way out of the shipwreck, and this will require you to dive a time or two before you can finally find a hole in the hull large enough to escape through. Be sure to take any items you can find as you flee.
 
-Once free of the wreck, you will be in visual range of the ruin Yngvild. Depending on which direction you decide to take to get back to shore, you may also be within range of the island where Warden of the Coast takes place. If you go ashore onto that island, though, you most likely will not be able to do anything of interest--that mod requires you to play up through Way of the Voice before its quest will launch.
+Once free of the wreck, you will be in visual range of the ruin Yngvild. Depending on which direction you decide to take to get back to shore, you may also be within range of the island where Warden of the Coast takes place. If you go ashore onto that island, though, you most likely will not be able to do anything of interest--that mod requires you to play up through The Way of the Voice before its quest will launch.
 
 If you take this start, and you intend to use Starfrost to play Survival Mode, you might wish to adjust its settings to your liking before you leave the chargen cell, to reduce the risk of hypothermia as you try to swim to safety!
 
@@ -153,9 +153,9 @@ And you actually do need to dismiss this alert, so you can't miss it. So hang ou
 
 It is a common player preference to hold off on running Skyrim's main quest line, and that _is_ possible in Tuxborn.
 
-However, be aware that several of our mods expect you to proceed through the main quest at least to the point of finishing Way of the Voice, when you have your first visit to the Greybeards. These mods are:
+However, be aware that several of our mods expect you to proceed through the main quest at least to the point of finishing The Way of the Voice, when you have your first visit to the Greybeards. These mods are:
 
-* Legacy of the Dragonborn. You do not need to launch the main quest in order to run LOTD in general, but you do need to play through Way of the Voice as a requirement for getting the Dev Aveza. See the [[Player homes available in Tuxborn]] page for more specific details on that.
+* Legacy of the Dragonborn. You do not need to launch the main quest in order to run LOTD in general, but you do need to play through The Way of the Voice as a requirement for getting the Dev Aveza. See the [[Player homes available in Tuxborn]] page for more specific details on that.
 * Midwood Isle
 * Warden of the Coast
 * Wyrmstooth

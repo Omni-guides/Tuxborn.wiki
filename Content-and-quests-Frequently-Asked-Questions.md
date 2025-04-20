@@ -70,7 +70,7 @@ If you're on a PC and playing with keyboard and mouse, this means your E key. If
 
 ## "I'm a Steam Deck player. How can I set up a custom menu for Tuxborn?"
 
-Annathepiper offers a [guide to setting up a Steam Deck radial menu](https://skyrim.annathepiper.org/2025/03/25/howto-set-up-a-radial-menu-on-a-steam-deck-game/) on her blog.
+Annathepiper offers a [guide to setting up a Steam Deck radial menu](https://skyrim.annathepiper.org/2025/03/25/howto-set-up-a-radial-menu-on-a-steam-deck-game/) on her blog. (Please direct any questions about that guide to Anna, as it is her content, not official Tuxborn support information.)
 
 ## Credits
 

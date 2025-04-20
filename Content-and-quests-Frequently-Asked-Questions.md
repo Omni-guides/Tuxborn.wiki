@@ -12,7 +12,7 @@ Legacy of the Dragonborn adds a museum to Solitude, and has the following notabl
 * An airship, the Dev Aveza, which you'll receive after running Moonpath to Elsweyr
 * A wide variety of artifacts brought in from previous Elder Scrolls games
 
-## "I'm not interested in running Legacy of the Dragonborn. Do I have to run it in Tuxborn? What will I miss if I don't?"
+## "Do I have to run Legacy of the Dragonborn in Tuxborn? What will I miss if I don't?"
 
 No. Legacy is a core feature of our modlist, but it is _not_ required. If you don't take steps to launch Legacy of the Dragonborn yourself (such as via the Relic Hunter Alternate Start), Auryen, the museum curator, will eventually send you a letter inviting you to contact him. You are, however, free to ignore this if you don't want to play the mod.
 

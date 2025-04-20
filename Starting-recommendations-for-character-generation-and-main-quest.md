@@ -32,6 +32,8 @@ Look in this location for your newly saved preset file:
 
 `/overwrite/SKSE/Plugins/CharGen/Presets`
 
+It is recommended that you move or at least copy the file out of that location, to whatever other directory you like, so that you have a backup copy for your later use.
+
 ### Finishing and naming your character
 
 Our main install guide already warns you about additional steps you should take to make RaceMenu work correctly if you're going to run a BFCO profile. Be sure to follow the guide's recommendations on that.

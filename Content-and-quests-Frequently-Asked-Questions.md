@@ -16,7 +16,7 @@ Also, consult our [Player homes available in Tuxborn] page for more information 
 
 ## "I want to run the Thieves Guild. Why won't Brynjolf talk to me?"
 
-We're running the mod Thieves Guild Requirements. This sets a few preliminary requirements you have to match before Brynjolf will make his pitch to you to get that plotline started.
+We're running the mod Thieves Guild Requirements. This sets a few preliminary requirements you have to match before Brynjolf will make his pitch to you to get that plotline started. The intention here is to make it a bit more realistic that Brynjolf decides to approach you. This way, you can play it as if Brynjolf and his spies have noted you are a potentially promising thief!
 
 You can see the requirements in the mod's MCM under System -> Mod Configuration in your game menu. You should see three settings, one for how high your Sneak needs to be, one for pickpocketing, and one for stealing. These can all be adjusted if you aren't content with the default values.
 

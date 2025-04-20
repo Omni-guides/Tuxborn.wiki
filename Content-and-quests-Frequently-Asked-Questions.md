@@ -16,11 +16,11 @@ Also, consult our [Player homes available in Tuxborn] page for more information 
 
 ## "Wait, Goldenhills Plantation isn't haunted! And the family is alive!"
 
-The CC Farming mod changes Goldenhills Plantation significantly, so yes, the family at the farm will be alive to start. See the [Player homes available in Tuxborn] page for more info.
+The CC Farming mod changes Goldenhills Plantation significantly, so yes, the family at the farm will be alive to start. See the [[Player homes available in Tuxborn]] page for more info.
 
 ## "I want to run the Thieves Guild. Why won't Brynjolf talk to me?"
 
-We're running the mod Thieves Guild Requirements, which sets some requirements for when Brynjolf decides to approach you. Check the [How to start various quests in Tuxborn] page for more information.
+We're running the mod Thieves Guild Requirements, which sets some requirements for when Brynjolf decides to approach you. Check the [[How to start various quests in Tuxborn]] page for more information.
 
 ## "I've never run Legacy of the Dragonborn before. What's this mod about?"
 

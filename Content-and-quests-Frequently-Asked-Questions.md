@@ -17,3 +17,7 @@ Legacy of the Dragonborn adds a museum to Solitude, and has the following notabl
 No. Legacy is a core feature of our modlist, but it is _not_ required. If you don't take steps to launch Legacy of the Dragonborn yourself (such as via the Relic Hunter Alternate Start), Auryen, the museum curator, will eventually send you a letter inviting you to contact him. You are, however, free to ignore this if you don't want to play the mod.
 
 Aside from the Legacy features listed above, the only other thing you'd miss out on by not running it is additional commentary available through two of the followers in our load order, the modded Lydia, and Remiel.
+
+## "I want to play Moonpath to Elsweyr, but I don't see it in your load order...?"
+
+Moonpath _is_ actually in our load order, but not as a standalone mod. It's included with Legacy of the Dragonborn. You'll need to run LOTD if you want to run Moonpath.

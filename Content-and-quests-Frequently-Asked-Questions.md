@@ -52,7 +52,7 @@ If you are playing on a non-BFCO profile, standard Skyrim functionality should w
 
 If you are playing on a BFCO profile, the same methods should work, but you have to hold down on the key or thumbstick, rather than just clicking them. A short press will lock onto a target, a longer press will change your camera view.
 
-## "How do I get my horse to stop following me everywhere?"
+## "How do I get my horse to stop following me everywhere? Also, how can I summon my horse?"
 
 We use the Simplest Horses mod to let you manage your horse, and it has a hotkey that controls several basic functions for your horse. This hotkey is set to H by default.
 

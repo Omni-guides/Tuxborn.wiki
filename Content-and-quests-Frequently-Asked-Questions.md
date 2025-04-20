@@ -46,11 +46,11 @@ For best Steam Deck performance, we recommend that Deck players choose the Tuxbo
 
 Many objects in the game will have an extra symbol displayed on them in your inventory, or when you view the item directly. This symbol looks like a dragon head, and it signals that the item is one you can display in the museum.
 
-There are a few variations of this symbol that give you more data, as well:
+There are a few variations of this symbol:
 
-* Dragon head with a blue plus sign: this is a displayable object you haven't seen before
-* Dragon head with a yellow dot: this is a displayable object you've seen before, but you don't have one of them on display yet
-* Dragon head with a green checkmark: this is a displayable object, but you already have one like it on display
+* Dragon head with a blue plus sign: this is a displayable object you haven't seen before.
+* Dragon head with a yellow dot: this is a displayable object you've seen before, but you haven't displayed it yet, or displayed another of the same type of object. This will commonly happen on any displayable, non-unique object.
+* Dragon head with a green checkmark: this is a displayable object, but you already have one like it on display. Or, you're actually looking at the object in its display.
 
 ## "Do I have to run Legacy of the Dragonborn in Tuxborn? What will I miss if I don't?"
 

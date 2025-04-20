@@ -40,6 +40,7 @@ Content known to be a risk of this includes:
 * Cidhna Mine: Gore and Remiel are both known to react to you being thrown into Cidhna Mine and behave as if they're arrested and thrown in with you. Other followers may just port in to join you, which can be extremely weird if you're supposed to be a prisoner and you wind up having multiple armed and armored followers with you!
 * Forgotten City: Without getting into spoilers, this mod very, very much expects you to be alone, and one big part of it towards the end in particular makes little sense if you have anyone at all following you.
 * Project AHO: Again, avoiding spoilers, this mod's entire point is pretty much built around you being by yourself. You can't trigger Project AHO in Tuxborn by accident, you have to go looking for it. So since you have that opportunity, dismiss followers appropriately _first_ before you launch this mod.
+* Warden of the Coast: This mod provides you with several NPCs that can be followers as part of its story, and its page on Nexus explicitly recommends against bringing in your own followers.
 * Vigilant: This mod is very much considered to be end-game content, and by its very nature, not really appropriate to run with followers. Of the custom followers in Tuxborn, only Gore is known to be set up to interact with this mod, so you can consider bringing him if you want. Just be prepared for intense storytelling as a result.
 
 ## Followers by location

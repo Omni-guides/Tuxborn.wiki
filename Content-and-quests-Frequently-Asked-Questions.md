@@ -39,7 +39,7 @@ LOTD is almost entirely self-contained, aside from its support for many other mo
 Moonpath _is_ actually in our load order, but not as a standalone mod. It's included with Legacy of the Dragonborn. You'll need to run LOTD if you want to run Moonpath.
 
 ## Other mods
-## "I don't like the Clockwork mod in your load order. Do I have to play it?"
+### "I don't like the Clockwork mod in your load order. Do I have to play it?"
 
 This mod auto-starts, and there's no way around that. You'll be attacked out of the blue by an NPC named Isidor at level 5. He'll have a note on him from another NPC named Camilla (not the one in Riverwood, an NPC unique to this mod).
 
@@ -47,7 +47,7 @@ You'll get an objective to read that note. If you do, you'll get the objective t
 
 But if you don't want to play the mod, you should either just not read the note, or disregard the objective to go find the ruins if you forget and read the note anyway. Unfortunately we do not have a way for you to cancel or hide either of those objectives once you have them, sorry.
 
-## "I'm not a fan of some other mod in your load order. Do I have to play it?"
+### "I'm not a fan of some other mod in your load order. Do I have to play it?"
 
 Some of our mods will not start automatically, and therefore they are easy to avoid if you don't want to run them. Mods known to be in this category are:
 

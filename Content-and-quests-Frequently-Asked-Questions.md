@@ -42,6 +42,16 @@ So don't be afraid to give it a try! But also, if you do run into performance is
 
 For best Steam Deck performance, we recommend that Deck players choose the Tuxborn - Deck or TuxBFCO - Deck profiles.
 
+## "How do I know which objects are displayable in the LOTD museum?"
+
+Many objects in the game will have an extra symbol displayed on them in your inventory, or when you view the item directly. This symbol looks like a dragon head, and it signals that the item is one you can display in the museum.
+
+There are a few variations of this symbol that give you more data, as well:
+
+* Dragon head with a blue plus sign: this is a displayable object you haven't seen before
+* Dragon head with a yellow dot: this is a displayable object you've seen before, but you don't have one of them on display yet
+* Dragon head with a green checkmark: this is a displayable object, but you already have one like it on display
+
 ## "Do I have to run Legacy of the Dragonborn in Tuxborn? What will I miss if I don't?"
 
 LOTD is a core feature of our modpack, but it is _not_ required. If you don't take direct steps to launch Legacy of the Dragonborn yourself, Auryen, the museum curator, will send you a letter inviting you to contact him as soon as you sell any museum-displayable object to any merchant. You are, however, free to ignore this if you don't want to play the mod. If this is the case, then when you get that letter, just don't read it to avoid launching the starting LOTD quest.

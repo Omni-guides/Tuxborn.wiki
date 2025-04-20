@@ -34,6 +34,14 @@ Aside from the Legacy features listed above, the only other thing you'd miss out
 
 Moonpath _is_ actually in our load order, but not as a standalone mod. It's included with Legacy of the Dragonborn. You'll need to run LOTD if you want to run Moonpath.
 
+## "I'm not a fan of a specific mod in your load order. Do I have to play it?"
+
+Some of our mods will not start automatically, and therefore they are easy to avoid if you don't want to run them.
+
+Others, however, do have automatic starts. For mods in that category, unfortunately, we do not have a way for you to avoid those starts. Our best recommendation for you at this time is to simply not play past the automatic start point. In some cases, this will simply mean ignoring a courier letter or other messenger that comes looking for you. In others, it may mean you'll have to play through an initial scene or confrontation.
+
+Either way this will, unfortunately, mean you'd have a permanently unfinished objective in your journal, and we do not have a way for you to hide or remove an unfinished objective at this time.
+
 ## "Is there a way to hide my helmet in Tuxborn?"
 
 Not at this time.

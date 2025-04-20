@@ -212,3 +212,4 @@ Thanks to the following players on #txbn-general:
 
 * TSP, for commentary on BFCO
 * LilBeee, for corrections on how the Shipwrecked Off the Coast Alternate Start works
+* Arlemy, for the suggestion to add a list of places to avoid for low level characters

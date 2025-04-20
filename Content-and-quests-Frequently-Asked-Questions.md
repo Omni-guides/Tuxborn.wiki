@@ -52,6 +52,14 @@ There are a few variations of this symbol:
 * Dragon head with a yellow dot: this is a displayable object you've seen before, but you haven't displayed it yet, or displayed another of the same type of object. This will commonly happen on any displayable, non-unique object.
 * Dragon head with a green checkmark: this is a displayable object, but you already have one like it on display. Or, you're actually looking at the object in its display.
 
+## "I know for a fact I already displayed a particular object in the museum, but I'm still seeing a dragon head with a yellow dot on it, what gives?"
+
+This is a LOTD-side bug that sometimes occurs with certain objects, typically ones where there are known variations of the object, but only one display spot for them in the museum.
+
+For example, the craftable backpacks from the Anniversary Edition Camping functionality each have two visual variations, with and without a bedroll. The museum will let you display either version in the designated spot. But it can sometimes fail to track that if you display variation A of an object, variation B should therefore then also be marked as displayed.
+
+Since this is an LOTD-side issue, though, Tuxborn can't fix it. Just be mindful that you may sometimes see this happen. If you do, it's safe to disregard. Your display count should still get incremented when you display any variation of such an object.
+
 ## "Do I have to run Legacy of the Dragonborn in Tuxborn? What will I miss if I don't?"
 
 LOTD is a core feature of our modpack, but it is _not_ required. If you don't take direct steps to launch Legacy of the Dragonborn yourself, Auryen, the museum curator, will send you a letter inviting you to contact him as soon as you sell any museum-displayable object to any merchant. You are, however, free to ignore this if you don't want to play the mod. If this is the case, then when you get that letter, just don't read it to avoid launching the starting LOTD quest.

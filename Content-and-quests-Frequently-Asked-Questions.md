@@ -68,6 +68,10 @@ The same way you would normally do so in vanilla Skyrim, but _hold down_ on the 
 
 If you're on a PC and playing with keyboard and mouse, this means your E key. If you're playing with a controller or on a handheld device, this means your A button.
 
+## "I'm a Steam Deck player. How can I set up a custom menu for Tuxborn?"
+
+Annathepiper offers a [guide to setting up a Steam Deck radial menu](https://skyrim.annathepiper.org/2025/03/25/howto-set-up-a-radial-menu-on-a-steam-deck-game/) on her blog.
+
 ## Credits
 
 Thanks to the following users on #txbn-general for suggestions as to what to add to this page:

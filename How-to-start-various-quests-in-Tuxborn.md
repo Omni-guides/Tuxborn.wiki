@@ -90,11 +90,13 @@ Note: you are not actually expected to get the relic in Helgen! Because of cours
 
 ### Non-Relic Hunter start
 
-If you do NOT want the relic hunter start, then you should see notices written by Auryen posted in various inns. You can grab one of those and trigger the mini-quest to go talk to him. Or, once you reach level 5, you will get a letter from him via courier anyway, inviting you to come talk about the relic hunter position with him. If you choose this option, your initial relic fetching objectives will be slightly different. You will not be asked to go to Helgen in this scenario, so you'll need to do that on your own.
+If you do _not_ want to run the Relic Hunter start, then you have a few different options for launching the initial LOTD quest.
 
-Also, this path does not give you instant access to the Safehouse.
+1. You should see notices from Auryen available in inns, typically at the counter where the innkeeper will be, labeled "Seeking treasure hunters". You can pick up one of these notices to get the pointer to go talk to Auryen.
+2. Auryen will send you a letter directly inviting you to come speak to him, if you sell any museum-displayable object to a merchant. This is not level-dependent.
+3. If you're in Solitude, you can simply walk into the museum's front entrance. You'll immediately see Auryen, and you can talk to him to start the quest.
 
-Choose whichever route you want.
+Choose whichever route you want. Note that any of the options for a playthrough that doesn't start with the Relic Hunter start means you will not get immediate access to the Safehouse.
 
 ## Midwood Isle
 

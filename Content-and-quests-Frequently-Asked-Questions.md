@@ -1,5 +1,9 @@
 This page covers general Frequently Asked Questions not covered by other guides pages.
 
+## "Can I play Tuxborn without being the Dragonborn?"
+
+Yes. But be aware that several of our mods actively expect you to be the Dragonborn. And at minimum, to play through the main quest up through finishing The Way of The Voice. So if you don't launch the main quest, you'll be blocked out of some content, and other content may make much less narrative sense even if you can launch it.
+
 ## "I've never run Legacy of the Dragonborn before. What's this mod about?"
 
 Legacy of the Dragonborn adds a museum to Solitude, and has the following notable features:
@@ -14,7 +18,7 @@ Legacy of the Dragonborn adds a museum to Solitude, and has the following notabl
 
 ## "Do I have to run Legacy of the Dragonborn in Tuxborn? What will I miss if I don't?"
 
-No. Legacy is a core feature of our modlist, but it is _not_ required. If you don't take steps to launch Legacy of the Dragonborn yourself (such as via the Relic Hunter Alternate Start), Auryen, the museum curator, will eventually send you a letter inviting you to contact him. You are, however, free to ignore this if you don't want to play the mod.
+LOTD is a core feature of our modpack, but it is _not_ required. If you don't take steps to launch Legacy of the Dragonborn yourself (such as via the Relic Hunter Alternate Start), Auryen, the museum curator, will eventually send you a letter inviting you to contact him. You are, however, free to ignore this if you don't want to play the mod.
 
 Aside from the Legacy features listed above, the only other thing you'd miss out on by not running it is additional commentary available through two of the followers in our load order, the modded Lydia, and Remiel.
 

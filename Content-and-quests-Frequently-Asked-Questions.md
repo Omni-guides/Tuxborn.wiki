@@ -104,7 +104,7 @@ These are removed by the Simonrim mods we're running.
 
 ## "But I really like crafting! Are there any other ways to fortify my skill at that?"
 
-Two known ways that you can still use to fortify that skill are:
+Two known ways that you can still use to fortify crafting skills are:
 
 * The Deck of Builders in Legacy of the Dragonborn, which will give you +10 to Smithing, Alchemy, and Enchanting
 * The Forgemaster's Fingers, which in many circumstances you'll need to retrieve in order to become Blood-Kin to the Orcs, and which will still work to fortify your smithing

@@ -1,4 +1,4 @@
-**Installation and Config Guides:** [[Other PC Handhelds]]
+**Installation and Config Guides:** [[Other PC Handhelds]] | [[Save‐safe]]
 
 ***
 

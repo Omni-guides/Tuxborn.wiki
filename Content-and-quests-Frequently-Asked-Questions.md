@@ -74,7 +74,11 @@ Mods known to be in this category are:
 * Wyrmstooth
 
 ## Armor and weapons
-## "Is there a way to hide my helmet in Tuxborn?"
+### "What custom armor and weapons are available in Tuxborn?"
+
+Have a look at the [[Armor and weapons available in Tuxborn]] page.
+
+### "Is there a way to hide my helmet in Tuxborn?"
 
 Not at this time.
 

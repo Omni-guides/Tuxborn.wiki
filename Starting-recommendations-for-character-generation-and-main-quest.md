@@ -202,6 +202,10 @@ So balance out a) how much difficulty you want, b) how many followers you feel l
 
 There are several followers easily recruitable within range of Whiterun, to help you make that call. Look on the [[Followers available in Tuxborn]] page for more details.
 
+## Places to avoid if you're a low level character
+
+* The Cemetary Homestead near Falkreath, as that will kick off a quest you'll be stuck in until you finish it, and that quest is _not_ recommended for under level 25. Over level 25 is better. So since Falkreath is a common area to visit as a low level character (e.g., if you're heading over to pick up the thaneship), be wary of that particular location until you're ready to tackle it.
+
 ## Credits
 
 Thanks to the following players on #txbn-general:

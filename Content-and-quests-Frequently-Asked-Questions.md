@@ -52,6 +52,10 @@ Aside from the Legacy features listed above, the only other thing you'd miss out
 
 Moonpath _is_ actually in our load order, but not as a standalone mod. It's included with Legacy of the Dragonborn. You'll need to run LOTD if you want to run Moonpath.
 
+## "Where's the Orc I need to talk to launch Project AHO? I don't see him by Mixwater Mill?"
+
+We have the mod that adjusts the start of Project AHO. You will need to go talk to the innkeeper in Kynesgrove to launch it, and get a pointer to find the suspicious Orc lurking in the area.
+
 ## "I'm not a fan of a specific mod in your load order. Do I have to play it?"
 
 Some of our mods will not start automatically, and therefore they are easy to avoid if you don't want to run them.
@@ -93,3 +97,4 @@ If you're on a PC and playing with keyboard and mouse, this means your E key. If
 Thanks to the following users on #txbn-general for suggestions as to what to add to this page:
 
 * TSP, for the info about LOTD performance
+* Arlemy, for suggesting the Anniversary Edition and Thieves Guild requirement questions

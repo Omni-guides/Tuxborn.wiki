@@ -46,11 +46,26 @@ But if you don't want to play the mod, you should either just not read the note,
 
 ## "I'm not a fan of some other mod in your load order. Do I have to play it?"
 
-Some of our mods will not start automatically, and therefore they are easy to avoid if you don't want to run them.
+Some of our mods will not start automatically, and therefore they are easy to avoid if you don't want to run them. Mods known to be in this category are:
 
-Others do have automatic starts (such as Clockwork, noted above). For mods in that category, unfortunately, we do not have a way for you to avoid those starts. Our best recommendation for you at this time is to not play past the automatic start point. In some cases, this will simply mean ignoring a courier or other messenger that comes looking for you. In others, it may mean you'll have to play through an initial scene or confrontation.
+* Carved Brink
+* Falskaar
+* Project AHO
+
+Others do have automatic starts (such as Clockwork, noted above). As with Clockwork, we do not have a way for you to avoid those starts. Our best recommendation for you at this time is to not play past the automatic start point. In some cases, this will simply mean ignoring a courier or other messenger that comes looking for you. In others, it may mean you'll have to play through an initial scene or confrontation.
 
 Either way this will, unfortunately, mean you'd have a permanently unfinished objective in your journal, and we do not have a way for you to hide or remove an unfinished objective at this time.
+
+Mods known to be in this category are:
+
+* Beyond Reach
+* Glenmoril
+* Legacy of the Dragonborn
+* Meridia's Order
+* Midwood Isle
+* Vigilant
+* Warden of the Coast
+* Wyrmstooth
 
 ## "Is there a way to hide my helmet in Tuxborn?"
 

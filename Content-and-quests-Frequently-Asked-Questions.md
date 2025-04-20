@@ -4,7 +4,7 @@ This page covers general Frequently Asked Questions not covered by other guides 
 
 Technically, yes. But be aware that several of our mods actively expect you to be the Dragonborn. And at minimum, to play through the main quest up through finishing The Way of The Voice. So if you don't launch the main quest, you'll be blocked out of some content, and other content may make much less narrative sense even if you can launch it.
 
-Thus, playing without ever launching the main quest is not recommended. For some additional recommendations on when to start the main quest, consult that section of the [[Starting-recommendations-for-character-generation-and-main-quest]] page.
+Thus, playing without ever launching the main quest is not recommended. For some additional recommendations on when to start the main quest, consult that section of the [[Starting recommendations for character generation and main quest]] page.
 
 ## "I've never run Legacy of the Dragonborn before. What's this mod about?"
 

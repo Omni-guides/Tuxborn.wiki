@@ -110,6 +110,14 @@ The same way you would normally do so in vanilla Skyrim, but _hold down_ on the 
 
 If you're on a PC and playing with keyboard and mouse, this means your E key. If you're playing with a controller or on a handheld device, this means your A button.
 
+## "How do I adjust the first person FOV settings?"
+
+Look in the "Tuxborn - Settings" section of MO2 for SSEDisplayTweaks.ini and adjust the relevant value in that file. You need that copy of the file specifically, not the one in the mod's own directory. The one in Tuxborn - Settings takes precedence.
+
+## "How do I remove the FPS cap?"
+
+See previous question. You want SSEDisplayTweaks.ini for this, too.
+
 ## Credits
 
 Thanks to the following users on #txbn-general for suggestions as to what to add to this page:

@@ -28,6 +28,10 @@ Once you get your character design the way you want it, if you want to do so, yo
 
 Deck/Handheld/Controller players, you can do that on the RaceMenu Presets tab with your right stick.
 
+Look in this location for your newly saved preset file:
+
+`/overwrite/SKSE/Plugins/CharGen/Presets`
+
 ### Finishing and naming your character
 
 Our main install guide already warns you about additional steps you should take to make RaceMenu work correctly if you're going to run a BFCO profile. Be sure to follow the guide's recommendations on that.

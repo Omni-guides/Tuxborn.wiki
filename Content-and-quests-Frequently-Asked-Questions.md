@@ -38,11 +38,11 @@ LOTD is a core feature of our modpack, but it is _not_ required. If you don't ta
 
 LOTD is almost entirely self-contained, aside from its support for many other mods to give them display space in the museum. So aside from the features listed above, the only other thing you'd miss out on by not running it is additional commentary available through two of the followers in our load order: the modded Lydia, and Remiel.
 
+## Other mods
 ### "I want to play Moonpath to Elsweyr, but I don't see it in your load order...?"
 
-Moonpath _is_ actually in our load order, but not as a standalone mod. It's included with Legacy of the Dragonborn. You'll need to run LOTD if you want to run Moonpath.
+Moonpath _is_ actually in our load order, but not as a standalone mod. It's included with Legacy of the Dragonborn, as noted above. You'll need to run LOTD if you want to run Moonpath.
 
-## Other mods
 ### "I don't like the Clockwork mod in your load order. Do I have to play it?"
 
 This mod auto-starts, and there's no way around that. You'll be attacked out of the blue by an NPC named Isidor at level 5. He'll have a note on him from another NPC named Camilla (not the one in Riverwood, an NPC unique to this mod).

@@ -58,9 +58,7 @@ We use the Simplest Horses mod to let you manage your horse, and it has a hotkey
 
 If you use the hotkey while you are _not_ looking at your horse, it will toggle the horse between Wait and Follow. If your horse is not actually near you at the time, and you are toggling to the Follow state, this doubles as a way to summon it to you. It will run to come find you.
 
-To get your horse back to you more quickly, try holding down on the H key for an immediate teleport.
-
-Note also that if you toggle to the Wait state, your horse will stay in that exact location until you either mount up and ride someplace else, or toggle it back to Follow. So if you happen to fast travel someplace else and then realize you've misplaced your horse, it might be because you told it to wait somewhere and it's still waiting. Try to toggle back to Follow to get it to come back to you. 
+Note also that if you toggle to the Wait state, your horse will stay in that exact location until you either mount up and ride someplace else, or toggle it back to Follow. So if you happen to fast travel someplace else and then realize you've misplaced your horse, it might be because you told it to wait somewhere and it's still waiting. Try to toggle back to Follow to get it to come back to you. To get your horse back to you more quickly, try holding down on the H key for an immediate teleport.
 
 If you play on a Steam Deck or other handheld, we recommend you map H to one of your available buttons. If your device is capable of letting you do so, we also recommend setting up a custom menu that you can use to include such hotkeys. Steam Deck players may wish to set up a menu to be triggered off one or the other of the Deck's two trackpads.
 

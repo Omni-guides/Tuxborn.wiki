@@ -42,6 +42,10 @@ So don't be afraid to give it a try! But also, if you do run into performance is
 
 For best Steam Deck performance, we recommend that Deck players choose the Tuxborn - Deck or TuxBFCO - Deck profiles.
 
+## "Where is the Legacy of the Dragonborn museum?"
+
+As noted above, it's in Solitude, next door to the Blue Palace. If you're looking in the direction of the Blue Palace, the museum is on the right. Look for the gate with the huge dragon head over it.
+
 ## "How do I know which objects are displayable in the LOTD museum?"
 
 Many objects in the game will have an extra symbol displayed on them in your inventory, or when you view the item directly. This symbol looks like a dragon head, and it signals that the item is one you can display in the museum.

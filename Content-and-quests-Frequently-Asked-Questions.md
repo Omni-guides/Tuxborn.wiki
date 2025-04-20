@@ -59,6 +59,7 @@ Either way this will, unfortunately, mean you'd have a permanently unfinished ob
 Mods known to be in this category are:
 
 * Beyond Reach
+* Clockwork
 * Glenmoril
 * Legacy of the Dragonborn
 * Meridia's Order

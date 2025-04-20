@@ -59,3 +59,9 @@ The hotkey can be set to something else if you prefer, on the MCM for Simplest H
 The same way you would normally do so in vanilla Skyrim, but _hold down_ on the button or key, rather than just clicking it.
 
 If you're on a PC and playing with keyboard and mouse, this means your E key. If you're playing with a controller or on a handheld device, this means your A button.
+
+## Credits
+
+Thanks to the following users on #txbn-general for suggestions as to what to add to this page:
+
+* TSP, for the info about LOTD performance

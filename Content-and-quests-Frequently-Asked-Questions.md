@@ -44,6 +44,8 @@ If you use the hotkey while you are _not_ looking at your horse, it will toggle 
 
 If you play on a Steam Deck or other handheld, we recommend you map H to one of your available buttons. If your device is capable of letting you do so, we also recommend setting up a custom menu that you can use to include such hotkeys. Steam Deck players may wish to set up a menu to be triggered off one or the other of the Deck's two trackpads.
 
+The hotkey can be set to something else if you prefer, on the MCM for Simplest Horses.
+
 ## "How do I dismount from my horse?"
 
 The same way you would normally do so in vanilla Skyrim, but _hold down_ on the button or key, rather than just clicking it.

@@ -122,6 +122,18 @@ Look in the "Tuxborn - Settings" section of MO2 for SSEDisplayTweaks.ini and adj
 
 See previous question. You want SSEDisplayTweaks.ini for this, too.
 
+## "Is there a camping mod in Tuxborn?"
+
+Since Tuxborn requires the Anniversary Edition Skyrim content, we include the Camping Creation that comes with that. We do not have any other standalone camping mod.
+
+So if you want to make campsites as part of your playthrough, the AE Camping functionality is your initial option. This will allow you to make camping supplies at any forge, if you have a piece of leather and three pieces of firewood. Camping supplies can then be activated in many places in the world, and using them will create a campsite for you that includes a lean-to shelter you can sleep in, a crate to sit on, and a campfire. Your campsite will also be given a fast travel marker you can use to return to it, if needed.
+
+You can then break camp whenever you need to.
+
+Note that camping supplies are one use only. As soon as you use a set of camping supplies to make a camp, any previous camp you might have set up will be removed. So you will need to keep making new camping supplies. Players running Survival Mode, keep in mind that camping supplies are _heavy_, so if your Survival Mode includes limiting your carry weight, account for this.
+
+A much better camping option is available, however, via Legacy of the Dragonborn. See the "Rains' Shelter" section of the [[Player homes available in Tuxborn]] page for more details.
+
 ## Credits
 
 Thanks to the following users on #txbn-general for suggestions as to what to add to this page:

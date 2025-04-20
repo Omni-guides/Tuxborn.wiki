@@ -6,7 +6,7 @@ Overall, there are a whole lot of custom followers available in Tuxborn, several
 
 This list is _definitely_ not exhaustive, but I'll try to keep it as up to date as possible.
 
-## A few general best practices for custom followers
+## Best practices for followers
 
 Let's start with a few notes on general best practices with followers.
 

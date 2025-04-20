@@ -18,6 +18,12 @@ Legacy of the Dragonborn adds a museum to Solitude, and has the following notabl
 * An airship, the Dev Aveza, which you'll receive after running Moonpath to Elsweyr
 * A wide variety of artifacts brought in from previous Elder Scrolls games
 
+## "I want to run Legacy of the Dragonborn, but I'm concerned about its performance. How does it perform in Tuxborn?"
+
+We have taken explicit steps to make LOTD perform well in all our supported platforms, especially the Steam Deck. Our load order has been curated with this specific goal in mind.
+
+So don't be afraid to give it a try! But also, if you do run into performance issues, _please inform our devs_, so that they can work to address them for a future release.
+
 ## "Do I have to run Legacy of the Dragonborn in Tuxborn? What will I miss if I don't?"
 
 LOTD is a core feature of our modpack, but it is _not_ required. If you don't take steps to launch Legacy of the Dragonborn yourself (such as via the Relic Hunter Alternate Start), Auryen, the museum curator, will eventually send you a letter inviting you to contact him. You are, however, free to ignore this if you don't want to play the mod.

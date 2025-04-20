@@ -7,6 +7,10 @@ Technically, yes. But be aware that several of our mods actively expect you to b
 
 Thus, playing without ever launching the main quest is not recommended. For some additional recommendations on when to start the main quest, consult that section of the [[Starting recommendations for character generation and main quest]] page.
 
+### "If I can't really avoid running the main quest, can I at least delay it?"
+
+Yes. Given that Tuxborn does raise the general difficulty level of the game, this might even be desirable. You might want to doublecheck what mods you're interested in require you to run through The Way of the Voice, and what their other requirements are, and take that into account as you plan your playthrough. See the [[Starting various quests in Tuxborn]] page for further details.
+
 ## Legacy of the Dragonborn 
 ### "I've never run Legacy of the Dragonborn before. What's this mod about?"
 
@@ -89,7 +93,7 @@ If you are playing on a non-BFCO profile, standard Skyrim functionality should w
 
 If you are playing on a BFCO profile, the same methods should work, but you have to hold down on the key or thumbstick, rather than just clicking them. A short press will lock onto a target, a longer press will change your camera view.
 
-## "How do I get my horse to stop following me everywhere? Or summon it?"
+### "How do I get my horse to stop following me everywhere? Or summon it?"
 
 We use the Simplest Horses mod to let you manage your horse, and it has a hotkey that controls several basic functions for it. This hotkey is set to H by default.
 
@@ -101,7 +105,7 @@ If you play on a Steam Deck or other handheld, we recommend you map H to one of 
 
 The hotkey can be set to something else if you prefer, on the MCM for Simplest Horses.
 
-## "How do I dismount from my horse?"
+### "How do I dismount from my horse?"
 
 The same way you would normally do so in vanilla Skyrim, but _hold down_ on the button or key, rather than just clicking it.
 

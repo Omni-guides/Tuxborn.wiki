@@ -20,7 +20,7 @@ We're running the mod Thieves Guild Requirements. This sets a few preliminary re
 
 You can see the requirements in the mod's MCM under System -> Mod Configuration in your game menu. You should see three settings, one for how high your Sneak needs to be, one for pickpocketing, and one for stealing. These can all be adjusted if you aren't content with the default values.
 
-Note also that the requirement for stealing is set to 250, but that means "an item worth 250 septims, not 250 items".
+Note also that the requirement for stealing is set to 250, but that means "an item worth 250 septims", not "250 items".
 
 ## "I've never run Legacy of the Dragonborn before. What's this mod about?"
 

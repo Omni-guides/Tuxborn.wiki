@@ -94,7 +94,7 @@ If you do _not_ want to run the Relic Hunter start, then any of these methods wi
 
 1. You should see notices from Auryen available in inns, typically at the counter where the innkeeper will be, labeled "Seeking treasure hunters". You can pick up one of these notices to get the pointer to go talk to Auryen.
 2. Auryen will send you a letter directly inviting you to come speak to him, if you sell any museum-displayable object to a merchant. This is not level-dependent.
-3. If you're in Solitude, you can simply walk into the museum's front entrance. You'll immediately see Auryen, and you can talk to him to start the quest.
+3. If you're in Solitude, you can simply walk into the museum's front entrance. You'll immediately see Auryen, once you go through the door of the main building. You can talk to him to start the quest.
 
 Choose whichever route you want. Note that any of the options for a playthrough that doesn't start with the Relic Hunter start means you will not get immediate access to the Safehouse.
 

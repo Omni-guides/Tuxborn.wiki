@@ -124,6 +124,8 @@ Recruiting Gore requires you to go to Peak's Shade Tower, where you'll need to r
 
 Gore has a dialogue option you can take regarding getting separated, which will set up a Summon Gore power for you.
 
+He's on record as having a habit of showing up for major main quest plot points unannounced, even if you don't have him actively following you at the time! This is by design, as per his creator.
+
 Lastly, note that while Gore is a very well-developed character, he also has certain known character flaws which may or may not be dealbreakers for you if you choose to run him.
 
 <details>

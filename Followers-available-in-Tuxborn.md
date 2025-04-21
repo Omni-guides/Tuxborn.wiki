@@ -340,7 +340,7 @@ He is not trainable per se, but he has a wide variety of options to influence hi
 
 <details>
 <summary>A very noteworthy spoiler along those lines...</summary>
-In particular, Xelzaz can serve as a free source of Cure Disease potions to treat the nerf that hits you if you "die" as part of Shades of Mortality. He _will_ notice if you're under the effect of the nerf, and he'll offer to make you a potion to help. This makes Xelzaz arguably a very important follower to have!
+In particular, Xelzaz can serve as a free source of Cure Disease potions to treat the nerf that hits you if you "die" as part of Shades of Mortality. He <i>will</i> notice if you're under the effect of the nerf, and he'll offer to make you a potion to help. This makes Xelzaz arguably a very important follower to have!
 </details>
 
 It is recommended to pick up Xel early in your playthrough if you want to run him, specifically because he does have so much available commentary on game events. And because of this, allow yourself a few extra seconds after notable game events to see if Xelzaz has something to say! You may miss out on commentary if you try to proceed too quickly, go through a door into another zone, etc.

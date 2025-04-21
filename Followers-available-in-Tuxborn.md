@@ -32,7 +32,7 @@ UMF includes a "Check" command that should port any missing followers it knows a
 
 There are certain points in the vanilla game, as well as in the various quest mods included in Tuxborn's load order, that expect you to _not_ have any followers with you. And since several of the followers in our load order have custom AI, they will very likely follow you into such content anyway. This may break your RP immersion.
 
-So be mindful of this, and dismiss followers as necessary when you want to run such content.
+So be mindful of this, and dismiss followers as necessary when you want to run such content. Note that Auri in particular has been reported to be _particularly_ prone to following you into such content. So if you favor Auri as a follower, be aware of this.
 
 Content known to be a risk of this includes:
 
@@ -336,7 +336,12 @@ If you want to run the Thieves Guild and/or the Dark Brotherhood, Xel does not a
 
 Meanwhile, he _has_ been reported to be hostile to your siding with the vampires in Dawnguard. So if you want to run that plot path, expect him to likely leave you.
 
-He is not trainable per se, but he has a wide variety of options to influence his behavior, and he can make certain valuable items for you.
+He is not trainable per se, but he has a wide variety of options to influence his behavior, and he can make certain valuable items for you. 
+
+<details>
+<summary>A very noteworthy spoiler along those lines...</summary>
+In particular, Xelzaz can serve as a free source of Cure Disease potions to treat the nerf that hits you if you "die" as part of Shades of Mortality. He _will_ notice if you're under the effect of the nerf, and he'll offer to make you a potion to help. This makes Xelzaz arguably a very important follower to have!
+</details>
 
 It is recommended to pick up Xel early in your playthrough if you want to run him, specifically because he does have so much available commentary on game events. And because of this, allow yourself a few extra seconds after notable game events to see if Xelzaz has something to say! You may miss out on commentary if you try to proceed too quickly, go through a door into another zone, etc.
 

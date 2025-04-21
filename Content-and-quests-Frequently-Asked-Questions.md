@@ -38,6 +38,14 @@ LOTD is a core feature of our modpack, but it is _not_ required. If you don't ta
 
 LOTD is almost entirely self-contained, aside from its support for many other mods to give them display space in the museum. So aside from the features listed above, the only other thing you'd miss out on by not running it is additional commentary available through two of the followers in our load order: the modded Lydia, and Remiel.
 
+### "How do I start Legacy of the Dragonborn?"
+
+We cover this on the [[How to start various quests in Tuxborn]] page.
+
+### "How do I get the Safehouse?"
+
+Consult the Safehouse section of the [[Player homes available in Tuxborn]] page.
+
 ## Other mods
 ### "I want to play Moonpath to Elsweyr, but I don't see it in your load order...?"
 
@@ -86,6 +94,12 @@ Have a look at the [[Armor and weapons available in Tuxborn]] page.
 ### "Is there a way to hide my helmet in Tuxborn?"
 
 Not at this time.
+
+## Player homes
+
+### "What player homes are available in Tuxborn?"
+
+We have a running list on the [[Player homes available in Tuxborn]] page.
 
 ## Shades of Mortality
 

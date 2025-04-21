@@ -47,6 +47,11 @@ We cover this on the [[How to start various quests in Tuxborn]] page.
 Consult the Safehouse section of the [[Player homes available in Tuxborn]] page.
 
 ## Other mods
+
+### "What quest mods do you have in your load order?"
+
+Quite a few. Legacy of the Dragonborn is our centerpiece, but we include several other quest mods both large and small. Our [Load Order Library](https://loadorderlibrary.com/lists/tuxborn) has not yet been fully updated to match our release version, but in terms of the large and small quest content mods, it is essentially accurate. Bookmark that page for later, so you'll see when it's updated to match our release build.
+
 ### "I want to play Moonpath to Elsweyr, but I don't see it in your load order...?"
 
 Moonpath _is_ actually in our load order, but not as a standalone mod. It's included with Legacy of the Dragonborn, as noted above. You'll need to run LOTD if you want to run Moonpath.

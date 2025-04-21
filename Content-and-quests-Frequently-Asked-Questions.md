@@ -100,6 +100,16 @@ Have a look at the [[Armor and weapons available in Tuxborn]] page.
 
 Not at this time.
 
+## Followers
+
+### "What custom followers are available in Tuxborn?"
+
+We have an overview of followers on the [[Followers available in Tuxborn]] page.
+
+### "Auri's mod page says the marker for her pod should be on my map, but I don't see it. How can I find her pod?"
+
+Our load order means that the marker for her pod will not be auto-discovered. For pointers as to how to find her, look at the Auri section of the Followers link given above.
+
 ## Player homes
 
 ### "What player homes are available in Tuxborn?"

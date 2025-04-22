@@ -8,6 +8,14 @@ Characters under level 25 should _not_ enter this location yet, as Gravewind wil
 
 So since Falkreath is a common area to visit as a low level character (e.g., if you're heading over to pick up the thaneship), be wary of that particular location until you're ready to tackle it.
 
+## Clockwork
+
+Clockwork auto-launches at level 5, with the NPC Isidor who'll attack you out of the blue and provide you with the initial pointer to launch Clockwork's quest.
+
+However, doing so at that point is _not_ recommended. Clockwork will lock you into its plot once you launch it, and you will not be able to return to the main Skyrim worldspace until you're done with it. You should plan in advance for this. Build up a stock of supplies, especially if you're playing Survival Mode.
+
+And advance your Smithing at least far enough to be able to craft Dwarven items. This will help you a _lot_ in Clockwork.
+
 ## Moon and Star
 
 Moon and Star can be launched as early as level 10. However, we recommend a later start on this mod, or at the very least, pacing your progress through it so that you finish it at a higher level. The final boss you'll fight in this mod would be very challenging for lower level characters.

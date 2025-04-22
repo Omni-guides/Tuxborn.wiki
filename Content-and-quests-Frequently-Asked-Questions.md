@@ -27,6 +27,14 @@ RAE changes the access to Myrwatch. In addition to having the Flames spell, the 
 
 We're running the CC Farming mod which significantly changes the plot surrounding Goldenhills Plantation. See the [[Player homes available in Tuxborn]] page and the [[How to start various quests in Tuxborn]] page for additional details.
 
+### "I wanted to run the In the Shadows plot, but Proventus doesn't have a prompt for it!"
+
+RAE makes two changes to this: it wants you to finish the Thieves Guild plotline first, _and_ it sets a level requirement. Either or both of these can be adjusted in the MCM.
+
+### "I ran In the Shadows, but got a Bow of Obfuscation instead...?"
+
+_This_ is because of Legacy of the Dragonborn's patches. Legacy has its own version of the Bow of Shadows, so it swapped out the one given at the end of the AE plot for a renamed artifact. The Bow of Obfuscation will still function as per the AE version of the Bow of Shadows. But if you want the artifact actually named Bow of Shadows, you'll need to run LOTD and get fairly far into its plotline in order to get that version of the bow.
+
 ### "Why can't I find the Studded Dragonscale Armor at Yorgrim Overlook? I launched the plot!"
 
 RAE makes it so that you have to be at least level 50, _and_ have Dragon smithing unlocked, in order for the armor to actually spawn.

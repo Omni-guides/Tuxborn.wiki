@@ -13,6 +13,10 @@ Yes. Given that Tuxborn does raise the general difficulty level of the game, thi
 
 ## Anniversary Edition content changes
 
+### "Why is the family at Goldenhills Plantation still alive?"
+
+We're running the CC Farming mod which significantly changes the plot surrounding Goldenhills Plantation. See the [[Player homes available in Tuxborn]] page and the [[How to start various quests in Tuxborn]] page for additional details.
+
 ### "I wanted to run the Sunder & Wraithguard quest, but can't find it."
 
 That quest is disabled in our load order by Legacy of the Dragonborn patches, and because we have the Tools of Kagrenac mod in our load order as well. So if you want Sunder and Wraithguard, you'll need to run the Tools of Kagrenac mod.

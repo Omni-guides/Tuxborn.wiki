@@ -1,6 +1,6 @@
 This page contains recommendations for things you should specifically _not do_ if you are a low level character.
 
-## Don't enter the Cemetery Homestead in Falkreath Hold
+## The Cemetery Homestead in Falkreath Hold
 
 Just a bit to the west of Auri's Pod, there is a location called Cemetery Homestead. This location is where you kick off the Gravewind mod.
 
@@ -8,7 +8,7 @@ Characters under level 25 should _not_ enter this location yet, as Gravewind wil
 
 So since Falkreath is a common area to visit as a low level character (e.g., if you're heading over to pick up the thaneship), be wary of that particular location until you're ready to tackle it.
 
-## Do not launch Project AHO
+## Project AHO
 
 Our load order contains the page that makes kicking off Project AHO a thing you can do at your own pace, by talking to the innkeeper in Kynesgrove.
 

@@ -8,6 +8,12 @@ Characters under level 25 should _not_ enter this location yet, as Gravewind wil
 
 So since Falkreath is a common area to visit as a low level character (e.g., if you're heading over to pick up the thaneship), be wary of that particular location until you're ready to tackle it.
 
+## Moon and Star
+
+Moon and Star can be launched as early as level 10. However, we recommend a later start on this mod, or at the very least, pacing your progress through it so that you finish it at a higher level. The final boss you'll fight in this mod would be very challenging for lower level characters.
+
+Level 30 or higher would put you in a good position to take on Moon and Star's final boss.
+
 ## Project AHO
 
 Our load order contains the page that makes kicking off Project AHO a thing you can do at your own pace, by talking to the innkeeper in Kynesgrove.

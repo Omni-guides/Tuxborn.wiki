@@ -22,6 +22,10 @@ However, doing so under level 20 or so is still not recommended. Project AHO wil
 
 The major area you'll explore at the height of AHO's plot, however, will be extremely challenging for lower level characters. At least level 20 is recommended, if not higher.
 
+## Wyrmstooth
+
+Like Moon and Star, Wyrmstooth can be launched as early as level 10. However, characters at that level will probably find Wyrmstooth content a bit much. The mod _does_ give you four NPCs who'll help you in combat, in addition to whatever followers you may have already. This _does_ help your chances of survival. But if you'd rather actually kill Wyrmstooth opponents yourself rather than relying on your squad to do it for you, we recommend a bit more preparation. Mid-20's or higher for level should suit you well.
+
 ## Credits
 
 Thanks to the following #txbn-general regulars for contributing ideas:

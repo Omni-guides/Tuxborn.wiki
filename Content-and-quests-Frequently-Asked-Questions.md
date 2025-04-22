@@ -21,7 +21,7 @@ Hendraheim's plot launch is delayed in our load order to level 25, due to RAE.
 
 ### "Why can't I get into Myrwatch? I have the Flames spell!"
 
-RAE changes the access to Myrwatch. In addition to having the Flames spell, the seal on the order also now checks how much Magicka you have. It won't let you in unless your Magicka is at least 350.
+RAE changes the access to Myrwatch. In addition to having the Flames spell, the seal on the entrance also now checks how much Magicka you have. It won't let you in unless your Magicka is at least 350.
 
 ### "Why is the family at Goldenhills Plantation still alive?"
 

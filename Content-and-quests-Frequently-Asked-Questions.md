@@ -17,6 +17,10 @@ We're running a few mods that have a lot of impact on various parts of the Anniv
 
 In short, if something you're familiar with in Anniversary Edition content isn't behaving the way you expect it to, the RAE mod is probably responsible. There _are_ exceptions to this, though, as noted below.
 
+### "But I _want_ the high level stuff!"
+
+We hear you. It _is_ shiny stuff. If you want to revert any part of RAE's changes back to original AE requirements, review its MCM and adjust settings accordingly.
+
 ### "Why can't I run the plot to get Hendraheim yet? I wanted that for one of my first houses!"
 
 Hendraheim's plot launch is delayed in our load order to level 25, due to RAE.

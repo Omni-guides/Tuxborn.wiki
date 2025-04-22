@@ -11,6 +11,16 @@ Thus, playing without ever launching the main quest is not recommended. For some
 
 Yes. Given that Tuxborn does raise the general difficulty level of the game, this might even be desirable. You might want to doublecheck what mods you're interested in require you to run through The Way of the Voice, and what their other requirements are, and take that into account as you plan your playthrough. See the [[Starting recommendations for character generation and main quest]] page for tips on levels for running Bleak Falls Barrow and fighting Mirmulnir, and also the [[How to start various quests in Tuxborn]] page, for further details.
 
+## Anniversary Edition content changes
+
+### "I wanted to run the Sunder & Wraithguard quest, but can't find it."
+
+That quest is disabled in our load order by Legacy of the Dragonborn patches, and because we have the Tools of Kagrenac mod in our load order as well. So if you want Sunder and Wraithguard, you'll need to run the Tools of Kagrenac mod.
+
+### "I ran The Gray Cowl Returns, but didn't get the Gray Cowl of Nocturnal at the end, what happened?"
+
+We have the 10th anniversary edition of the Gray Cowl of Nocturnal mod, and patches that make that version of the Gray Cowl take precedence over the one that appears at the end of the AE plot. Run the mod plot to get the Gray Cowl.
+
 ## Legacy of the Dragonborn 
 ### "I've never run Legacy of the Dragonborn before. What's this mod about?"
 

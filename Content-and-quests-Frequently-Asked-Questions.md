@@ -17,6 +17,10 @@ Yes. Given that Tuxborn does raise the general difficulty level of the game, thi
 
 We're running the CC Farming mod which significantly changes the plot surrounding Goldenhills Plantation. See the [[Player homes available in Tuxborn]] page and the [[How to start various quests in Tuxborn]] page for additional details.
 
+### "Why can't I find the Studded Dragonscale Armor at Yorgrim Overlook? I launched the plot!"
+
+You have to be at least level 50, _and_ have Dragon smithing unlocked, in order for the armor to actually spawn. This is because of the Rebalancing Anniversary Edition mod we're running. If you want the armor sooner, this can be adjusted in the MCM for RAE on the Mod Configuration menu in your game.
+
 ### "I wanted to run the Sunder & Wraithguard quest, but can't find it."
 
 That quest is disabled in our load order by Legacy of the Dragonborn patches, and because we have the Tools of Kagrenac mod in our load order as well. So if you want Sunder and Wraithguard, you'll need to run the Tools of Kagrenac mod.

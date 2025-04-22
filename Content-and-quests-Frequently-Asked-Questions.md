@@ -13,6 +13,16 @@ Yes. Given that Tuxborn does raise the general difficulty level of the game, thi
 
 ## Anniversary Edition content changes
 
+### "Why can't I run the plot to get Hendraheim yet? I wanted that for one of my first houses!"
+
+Hendraheim's plot launch is delayed in our load order to level 25, due to the Rebalancing Anniversary Edition mod in our load order. The level requirement can be adjusted in the MCM if you want Hendraheim sooner.
+
+### "Why can't I get into Myrwatch? I have the Flames spell!"
+
+Rebalancing Anniversary Edition changes the access to Myrwatch. In addition to having the Flames spell, the seal on the order also now checks how much Magicka you have. It won't let you in unless your Magicka is at least 350.
+
+This can also be adjusted in the MCM for Rebalancing Anniversary Edition.
+
 ### "Why is the family at Goldenhills Plantation still alive?"
 
 We're running the CC Farming mod which significantly changes the plot surrounding Goldenhills Plantation. See the [[Player homes available in Tuxborn]] page and the [[How to start various quests in Tuxborn]] page for additional details.

@@ -33,7 +33,7 @@ RAE makes two changes to this: it wants you to finish the Thieves Guild plotline
 
 ### "I ran In the Shadows, but got a Bow of Obfuscation instead...?"
 
-This is because of Legacy of the Dragonborn's patches. Legacy has its own version of the Bow of Shadows, so it swapped out the one given at the end of the AE plot for a renamed artifact. The Bow of Obfuscation will still function as per the AE version of the Bow of Shadows. But if you want the artifact actually named Bow of Shadows, you'll need to run LOTD and get fairly far into its plotline in order to get that version of the bow.
+This is because of Legacy of the Dragonborn's patches. Legacy has its own version of the Bow of Shadows, so it swapped out the one given at the end of the AE plot for a renamed artifact. The Bow of Obfuscation will still function as per the AE version of the Bow of Shadows. But if you want the artifact actually named Bow of Shadows, you'll need to run LOTD and get fairly far into its plotline in order to get that version of the bow. Note also that LOTD's version of the Bow of Shadows does behave slightly differently than the AE bow, so even if you have both of them, they are not identical. Also, both should be displayable in the museum.
 
 ### "Why can't I find the Studded Dragonscale Armor at Yorgrim Overlook? I launched the plot!"
 

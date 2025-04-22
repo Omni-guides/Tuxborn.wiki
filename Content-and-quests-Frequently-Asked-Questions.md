@@ -15,6 +15,8 @@ Yes. Given that Tuxborn does raise the general difficulty level of the game, thi
 
 We're running a few mods that have a lot of impact on various parts of the Anniversary Edition. The most significant one of these is Rebalancing Anniversary Edition, which changes the level requirements for a _lot_ of the AE content, and in a couple of cases adds other requirements as well. Anything that the RAE mod impacts can generally be adjusted in its MCM, on the Mod Configuration menu in your game. The overall goal of this mod is to do exactly what it says on the tin: add a bit of balance to the AE content, and spread it out some so that you don't front-load your playthrough with a lot of high-level stuff.
 
+In short, if something you're familiar with in Anniversary Edition content isn't behaving the way you expect it to, the RAE mod is probably responsible. There _are_ exceptions to this, though, as noted below.
+
 ### "Why can't I run the plot to get Hendraheim yet? I wanted that for one of my first houses!"
 
 Hendraheim's plot launch is delayed in our load order to level 25, due to RAE.

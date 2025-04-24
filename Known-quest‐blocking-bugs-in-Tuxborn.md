@@ -14,4 +14,12 @@ The known workaround for this problem is to open up the console and enter the fo
 
 `setstage MS05KingOlafsFestival 200`
 
+### Arena Fan's body doesn't spawn if you're trying to find the Dwarven Mail
+
+This is for the AE quest that lets you get the Dwarven Mail, and this is another one that's known to happen in vanilla AE, not just in Tuxborn. The issue is that if you want to get the Dwarven Mail as part of the AE content, the body of the NPC you're supposed to find often just does not spawn.
+
+In our particular load order, you don't actually _have_ to find the Arena Fan's body, you can go straight to Bthalft and kill the Orc there instead if you want to get this armor.
+
+See the [[How to start various quests in Tuxborn]] page for a bit more detail on this.
+
 ## There Is No Umbra

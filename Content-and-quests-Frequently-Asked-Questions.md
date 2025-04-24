@@ -88,6 +88,16 @@ We cover this on the [[How to start various quests in Tuxborn]] page.
 
 Consult the Safehouse section of the [[Player homes available in Tuxborn]] page.
 
+## Carved Brink
+
+### "Why don't the Blacksmith's and Enchanter's Powders actually fortify Smithing and Enchanting?"
+
+Because of the Simonrim mods in our load order. The buffs granted by these powders have been patched to align with the removal of Smithing and Enchanting buffs from almost all sources. The patch just didn't happen to rename the powders in question.
+
+### "Why isn't the Magic Mirror in the Abamath Residental District working?"
+
+It is disabled in the Tuxborn load order on the grounds that it actually lets the player change their character's race, which can have game-breaking consequences. There are other less dangerous ways to alter your character.
+
 ## Other mods
 
 ### "What quest mods do you have in your load order?"
@@ -182,6 +192,28 @@ Yes. There is an INI file that controls several aspects of its features. Look at
 In particular, look for the options that control whether the mod will eat your gold whenever you "die", and also, how many times you can have a fake "death" before you die for real, and revert back to your last save file as per Skyrim's usual functionality.
 
 ## Other game functionality
+
+### "What ways are available in Tuxborn to respec my character?"
+
+The known ways to do this are spoilers to varying degrees, so:
+
+<details>
+<summary>Ways to change your character's appearance...</summary>
+<ol>
+<li>The Face Sculptor in the Ragged Flagon, in Riften, which will cost you gold. She is vanilla content, although we are running a mod that alters her a bit and lets you buy two tiers of overhaul from her.
+<li>There is a machine on board the AHO, the Dwemer airship you can get as a reward for running the Project AHO plot. This machine functions very similarly to the Face Sculptor, but would require you to run that plot to get it. On the upside, it's free.
+<li>As a very last resort, the console command "showracemenu" will bring up the RaceMenu UI. Use this with extreme caution, as it will also trigger the Pronouns mod and may trigger other unexpected, game-breaking changes.
+</ol>
+</details>
+
+<details>
+<summary>Ways to change your character's skills...</summary>
+<ol>
+<li>Running all of Dragonborn will give you access to a Black Book that will bring up your skill trees on demand, and let you reassign perks on them as you desire. However, getting access to this Black Book does require you to run all of Dragonborn.
+<li>Running Legacy of the Dragonborn in far enough will eventually get you to a point where you are asked to help build a planetarium in the museum. Once you get far enough in LOTD's plotline, you can acquire a control cube for this planetarium, which will give you access to your skill trees as well. Disadvantage: you do have to get fairly far in on LOTD's plotline before you can do this. Advantage: does not require you to be on Solstheim to work. You just have to visit your museum.
+</ol>
+</summary>
+
 ### "How can I change between first and third person view?"
 
 If you are playing on a non-BFCO profile, standard Skyrim functionality should work for this. If you are playing on a PC and using a keyboard and mouse, that means your F key. If you play with a controller on PC, or are playing on a Steam Deck or any other handheld device, click your right thumbstick.

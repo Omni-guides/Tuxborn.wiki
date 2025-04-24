@@ -32,9 +32,9 @@ If this issue triggers for you, you should be able to get past it with this cons
 
 ## There Is No Umbra
 
-We have a known issue with the There Is No Umbra quest, where you must merge the sword with a dagger, in the box at the Atronach Forge, and then pulling the lever. The lever is not actually present, which blocks you being able to do this.
+We have a known issue with the There Is No Umbra quest, where you must merge the sword with a dagger, in the box at the Atronach Forge, and then pulling the lever. The lever is not actually visibly present, which blocks you being able to do this.
 
 There are two possible workarounds for this problem until we deploy a real fix in a future Tuxborn update:
 
-1. Use the `tcl` command in the console to temporarily turn off collision, so that you can sink a bit into the box and get to that lever so you can use it. Then move back out and use the same command to turn collision back on again.
+1. Use the `tcl` command in the console to temporarily turn off collision, so that you can sink a bit into the box and get to that lever so you can use it. The lever is currently located _inside_ the box. Then move back out and use the same command to turn collision back on again.
 2. Or, use the console command `setstage 0_FloatingSwordQuest03 30` to progress past that part of the quest.

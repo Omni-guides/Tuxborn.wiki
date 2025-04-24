@@ -204,7 +204,9 @@ The known ways to do this are spoilers to varying degrees, so:
 <li>There is a machine on board the AHO, the Dwemer airship you can get as a reward for running the Project AHO plot. This machine functions very similarly to the Face Sculptor, but would require you to run that plot to get it. On the upside, it's free.
 <li>As a very last resort, the console command "showracemenu" will bring up the RaceMenu UI. Use this with extreme caution, as it will also trigger the Pronouns mod and may trigger other unexpected, game-breaking changes.
 </ol>
+</details>
 
+<details>
 <summary>Ways to change your character's skills...</summary>
 <ol>
 <li>Running all of Dragonborn will give you access to a Black Book that will bring up your skill trees on demand, and let you reassign perks on them as you desire. However, getting access to this Black Book does require you to run all of Dragonborn.

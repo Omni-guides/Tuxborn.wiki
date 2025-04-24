@@ -22,4 +22,12 @@ In our particular load order, you don't actually _have_ to find the Arena Fan's 
 
 See the [[How to start various quests in Tuxborn]] page for a bit more detail on this.
 
+### Dead guard's body doesn't spawn outside Dragon Bridge
+
+If you're trying to run the AE quest Over the Edge to get the enchanted set of Steel Soldier Armor, our load order may have an issue with the body of the dead guard you have to find not spawning by the river. If you can't find that dead guard's body, this will block you from continuing the quest.
+
+If this issue triggers for you, you should be able to get past it with this console command:
+
+`setstage ccBGSSSE058_MiscQuest 40`
+
 ## There Is No Umbra

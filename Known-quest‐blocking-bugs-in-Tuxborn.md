@@ -38,3 +38,11 @@ There are two possible workarounds for this problem until we deploy a real fix i
 
 1. Use the `tcl` command in the console to temporarily turn off collision, so that you can sink a bit into the box and get to that lever so you can use it. The lever is currently located _inside_ the box. Then move back out and use the same command to turn collision back on again.
 2. Or, use the console command `setstage 0_FloatingSwordQuest03 30` to progress past that part of the quest.
+
+This issue does appear to be specific to running the Daumbra mod. Regular vanilla functionality of the Atronach Forge is not impacted.
+
+## Credits
+Thanks to the following players on #txbn-general:
+
+* TSP for reporting the issue with the lever on the Atronach Forge during the Daumbra mod
+* locoron for additional detective work on the Daumbra mod problem

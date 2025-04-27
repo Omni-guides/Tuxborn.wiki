@@ -200,7 +200,7 @@ We have a running list on the [[Player homes available in Tuxborn]] page.
 
 ## Shades of Mortality
 <details>
-<summary>Frequently Asked Questions on why you turn into a ghost when you die...</summary>
+<summary>Frequently Asked Questions on why you turn into a ghost when you die, and the Shades of Mortality death mechanics mod...</summary>
 <h3>"Why do I keep turning into a ghost every time something kills me?"</h3>
 
 This is because Tuxborn includes a death mechanics mod called Shades of Mortality. Its main impact is that any time you receive a killing blow, instead of actually killing you, it will turn you ethereal for a few seconds and also drop a significant debuff on you that'll nerf your health, magicka, and stamina regeneration rates. It'll also cut down on the amount of damage you're able to do when you come back from being ethereal.
@@ -224,8 +224,10 @@ In particular, look for the options that control whether the mod will eat your g
 </details>
 
 ## Other game functionality
+<details>
+<summary>Frequently Asked Questions on other general bits of game functionality...</summary>
 
-### "What ways are available in Tuxborn to respec my character?"
+<h3>"What ways are available in Tuxborn to respec my character?"</h3>
 
 The known ways to do this are spoilers to varying degrees, so:
 
@@ -270,6 +272,7 @@ The hotkey can be set to something else if you prefer, on the MCM for Simplest H
 The same way you would normally do so in vanilla Skyrim, but _hold down_ on the button or key, rather than just clicking it.
 
 If you're on a PC and playing with keyboard and mouse, this means your E key. If you're playing with a controller or on a handheld device, this means your A button.
+</details>
 
 ## Crafting
 <details>

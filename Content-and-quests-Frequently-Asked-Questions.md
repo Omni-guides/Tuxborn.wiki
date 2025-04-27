@@ -174,10 +174,13 @@ Have a look at the [[Armor and weapons available in Tuxborn]] page.
 ### "Is there a way to hide my helmet in Tuxborn?"
 
 Not at this time.
+</details>
 
 ## Followers
+<details>
+<summary>Frequently Asked Questions on followers...</summary>
 
-### "What custom followers are available in Tuxborn?"
+<h3>"What custom followers are available in Tuxborn?"</h3>
 
 We have an overview of followers on the [[Followers available in Tuxborn]] page.
 

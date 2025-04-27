@@ -240,16 +240,21 @@ The same way you would normally do so in vanilla Skyrim, but _hold down_ on the 
 If you're on a PC and playing with keyboard and mouse, this means your E key. If you're playing with a controller or on a handheld device, this means your A button.
 
 ## Crafting
-### "Why can't I find or craft potions or create enchantments to fortify Blacksmithing, Alchemy, or Enchanting?"
+<details>
+<summary>Frequently Asked Questions on crafting...</summary>
+<h3>"Why can't I find or craft potions or create enchantments to fortify Blacksmithing, Alchemy, or Enchanting?"</h3>
 
-These are removed by the Simonrim mods we're running.
+<p>These are removed by the Simonrim mods we're running.</p>
 
-### "But I really like crafting! Are there any other ways to fortify my skill at that?"
+<h3>"But I really like crafting! Are there any other ways to fortify my skill at that?"</h3>
 
-Two known ways that you can still use to fortify crafting skills are:
+<p>Two known ways that you can still use to fortify crafting skills are:</p>
 
-* The Deck of Builders in Legacy of the Dragonborn, which will give you +10 to Smithing, Alchemy, and Enchanting
-* The Forgemaster's Fingers, which in many circumstances you'll need to retrieve in order to become Blood-Kin to the Orcs, and which will still work to fortify your smithing
+<ul>
+<li>The Deck of Builders in Legacy of the Dragonborn, which will give you +10 to Smithing, Alchemy, and Enchanting
+<li>The Forgemaster's Fingers, which in many circumstances you'll need to retrieve in order to become Blood-Kin to the Orcs, and which will still work to fortify your smithing
+</ul>
+</details>
 
 ## Credits
 

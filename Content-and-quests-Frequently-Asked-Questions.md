@@ -98,7 +98,8 @@ Consult the Safehouse section of the [[Player homes available in Tuxborn]] page.
 </details>
 
 ## Carved Brink
-
+<details>
+<summary>Frequently Asked Questions about Carved Brink...</summary>
 ### "Why don't the Blacksmith's and Enchanter's Powders actually fortify Smithing and Enchanting?"
 
 Because of the Simonrim mods in our load order. The buffs granted by these powders have been patched to align with the removal of Smithing and Enchanting buffs from almost all sources. The patch just didn't happen to rename the powders in question.
@@ -106,8 +107,16 @@ Because of the Simonrim mods in our load order. The buffs granted by these powde
 ### "Why isn't the Magic Mirror in the Abamath Residental District working?"
 
 It is disabled in the Tuxborn load order on the grounds that it actually lets the player change their character's race, which can have game-breaking consequences. There are other less dangerous ways to alter your character.
+</details>
 
 ## Other mods
+<details>
+<summary>Frequently Asked Questions about other mods...</summary>
+### "I don't see my favorite mod that does (fill in the blank) in your load order. Can I add it?"
+
+Please be aware that if you make any of your own changes to the modpack, our devs' policy is that this will void your access to official support from them if you run into any trouble. Players who wish to make any of their own changes to the Tuxborn modpack are therefore asked to direct any questions about that to the #modlist-modifications channel on our Discord.
+
+If you're okay with this, then sure, add whatever you like. This is not recommended, however, for players new to modding in general, or new to using Wabbajack and Mod Organizer 2 in particular.
 
 ### "What quest mods do you have in your load order?"
 
@@ -151,6 +160,7 @@ Mods known to be in this category are:
 * Warden of the Coast
 * Wheels of Lull
 * Wyrmstooth
+</details>
 
 ## Armor and weapons
 ### "What custom armor and weapons are available in Tuxborn?"

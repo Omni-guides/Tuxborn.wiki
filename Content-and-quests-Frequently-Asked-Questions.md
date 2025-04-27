@@ -22,7 +22,7 @@ This page covers general Frequently Asked Questions not covered by other guides 
 
 <p>In short, if something you're familiar with in Anniversary Edition content isn't behaving the way you expect it to, the RAE mod is probably responsible. There <i>are</i> exceptions to this, though, as noted below.<p>
 
-<h3>"But I _want_ the high level stuff!"</h3>
+<h3>"But I <i>want</i> the high level stuff!"</h3>
 
 <p>We hear you. It <i>is</i> shiny stuff. If you want to revert any part of RAE's changes back to original AE requirements, review its MCM and adjust settings accordingly.</p>
 
@@ -60,6 +60,8 @@ We have the 10th anniversary edition of the Gray Cowl of Nocturnal mod, and patc
 </details>
 
 ## Legacy of the Dragonborn 
+<details>
+<summary>Frequently Asked Questions about Legacy of the Dragonborn...</summary>
 ### "I've never run Legacy of the Dragonborn before. What's this mod about?"
 
 Legacy of the Dragonborn adds a museum to Solitude, and has the following notable features:
@@ -93,6 +95,7 @@ We cover this on the [[How to start various quests in Tuxborn]] page.
 ### "How do I get the Safehouse?"
 
 Consult the Safehouse section of the [[Player homes available in Tuxborn]] page.
+</details>
 
 ## Carved Brink
 

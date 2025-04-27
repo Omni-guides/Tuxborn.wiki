@@ -187,16 +187,21 @@ We have an overview of followers on the [[Followers available in Tuxborn]] page.
 ### "Auri's mod page says the marker for her pod should be on my map, but I don't see it. How can I find her pod?"
 
 Our load order means that the marker for her pod will not be auto-discovered. For pointers as to how to find her, look at the Auri section of the Followers link given above.
+</details>
 
 ## Player homes
+<details>
+<summary>Frequently Asked Questions on player homes...</summary>
 
-### "What player homes are available in Tuxborn?"
+<h3>"What player homes are available in Tuxborn?"</h3>
 
 We have a running list on the [[Player homes available in Tuxborn]] page.
+</details>
 
 ## Shades of Mortality
-
-### "Why do I keep turning into a ghost every time something kills me?"
+<details>
+<summary>Frequently Asked Questions on why you turn into a ghost when you die...</summary>
+<h3>"Why do I keep turning into a ghost every time something kills me?"</h3>
 
 This is because Tuxborn includes a death mechanics mod called Shades of Mortality. Its main impact is that any time you receive a killing blow, instead of actually killing you, it will turn you ethereal for a few seconds and also drop a significant debuff on you that'll nerf your health, magicka, and stamina regeneration rates. It'll also cut down on the amount of damage you're able to do when you come back from being ethereal.
 
@@ -216,6 +221,7 @@ Because of this mod, it is _highly_ recommended that you stock up on as many Cur
 Yes. There is an INI file that controls several aspects of its features. Look at the [Shades of Mortality page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/136825) for further details.
 
 In particular, look for the options that control whether the mod will eat your gold whenever you "die", and also, how many times you can have a fake "death" before you die for real, and revert back to your last save file as per Skyrim's usual functionality.
+</details>
 
 ## Other game functionality
 

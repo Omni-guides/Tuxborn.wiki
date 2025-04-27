@@ -62,7 +62,7 @@ We have the 10th anniversary edition of the Gray Cowl of Nocturnal mod, and patc
 ## Legacy of the Dragonborn 
 <details>
 <summary>Frequently Asked Questions about Legacy of the Dragonborn...</summary>
-### "I've never run Legacy of the Dragonborn before. What's this mod about?"
+<h3>"I've never run Legacy of the Dragonborn before. What's this mod about?"</h3>
 
 Legacy of the Dragonborn adds a museum to Solitude, and has the following notable features:
 
@@ -100,7 +100,7 @@ Consult the Safehouse section of the [[Player homes available in Tuxborn]] page.
 ## Carved Brink
 <details>
 <summary>Frequently Asked Questions about Carved Brink...</summary>
-### "Why don't the Blacksmith's and Enchanter's Powders actually fortify Smithing and Enchanting?"
+<h3>"Why don't the Blacksmith's and Enchanter's Powders actually fortify Smithing and Enchanting?"</h3>
 
 Because of the Simonrim mods in our load order. The buffs granted by these powders have been patched to align with the removal of Smithing and Enchanting buffs from almost all sources. The patch just didn't happen to rename the powders in question.
 
@@ -112,7 +112,7 @@ It is disabled in the Tuxborn load order on the grounds that it actually lets th
 ## Other mods
 <details>
 <summary>Frequently Asked Questions about other mods...</summary>
-### "I don't see my favorite mod that does (fill in the blank) in your load order. Can I add it?"
+<h3>"I don't see my favorite mod that does (fill in the blank) in your load order. Can I add it?"</h3>
 
 Please be aware that if you make any of your own changes to the modpack, our devs' policy is that this will void your access to official support from them if you run into any trouble. Players who wish to make any of their own changes to the Tuxborn modpack are therefore asked to direct any questions about that to the #modlist-modifications channel on our Discord.
 

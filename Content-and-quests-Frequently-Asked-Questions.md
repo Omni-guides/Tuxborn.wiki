@@ -164,7 +164,10 @@ Mods known to be in this category are:
 </details>
 
 ## Armor and weapons
-### "What custom armor and weapons are available in Tuxborn?"
+<details>
+<summary>Frequently Asked Questions on armor and weapons...</summary>
+
+<h3>"What custom armor and weapons are available in Tuxborn?"</h3>
 
 Have a look at the [[Armor and weapons available in Tuxborn]] page.
 

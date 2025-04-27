@@ -1,4 +1,4 @@
-This page covers general Frequently Asked Questions not covered by other guides pages.
+This page covers general Frequently Asked Questions not covered by other guides pages. A _lot_ of topics are covered on this page, so we've made the various sections collapsible to manage the length of the page. Scroll down the list of topics and click on the arrow by the one you're interested in to read more.
 
 ## Main quest
 <details>
@@ -15,14 +15,16 @@ This page covers general Frequently Asked Questions not covered by other guides 
 </details>
 
 ## Anniversary Edition content changes
+<details>
+<summary>Frequently Asked Questions about Anniversary Edition content...</summary>
 
-We're running a few mods that have a lot of impact on various parts of the Anniversary Edition. The most significant one of these is Rebalancing Anniversary Edition, which changes the level requirements for a _lot_ of the AE content, and in a couple of cases adds other requirements as well. Anything that the RAE mod impacts can generally be adjusted in its MCM, on the Mod Configuration menu in your game. The overall goal of this mod is to do exactly what it says on the tin: add a bit of balance to the AE content, and spread it out some so that you don't front-load your playthrough with a lot of high-level stuff.
+<p>We're running a few mods that have a lot of impact on various parts of the Anniversary Edition. The most significant one of these is Rebalancing Anniversary Edition, which changes the level requirements for a <i>lot</i> of the AE content, and in a couple of cases adds other requirements as well. Anything that the RAE mod impacts can generally be adjusted in its MCM, on the Mod Configuration menu in your game. The overall goal of this mod is to do exactly what it says on the tin: add a bit of balance to the AE content, and spread it out some so that you don't front-load your playthrough with a lot of high-level stuff.</p>
 
-In short, if something you're familiar with in Anniversary Edition content isn't behaving the way you expect it to, the RAE mod is probably responsible. There _are_ exceptions to this, though, as noted below.
+<p>In short, if something you're familiar with in Anniversary Edition content isn't behaving the way you expect it to, the RAE mod is probably responsible. There <i>are</i> exceptions to this, though, as noted below.<p>
 
-### "But I _want_ the high level stuff!"
+<h3>"But I _want_ the high level stuff!"</h3>
 
-We hear you. It _is_ shiny stuff. If you want to revert any part of RAE's changes back to original AE requirements, review its MCM and adjust settings accordingly.
+<p>We hear you. It <i>is</i> shiny stuff. If you want to revert any part of RAE's changes back to original AE requirements, review its MCM and adjust settings accordingly.</p>
 
 ### "Why can't I run the plot to get Hendraheim yet? I wanted that for one of my first houses!"
 
@@ -55,6 +57,7 @@ That quest is disabled in our load order by Legacy of the Dragonborn patches, an
 ### "I ran The Gray Cowl Returns, but didn't get the Gray Cowl of Nocturnal at the end, what happened?"
 
 We have the 10th anniversary edition of the Gray Cowl of Nocturnal mod, and patches that make that version of the Gray Cowl take precedence over the one that appears at the end of the AE plot. Run the mod plot to get the Gray Cowl.
+</details>
 
 ## Legacy of the Dragonborn 
 ### "I've never run Legacy of the Dragonborn before. What's this mod about?"

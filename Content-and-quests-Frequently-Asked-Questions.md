@@ -174,6 +174,15 @@ Have a look at the [[Armor and weapons available in Tuxborn]] page.
 ### "Is there a way to hide my helmet in Tuxborn?"
 
 Not at this time.
+
+### "Is there any way for me to get Katana's rifle to use as my own weapon?"
+
+No, unfortunately. The author of Katana's mod calls this out explicitly on the [FAQ article](https://www.nexusmods.com/skyrimspecialedition/articles/5553) for the [mod page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/69622). 
+
+### "Are there any other types of gun available in Tuxborn?"
+
+The only other known gun-type projectile weapons in the modpack are related to the Glenmoril mod. 
+
 </details>
 
 ## Followers
@@ -187,10 +196,6 @@ We have an overview of followers on the [[Followers available in Tuxborn]] page.
 ### "Auri's mod page says the marker for her pod should be on my map, but I don't see it. How can I find her pod?"
 
 Our load order means that the marker for her pod will not be auto-discovered. For pointers as to how to find her, look at the Auri section of the Followers link given above.
-
-### "Is there any way for me to get Katana's rifle to use as my own weapon?"
-
-No, unfortunately. The author of Katana's mod calls this out explicitly on the [FAQ article](https://www.nexusmods.com/skyrimspecialedition/articles/5553) for the [mod page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/69622). 
 </details>
 
 ## Player homes

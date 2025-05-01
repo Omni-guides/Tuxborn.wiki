@@ -150,11 +150,11 @@ The requirements to launch this quest are:
 
 * Launch Legacy of the Dragonborn and sign on with Auryen as his relic hunter
 * Build the Explorer's Society guildhall, which you can do by talking to Auryen once you have 150 displays in your museum
-* Recruit the primary NPCs for your guild
+* Recruit at minimum Professor Marassi for your guild
 * Look for Kamahl's Map to spawn on the upper floor of the guildhall
 * Use the map to start the quest
 
-LOTD's wiki says that you need to recruit all five members of the guild, but in actual practice, all five of them do not appear to actually be required. I've successfully spawned the map after recruiting Marassi and Eriana. Try to look for the map after recruiting Marassi, and if that doesn't work, keep recruiting the rest of the members until the map shows up.
+LOTD's wiki says that you need to recruit all five members of the guild, but in actual practice, all five of them do not appear to actually be required. I've successfully spawned the map after recruiting _only_ Professor Marassi.
 
 The map will give you quest markers for all 16 tools covered by the quest, and a few of them in particular are highly recommended:
 

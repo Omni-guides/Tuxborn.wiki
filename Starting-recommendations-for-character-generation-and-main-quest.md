@@ -43,8 +43,8 @@ Players have reported issues to the Tuxborn team with the BFCO profiles behaving
 1. Follow the same instructions given to keyboard players in the official Readme about turning on Combat Keyboard Keys, and turning off Tuxborn Combat Controller, in the Optionals section of MO2
 2. Launch the BFCO profile you want
 3. Once you're in RaceMenu, you should see the same input options available to non-BFCO players for dealing with Presets, specifically:
-    a. Left Stick click to load a preset
-    b. Right Stick click to save a preset
+    1. Left Stick click to load a preset
+    2. Right Stick click to save a preset
 4. Make whatever changes you want to your character, then proceed out of RaceMenu to the starting cell
 5. As per standard instructions, wait for museum list building to complete
 6. At this point, make a new save and exit the game

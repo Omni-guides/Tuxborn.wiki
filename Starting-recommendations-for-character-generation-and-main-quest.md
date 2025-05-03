@@ -55,6 +55,22 @@ Players have reported issues to the Tuxborn team with the BFCO profiles behaving
 
 Our main install guide already warns you about additional steps you should take to make RaceMenu work correctly if you're going to run a BFCO profile. Be sure to follow the guide's recommendations on that.
 
+#### How to avoid issue with getting stuck in RaceMenu after naming your character
+
+We've had semi-regular issues with players trying to name their characters and not actually exiting RaceMenu as expected.
+
+At least on Deck, a way to avoid this problem is as follows:
+
+1. When you get the input box to enter your name, you should also see the Deck's on-screen keyboard load
+2. Enter your desired character name
+3. Do _not_ dismiss the on-screen keyboard
+4. Instead. either click on the Submit button on the on-screen keyboard, _or_ hit your right trigger button, either of these should count to submit your character name properly
+5. You should then proceed out of RaceMenu and see the Pronouns dialog appear.
+
+While you should in theory be able to dismiss the on-screen keyboard and then click on the Submit button on the dialog where you enter your character name, in actual practice, this seems to be the cause of Deck players getting stuck.
+
+We will update this section of the page if we confirm this workaround applies on other devices, as well.
+
 ## Suggestions for character race selection
 
 In-depth advice on what race you should play is outside the scope of this doc, but I _will_ note that the Tuxborn load order includes mods which influences racial buffs, so this may play into your build choices. Players may wish to do a little preliminary research on the following mods, to see what these buffs are:

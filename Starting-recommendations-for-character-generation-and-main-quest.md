@@ -55,6 +55,8 @@ Players have reported issues to the Tuxborn team with the BFCO profiles behaving
 
 Our main install guide already warns you about additional steps you should take to make RaceMenu work correctly if you're going to run a BFCO profile. Be sure to follow the guide's recommendations on that.
 
+But if you're specifically playing on a Deck or other handheld, or playing with a controller on PC, please see previous section for a workaround you may need to follow to make it through RaceMenu correctly.
+
 #### How to avoid issue with getting stuck in RaceMenu after naming your character
 
 We've had semi-regular issues with players trying to name their characters and not actually exiting RaceMenu as expected.

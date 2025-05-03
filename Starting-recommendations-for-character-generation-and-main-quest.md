@@ -8,7 +8,7 @@ Tuxborn's load order includes three different sets of pre-made presets. You shou
 
 If you are a Steam Deck (or Ally or other handheld) player, or playing with a controller on PC, you should then be able to use your left stick to load the dialogue for finding the provided presets.
 
-PC keyboard players, you should use your F9 key.
+PC keyboard players, you should use your F5 key.
 
 By default, the UI should take you to the correct directory immediately. You should see subdirectories that contain all three of the sets of provided presets, from Foamimi, Lamenthia, and Zooey. There are a large number of presets in each directory, so feel free to browse all of them and see if any of them are to your liking.
 
@@ -27,6 +27,8 @@ You should place such files _before_ starting the game, so that RaceMenu will ac
 Once you get your character design the way you want it, if you want to do so, you can save out a new preset with that design for later use.
 
 Deck/Handheld/Controller players, you can do that on the RaceMenu Presets tab with your right stick.
+
+Keyboard players should use F9 to save a new preset.
 
 Look in this location for your newly saved preset file:
 

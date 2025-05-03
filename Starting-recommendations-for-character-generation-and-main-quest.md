@@ -36,6 +36,21 @@ Look in this location for your newly saved preset file:
 
 It is recommended that you move or at least copy the file out of that location, to whatever other directory you like, so that you have a backup copy if you need one.
 
+### Using Presets in RaceMenu if you want to run a BFCO profile on Deck, other handheld, or playing with controller
+
+Players have reported issues to the Tuxborn team with the BFCO profiles behaving oddly if you want to load or save a character preset. We do not have a real fix at this time, but we _do_ have a workaround. If you're playing on a Deck or other handheld, or with a controller on your PC, try the following steps:
+
+1. Follow the same instructions given to keyboard players in the official Readme about turning on Combat Keyboard Keys, and turning off Tuxborn Combat Controller, in the Optionals section of MO2
+2. Launch the BFCO profile you want
+3. Once you're in RaceMenu, you should see the same input options available to non-BFCO players for dealing with Presets, specifically:
+    a. Left Stick click to load a preset
+    b. Right Stick click to save a preset
+4. Make whatever changes you want to your character, then proceed out of RaceMenu to the starting cell
+5. As per standard instructions, wait for museum list building to complete
+6. At this point, make a new save and exit the game
+7. Reverse what you did in step 1, turn Combat Keyboard Keys back off, and turn Tuxborn Combat Controller back on
+8. Load up your new save, and now you should be clear to enter the world
+
 ### Finishing and naming your character
 
 Our main install guide already warns you about additional steps you should take to make RaceMenu work correctly if you're going to run a BFCO profile. Be sure to follow the guide's recommendations on that.

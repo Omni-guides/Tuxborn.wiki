@@ -38,7 +38,7 @@ It is recommended that you move or at least copy the file out of that location, 
 
 ### Using Presets in RaceMenu if you want to run a BFCO profile on Deck, other handheld, or playing with controller
 
-Players have reported issues to the Tuxborn team with the BFCO profiles behaving oddly if you want to load or save a character preset. We do not have a real fix at this time, but we _do_ have a workaround. If you're playing on a Deck or other handheld, or with a controller on your PC, try the following steps:
+Players have reported issues to the Tuxborn team with the BFCO profiles behaving oddly if you want to load or save a character preset. We do not have a real fix at this time, but we _do_ have a workaround. If you're playing on a Steam Deck, try the following steps:
 
 1. Follow the same instructions given to keyboard players in the official Readme about turning on Combat Keyboard Keys, and turning off Tuxborn Combat Controller, in the Optionals section of MO2
 2. Launch the BFCO profile you want
@@ -50,6 +50,8 @@ Players have reported issues to the Tuxborn team with the BFCO profiles behaving
 6. At this point, make a new save and exit the game
 7. Reverse what you did in step 1, turn Combat Keyboard Keys back off, and turn Tuxborn Combat Controller back on
 8. Load up your new save, and now you should be clear to enter the world
+
+Note: at this time, to the best of our knowledge, this issue seems to be specific to the Steam Deck. PC players using keyboard or controller do not appear to be impacted. If you _are_ a PC player though and can see this issue, let us know and we'll update this info accordingly. Also let us know if you're reproing this issue, and you're on a non-Deck device such as the ROG Ally.
 
 ### Finishing and naming your character
 

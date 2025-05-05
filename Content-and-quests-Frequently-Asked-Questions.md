@@ -64,6 +64,8 @@ We have the 10th anniversary edition of the Gray Cowl of Nocturnal mod, and patc
 
 Tuxborn's current version is 1.0.1. If you last played Tuxborn on version 0.5.2, here's an overview of the content changes between the two versions.
 
+<details>
+<summary>Overview of changes between the two major public versions of Tuxborn...</summary>
 ### New quest content
 
 The following new quest mods were added:
@@ -135,6 +137,7 @@ Anyone playing LOTD in this load order, take note that the switch to Pilgrim mea
 Steam Deck players or PC players who use a controller, you can use your DPad buttons to navigate up and down the list in the popup if you don't want to just take everything.
 
 QuickLoot has been mostly stable in the test build, but I've reported one instance of it causing a crash when trying to loot a chest I'd tried to unlock in the worldspace for Carved Brink. So anyone running the test build is advised to be on the lookout for any similar issues, and report them to the support channel if you see them. 
+</details>
 
 ## Legacy of the Dragonborn 
 <details>

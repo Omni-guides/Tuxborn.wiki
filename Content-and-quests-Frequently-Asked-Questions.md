@@ -72,9 +72,13 @@ Tuxborn 1.0.1 has a different arrangement of profiles available for players to c
 
 All profiles have Community Shaders.
 
-Steam Deck playes should explicitly use the Deck profiles, as those have a somewhat reduced load order to improve performance on that device. Players that use other handheld devices such as the ROG Ally can use the Handheld profile, which has the same mod set as Desktop.
+See the [[Save‐safe]] page for further information on which of these profiles are save compatible with each other.
 
-See the [[Save-safe]] page for further information on which of these profiles are save compatible with each other.
+<h3>Performance improvements in Legacy of the Dragonborn museum for Steam Deck players</h3>
+
+Solving this issue was the big motivator for rearranging the profiles in MO2. Steam Deck playes should explicitly use the Deck profiles, as those have a somewhat reduced load order to improve performance on that device, particularly when visiting the museum in Legacy of the Dragonborn. Players that use other handheld devices such as the ROG Ally can use the Handheld profile, which has the same mod set as Desktop.
+
+Steam Deck players should not try to run the Handheld profile unless they are specifically wanting to use the same save file on a Tuxborn setup on a computer. If you <i>do</i> plan to do that, we recommend that you save all museum activity for your computer. Anything outside of the LOTD museum, and probably also out of Solitude in general, should be safe to play on the Deck even with the Handheld profile. But prior museum/Solitude performance issues will probably still happen on the Deck with the Handheld profile.
 
 <h3>New quest content</h3>
 

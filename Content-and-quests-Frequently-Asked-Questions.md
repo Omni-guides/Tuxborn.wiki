@@ -66,7 +66,7 @@ Tuxborn's current version is 1.0.1. If you last played Tuxborn on version 0.5.2,
 
 <details>
 <summary>Overview of changes between the two major public versions of Tuxborn...</summary>
-### New quest content
+<h3>New quest content</h3>
 
 The following new quest mods were added:
 

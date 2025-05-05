@@ -78,6 +78,10 @@ Some known console solutions you can try instead are:
 
 Final note: the enchanted items worn by the Orc you kill as part of this quest are _not_ displayable at the LOTD museum. So this quest is mostly useful if you're a completist, _or_ if you want the enchanted armor pieces for yourself or a light-armor-using follower. You should be able to just straight up craft Dwarven Mail armor yourself, for purposes of museum display.
 
+## Helgen Reborn
+
+You don't need to take any action to launch this plot other than get to level 20. Once you do, you'll receive a message that someone is very anxious to talk to you in Whiterun. That'll kick off the Helgen Reborn plot.
+
 ## Legacy of the Dragonborn
 
 You have a few options for this.

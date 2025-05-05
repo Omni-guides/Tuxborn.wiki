@@ -150,7 +150,11 @@ Anyone playing LOTD in this load order, take note that the switch to Pilgrim mea
 
 Steam Deck players or PC players who use a controller, you can use your DPad buttons to navigate up and down the list in the popup if you don't want to just take everything.
 
-QuickLoot has been mostly stable in the test build, but I've reported one instance of it causing a crash when trying to loot a chest I'd tried to unlock in the worldspace for Carved Brink. So anyone running the test build is advised to be on the lookout for any similar issues, and report them to the support channel if you see them. 
+QuickLoot has been mostly stable in the test build, but I've reported one instance of it causing a crash when trying to loot a chest I'd tried to unlock in the worldspace for Carved Brink. So anyone running the test build is advised to be on the lookout for any similar issues, and report them to the support channel if you see them.
+
+### Shades of Mortality
+
+We added an optional death mechanics mod to the Tuxborn load order, called Shades of Mortality. Since this is a significant change to how death works for the player, Shades of Mortality has a section to itself on this page. Scroll down to that section for more details. 
 
 ### Hotfix for 1.0.1
 

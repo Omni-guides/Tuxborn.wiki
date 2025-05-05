@@ -60,6 +60,82 @@ That quest is disabled in our load order by Legacy of the Dragonborn patches, an
 We have the 10th anniversary edition of the Gray Cowl of Nocturnal mod, and patches that make that version of the Gray Cowl take precedence over the one that appears at the end of the AE plot. Run the mod plot to get the Gray Cowl.
 </details>
 
+## Tuxborn content changes between 0.5.2 and 1.0.1
+
+Tuxborn's current version is 1.0.1. If you last played Tuxborn on version 0.5.2, here's an overview of the content changes between the two versions.
+
+### New quest content
+
+The following new quest mods were added:
+
+* Sleepwalking Into a Nightmare
+* Final Farewell
+* The Thrassian Scare
+* 10th Anniversary edition of The Gray Cowl of Nocturnal
+
+### Changes in followers
+
+The following new followers were added:
+
+* Katana, and her associated NPCs who can also follow you, Megara and Shale
+* Melana
+* Jesper the Whiterun guard
+
+These followers were removed due to their mods being removed from Nexus:
+
+* Eris
+* Nessa
+
+### Update of mod versions
+
+All previously existing mods that were in 0.5.2 and have carried over to 1.0 should be updated to most recent versions.
+
+### Changes in mods that alter Skyrim mechanics
+
+* Honed Metal was removed
+* Deadly Dragon was replaced by Dragon War
+* Nether's Follower Framework was swapped out for Underwhelming Multiple Followers (UMF)
+* Vokrii was replaced by Adamant
+* Skyrim is Luminous was dropped
+* Amethyst, Amethyst Plus, and KreatE were replaced by Azurite Weather and Seasons
+
+### Removal of Alternate Start: Live Another Life Voice Pack
+
+Since the ASLAL voice pack vanished off of Nexus, Tuxborn had to account for its absence in the release of a new test build. Alternate Start itself is still in place, it's just the additional voice pack that was missing.
+
+The voice pack was adding voiced lines in two different situations:
+
+1. If you talk to an innkeeper to get the pointer to go to Helgen to check out the Imperial activity there
+2. If, after arriving in Helgen and seeing Alduin torch the place, you decide to go find Hadvar or Ralof in the cave
+
+Without the voice pack, the NPC dialogue is silent, so you won't be able to see what the characters say unless you have subtitles turned on.
+
+However, neither of these scenarios is actually critical, you can skip both of them and avoid the problem entirely. If you're playing Legacy of the Dragonborn and you do the Relic Hunter start, the initial fetch quest to bring Auryen some relics will give you an excuse to go to Helgen anyway. And, you also have the option of just going straight to Riverwood to warn them about the dragon attack, you don't actually have to go find Hadvar or Ralof.
+
+(If you're playing LOTD and you do NOT do the Relic Hunter start, you'll still need to head to Helgen on your own to trigger Alduin's attack. Whether you bother to talk to an innkeeper to get the prompt about this is up to you.)
+
+So basically you either a) need to have subtitles on, at least long enough to get through the bits without voiced lines, or b) just skip those bits. Do whichever you prefer.
+
+### Wintersun replaced by Pilgrim
+
+Tuxborn 0.5.2 and the first of the two public 1.0 test builds had Wintersun. However, we swapped to Pilgrim for the final release. So we're swapping from Enarim's religions mod over to Simonrim's, instead.
+
+Players familiar with Wintersun and _not_ familiar with Pilgrim should now brush up on the latter.
+
+The first main difference between Wintersun and Pilgrim is that Pilgrim doesn't require you to regularly pray in order to maintain favor with your god. Nor do you have to commit to following a specific god. Instead, blessings from shrines are powered by the Pilgrim perk in Restoration, or the Cultist perk in Conjuration. Choose wisely. Prayer _does_ still exist, but instead of bumping favor with a specific god, it refreshes the blessing you got from the last shrine you prayed at.
+
+And a second, very important difference is, Pilgrim removes the ability of shrines to cure diseases! You _must_ seek out or make Potions of Cure Disease to handle your disease curing needs. The mod does, however, add additional priest vendors in the five major cities, to sell such items and other things useful for healing and restoration.
+
+Anyone playing LOTD in this load order, take note that the switch to Pilgrim means we lose the displays added by Wintersun to the museum. There is apparently an equivalent patch for Pilgrim, but that's not currently in the Tuxborn load order. 
+
+### QuickLoot
+
+1.0's load order includes a mod called QuickLoot, which lets you, as you might expect from the name, loot stuff more quickly. This includes chests and other containers, as well as corpses. If you roll your crosshair over something lootable, you should see a little popup appear showing you all the various things you can loot. Note that if a chest is locked, you won't see this popup until you unlock the chest.
+
+Steam Deck players or PC players who use a controller, you can use your DPad buttons to navigate up and down the list in the popup if you don't want to just take everything.
+
+QuickLoot has been mostly stable in the test build, but I've reported one instance of it causing a crash when trying to loot a chest I'd tried to unlock in the worldspace for Carved Brink. So anyone running the test build is advised to be on the lookout for any similar issues, and report them to the support channel if you see them. 
+
 ## Legacy of the Dragonborn 
 <details>
 <summary>Frequently Asked Questions about Legacy of the Dragonborn...</summary>

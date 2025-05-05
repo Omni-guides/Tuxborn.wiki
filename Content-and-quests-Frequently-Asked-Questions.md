@@ -66,6 +66,16 @@ Tuxborn's current version is 1.0.1. If you last played Tuxborn on version 0.5.2,
 
 <details>
 <summary>Overview of changes between the two major public versions of Tuxborn...</summary>
+<h3>Restructuring of the available setup profiles</h3>
+
+Tuxborn 1.0.1 has a different arrangement of profiles available for players to choose from. There are still two major groups, one for the BFCO combat system and the other that uses Blade and Blunt. However, inside each of those groups, the previous CS profiles have been removed. Instead of a separate CS profile, the two groups now include a Desktop, a Handheld, and a Deck profile.
+
+All profiles have Community Shaders.
+
+Steam Deck playes should explicitly use the Deck profiles, as those have a somewhat reduced load order to improve performance on that device. Players that use other handheld devices such as the ROG Ally can use the Handheld profile, which has the same mod set as Desktop.
+
+See the [[Save-safe]] page for further information on which of these profiles are save compatible with each other.
+
 <h3>New quest content</h3>
 
 The following new quest mods were added:

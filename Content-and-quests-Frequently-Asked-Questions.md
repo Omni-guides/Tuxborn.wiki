@@ -382,6 +382,15 @@ The hotkey can be set to something else if you prefer, on the MCM for Simplest H
 The same way you would normally do so in vanilla Skyrim, but _hold down_ on the button or key, rather than just clicking it.
 
 If you're on a PC and playing with keyboard and mouse, this means your E key. If you're playing with a controller or on a handheld device, this means your A button.
+
+### "Is there a way in Tuxborn to keep smaller sized souls from filling larger sized soul gems?"
+
+This is standard Skyrim functionality, and not something Tuxborn is doing on its own. We don't currently have anything in our load order that would prevent a smaller sized soul from filling a larger sized soul gem, unfortunately.
+
+Within Tuxborn's current selection of mods, you have two options for dealing with this:
+
+1. Be selective about when you soul trap. This would require you to pay active attention to which size soul gems you're carrying. And you'd also need to only use a Soul Trap spell, or wield a weapon with a Soul Trap enchantment, when you're sure you have the necessary size soul gem to contain the soul of your target.
+2. If you're willing to run the Project AHO plot, there is a side quest involved with that content that can get you access to a Dwemer automaton that has a built-in ability to charge soul gems, including ones already filled with smaller souls, up to full capacity.
 </details>
 
 ## Crafting

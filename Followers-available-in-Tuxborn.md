@@ -73,7 +73,7 @@ Here's a list of followers known to be good for specific roles, to help you in y
 Followers most recommended for a given role are in bold.
 
 * Archery/ranged non-magical fighting:
-    - *Auri*
+    - **Auri**
     - Katana (has rifle for ranged fighting)
 * Destruction:
     - Lucien
@@ -84,7 +84,7 @@ Followers most recommended for a given role are in bold.
     - Melana (once you advance her far enough)
 * Legacy of the Dragonborn compatibility/reactions:
     - Lydia
-    - *Remiel*
+    - **Remiel**
 * Light Armor and One-handed:
     - Aviendha (has spear for melee fighting)
     - Katana (has katana for melee)

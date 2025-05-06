@@ -357,23 +357,32 @@ Also, note that while Melana is trainable, her focus is so far known to be on me
 
 ## Project AHO followers
 
-There are two followers available via Project AHO: Snippy and, depending on your plot choices, Slyboots.
+<details>
+<summary>Overview of Project AHO followers...</summary>
+<p>There are two followers available via Project AHO: Snippy and, depending on your plot choices, Slyboots.</p>
 
 Of the two, Snippy is the more important one. He's a Dwemer automation with several unique functions that could help you out in your gameplay, including a toggleable light, the ability to pick locks, and the ability to charge your soul gems.
 
-Star Wars fans will most likely clue in instantly that Snippy is heavily inspired by BB-8, and basically looks and sounds like a Dwemer version of that droid. He does ride a pretty thin line between "fun" and "immersion breaking". But the good news is, if the idea of a blatantly Star-Wars-inspired automaton is a bit too much for your immersion preferences, you cannot find him by accident, you do have to explicitly look for him.
+Star Wars fans will instantly that Snippy is heavily inspired by BB-8, and basically looks and sounds like a Dwemer version of that droid. He does ride a pretty thin line between "fun" and "immersion breaking". But the good news is, if the idea of a blatantly Star-Wars-inspired automaton is a bit too much for your immersion preferences, you cannot find him by accident, you do have to explicitly look for him.
 
 To get Snippy if you want him, you will need to run the side quest [Crack'n'Chirp](https://tes-mods.fandom.com/wiki/Crack%27n%27Chirp).
 
-Slyboots is involved with the side quest [Be Aware of Darkness](https://tes-mods.fandom.com/wiki/Be_Aware_of_Darkness). Whether you get Slyboots as a follower will depend on your choices in that quest.
+Slyboots is involved with the side quest [Be Aware of Darkness](https://tes-mods.fandom.com/wiki/Be_Aware_of_Darkness). Whether you get Slyboots as a follower will depend on your choices in that quest. How useful it is as a follower is as of yet unknown. But given that it looks like a grotesque mutated spriggan, it probably wouldn't fit well with most playthroughs. Unless you're specifically playing a Dragonborn lich or a vampire or something, in which case having a horrible-looking creature following you around might be in character.
+</details>
 
 ## Ralya and Runs-With-Sticks
 
+<details>
+<summary>Overview of Ralya and Runs-With-Sticks...</summary>
+
 These two followers are additional NPCs added to Cidhna Mine by the mod Tuxborn is running to expand that location and plot. You can recruit them for help in breaking out of the mine, which can be very useful if you don't want to side with Madanach. Neither of them are very complex; they appear to just use vanilla follower code. But they are perfectly acceptable if all you need out of them is to be additional fighters. Once you run Cidhna Mine, you might consider using them as stewards for the Hearthfire houses.
+</details>
 
 ## Remiel
 
-Remiel is currently one of the most beloved followers amongst the Tuxborn players on the Discord. She has extensive commentary on Legacy of the Dragonborn, including not only general remarks, but _also_ interactions with Legacy NPCs. She will frequently interact with the main NPCs you recruit for the Explorer's Society.
+<details>
+<summary>Overview of Remiel...</summary>
+<p>Remiel is currently one of the most beloved followers amongst the Tuxborn players on the Discord. She has extensive commentary on Legacy of the Dragonborn, including not only general remarks, but <i>also</i> interactions with Legacy NPCs. She will frequently interact with the main NPCs you recruit for the Explorer's Society.</p>
 
 She can even be set up to live at the Safehouse, and actively leaps on the chance to join the Explorer's Society, without you even needing to do much to recruit her.
 
@@ -401,13 +410,18 @@ Tuxborn players have reported that Remiel has a habit of disappearing for no app
 
 ## Wyrmstooth followers
 
+<details>
+<summary>Overview of Wyrmstooth followers...</summary>
 When you run the Wyrmstooth main plot, you will partner with a group of mercenaries: Athir, Daenlit, Elmera, and Shargam. Each of these characters has a favor quest you can run which will then let you recruit them as a follower after.
 
 There is also a side quest you can run on the island which will result in your acquiring a wolf, Faelor, as an animal follower. She can be useful in combat, and will follow you back to Skyrim, although she will never enter any buildings.
+</details>
 
 ## Xelzaz
 
-Here's another follower highly recommended amongst the Tuxborn playerbase. If you ever say to yourself, "gosh, I wish Skyrim had more Argonian followers available," then [Xelzaz](https://www.nexusmods.com/skyrimspecialedition/mods/62893) is here to solve that problem for you!
+<details>
+<summary>Overview of Xelzaz...</summary>
+<p>Here's another follower highly recommended amongst the Tuxborn playerbase. If you ever say to yourself, "gosh, I wish Skyrim had more Argonian followers available," then <a href="https://www.nexusmods.com/skyrimspecialedition/mods/62893">Xelzaz</a> is here to solve that problem for you!</p>
 
 Given his connection to House Telvanni in Morrowind, this may also make him interesting to fans of that part of Tamriel. Particularly if you take him to Solstheim while running Dragonborn. He'll interact a _lot_ with Neloth in Tel Mithryn.
 
@@ -433,6 +447,7 @@ Also, it is _not_ recommended to launch his personal quest immediately after rec
 <details>
 <summary>Why you shouldn't do Xelzax's personal quest too quickly...</summary>
 If you immediately take Xelzaz to the border of Hammerfell, and your Speech and/or rapport with him isn't yet high enough, he <i>will</i> permanently leave your game.
+</details>
 </details>
 
 ## Credits

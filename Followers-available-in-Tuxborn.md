@@ -39,10 +39,10 @@ Content known to be a risk of this includes:
 
 ## Followers by location
 
-Next, if you're in a hurry and you just want to know where you can find followers fast, here's a rough list of good places to look. In all cases, the followers will be either in these locations, or within easy range of them.
-
 <details>
 <summary>Running list of where to look for certain followers...</summary>
+<p>Next, if you're in a hurry and you just want to know where you can find followers fast, here's a rough list of good places to look. In all cases, the followers will be either in these locations, or within easy range of them.</p>
+
 * Brittleshin Pass:
     - Zora Fair-Child
 * Falkreath:

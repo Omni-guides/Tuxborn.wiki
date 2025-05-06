@@ -132,9 +132,13 @@ Tuxborn has the patch to allow for Project AHO to launch whenever _you_ want it 
 
 This is another one that will restrict you to the mod worldspace until a certain milestone is reached. You'll also be deprived of all your gear. (However, if you turn on the Stash Supplies spell in Legacy of the Dragonborn's settings, you can totally work around that!)
 
-There isn't a hard level requirement on AHO, but I don't recommend trying to start it until you're at least level 25 or so. There's a very crunchy Dwemer ruin to run in the latter part of AHO's plot, and that will be very, very challenging if you're a lower level character.
+There isn't a hard level requirement on AHO, but I don't recommend trying to start it until you're at least level 20 or so. Maybe higher, depending on your build. There's a very crunchy Dwemer ruin to run in the latter part of AHO's plot, and that will be very, very challenging if you're a lower level character.
+
+It will however make that Dwemer ruin, Bkhalzarf, a _lot_ easier to navigate if you have the Trespasser perk (Adamant's version of the vanilla Light Foot perk) on the Sneak skill tree. Consider dropping points on that part of the Sneak tree before running this plot, even if you're not necessarily intending to run a full stealth build.
 
 AHO will auto-dismiss any followers you're running who are powered by vanilla follower code. But it is _not_ likely to dismiss any custom followers you're running, and it will break immersion with AHO's plot if they port in with you. So I recommend that to be safe, for RP purposes, dismiss all followers before you launch AHO. Invent whatever headcanon is appropriate for your playthrough for why you do this.
+
+You will eventually reach a point in AHO's plot when you will have the opportunity to regain your gear and your followers. There will still be additional plot to go through at that time. Again, depending on your build, you may or may not wish to get your followers back before heading into the more difficult portion of Bkhalzarf: the left wing. If you have a large follower group, it might actually be wiser to call back in only any followers specifically known to not trigger traps. Choose wisely.
 
 ## Thieves Guild
 

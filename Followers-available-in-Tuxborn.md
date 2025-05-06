@@ -72,6 +72,8 @@ Next, if you're in a hurry and you just want to know where you can find follower
 
 ## Auri
 
+<details>
+<summary>Overview of Auri...</summary>
 Auri is a Bosmer archer who's a devout follower of the Green Pact. Players familiar with that lore, especially players of Elder Scrolls Online, will recognize a lot of what you can learn about her! Players _not_ familiar with the Green Pact will still be able to pick up a lot about it just by talking to her, and there are also additional conversations about the Green Pact which will trigger if you're also using Remiel as a follower. And yes, this does in fact mean Auri follows the Bosmer practice of eating enemies defeated in battle. You won't ever see her do this on camera, but she _will_ make several comments about this. Some of them are even jokes. ;)
 
 Her adherence to the Green Pact also means that she will react badly if she sees you chopping firewood in front of her, or if she follows you to any mill.
@@ -91,6 +93,7 @@ To recruit her, you need to find her in her pod (a Bosmer-style house, grown fro
 She has a summon spell you can use to bring her back to you if you get separated from her.
 
 She can be romanced! Although be advised, it is not the wisest choice in the world to ask her to live in a house made of wood. ;D
+</details>
 
 ## Aviendha
 

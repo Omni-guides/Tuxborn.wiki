@@ -180,6 +180,8 @@ Inigo has a custom "whistle" ability you can use if you get separated from him.
 
 ## Interesting NPCs followers
 
+<details>
+<summary>Overview of Interesting NPCs followers...</summary>
 There are a _huge_ number of followers available via the Interesting NPCs mod, too many to go into detail on on this page. 
 
 More detail on these followers can be found at these links:
@@ -192,9 +194,12 @@ Note that Interesting NPCs has two general categories of followers, "regular" an
 So far amongst the Tuxborn playerbase, the most mentioned followers from this mod have been Zora Fair-Child and Rumarin, both of whom are classed as "super" followers.
 
 To the best of my knowledge, followers from this mod still use the vanilla follower code, even if they are considered "super" followers. By extension, this also means there are no known ways to summon these followers to you, but you should in theory be able to add them to UMF and summon them that way. I'll update this page if any exceptions to this are reported.
+</details>
 
 ## Jesper
 
+<details>
+<summary>Overview of Jesper...</summary>
 Jesper is a Whiterun guard you can find hanging out in the Bannered Mare. He is hands down the easiest follower to recruit: you just ask him to follow you, and he does.
 
 He runs the exact same follower code as Lucien, as his creator worked with Lucien's creator to set Jesper up. So if you're familiar with how Lucien works, Jesper will work the same way.
@@ -206,6 +211,7 @@ But he also seems to be a very simple sort of character, and very much a cinnamo
 He's a good option to consider, though, if you're trying to put together a posse to help you go take out Mirmulnir at the watchtower. If you do recruit him, be sure to give him weapons. His fellow guards have saddled him with a wooden sword, and until he has actual weapons, he won't be very useful to you.
 
 Jesper does come with a spell you can use to summon him, although he is not carrying it on his person, and does not mention it when you recruit him. The spellbook, however, is easily acquired. Check around on the left side of Dragonsreach, and you will find the spellbook and a wooden sword on one of the rocks there. You can also find a copy of the spellbook in the Bannered Mare, behind the counter.
+</details>
 
 ## Katana
 

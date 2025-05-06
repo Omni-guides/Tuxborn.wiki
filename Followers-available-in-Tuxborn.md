@@ -72,10 +72,10 @@ Here's a list of followers known to be good for specific roles, to help you in y
 
 Most other followers will be more specialized, though.
 
-Followers most recommended for a given role are in bold.
-
 <details>
 <summary>List of followers by recommended role...</summary>
+<p>Followers most recommended for a given role are in bold.</p>
+
 * Alchemy:
     - Remiel
     - **Xelzaz** (has several custom potions he can make for you)

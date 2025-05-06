@@ -221,7 +221,7 @@ Inigo has a custom "whistle" ability you can use if you get separated from him.
 
 <details>
 <summary>Overview of Interesting NPCs followers...</summary>
-There are a _huge_ number of followers available via the Interesting NPCs mod, too many to go into detail on on this page. 
+<p>There are a _huge_ number of followers available via the Interesting NPCs mod, too many to go into detail on on this page.</p>
 
 More detail on these followers can be found at these links:
 
@@ -273,7 +273,7 @@ Once you recruit her, she will give you a Mystical Feather which grants you a po
 
 <details>
 <summary>Overview of Legacy of the Dragonborn followers...</summary>
-All five of the NPCs you recruit for the Explorer's Society can also be recruited as followers. This includes [Marassi](https://legacy-of-the-dragonborn.fandom.com/wiki/Professor_Patero_Marassi), [Eriana](https://legacy-of-the-dragonborn.fandom.com/wiki/Eriana), [Latoria](https://legacy-of-the-dragonborn.fandom.com/wiki/Latoria), [Kyre](https://legacy-of-the-dragonborn.fandom.com/wiki/Kyre_Oldenson), and [Madras](https://legacy-of-the-dragonborn.fandom.com/wiki/Madras).
+<p>All five of the NPCs you recruit for the Explorer's Society can also be recruited as followers. This includes [Marassi](https://legacy-of-the-dragonborn.fandom.com/wiki/Professor_Patero_Marassi), [Eriana](https://legacy-of-the-dragonborn.fandom.com/wiki/Eriana), [Latoria](https://legacy-of-the-dragonborn.fandom.com/wiki/Latoria), [Kyre](https://legacy-of-the-dragonborn.fandom.com/wiki/Kyre_Oldenson), and [Madras](https://legacy-of-the-dragonborn.fandom.com/wiki/Madras).</p>
 
 How useful they'd actually be as followers, however, is open to debate. At the very least, for RP purposes, keep in mind that all five of these people are in Legacy's story as _relic hunters_, not necessarily as _warriors_. They can and do engage in combat when LOTD's story needs them to, but it's not their main point. And stats-wise, especially as you proceed into middle and later stages of your playthrough, you will very likely be able to do better with other followers.
 

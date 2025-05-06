@@ -276,6 +276,13 @@ While the AHO's landing spots are limited, it does have a large number of featur
 * A machine that functions similarly to the Face Sculptor in Riften and allows you to change your appearance
 * A machine that creates bottled juices out of raw foods, which can give you significant buffs when consumed
 
+While the standard way of getting this ship is to play through the entire Project AHO plot, our load order includes the [Unofficial Project AHO - Bugfix and Improvement Patch](https://www.nexusmods.com/skyrimspecialedition/mods/41751). And one of the things this mod does is to allow for a way to get the AHO without actually running the plot _at all_.
+
+<details>
+<summary>Spoiler on how to get the AHO without running the plot...</summary>
+As per the bugfix patch's page on Nexus, you should be able to find the AHO's control cube behind Faendal's house in Riverwood.
+</details>
+
 ### Hla Fang
 
 Hla Fang is a house in Sadrith Kegran, the primary setting where Project AHO takes place. You will not get access to this house unless you a) play through the entire plot, and b) pay 20,000 gold to the leader of Sadrith Kegran.

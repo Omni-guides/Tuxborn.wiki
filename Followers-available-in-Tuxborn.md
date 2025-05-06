@@ -68,9 +68,7 @@ Next, if you're in a hurry and you just want to know where you can find follower
 
 ## Followers by recommended role
 
-Here's a list of followers known to be good for specific roles, to help you in your squad recruiting choices. Note that Lucien appears in multiple places, because what he's good at will depend on how you choose to train him, and what gear you outfit him with. Likewise, Xelzaz's fighting style can be customized.
-
-Most other followers will be more specialized, though.
+Here's a list of followers known to be good for specific roles, to help you in your squad recruiting choices. I've included a "multiple roles" section in this list as well, which currently includes Lucien and Xelzaz. Lucien is very flexible in terms of training. Xelzaz's fighting style can be customized, but he is also a specialist in unusual potions, and can also cast Healing Hands on the player.
 
 <details>
 <summary>List of followers by recommended role...</summary>
@@ -78,18 +76,13 @@ Most other followers will be more specialized, though.
 
 * Alchemy:
     - Remiel
-    - **Xelzaz** (has several custom potions he can make for you)
 * Archery/ranged non-magical fighting:
     - **Auri**
+    - Inigo
     - Katana (has rifle for ranged fighting)
-    - Lucien
-    - Xelzaz
-* Destruction:
-    - Lucien
 * Heavy Armor and Two-handed:
     - Gore
     - Gorr
-    - Lucien
     - Lydia
     - Melana (once you advance her far enough)
 * Legacy of the Dragonborn compatibility/reactions:
@@ -97,14 +90,17 @@ Most other followers will be more specialized, though.
     - **Remiel**
 * Light Armor and One-handed:
     - Aviendha (has spear for melee fighting)
+    - Inigo
     - Katana (has katana for melee)
     - Melana (once you advance her far enough)
-    - Xelzaz
+* Multiple roles depending on how you train/configure them:
+    - Lucien (trainable for a variety of fighting styles and different kinds of spells)
+    - Xelzaz (can cast Healing Hands on player, also has custom potions, can do different fighting styles)
 * Restoration:
-    - Lucien
     - Megara (once you advance Katana's quest far enough along to pick her up as well)
-    - Xelzaz (can cast Healing Hands on the player)
-* Thieves Guild compatibility:
+* Sneak:
+    - Inigo
+* Thieves Guild:
     - Auri
     - Remiel
 </details>
@@ -254,6 +250,8 @@ Jesper does come with a spell you can use to summon him, although he is not carr
 
 ## Katana
 
+<details>
+<summary>Overview of Katana...</summary>
 Katana is technically a package deal--because if you recruit her, her initial quest will eventually lead you to picking up Megara and Shale as additional followers. But at least right out of the gate, _particularly_ if you start your playthrough in Solitude (for example, if you do the Relic Hunter start), she's a very strong early game follower to pick up.
 
 Note that Katana is armed with a rifle. This is not exactly lore-friendly from a vanilla perspective, but as Tuxborn's load order also includes guns available via Glenmoril, consider Tuxborn an AU where guns exist, but are very rare. With that in mind, Katana's rifle is _not_ acquirable by the player, or craftable.
@@ -265,6 +263,7 @@ Katana is very reactive to events in the game, as well as your own personal stat
 She _cannot_ be romanced. As per her creator, she is canonically partnered with Megara. However, once you meet Shale, he _is_ a romance option.
 
 Once you recruit her, she will give you a Mystical Feather which grants you a power on your Powers menu that you can use to summon her, if you and she get separated.
+</details>
 
 ## Legacy of the Dragonborn followers
 

@@ -70,21 +70,24 @@ Next, if you're in a hurry and you just want to know where you can find follower
 
 Here's a list of followers known to be good for specific roles, to help you in your squad recruiting choices. Note that Lucien appears in multiple places, because what he's good at will depend on how you choose to train him. Most other followers will be more specialized, though.
 
-* Archery:
-    - Auri (top choice for archery follower!)
+Followers most recommended for a given role are in bold.
+
+* Archery/ranged non-magical fighting:
+    - *Auri*
+    - Katana (has rifle for ranged fighting)
 * Destruction:
-    _ Lucien
+    - Lucien
 * Heavy Armor and Two-handed:
     - Gore
     - Gorr
     - Lydia
     - Melana (once you advance her far enough)
-* Legacy of the Dragonborn compatibility:
-    - Lydia (has a fair amount of LOTD-specific commentary)
-    - Remiel (top choice for LOTD focused playthroughs)
+* Legacy of the Dragonborn compatibility/reactions:
+    - Lydia
+    - *Remiel*
 * Light Armor and One-handed:
     - Aviendha (has spear for melee fighting)
-    - Katana (has rifle for ranged attacks, her katana for melee)
+    - Katana (has katana for melee)
     - Melana (once you advance her far enough)
 * Restoration:
     - Lucien

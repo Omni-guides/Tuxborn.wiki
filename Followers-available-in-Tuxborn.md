@@ -1,10 +1,8 @@
-**THIS PAGE IS A WORK IN PROGRESS, AND SUBJECT TO CHANGE WITHOUT NOTICE.**
-
-This page covers all the known custom followers available in the Tuxborn modpack, including commentary on how well they react to various quests, and how well they interact with other followers.
+This page covers all the known custom followers available in the Tuxborn modpack, including commentary on how to find them, which followers to choose for which roles, how well they react to various quests, and how well they interact with other followers.
 
 Overall, there are a whole lot of custom followers available in Tuxborn, several via their own standalone mods, and many more available via Interesting NPCs.
 
-This list is _definitely_ not exhaustive, but I'll try to keep it as up to date as possible.
+This list is _definitely_ not exhaustive, but we'll try to keep it as up to date as possible.
 
 ## Follower framework
 
@@ -43,6 +41,8 @@ Content known to be a risk of this includes:
 
 Next, if you're in a hurry and you just want to know where you can find followers fast, here's a rough list of good places to look. In all cases, the followers will be either in these locations, or within easy range of them.
 
+<details>
+<summary>Running list of where to look for certain followers...</summary>
 * Brittleshin Pass:
     - Zora Fair-Child
 * Falkreath:
@@ -65,6 +65,7 @@ Next, if you're in a hurry and you just want to know where you can find follower
 * Whiterun:
     - Jesper (at the Bannered Mare)
     - Lydia (via vanilla plot flow)
+</details>
 
 ## Followers by recommended role
 

@@ -407,6 +407,7 @@ Remiel's creator has a [guide/FAQ document](https://docs.google.com/document/d/1
 To recruit Remiel, you will need to look for her in the Silver-Blood Inn in Markarth. She has an intro quest involving helping her out by running Nchuand-Zel, and doing this is recommended. It will do the initial setup with her that lets her build her pet automaton Scrap, and it'll get her to the point of being actively recruitable as a follower.
 
 Tuxborn players have reported that Remiel has a habit of disappearing for no apparent reason. If you've gone through her intro quest, however, you should have a miscellaneous objective available in your journal to turn on and track her position. You should also have a spell you can use to summon her back to you.
+</details>
 
 ## Wyrmstooth followers
 

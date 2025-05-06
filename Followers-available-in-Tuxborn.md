@@ -68,14 +68,22 @@ Next, if you're in a hurry and you just want to know where you can find follower
 
 ## Followers by recommended role
 
-Here's a list of followers known to be good for specific roles, to help you in your squad recruiting choices. Note that Lucien appears in multiple places, because what he's good at will depend on how you choose to train him, and what gear you outfit him with. Most other followers will be more specialized, though.
+Here's a list of followers known to be good for specific roles, to help you in your squad recruiting choices. Note that Lucien appears in multiple places, because what he's good at will depend on how you choose to train him, and what gear you outfit him with. Likewise, Xelzaz's fighting style can be customized.
+
+Most other followers will be more specialized, though.
 
 Followers most recommended for a given role are in bold.
 
+<details>
+<summary>List of followers by recommended role...</summary>
+* Alchemy:
+    - Remiel
+    - **Xelzaz** (has several custom potions he can make for you)
 * Archery/ranged non-magical fighting:
     - **Auri**
     - Katana (has rifle for ranged fighting)
     - Lucien
+    - Xelzaz
 * Destruction:
     - Lucien
 * Heavy Armor and Two-handed:
@@ -91,12 +99,15 @@ Followers most recommended for a given role are in bold.
     - Aviendha (has spear for melee fighting)
     - Katana (has katana for melee)
     - Melana (once you advance her far enough)
+    - Xelzaz
 * Restoration:
     - Lucien
     - Megara (once you advance Katana's quest far enough along to pick her up as well)
+    - Xelzaz (can cast Healing Hands on the player)
 * Thieves Guild compatibility:
     - Auri
     - Remiel
+</details>
 
 ## Auri
 

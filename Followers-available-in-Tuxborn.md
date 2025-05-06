@@ -97,6 +97,8 @@ She can be romanced! Although be advised, it is not the wisest choice in the wor
 
 ## Aviendha
 
+<details>
+<summary>Overview of Aviendha...</summary>
 This is the follower added to Skyrim by the Wheel of Time mod, which does what you'd probably expect from that name: it sets up crossover content between Skyrim and the world of the Wheel of Time books by Robert Jordan. Aviendha appears as a character in those books, and how well this version of her adheres to her portrayal in the series is outside the scope of this wiki page (as I haven't actually read those books). Players who _have_ read them will need to judge for themselves how accurate the mod's portrayal of her is.
 
 In terms of her usefulness as a follower, however, I'll say this: she's a decent early game follower, with a focus on archery and the use of her spear. (She is less interesting as an archer than Auri, however, so if you want an archer, I recommend you get Auri instead.)
@@ -108,9 +110,12 @@ Aviendha does not appear to have much in the way of reacting to other followers 
 She can be romanced, although her functionality for doing so is less complex than other romance-able custom followers, so this may or may not appeal to you.
 
 If you want to give her a try, you will need to look for her just to the west of the bridge that leads into Riverwood, on the north bank of the river. She should spawn coming through a portal from her world. Note that finding Aviendha will _also_ trigger the Wheel of Time mod's overall questline, so be prepared to deal with that as well.
+</details>
 
 ## Gore
 
+<details>
+<summary>Overview of Gore...</summary>
 So far amongst the Tuxborn playerbase, Gore ranks very highly in popularity. He has rich characterization, a detailed backstory with several connecting quests to run, and high responsiveness both to general game events and to other followers. He's one of the most talkative followers in Tuxborn's available set, with a whole lot of random poetic commentary he'll make about Skyrim's environment in particular. While this does a great job at showing that Gore is surprisingly poetic-minded for a dude whose name is "Gore", he doesn't seem to have a way to adjust how often he makes random commentary. So be prepared for him to talk a lot if you run him.
 
 Gore responds to main quest events as well as side quests. If he is following you when you run Cidhna Mine, he _will_ port in there with you, and additionally behave as if he's been thrown into the mine alongside you. So for RP purposes, that's neat.
@@ -145,6 +150,7 @@ It is worth noting, however, that even his more problematic behaviors do seem to
 As per a blurb from his page on Nexus:
 
 > "This mod touches on some personal subjects that may upset you. His personal quests are optional, and you can avoid any of this by not pursuing them. I am not a writer, I was blessed with the gift of drawing on my own experiences to shape his story, meaning it was a bit easier for me to make him believable. That being said, I am not Gore. Gore is not me. He is not a self-insert, but rather a vessel meant to convey a message that victims should not be expected to be perfect people. I drew inspiration from my experience as a veteran, a CSA survivor, and other shitty experiences that shaped my life, but I also drew from Eden's experiences as well as others. Despite the heavy themes, this is a story of healing, kinship, and blood. the metaphorical kind, specifically. Chosen family, and its validity. This mod was for trans people first and foremost. It's for people whose family has let them down. It's a story about finding that acceptance and love with your chosen kin, and it's a story about finding happiness."
+</details>
 
 ## Gorr
 

@@ -279,7 +279,7 @@ Once you recruit her, she will give you a Mystical Feather which grants you a po
 * [Eriana](https://legacy-of-the-dragonborn.fandom.com/wiki/Eriana)
 * [Latoria](https://legacy-of-the-dragonborn.fandom.com/wiki/Latoria)
 * [Kyre](https://legacy-of-the-dragonborn.fandom.com/wiki/Kyre_Oldenson)
-* [Madras](https://legacy-of-the-dragonborn.fandom.com/wiki/Madras).</p>
+* [Madras](https://legacy-of-the-dragonborn.fandom.com/wiki/Madras)
 
 How useful they'd actually be as followers, however, is open to debate. At the very least, for RP purposes, keep in mind that all five of these people are in Legacy's story as _relic hunters_, not necessarily as _warriors_. They can and do engage in combat when LOTD's story needs them to, but it's not their main point. And stats-wise, especially as you proceed into middle and later stages of your playthrough, you will very likely be able to do better with other followers.
 
@@ -292,7 +292,9 @@ At least a couple of these NPCs (Eriana, Latoria) are listed on the LOTD wiki as
 
 ## Lucien
 
-Lucien is yet another well-loved follower. He is _very_ reactive, with a wide array of commentary all over Skyrim. His creator, Joseph Russell, documents what Lucien is set up to react to [on this page on the Lucien site](https://josephrussellauthor.com/Lucien_Quests.php).
+<details>
+<summary>Overview of Lucien...</summary>
+<p>Lucien is yet another well-loved follower. He is <i>very</i> reactive, with a wide array of commentary all over Skyrim. His creator, Joseph Russell, documents what Lucien is set up to react to on <a href="https://josephrussellauthor.com/Lucien_Quests.php">this page on the Lucien site</a>.</p>
 
 His ability to react to AE/CC stuff is not complete. But he _does_ react to a lot of AE content, and some of it is absolutely delightful. I heartily recommend taking him to run Forgotten Seasons, at Runoff Caverns. He's splendid to have with you in any Dwemer ruins. And his geeking out over acquiring the Elder Scroll in Alftand is charming.
 

@@ -154,6 +154,8 @@ As per a blurb from his page on Nexus:
 
 ## Gorr
 
+<details>
+<summary>Overview of Gorr...</summary>
 Gorr is not to be confused with Gore, despite the similarity of their names. Gorr is a follower from Interesting NPCs, a former arena fighter from Cyrodiil. Since he hangs out in Riverwood, this makes him one of the easiest followers to get in at the start of your game, assuming you either use the vanilla start or otherwise go reasonably quickly to Riverwood.
 
 Personality-wise, Gorr is not complex; his primary interests are food and killing bandits. Most of his random commentary orients around these two things, though this does mean he has at least one good remark about eating Alduin after you kill him. :D
@@ -161,9 +163,12 @@ Personality-wise, Gorr is not complex; his primary interests are food and killin
 He's most likely best used as a tank, as he's a heavy armor type, and his default gear includes a greatsword.
 
 I include Gorr separately from other Interesting NPC followers here because I _have_ actually run him. Also, since he's in Riverwood to start with, he's a good option for recruiting early followers to do the dragon fight at the watchtower, and I wanted to document that here.
+</details>
 
 ## Inigo
 
+<details>
+<summary>Overview of Inigo...</summary>
 Inigo is another very well-loved and popular follower, featuring considerable commentary about many aspects of the game as well as lots of interactions with other custom followers. He is a Khajiit who's a former skooma junkie, and this gives some unique aspects to his interactions with _you_. To pick him up as a follower, you can find a note he's left for you on the bar in the Bee and Barb, or you can just go directly to the jail in Riften.
 
 He is _particularly_ entertaining if you're also running Lucien, as the two of them have great comedic chemistry with each other. And he's also an excellent follower to have with you if you're running Moonpath to Elsweyr, just to hear him taunting the Thalmor.
@@ -171,6 +176,7 @@ He is _particularly_ entertaining if you're also running Lucien, as the two of t
 One detail about him which may or may not appeal to you, YMMV: he takes strong issue with the player's absorbing dragon souls, treating that very similarly to skooma addiction. Given that the Dragonborn can't exactly _not_ absorb dragon souls, Inigo's scolding you about this can't be stopped, and he does eventually get very stringent about it.
 
 Inigo has a custom "whistle" ability you can use if you get separated from him.
+</details>
 
 ## Interesting NPCs followers
 

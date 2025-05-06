@@ -6,11 +6,7 @@ Overall, there are a whole lot of custom followers available in Tuxborn, several
 
 This list is _definitely_ not exhaustive, but I'll try to keep it as up to date as possible.
 
-## Best practices for followers
-
-Let's start with a few notes on general best practices with followers.
-
-### Follower framework
+## Follower framework
 
 Tuxborn's follower framework is UMF, [Underwhelming Multiple Followers](https://www.nexusmods.com/skyrimspecialedition/mods/25745), which is by and large only really applicable to vanilla followers. Adding custom followers to it is _not_ recommended.
 
@@ -18,7 +14,7 @@ However, UMF can manage any vanilla followers, _or_ any mod followers that are k
 
 Consult the provided Nexus link for more info on how UMF works.
 
-### Summoning followers to you if they get lost
+## Summoning followers to you if they get lost
 
 Just about all of the custom followers in Tuxborn have their own custom AIs. Methods vary on how to summon a custom follower back to you, if they get separated from you.
 
@@ -28,7 +24,7 @@ You may wish to add such spells and/or Powers to your Favorites. Steam Deck play
 
 UMF includes a "Check" command that should port any missing followers it knows about to you. And the MCM for UMF allows for assigning a hotkey to that command. So as with the various custom follower means of summons, having that on a hotkey means you can put it on your Favorites.
 
-### Content that expects no followers
+## Content that expects no followers
 
 There are certain points in the vanilla game, as well as in the various quest mods included in Tuxborn's load order, that expect you to _not_ have any followers with you. And since several of the followers in our load order have custom AI, they will very likely follow you into such content anyway. This may break your RP immersion.
 
@@ -69,6 +65,30 @@ Next, if you're in a hurry and you just want to know where you can find follower
 * Whiterun:
     - Jesper (at the Bannered Mare)
     - Lydia (via vanilla plot flow)
+
+## Followers by recommended role
+
+Here's a list of followers known to be good for specific roles, to help you in your squad recruiting choices. Note that Lucien appears in multiple places, because what he's good at will depend on how you choose to train him. Most other followers will be more specialized, though.
+
+* Archery:
+    - Auri (top choice for archery follower!)
+* Destruction:
+    _ Lucien
+* Heavy Armor and Two-handed:
+    - Gore
+    - Gorr
+    - Lydia
+    - Melana (once you advance her far enough)
+* Legacy of the Dragonborn compatibility:
+    - Lydia (has a fair amount of LOTD-specific commentary)
+    - Remiel (top choice for LOTD focused playthroughs)
+* Light Armor and One-handed:
+    - Aviendha (has spear for melee fighting)
+    - Katana (has rifle for ranged attacks, her katana for melee)
+    - Melana (once you advance her far enough)
+* Restoration:
+    - Lucien
+    - Megara (once you advance Katana's quest far enough along to pick her up as well)
 
 ## Auri
 

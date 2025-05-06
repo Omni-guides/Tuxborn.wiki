@@ -313,10 +313,13 @@ And that's it. Lucien does _not_ react to Legacy of the Dragonborn, unfortunatel
 Meanwhile, though, he does also have a lot of entertaining commentary with various other custom followers. He is _hilarious_ paired up with Inigo. And I can also confirm he has fun interaction with Auri.
 
 Lucien is trainable, so you can customize however you want him to behave in combat. By default he leans towards being a mage, but if you want him to use melee or ranged weapons, or specialize in specific armor types, you can train him on that, too. You can also teach him additional spells if you have extra spellbooks (though this may only work on spells available in vanilla content).
+</details>
 
 ## Lydia
 
-Wait, I hear you thinking, isn't Lydia a vanilla follower? In fact, your _first_ major vanilla follower?
+<details>
+<summary>Overview of Lydia, because yes, she counts as a modded follower in Tuxborn...</summary>
+<p>Wait, I hear you thinking, isn't Lydia a vanilla follower? In fact, your <i>first</i> major vanilla follower?</p>
 
 Yes. Yes she is. But Tuxborn is running the Improved Follower Dialogue - Lydia mod, so for our purposes, she actually counts as a mod follower.
 
@@ -333,10 +336,13 @@ Lydia has a personal side quest, as well as an option to romance her. This roman
 You still have to start the main quest and acquire Lydia in the vanilla plot flow. But once you get her, you'll see right out of the gate how her dialogue and characterization have changed!
 
 **Important Lydia note: if your personal preferences lean towards not starting the main quest immediately, or if you dismiss Lydia and then re-recruit her later, be advised that this may make interacting with her a little weird. You may need to work through a backlog of her scripted responses before she catches up to where you actually are in your game.**
+</details>
 
 ## Melana
 
-Melana's big selling point as a follower is that she evolves, starting off as a fragile maiden you rescue from bandits, and eventually becoming a warrior in her own right. Be advised that her "fragile maiden" stage is very, _very_ fragile, so YMMV on whether this works for you.
+<details>
+<summary>Overview of Melana...</summary>
+<p>Melana's big selling point as a follower is that she evolves, starting off as a fragile maiden you rescue from bandits, and eventually becoming a warrior in her own right. Be advised that her "fragile maiden" stage is very, <i>very</i> fragile, so YMMV on whether this works for you.</p>
 
 The quest to find her will auto-launch as soon as you enter Dead Man's Drink in Falkreath; you can't avoid that. So if you want to avoid picking her up as a follower, you might consider just ignoring that quest objective, and staying away from Bannermist Tower.
 
@@ -347,6 +353,7 @@ To avoid this, you may wish to make other followers wait in one location, while 
 Alternately, the sparring is not actually required to make her progress; she will also pick up experience just by following you into combat. This will, however, be slower than training her directly.
 
 Also, note that while Melana is trainable, her focus is so far known to be on melee combat. So you shouldn't expect her to be useful for ranged or magical fighting.
+</details>
 
 ## Project AHO followers
 

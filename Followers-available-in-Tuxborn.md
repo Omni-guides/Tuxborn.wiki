@@ -68,18 +68,20 @@ Next, if you're in a hurry and you just want to know where you can find follower
 
 ## Followers by recommended role
 
-Here's a list of followers known to be good for specific roles, to help you in your squad recruiting choices. Note that Lucien appears in multiple places, because what he's good at will depend on how you choose to train him. Most other followers will be more specialized, though.
+Here's a list of followers known to be good for specific roles, to help you in your squad recruiting choices. Note that Lucien appears in multiple places, because what he's good at will depend on how you choose to train him, and what gear you outfit him with. Most other followers will be more specialized, though.
 
 Followers most recommended for a given role are in bold.
 
 * Archery/ranged non-magical fighting:
     - **Auri**
     - Katana (has rifle for ranged fighting)
+    - Lucien
 * Destruction:
     - Lucien
 * Heavy Armor and Two-handed:
     - Gore
     - Gorr
+    - Lucien
     - Lydia
     - Melana (once you advance her far enough)
 * Legacy of the Dragonborn compatibility/reactions:
@@ -92,6 +94,9 @@ Followers most recommended for a given role are in bold.
 * Restoration:
     - Lucien
     - Megara (once you advance Katana's quest far enough along to pick her up as well)
+* Thieves Guild compatibility:
+    - Auri
+    - Remiel
 
 ## Auri
 

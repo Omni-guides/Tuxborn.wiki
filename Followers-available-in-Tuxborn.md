@@ -113,7 +113,7 @@ Here's a list of followers known to be good for specific roles, to help you in y
 
 <details>
 <summary>Overview of Auri...</summary>
-Auri is a Bosmer archer who's a devout follower of the Green Pact. Players familiar with that lore, especially players of Elder Scrolls Online, will recognize a lot of what you can learn about her! Players _not_ familiar with the Green Pact will still be able to pick up a lot about it just by talking to her, and there are also additional conversations about the Green Pact which will trigger if you're also using Remiel as a follower. And yes, this does in fact mean Auri follows the Bosmer practice of eating enemies defeated in battle. You won't ever see her do this on camera, but she _will_ make several comments about this. Some of them are even jokes. ;)
+<p>Auri is a Bosmer archer who's a devout follower of the Green Pact. Players familiar with that lore, especially players of Elder Scrolls Online, will recognize a lot of what you can learn about her! Players <i>not</i> familiar with the Green Pact will still be able to pick up a lot about it just by talking to her, and there are also additional conversations about the Green Pact which will trigger if you're also using Remiel as a follower. And yes, this does in fact mean Auri follows the Bosmer practice of eating enemies defeated in battle. You won't ever see her do this on camera, but she <i>will</i> make several comments about this. Some of them are even jokes. ;)</p>
 
 Her adherence to the Green Pact also means that she will react badly if she sees you chopping firewood in front of her, or if she follows you to any mill.
 
@@ -138,9 +138,9 @@ She can be romanced! Although be advised, it is not the wisest choice in the wor
 
 <details>
 <summary>Overview of Aviendha...</summary>
-This is the follower added to Skyrim by the Wheel of Time mod, which does what you'd probably expect from that name: it sets up crossover content between Skyrim and the world of the Wheel of Time books by Robert Jordan. Aviendha appears as a character in those books, and how well this version of her adheres to her portrayal in the series is outside the scope of this wiki page (as I haven't actually read those books). Players who _have_ read them will need to judge for themselves how accurate the mod's portrayal of her is.
+<p>This is the follower added to Skyrim by the Wheel of Time mod, which does what you'd probably expect from that name: it sets up crossover content between Skyrim and the world of the Wheel of Time books by Robert Jordan. Aviendha appears as a character in those books, and how well this version of her adheres to her portrayal in the series is outside the scope of this wiki page. Players who've read the books will need to judge for themselves how accurate the mod's portrayal of her is.</p>
 
-In terms of her usefulness as a follower, however, I'll say this: she's a decent early game follower, with a focus on archery and the use of her spear. (She is less interesting as an archer than Auri, however, so if you want an archer, I recommend you get Auri instead.)
+She's a decent early game follower, with a focus on archery and the use of her spear. (She is less interesting as an archer than Auri, however, so if you want an archer, get Auri instead.)
 
 Aviendha out of the gate is set up to respond very positively to Whiterun, and to make friends with Ysolda and Adrianne there. She will also _very strongly_ advocate to the player that you take on Ysolda as a romantic interest, which you may or may not find annoying, so be on the lookout for that if you choose to run her.
 
@@ -155,7 +155,7 @@ If you want to give her a try, you will need to look for her just to the west of
 
 <details>
 <summary>Overview of Gore...</summary>
-So far amongst the Tuxborn playerbase, Gore ranks very highly in popularity. He has rich characterization, a detailed backstory with several connecting quests to run, and high responsiveness both to general game events and to other followers. He's one of the most talkative followers in Tuxborn's available set, with a whole lot of random poetic commentary he'll make about Skyrim's environment in particular. While this does a great job at showing that Gore is surprisingly poetic-minded for a dude whose name is "Gore", he doesn't seem to have a way to adjust how often he makes random commentary. So be prepared for him to talk a lot if you run him.
+<p>So far amongst the Tuxborn playerbase, Gore ranks very highly in popularity. He has rich characterization, a detailed backstory with several connecting quests to run, and high responsiveness both to general game events and to other followers. He's one of the most talkative followers in Tuxborn's available set, with a whole lot of random poetic commentary he'll make about Skyrim's environment in particular. While this does a great job at showing that Gore is surprisingly poetic-minded for a dude whose name is "Gore", he doesn't seem to have a way to adjust how often he makes random commentary. So be prepared for him to talk a lot if you run him.</p>
 
 Gore responds to main quest events as well as side quests. If he is following you when you run Cidhna Mine, he _will_ port in there with you, and additionally behave as if he's been thrown into the mine alongside you. So for RP purposes, that's neat.
 
@@ -195,7 +195,7 @@ As per a blurb from his page on Nexus:
 
 <details>
 <summary>Overview of Gorr...</summary>
-Gorr is not to be confused with Gore, despite the similarity of their names. Gorr is a follower from Interesting NPCs, a former arena fighter from Cyrodiil. Since he hangs out in Riverwood, this makes him one of the easiest followers to get in at the start of your game, assuming you either use the vanilla start or otherwise go reasonably quickly to Riverwood.
+<p>Gorr is not to be confused with Gore, despite the similarity of their names. Gorr is a follower from Interesting NPCs, a former arena fighter from Cyrodiil. Since he hangs out in Riverwood, this makes him one of the easiest followers to get in at the start of your game, assuming you either use the vanilla start or otherwise go reasonably quickly to Riverwood.</p>
 
 Personality-wise, Gorr is not complex; his primary interests are food and killing bandits. Most of his random commentary orients around these two things, though this does mean he has at least one good remark about eating Alduin after you kill him. :D
 
@@ -208,7 +208,7 @@ I include Gorr separately from other Interesting NPC followers here because I _h
 
 <details>
 <summary>Overview of Inigo...</summary>
-Inigo is another very well-loved and popular follower, featuring considerable commentary about many aspects of the game as well as lots of interactions with other custom followers. He is a Khajiit who's a former skooma junkie, and this gives some unique aspects to his interactions with _you_. To pick him up as a follower, you can find a note he's left for you on the bar in the Bee and Barb, or you can just go directly to the jail in Riften.
+<p>Inigo is another very well-loved and popular follower, featuring considerable commentary about many aspects of the game as well as lots of interactions with other custom followers. He is a Khajiit who's a former skooma junkie, and this gives some unique aspects to his interactions with <i>you</i>. To pick him up as a follower, you can find a note he's left for you on the bar in the Bee and Barb, or you can just go directly to the jail in Riften.</p>
 
 He is _particularly_ entertaining if you're also running Lucien, as the two of them have great comedic chemistry with each other. And he's also an excellent follower to have with you if you're running Moonpath to Elsweyr, just to hear him taunting the Thalmor.
 
@@ -221,7 +221,7 @@ Inigo has a custom "whistle" ability you can use if you get separated from him.
 
 <details>
 <summary>Overview of Interesting NPCs followers...</summary>
-<p>There are a _huge_ number of followers available via the Interesting NPCs mod, too many to go into detail on on this page.</p>
+<p>There are a <i>huge</i> number of followers available via the Interesting NPCs mod, too many to go into detail on on this page.</p>
 
 More detail on these followers can be found at these links:
 
@@ -239,7 +239,7 @@ To the best of my knowledge, followers from this mod still use the vanilla follo
 
 <details>
 <summary>Overview of Jesper...</summary>
-Jesper is a Whiterun guard you can find hanging out in the Bannered Mare. He is hands down the easiest follower to recruit: you just ask him to follow you, and he does.
+<p>Jesper is a Whiterun guard you can find hanging out in the Bannered Mare. He is hands down the easiest follower to recruit: you just ask him to follow you, and he does.</p>
 
 He runs the exact same follower code as Lucien, as his creator worked with Lucien's creator to set Jesper up. So if you're familiar with how Lucien works, Jesper will work the same way.
 
@@ -256,7 +256,7 @@ Jesper does come with a spell you can use to summon him, although he is not carr
 
 <details>
 <summary>Overview of Katana...</summary>
-Katana is technically a package deal--because if you recruit her, her initial quest will eventually lead you to picking up Megara and Shale as additional followers. But at least right out of the gate, _particularly_ if you start your playthrough in Solitude (for example, if you do the Relic Hunter start), she's a very strong early game follower to pick up.
+<p>Katana is technically a package deal--because if you recruit her, her initial quest will eventually lead you to picking up Megara and Shale as additional followers. But at least right out of the gate, <i>particularly</i> if you start your playthrough in Solitude (for example, if you do the Relic Hunter start), she's a very strong early game follower to pick up.</p>
 
 Note that Katana is armed with a rifle. This is not exactly lore-friendly from a vanilla perspective, but as Tuxborn's load order also includes guns available via Glenmoril, consider Tuxborn an AU where guns exist, but are very rare. With that in mind, Katana's rifle is _not_ acquirable by the player, or craftable.
 
@@ -273,7 +273,13 @@ Once you recruit her, she will give you a Mystical Feather which grants you a po
 
 <details>
 <summary>Overview of Legacy of the Dragonborn followers...</summary>
-<p>All five of the NPCs you recruit for the Explorer's Society can also be recruited as followers. This includes [Marassi](https://legacy-of-the-dragonborn.fandom.com/wiki/Professor_Patero_Marassi), [Eriana](https://legacy-of-the-dragonborn.fandom.com/wiki/Eriana), [Latoria](https://legacy-of-the-dragonborn.fandom.com/wiki/Latoria), [Kyre](https://legacy-of-the-dragonborn.fandom.com/wiki/Kyre_Oldenson), and [Madras](https://legacy-of-the-dragonborn.fandom.com/wiki/Madras).</p>
+<p>All five of the NPCs you recruit for the Explorer's Society can also be recruited as followers:</p>
+
+* [Marassi](https://legacy-of-the-dragonborn.fandom.com/wiki/Professor_Patero_Marassi)
+* [Eriana](https://legacy-of-the-dragonborn.fandom.com/wiki/Eriana)
+* [Latoria](https://legacy-of-the-dragonborn.fandom.com/wiki/Latoria)
+* [Kyre](https://legacy-of-the-dragonborn.fandom.com/wiki/Kyre_Oldenson)
+* [Madras](https://legacy-of-the-dragonborn.fandom.com/wiki/Madras).</p>
 
 How useful they'd actually be as followers, however, is open to debate. At the very least, for RP purposes, keep in mind that all five of these people are in Legacy's story as _relic hunters_, not necessarily as _warriors_. They can and do engage in combat when LOTD's story needs them to, but it's not their main point. And stats-wise, especially as you proceed into middle and later stages of your playthrough, you will very likely be able to do better with other followers.
 

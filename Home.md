@@ -8,6 +8,10 @@ Welcome to the Tuxborn wiki! This collection of pages includes important informa
 * [Omni](https://github.com/Omni-guides) - Guide creator
 * [Annathepiper](https://github.com/annathepiper) - Community helper and wiki writer
 
+### Tuxborn team Ko-fi pages
+
+* [Ouroboros](https://ko-fi.com/ouruboros)
+
 ## Installation and config guides
 
 The Readme provided on the [main page of this repo](https://github.com/Omni-guides/Tuxborn) provides everything you need to know to install the modpack, so please refer to that as your primary guide.

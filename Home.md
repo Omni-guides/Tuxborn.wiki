@@ -10,7 +10,11 @@ Welcome to the Tuxborn wiki! This collection of pages includes important informa
 
 ### Tuxborn team Ko-fi pages
 
+We occasionally get asked if we take donations. If you'd like to throw a septim or two to us, we certainly won't say no! Here are Ko-fi links to consider if you are so inclined.
+
 * [Ouroboros](https://ko-fi.com/ouruboros)
+* [Omni](https://ko-fi.com/omni1)
+* [Annathepiper](https://ko-fi.com/annathepiper)
 
 ## Installation and config guides
 

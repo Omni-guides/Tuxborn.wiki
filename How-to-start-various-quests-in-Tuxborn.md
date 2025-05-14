@@ -9,6 +9,7 @@ Quests covered on this page include:
 * Beyond Skyrim: Bruma
 * Carved Brink
 * Clockwork
+* Falskaar
 * Fan Favorite (Dwarven Mail AE armor)
 * Legacy of the Dragonborn
 * Moonpath to Elsweyr
@@ -69,6 +70,14 @@ Reading her note will get you the initial quest pointer to go run Clockwork.
 Be mindful that once you're in Clockwork's quest, you will _not_ be able to return to the main Skyrim worldspace until you're done. Plan accordingly.
 
 Also, highly recommend you have Dwarven Smithing unlocked on your skills tree, if you're running the 0.5.2 build. Or, Journeyman Smithing if you're running any build after that. This will make a certain objective in the latter part of Clockwork's plot much less crazymaking.
+
+## Falskaar
+
+The standard way to launch this quest involves talking to an NPC named Jalamar, who you should see talking to a guard the first time you enter Riften. 
+
+If for some reason you cannot find Jalamar, you can also launch the quest by visiting Echo Deep Mine and picking up a lexicon there.
+
+Falskaar has no known hard level requirement, and its mod page on Nexus says its content should scale with you. Plan accordingly.
 
 ## Fan Favorite (Dwarven Mail AE armor)
 

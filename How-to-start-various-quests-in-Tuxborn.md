@@ -12,6 +12,7 @@ Quests covered on this page include:
 * College of Winterhold
 * Falskaar
 * Fan Favorite (Dwarven Mail AE armor)
+* The Gray Cowl of Nocturnal
 * Legacy of the Dragonborn
 * Moonpath to Elsweyr
 * Midwood Isle
@@ -104,6 +105,14 @@ Some known console solutions you can try instead are:
 2. If the body hasn't spawned, it's possible it's actually clipped somewhere beneath the ground. So you can try using the `tcl` command in the console to disable collision, so that you can move beneath the ground to look for him. Once you're done with that, make sure you're placed aboveground again, and then turn collision back on using the same command.
 
 Final note: the enchanted items worn by the Orc you kill as part of this quest are _not_ displayable at the LOTD museum. So this quest is mostly useful if you're a completist, _or_ if you want the enchanted armor pieces for yourself or a light-armor-using follower. You should be able to just straight up craft Dwarven Mail armor yourself, for purposes of museum display.
+
+## The Gray Cowl of Nocturnal
+
+The only requirement to start this mod is that you have to steal something. Once you do, you will get a vision of a place you need to go to.
+
+This mod may or may not interest you depending on whether you plan to play a thief. If you _are_ planning to play a thief, then you will meet the requirements to start this mod anyway, as you need to do some preliminary theft in order to get Brynjolf to pay attention to you and launch the Thieves Guild main quest.
+
+If you are _not_ planning on running the Thieves Guild but want to run Gray Cowl of Nocturnal anyway, you might want to put a bit of thought into appropriate circumstances under which an otherwise law-abiding Dragonborn might steal something. (My personal fave for this: stealing things as a moral imperative while running Project AHO.)
 
 ## Helgen Reborn
 

@@ -159,6 +159,8 @@ If you want to give her a try, you will need to look for her just to the west of
 
 Gore responds to main quest events as well as side quests. If he is following you when you run Cidhna Mine, he _will_ port in there with you, and additionally behave as if he's been thrown into the mine alongside you. So for RP purposes, that's neat.
 
+**Important note: if you intend to run Gore _at all_, picking him up early in your playthrough is recommended. The reason for this is, if you pick him up several stages into the main quest, you will get his reaction lines to _those_ events first, rather than the initial lines you should get from him when you first encounter him. So it's best to get him early on, before his code gets confused as to which lines to give you first.**
+
 He's also on record as having _very_ strong reactions to the House of Horrors plot in Markarth, and he will rage-quit following you if you join the Dark Brotherhood.
 
 And he is our only known custom follower compatible with running Vigilant. If you choose to run that mod, plan your timing of when to run it cautiously, not only in general (because Vigilant is best run as end-game content), but also specifically if you have Gore as a follower. I won't go into it more here to avoid spoilers; suffice to say that Vigilant has the potential to wreck Gore considerably.
@@ -332,6 +334,8 @@ This Lydia is custom voiced. However, Tuxborn's load order also includes two pat
 She is known to react very strongly and very negatively if she thinks you're a Daedra worshipper, or if you join the Thieves Guild or the Dark Brotherhood. The mod author outright says on the Nexus page that his intention with this version of Lydia is that she's best used on a "good guy" playthrough, so this is absolutely intentional. Plan your use of her as a follower accordingly. 
 
 Lydia has a personal side quest, as well as an option to romance her. This romance is well set up, even accounting for the power dynamic of the Dragonborn becoming romantically involved with their own housecarl.
+
+If you have a history of ignoring Lydia in vanilla and getting rid of her by letting her be Steward at a Hearthfire house, be aware this will not work with this version of Lydia. She is set up to specifically _not_ be available as a Steward. You'll even have a dialogue prompt with her where you can ask her about this, and she will turn you down if you offer her the position, on the grounds that it will interfere with her primary job of defending you. This is very much by design on the part of the mod creator.
 
 You still have to start the main quest and acquire Lydia in the vanilla plot flow. But once you get her, you'll see right out of the gate how her dialogue and characterization have changed!
 

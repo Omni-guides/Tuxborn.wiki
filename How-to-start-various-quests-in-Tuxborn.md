@@ -10,6 +10,7 @@ Quests covered on this page include:
 * Carved Brink
 * Clockwork
 * College of Winterhold
+* Depths of the Reach
 * Falskaar
 * Fan Favorite (Dwarven Mail AE armor)
 * The Gray Cowl of Nocturnal
@@ -81,6 +82,14 @@ This mod adds seven basic lessons in magic that you need to fulfill before you w
 
 Be advised that this mod is known to have some buggy issues. In order to proceed through it smoothly, you may need to refer to advice given on the mod page linked to here.
 
+## Depths of the Reach
+
+This quest does not auto-start. To trigger it, you will need to visit Deep Folk Crossing. For planning purposes, you might consider running Project AHO first, _or_ the Lost to the Ages quest, since either of these will specifically give you reasons to go find Deep Folk Crossing. Note that AHO will give you an actual quest marker, which could be helpful if you don't already have it on your map. Lost to the Ages will not.
+
+When you reach Deep Folk Crossing, you will find a couple of dead bodies, as well as green swirling smoke along the bridge there. You'll also be attacked by a wraith-like creature.
+
+After you kill it, search the two bodies, and you should find a journal that'll kick off the quest. You may wish to take your time proceeding through this one, as its final boss encounter will be challenging for low-level characters.
+ 
 ## Falskaar
 
 The standard way to launch this quest involves talking to an NPC named Jalamar, who you should see talking to a guard the first time you enter Riften. 

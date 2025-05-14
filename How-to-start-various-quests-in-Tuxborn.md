@@ -16,6 +16,8 @@ Quests covered on this page include:
 * Thieves Guild
 * Tools of the Trade
 * The Unquiet Dead (Goldenhills Plantation quest)
+* Warden of the Coast
+* Wheels of Lull
 * Wyrmstooth
 
 ## Anniversary Edition quests for armor, homes, or weapons
@@ -201,6 +203,12 @@ This one will auto-start when you reach level 25, and enter any major city. You 
 Dispatch these thugs, and read the leader's orders. You'll get an objective to go find the alleged "Dragonborn" and see what's going on.
 
 (Note: annoyingly, the orders carried by the leader of the thugs will refer to the "Dragonborn" they're seeking with male pronouns. Which does break immersion if you are playing a female character, or if you chose non-binary or feminine pronouns for your male Dragonborn.)
+
+## Wheels of Lull
+
+This mod auto-starts at level 20, and will trigger an encounter scene if you enter any of the following locations: Dawnstar, Dragon Bridge, Falkreath, Ivarstead, Karthwasten, Morthal, Riverwood, Rorikstead, Shor's Stone, or Winterhold.
+
+You should see a popup message which will tell you that the world has "shifted". Shortly after, a strange individual called Millisecond Llavados will approach you, urge you to go rescue someone for treasure, and tell you to go to Stonehole Mine in the Pale. He'll also collapse, apparently dead, and you'll need to take a glowing object from his "corpse". The object will continue to speak to you in this character's voice.
 
 ## Wyrmstooth
 

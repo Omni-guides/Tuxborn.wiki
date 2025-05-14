@@ -9,6 +9,7 @@ Quests covered on this page include:
 * Beyond Skyrim: Bruma
 * Carved Brink
 * Clockwork
+* College of Winterhold
 * Falskaar
 * Fan Favorite (Dwarven Mail AE armor)
 * Legacy of the Dragonborn
@@ -70,6 +71,14 @@ Reading her note will get you the initial quest pointer to go run Clockwork.
 Be mindful that once you're in Clockwork's quest, you will _not_ be able to return to the main Skyrim worldspace until you're done. Plan accordingly.
 
 Also, highly recommend you have Dwarven Smithing unlocked on your skills tree, if you're running the 0.5.2 build. Or, Journeyman Smithing if you're running any build after that. This will make a certain objective in the latter part of Clockwork's plot much less crazymaking.
+
+## College of Winterhold
+
+If you want to play the College of Winterhold, Tuxborn's load order still expects you to get past Faralda on the bridge to get clearance to enter the college. Once you do that, however, the mod [College of Winterhold - Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/66666) kicks in.
+
+This mod adds seven basic lessons in magic that you need to fulfill before you will progress to Tolfdir's taking you and the other apprentices to Saarthal.
+
+Be advised that this mod is known to have some buggy issues. In order to proceed through it smoothly, you may need to refer to advice given on the mod page linked to here.
 
 ## Falskaar
 

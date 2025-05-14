@@ -5,6 +5,7 @@ Some of this information duplicates what's on the [[Player homes available in Tu
 Quests covered on this page include:
 
 * Anniversary Edition quests for armor, homes, or weapons
+* Beyond Reach
 * Beyond Skyrim: Bruma
 * Carved Brink
 * Clockwork
@@ -24,6 +25,12 @@ Tuxborn is running Rebalancing Anniversary Edition, which bumps up the level req
 Also, be aware that some of the very best AE armor sets have had their level requirements bumped up significantly. Example: you will not get the Studded Dragonscale Armor to spawn at Yorgrim Overlook until you're at least level 50. 
 
 Check the MCM for this mod and adjust any level requirements you feel appropriate.
+
+## Beyond Reach
+
+Beyond Reach is one of the mods that will auto-start on you as soon as you reach level 25.
+
+The opening encounter for this will be a priestess of Mara and her bodyguard finding you as soon as you enter any major city in Skyrim. The priestess will react very strongly to you, and will be possessed by Mara herself, who will deliver you an objective to go solve a dire problem "in the west". The priestess' bodyguard will then talk to you, and give you a bit more information, as well as the objective to go find a merchant near Markarth who can take you to the Reach.
 
 ## Beyond Skyrim: Bruma
 
@@ -186,6 +193,14 @@ Kicking off the plot requires:
 Be aware also that the end of the plot is tweaked a bit, you will have different requirements to track down the remains of the son. Expect to be pointed at Rannveig's Fast, rather than just finding the skeleton at the well.
 
 Lastly, to take control of the farm, you have to buy the land from Proventus in Dragonsreach. 
+
+## Warden of the Coast
+
+This one will auto-start when you reach level 25, and enter any major city. You will be attacked by three hired thugs. Their leader will accuse you of crimes against the people of the Pale, and dismiss any of your protests that you didn't do any of those things, as he's there to collect a bounty and not to hear excuses.
+
+Dispatch these thugs, and read the leader's orders. You'll get an objective to go find the alleged "Dragonborn" and see what's going on.
+
+(Note: annoyingly, the orders carried by the leader of the thugs will refer to the "Dragonborn" they're seeking with male pronouns. Which does break immersion if you are playing a female character, or if you chose non-binary or feminine pronouns for your male Dragonborn.)
 
 ## Wyrmstooth
 

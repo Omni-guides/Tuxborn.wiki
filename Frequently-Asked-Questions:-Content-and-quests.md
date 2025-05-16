@@ -162,7 +162,7 @@ QuickLoot has been mostly stable in the test build, but I've reported one instan
 
 ### Shades of Mortality
 
-We added an optional death mechanics mod to the Tuxborn load order, called Shades of Mortality. Since this is a significant change to how death works for the player, Shades of Mortality has a section to itself on this page. Scroll down to that section for more details. 
+We added an optional death mechanics mod to the Tuxborn load order, called Shades of Mortality. Since this is a significant change to how death works for the player, Shades of Mortality gets an entire page of its own. Refer to the [[Frequently Asked Questions: Shades of Mortality]] page for more info.
 
 ### Hotfix for 1.0.1
 

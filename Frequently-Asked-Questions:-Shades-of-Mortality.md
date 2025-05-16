@@ -41,7 +41,7 @@ You can increase the percentages on the hit to health, magicka, and stamina rege
 
 ### Activate the Blade and Blunt injury system
 
-And two: if you're playing on a non-BFCO profile, then consider turning on the injury mechanics in Blade and Blunt! By default in our load order, this mechanic is active only if you're playing Survival Mode. So you could either activate Survival Mode, _or_, if you just want the injury mechanic without turning on Survival Mode, you can get into Blade and Blunt's INI file.
+If you're playing on a non-BFCO profile, then consider turning on the injury mechanics in Blade and Blunt! By default in our load order, this mechanic is active only if you're playing Survival Mode. So you could either activate Survival Mode, _or_, if you just want the injury mechanic without turning on Survival Mode, you can get into Blade and Blunt's INI file.
 
 In our load order, you'll want the copy of Blade and Blunt's INI file in Tuxborn - Settings. This is the path if you're editing the file outside of MO2:
 

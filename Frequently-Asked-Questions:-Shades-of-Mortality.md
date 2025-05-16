@@ -25,7 +25,7 @@ Yes. The mod has an INI file that lives at this path in the Tuxborn file structu
 
 You can open this up from a command line or file explorer on your device, or edit it directly in MO2, whichever works better for you.
 
-Look at the [Shades of Mortality page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/136825) for further details on its various options.
+Look at the comments on the various options in the file, which explain what they all do. Or look at the [Shades of Mortality page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/136825) for additional details on its various options.
 
 ## "Why does Shades of Mortality take my gold when I die?"
 
@@ -45,8 +45,27 @@ In our load order, you'll want the copy of Blade and Blunt's INI file in Tuxborn
 
 Inside that file, you will see the following on the first two lines:
 
-`bEnableInjuries = false
-bEnableInjuriesOnlyWithSM = true`
+`bEnableInjuries = false`  
+`bEnableInjuriesOnlyWithSM = true`
 
 Toggle each of these lines if you'd like to turn on the injury mechanic at all times. So you would change line 1 to true, and line 2 to false.
 
+## "The mod page on Nexus talks about adding a CureInjury keyword to other things to allow them to cure the Death's Grip nerf. How do I do that?"
+
+There is a secondary INI file provided with the mod that handles this. Here's the path to that file:
+
+`/mods/Shades of Mortality - Death Alternative SKSE (Disable Together - remove all effects before hand on a running save)/shade-of-mortality_KID.ini`
+
+Inside that file is a single line that looks like this:
+
+`keyword = CureInjury|Potion|0xae723|100`
+
+This follows the syntax of Keyword Item Distributor. Basically this is saying to apply the CureInjury keyword to the item with the ID of 0xae723 in the game, and do it a hundred percent of the time. That ID represents bought/found Cure Disease potions.
+
+If you want to add additional lines to this file, you can do so, but you need to follow the same syntax.
+
+Look at the [Keyword Item Distributor page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/55728) for more information about how that syntax works.
+
+We recommend making changes to this file if and _only_ if you are comfortable with looking up the relevant IDs for the items you want to add. For items in the vanilla game, UESP is a reliable source for that.
+
+You can also add items from mods, but getting the relevant IDs for that may take a bit more detective work. Again, look at the Keyword Item Distributor page for more information on how the mod supports this. 

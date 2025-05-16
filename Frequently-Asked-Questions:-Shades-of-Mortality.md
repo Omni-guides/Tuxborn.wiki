@@ -50,7 +50,7 @@ Inside that file, you will see the following on the first two lines:
 
 Toggle each of these lines if you'd like to turn on the injury mechanic at all times. So you would change line 1 to true, and line 2 to false.
 
-Blade and Blunt's injury system is very compatible with how Shades of Mortality works, in terms of the RP perspective. Both mods expect you to rest to cure injuries. Shades of Mortality is actually a little more forgiving in that it lets you use a Cure Disease potion immediately to cure its nerf--whereas Blade and Blunt will penalize you with an infection if you _don't_ cure your injury! So that can add an extra layer of risk if you neglect to take care of your Dragonborn.
+Blade and Blunt's injury system is very compatible with how Shades of Mortality works, in terms of the RP perspective. Both mods expect you to rest to cure injuries. Shades of Mortality is actually a little more forgiving in that it lets you use a Cure Disease potion immediately to cure its nerf, and it doesn't make the nerf more severe over time--whereas Blade and Blunt will penalize you with an infection if you _don't_ cure your injury, and that infection _will_ get worse! So that can add an extra layer of risk if you neglect to take care of your Dragonborn.
 
 ## "The mod page on Nexus talks about adding a CureInjury keyword to other things to allow them to cure the Death's Grip nerf. How do I do that?"
 

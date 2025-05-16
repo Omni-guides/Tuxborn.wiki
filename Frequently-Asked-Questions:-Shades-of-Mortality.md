@@ -19,7 +19,7 @@ Because of this, it is _highly_ recommended that you stock up on as many Cure Di
 
 ## "I like the mod's idea, but I don't like some of what it does. Can I customize it?"
 
-Yes. The mod has an INI file that lives at this path in the Tuxborn file structure:
+Yes. There is no MCM, but the mod has an INI file that lives at this path in the Tuxborn file structure:
 
 `/mods/Shades of Mortality - Death Alternative SKSE (Disable Together - remove all effects before hand on a running save)/SKSE/Plugins/shades-of-mortality.ini`
 

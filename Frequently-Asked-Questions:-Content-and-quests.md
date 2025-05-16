@@ -344,6 +344,16 @@ The known ways to do this are spoilers to varying degrees, so:
 </summary>
 </details>
 
+<details>
+<summary>Ways to get additional perk points...</summary>
+<ol>
+<li>The Artificer mod in our load order changes the Oghma Infinium to grant you two perk points. As per vanilla Skyrim behavior, you can get this benefit only once, as the book will disappear once you read it.
+<li>If you are playing a Redguard, then the Freyr mod allows you to take the power Jinniya of the Lamp at the Shadow Stone. This grants you the ability to make periodic wishes, which include the ability to pick up additional perk points.
+<li>If you are playing an Imperial, the Mannaz mod allows you to get two extra perk points to spend to start with.
+</ol>
+</summary>
+</details>
+
 ### "How can I change between first and third person view?"
 
 If you are playing on a non-BFCO profile, standard Skyrim functionality should work for this. If you are playing on a PC and using a keyboard and mouse, that means your F key. If you play with a controller on PC, or are playing on a Steam Deck or any other handheld device, click your right thumbstick.

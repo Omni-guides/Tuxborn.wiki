@@ -1,5 +1,15 @@
 This page covers general Frequently Asked Questions not covered by other guides pages. A _lot_ of topics are covered on this page, so we've made the various sections collapsible to manage the length of the page. Scroll down the list of topics and click on the arrow by the one you're interested in to read more.
 
+## What's in the load order for Tuxborn 1.0.1
+
+All players should be advised that while there is [a page for Tuxborn](https://loadorderlibrary.com/lists/tuxborn) on loadorderlibrary.com, that link is for the 0.5.2 version of the load order, and is therefore out of date.
+
+That site is broken for the moment and users cannot log into it, so Ouroboros and Omni have not been able to update our listing there. The dev for the site is working on a complete rewrite, according to [this issue reported on Github](https://github.com/phinocio/loadorderlibrary-frontend/issues/23). When the site is available again, we'll be able to update there.
+
+In the meantime, the most definitive source of truth for what's in our load order is our [Changelog](https://github.com/Omni-guides/Tuxborn/blob/main/Changelog.md). You can still refer to the loadorderlibrary.com link for much of Tuxborn's content, but anything on it should be cross-checked against the Changelog to confirm if it's still in the list.
+
+We also have a [search link](https://www.wabbajack.org/search/Tuxborn/Tuxborn) available on wabbajack.org. This is not the most user-friendly interface in the world, and is not nicely sorted into categories like Load Order Library. However, it _should_ provide a current overview of Tuxborn content.
+
 ## Main quest
 <details>
 <summary>Frequently Asked Questions about Skyrim's main quest...</summary>
@@ -59,14 +69,6 @@ That quest is disabled in our load order by Legacy of the Dragonborn patches, an
 
 We have the 10th anniversary edition of the Gray Cowl of Nocturnal mod, and patches that make that version of the Gray Cowl take precedence over the one that appears at the end of the AE plot. Run the mod plot to get the Gray Cowl.
 </details>
-
-## What's in the load order for Tuxborn 1.0.1
-
-All players should be advised that while there is [a page for Tuxborn](https://loadorderlibrary.com/lists/tuxborn) on loadorderlibrary.com, that link is for the 0.5.2 version of the load order, and is therefore out of date.
-
-That site is broken for the moment and users cannot log into it, so Ouroboros and Omni have not been able to update our listing there. The dev for the site is working on a complete rewrite, according to [this issue reported on Github](https://github.com/phinocio/loadorderlibrary-frontend/issues/23). When the site is available again, we'll be able to update there.
-
-In the meantime, the most definitive source of truth for what's in our load order is our [Changelog](https://github.com/Omni-guides/Tuxborn/blob/main/Changelog.md). You can still refer to the loadorderlibrary.com link for much of Tuxborn's content, but anything on it should be cross-checked against the Changelog to confirm if it's still in the list.
 
 ## Tuxborn content changes between 0.5.2 and 1.0.1
 

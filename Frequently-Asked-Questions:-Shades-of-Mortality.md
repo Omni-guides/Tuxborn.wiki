@@ -33,9 +33,13 @@ By default, the mod has an option bRemoveGold which is set to true in its INI fi
 
 ## "I like the mod's idea, but I don't think it quite goes far enough in penalizing me for a death. How can I customize this?"
 
-We suggest a couple of options:
+We suggest a couple of options.
 
-One: consider increasing the percentages on the hit to health, magicka, and stamina regen. By default these are set to 40 percent. You can raise that percentage if you want. The relevant values to change in the INI file are fInjuryHealthDecreaseModifier, fInjuryStaminaDecreaseModifier, and fInjuryMagickaDecreaseModifier.
+### Make the Death's Grip nerf more severe
+
+You can increase the percentages on the hit to health, magicka, and stamina regen. By default these are set to 40 percent. You can raise that percentage if you want. The relevant values to change in the INI file are fInjuryHealthDecreaseModifier, fInjuryStaminaDecreaseModifier, and fInjuryMagickaDecreaseModifier.
+
+### Activate the Blade and Blunt injury system
 
 And two: if you're playing on a non-BFCO profile, then consider turning on the injury mechanics in Blade and Blunt! By default in our load order, this mechanic is active only if you're playing Survival Mode. So you could either activate Survival Mode, _or_, if you just want the injury mechanic without turning on Survival Mode, you can get into Blade and Blunt's INI file.
 

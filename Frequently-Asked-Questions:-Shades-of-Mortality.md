@@ -60,7 +60,7 @@ Inside that file is a single line that looks like this:
 
 `keyword = CureInjury|Potion|0xae723|100`
 
-This follows the syntax of Keyword Item Distributor. Basically this is saying to apply the CureInjury keyword to the item with the ID of 0xae723 in the game, and do it a hundred percent of the time. That ID represents bought/found Cure Disease potions.
+This follows the syntax of Keyword Item Distributor. Basically this is saying to apply the CureInjury keyword to the item with the ID of 0xae723 in the game, and do it a hundred percent of the time. That ID represents bought/found Cure Disease potions, hence the "Potion" type specified.
 
 If you want to add additional lines to this file, you can do so, but you need to follow the same syntax.
 

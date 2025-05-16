@@ -30,8 +30,9 @@ Other relevant links:
 
 These pages cover some topics of interest for once your playthrough has started.
 
-* [[Armor and weapons available in Tuxborn]]
-* [[Content and quests Frequently Asked Questions]]
+* [[Armor and weapons available in]] Tuxborn]]
+* [[Frequently Asked Questions: Content and quests]]
+* [[Frequently Asked Questions: Shades of Mortality
 * [[Followers available in Tuxborn]]
 * [[How to start various quests in Tuxborn]]
 * [[Locations and quests to avoid as a low level character]]

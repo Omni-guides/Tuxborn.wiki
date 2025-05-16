@@ -4,20 +4,49 @@ This page covers the Shades of Mortality mod in Tuxborn's load order in depth, s
 
 This is because Tuxborn includes a death mechanics mod called Shades of Mortality. Its main impact is that any time you receive a killing blow, instead of actually killing you, it will turn you ethereal for a few seconds and also drop a significant debuff on you that'll nerf your health, magicka, and stamina regeneration rates. It'll also cut down on the amount of damage you're able to do when you come back from being ethereal.
 
+## "I really prefer the vanilla death mechanics. Can I turn this mod off?"
+
 This mod is considered optional in the Tuxborn load order. So if you decide you don't like it, it's safe to disable it in MO2. Just make sure you don't have its effect active on you first. Doublecheck your list of active effects to be sure. If you don't see the "Death's Grip" effect, you're clear to disable the mod.
 
-## "How can I get rid of the nerf from Shades of Mortality?"
+## "How can I get rid of the Death's Grip nerf?"
 
 The nerf from Shades of Mortality is _not_ permanent, but it won't go away on its own, you have to cure it. There are two ways to do this:
 
 1. Quaff a Cure Disease potion. This must be a potion you buy, _not_ a potion you craft. The reason for this is that the debuff from the mod is technically a "disease" in the game code, even though you're not really diseased, you're seriously injured. So you need a Cure Disease potion to get rid of it. And it has to specifically be a purchased potion, because the mod assigns a keyword to the ID of that specific potion type to allow it to get rid of the debuff. Crafted potions won't work because they don't have the same ID.
 2. Sleep it off. By default, you can sleep in any safe location for 8+ hours, and that should cure the debuff.
 
-Because of this mod, it is _highly_ recommended that you stock up on as many Cure Disease potions as you have spare gold to buy.
+Because of this, it is _highly_ recommended that you stock up on as many Cure Disease potions as you have spare gold to buy.
 
-## "I like the basic idea of Shades of Mortality, but I don't like some of what it does. Can I customize it?"
+## "I like the mod's idea, but I don't like some of what it does. Can I customize it?"
 
-Yes. There is an INI file that controls several aspects of its features. Look at the [Shades of Mortality page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/136825) for further details.
+Yes. The mod has an INI file that lives at this path in the Tuxborn file structure:
 
-In particular, look for the options that control whether the mod will eat your gold whenever you "die", and also, how many times you can have a fake "death" before you die for real, and revert back to your last save file as per Skyrim's usual functionality.
+`/mods/Shades of Mortality - Death Alternative SKSE (Disable Together - remove all effects before hand on a running save)/SKSE/Plugins/shades-of-mortality.ini`
+
+You can open this up from a command line or file explorer on your device, or edit it directly in MO2, whichever works better for you.
+
+Look at the [Shades of Mortality page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/136825) for further details on its various options.
+
+## "Why does Shades of Mortality take my gold when I die?"
+
+By default, the mod has an option bRemoveGold which is set to true in its INI file. If you don't like this feature, you should set it to false.
+
+## "I like the mod's idea, but I don't think it quite goes far enough in penalizing me for a death. How can I customize this?"
+
+We suggest a couple of options:
+
+One: consider increasing the percentages on the hit to health, magicka, and stamina regen. By default these are set to 40 percent. You can raise that percentage if you want. The relevant values to change in the INI file are fInjuryHealthDecreaseModifier, fInjuryStaminaDecreaseModifier, and fInjuryMagickaDecreaseModifier.
+
+And two: if you're playing on a non-BFCO profile, then consider turning on the injury mechanics in Blade and Blunt! By default in our load order, this mechanic is active only if you're playing Survival Mode. So you could either activate Survival Mode, _or_, if you just want the injury mechanic without turning on Survival Mode, you can get into Blade and Blunt's INI file.
+
+In our load order, you'll want the copy of Blade and Blunt's INI file in Tuxborn - Settings. This is the path if you're editing the file outside of MO2:
+
+`/mods/Tuxborn - Settings/SKSE/Plugins/BladeAndBlunt.ini`
+
+Inside that file, you will see the following on the first two lines:
+
+`bEnableInjuries = false
+bEnableInjuriesOnlyWithSM = true`
+
+Toggle each of these lines if you'd like to turn on the injury mechanic at all times. So you would change line 1 to true, and line 2 to false.
 

@@ -2,4 +2,4 @@
 
 ***
 
-**Content and Quests Guides:** [[Armor and weapons available in Tuxborn]] | [[Content and quests Frequently Asked Questions]] | [[Followers available in Tuxborn]] | [[How to start various quests in Tuxborn ]] | [[Locations and quests to avoid as a low level character]] | [[Player homes available in Tuxborn]] | [[Starting recommendations for character generation and main quest]]
+**Content and Quests Guides:** [[Armor and weapons available in Tuxborn]] | [[Frequently Asked Questions: Content and quests]] | [[Frequently Asked Questions: Shades of Mortality]] | [[Followers available in Tuxborn]] | [[How to start various quests in Tuxborn ]] | [[Locations and quests to avoid as a low level character]] | [[Player homes available in Tuxborn]] | [[Starting recommendations for character generation and main quest]]

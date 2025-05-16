@@ -69,3 +69,5 @@ Look at the [Keyword Item Distributor page on Nexus](https://www.nexusmods.com/s
 We recommend making changes to this file if and _only_ if you are comfortable with looking up the relevant IDs for the items you want to add. For items in the vanilla game, UESP is a reliable source for that.
 
 You can also add items from mods, but getting the relevant IDs for that may take a bit more detective work. Again, look at the Keyword Item Distributor page for more information on how the mod supports this. 
+
+_Do not_ touch this file if the necessary syntax doesn't make sense to you!

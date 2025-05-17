@@ -72,3 +72,4 @@ Thanks to the following players on #txbn-general:
 
 * TSP for reporting the issue with the lever on the Atronach Forge during the Daumbra mod
 * locoron for additional detective work on the Daumbra mod problem
+* Kyaralys for reporting the issue with the Companions quests

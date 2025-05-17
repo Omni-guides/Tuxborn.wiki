@@ -4,11 +4,9 @@
 
 As of release 1.0.1 these methods are available;
 
-<ol>
-<li>The Face Sculptor in the Ragged Flagon, in Riften, which will cost you gold. She is vanilla content, although we are running a mod that alters her a bit and lets you buy two tiers of overhaul from her.
-<li>There is a machine on board the AHO, the Dwemer airship you can get as a reward for running the Project AHO plot. This machine functions very similarly to the Face Sculptor, but would require you to run that plot to get it. On the upside, it's free.
-<li>As a very last resort, the console command "showracemenu" will bring up the RaceMenu UI. Use this with extreme caution, as it will also trigger the Pronouns mod and may trigger other unexpected, game-breaking changes.
-</ol>
+* The Face Sculptor in the Ragged Flagon, in Riften, which will cost you gold. She is vanilla content, although we are running a mod that alters her a bit and lets you buy two tiers of overhaul from her.
+* There is a machine on board the AHO, the Dwemer airship you can get as a reward for running the Project AHO plot. This machine functions very similarly to the Face Sculptor, but would require you to run that plot to get it. On the upside, it's free.
+* As a very last resort, the console command "showracemenu" will bring up the RaceMenu UI. Use this with extreme caution, as it will also trigger the Pronouns mod and may trigger other unexpected, game-breaking changes.
 
 **Important side note: release 1.0.1 disables a fourth known method to change your character appearance, the Magic Mirror in Carved Brink. We initially disabled this because the Mirror lets you change your race when you use it. However, given that this can have game-breaking consequences, we turned that out. We _thought_ that this was a Carved Brink bug, but it turns out the same issue also repros in Project AHO and even with the Face Sculptor. The bug is that even though the Race menu is _supposed_ to be disabled, you can still see it when you cycle through the available tabs in the UI.
 

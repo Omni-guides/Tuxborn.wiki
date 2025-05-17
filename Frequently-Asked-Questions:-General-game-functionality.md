@@ -24,7 +24,7 @@ As of release 1.0.1 these methods are available;
 
 **We are investigating a fix for this for future releases, but for now, we cannot state this strongly enough:**
 
-**DO NOT TRY TO CHANGE YOUR CHARACTER'S RACE AFTER INITIAL STARTUP. IT WOULD RISK BREAKING YOUR GAME.**
+**DO NOT TRY TO CHANGE YOUR CHARACTER'S RACE AFTER INITIAL STARTUP. THIS CAN HAVE GAME-BREAKING CONSEQUENCES.**
 
 **Intended Skyrim behavior is that you should _only_ be able to change your character's appearance after initial creation, and neither race nor gender should be changeable after you start your game. Please adhere to that. We cannot fix your game for you if you try to set your race to something else.**
 

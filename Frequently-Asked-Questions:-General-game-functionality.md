@@ -8,7 +8,9 @@ Some known workarounds are described in [this YouTube video](https://www.youtube
 
 The Reddit thread also links to [this Steam Community post](https://steamcommunity.com/app/489830/discussions/0/4034726433734168392/) that describes an enchanter table workaround. This workaround has been confirmed as working by Tuxborn players, so try that one first. Note that you will need to do this at the start of every play session, because the workaround will _not_ persist across sessions! Or at the very least, you should do this workaround before trying to open your console.
 
-But honestly, your best solution for this as of this time is going to be to get a Bluetooth keyboard for use with your Deck. If you're going to mod at all on a Deck, having an actual keyboard will make it much easier. Even if the console doesn't crash your game, it's really awkward to try to type things into it with the on-screen keyboard taking up half the screen. And never mind trying to use the additional console features to scroll back through long command output! If you have a Bluetooth keyboard, that will free up your entire screen for your review when doing console work.
+But honestly, your best solution for this as of this time is going to be to get a keyboard for use with your Deck. You should be able to connect one via USB, _or_ via Bluetooth, whatever is most convenient for you.
+
+If you're going to mod at all on a Deck, having an actual keyboard will make it much easier. Even if the console doesn't crash your game, it's really awkward to try to type things into it with the on-screen keyboard taking up half the screen. And never mind trying to use the additional console features to scroll back through long command output! If you have a physical keyboard, that will free up your entire screen for your review when doing console work.
 
 Talk to Annathepiper if you'd like a recommendation for a keyboard to look for.
 

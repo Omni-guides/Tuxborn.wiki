@@ -6,7 +6,7 @@ Here's the running list of issues we know about so far.
 
 ## Vanilla and AE content
 
-### Bandit leader doesn't spawn for radiant Companions quests
+### Target leader doesn't spawn for radiant Companions quests
 
 There are two different radiant quests for the Companions that have known issues with a target you have to kill not actually spawning. These quests are:
 

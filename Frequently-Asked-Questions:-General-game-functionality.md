@@ -36,11 +36,12 @@ Lastly, note that using any of these methods to alter your character's appearanc
 
 ### Ways to change your character's skills
 
-There are two known ways to change your assigned perks on your skill trees in Tuxborn:
+There are three known ways to change your assigned perks on your skill trees in Tuxborn:
 
 <ol>
-<li>Running all of Dragonborn will give you access to a Black Book that will bring up your skill trees on demand, and let you reassign perks on them as you desire. However, getting access to this Black Book does require you to run all of Dragonborn.
+<li>Running all of Dragonborn will give you access to a Black Book that will bring up your skill trees on demand, and let you reassign perks on them as you desire. However, getting access to this Black Book does require you to run all of Dragonborn. Note that as per standard Dragonborn functionality, you do have to spend dragon souls, one per skill tree, to be able to change perks.
 <li>Running Legacy of the Dragonborn in far enough will eventually get you to a point where you are asked to help build a planetarium in the museum. Once you get far enough in LOTD's plotline, you can acquire a control cube for this planetarium, which will give you access to your skill trees as well. Disadvantage: you do have to get fairly far in on LOTD's plotline before you can do this. Advantage: does not require you to be on Solstheim to work. You just have to visit your museum.
+<li>Depending on your plot choices in Vigilant, you may also trigger a third way to respec your character. We will _not_ go into detail on this, because spoilers. Suffice to say that since this depends upon your plot choices, it is not a guaranteed means to respec.
 </ol>
 
 ### Ways to get additional perk points

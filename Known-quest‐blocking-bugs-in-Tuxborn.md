@@ -4,6 +4,10 @@ Here's the running list of issues we know about so far.
 
 ## Vanilla and AE content
 
+### Bandit leader doesn't spawn for radiant Companions quests
+
+There are two different radiant quests for the Companions that have known issues with a target you have to kill not actually spawning. The core problem is, 
+
 ### Bards College Burning of King Olaf Festival doesn't stop
 
 This is a known issue on PC builds of Skyrim, as documented on the UESP. What happens with this is that when you run the Bards College, and successfully help Viarmo present King Olaf's Verse to Elisif, you can then proceed to the Burning of King Olaf's Festival, where you are officially proclaimed a bard. The bug kicks in with how this festival never actually stops, and NPCs will stand around in festival mode.

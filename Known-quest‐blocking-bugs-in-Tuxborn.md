@@ -1,12 +1,34 @@
 This page is to cover an assortment of known issues that can block various quests in Tuxborn. Some of these will be vanilla/AE Skyrim content, and some will be related to mods. The vanilla/AE ones we can't do a whole lot about. Mod ones may be fixable, and we'll call out where we can which ones are getting active attention from our devs.
 
+For Steam Deck players in particular, note that solutions for these issues pretty much require you to get into the console. Since we also know that the console regularly crashes if you use the on-screen keyboard, getting a Bluetooth keyboard for use with your Deck is _highly_ recommended. If nothing else so that if you run into any of these problems, you can try these solutions!
+
 Here's the running list of issues we know about so far.
 
 ## Vanilla and AE content
 
 ### Bandit leader doesn't spawn for radiant Companions quests
 
-There are two different radiant quests for the Companions that have known issues with a target you have to kill not actually spawning. The core problem is, 
+There are two different radiant quests for the Companions that have known issues with a target you have to kill not actually spawning. These quests are:
+
+* "Trouble in Skyrim", where you're asked to go kill the boss in a variety of locations, such as bandit camps, draugr tombs, etc.
+* "Striking the Heart", where you have to go kill a leader of the Silver Hand
+
+In either case, the bug would be when you show up at the location assigned, and there is no actual leader present for you to kill. The UESP and Elder Scrolls wikis both reference this as a potential risk for these quests, and provide some console solutions to try.
+
+If you are running "Trouble in Skyrim", then a potential console command for you to try would be:
+
+`setstage cr05 20`
+
+If you are running "Striking the Heart", try this one:
+
+`setstage cr09 20`
+
+If these solutions don't work for you, here are reference links with additional potential solutions:
+
+* [Trouble in Skyrim on UESP](https://en.uesp.net/wiki/Skyrim:Trouble_in_Skyrim)
+* [Striking the Heart on UESP](https://en.uesp.net/wiki/Skyrim:Striking_the_Heart)
+* [Trouble in Skyrim on Elder Scrolls Wiki](https://elderscrolls.fandom.com/wiki/Trouble_in_Skyrim)
+* [Striking the Heart on Elder Scrolls Wiki](https://elderscrolls.fandom.com/wiki/Striking_the_Heart)
 
 ### Bards College Burning of King Olaf Festival doesn't stop
 

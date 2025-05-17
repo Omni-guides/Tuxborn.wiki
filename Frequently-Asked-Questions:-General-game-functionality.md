@@ -1,3 +1,13 @@
+## "My game keeps crashing every time I use the console on the Steam Deck! What can I do about this?"
+
+Unfortunately, this is a known issue with Skyrim in general on the Deck, and is not specific to Tuxborn. This is a thing that Bethesda will have to fix, there is very little Tuxborn can do about this.
+
+Some known workarounds are described in [this YouTube video](https://www.youtube.com/watch?v=Km5ZJ2fAzC8) and on [this Reddit thread](https://www.reddit.com/r/SteamDeck/comments/18cyrzt/skyrim_console_commands_steam_deck_keyboard/).
+
+Honestly, your best solution for this as of this time is going to be to get a Bluetooth keyboard for use with your Deck. If you're going to mod at all on a Deck, having an actual keyboard will make it much easier. Even if the console doesn't crash your game, it's really awkward to try to type things into it with the on-screen keyboard taking up half the screen. And never mind trying to use the additional console features to scroll back through long command output! If you have a Bluetooth keyboard, that will free up your entire screen for your review when doing console work.
+
+Talk to Annathepiper if you'd like a recommendation for a keyboard to look for.
+
 ## "What ways are available in Tuxborn to respec my character?"
 
 ### Ways to change your character's appearance
@@ -8,13 +18,13 @@ As of release 1.0.1 these methods are available;
 * There is a machine on board the AHO, the Dwemer airship you can get as a reward for running the Project AHO plot. This machine functions very similarly to the Face Sculptor, but would require you to run that plot to get it. On the upside, it's free.
 * As a very last resort, the console command "showracemenu" will bring up the RaceMenu UI. Use this with extreme caution, as it will also trigger the Pronouns mod and may trigger other unexpected, game-breaking changes.
 
-**Important side note: release 1.0.1 disables a fourth known method to change your character appearance, the Magic Mirror in Carved Brink. We initially disabled this because the Mirror lets you change your race when you use it. However, given that this can have game-breaking consequences, we turned that out. We _thought_ that this was a Carved Brink bug, but it turns out the same issue also repros in Project AHO and even with the Face Sculptor. The bug is that even though the Race menu is _supposed_ to be disabled, you can still see it when you cycle through the available tabs in the UI.
+**Important side note: release 1.0.1 disables a fourth known method to change your character appearance, the Magic Mirror in Carved Brink. We initially disabled this because the Mirror lets you change your race when you use it. However, given that this can have game-breaking consequences, we turned that out. We _thought_ that this was a Carved Brink bug, but it turns out the same issue also repros in Project AHO and even with the Face Sculptor. The bug is that even though the Race menu is _supposed_ to be disabled, you can still see it when you cycle through the available tabs in the UI.**
 
-We are investigating a fix for this for future releases, but for now, we cannot state this strongly enough:
+**We are investigating a fix for this for future releases, but for now, we cannot state this strongly enough:**
 
-DO NOT TRY TO CHANGE YOUR CHARACTER'S RACE AFTER INITIAL STARTUP. IT WOULD RISK BREAKING YOUR GAME.
+**DO NOT TRY TO CHANGE YOUR CHARACTER'S RACE AFTER INITIAL STARTUP. IT WOULD RISK BREAKING YOUR GAME.**
 
-Intended Skyrim behavior is that you should _only_ be able to change your character's appearance after initial creation, and neither race nor gender should be changeable after you start your game. Please adhere to that. We cannot fix your game for you if you try to set your race to something else.**
+**Intended Skyrim behavior is that you should _only_ be able to change your character's appearance after initial creation, and neither race nor gender should be changeable after you start your game. Please adhere to that. We cannot fix your game for you if you try to set your race to something else.**
 
 ### Ways to change your character's skills
 

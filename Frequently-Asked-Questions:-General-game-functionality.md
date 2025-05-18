@@ -37,7 +37,7 @@ Lastly, note that using any of these methods to alter your character's appearanc
 
 The reason the Magic Mirror was disabled is because we discovered a bug that we thought _at first_ to be specific to that mod. We later discovered the same bug reproduces on board the AHO, and even with the Face Sculptor. So the bug actually rests with the UI of RaceMenu itself.
 
-The bug is that even though the Race menu is _supposed_ to be disabled when you change your character's appearance, you can still see it when you cycle through the available tabs in the UI. Specifically, you will not see the Race tab header along the top of the UI; there will be a bit of a space where it normally appears during chargen on startup. But the actual menu is still accessible, and you can see it if you just tab through the various options in the UI!
+The bug is that even though the Race menu is _supposed_ to be disabled when you change your character's appearance at any time after game start, you can still see it when you cycle through the available tabs in the UI. Specifically, you will not see the Race tab header along the top of the UI; there will be a bit of a space where it normally appears during chargen on startup. But the actual menu is still accessible, and you can see it if you just tab through the various options in the UI!
 
 We are investigating a fix for this for future releases, and this will hopefully involve properly disabling that menu. The Magic Mirror will be reactivated, which will restore it as an option for altering your appearance. But for now, we cannot state this strongly enough:
 

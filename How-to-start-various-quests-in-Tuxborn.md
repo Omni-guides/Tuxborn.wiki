@@ -66,7 +66,7 @@ Once you confront them, this will lead you into a nearby cave called the Abandon
 
 ## Clockwork
 
-When you reach level 5, a guy will run up to you and attack you for no apparent reason. The difference between him and the vanilla Skyrim NPCs that ALSO attack you for no apparent reason is, this guy will have a note on him from someone named Camilla. (_Not_ to be confused with the Camilla in Riverwood.) Camilla will have told this guy to come find her in a particular ruin, and get the best possible gear he can get his hands on, even if he has to attack someone to do it.
+When you reach level 5, a NPC named Isidor will run up to you and attack you for no apparent reason. The difference between him and the vanilla Skyrim NPCs that ALSO attack you for no apparent reason is, this guy will have a note on him from someone named Camilla. (_Not_ to be confused with the Camilla in Riverwood.) Camilla will have told this guy to come find her in a particular ruin, and get the best possible gear he can get his hands on, even if he has to attack someone to do it.
 
 Reading her note will get you the initial quest pointer to go run Clockwork.
 
@@ -74,7 +74,7 @@ Be mindful that once you're in Clockwork's quest, you will _not_ be able to retu
 
 Also, highly recommend you have Dwarven Smithing unlocked on your skills tree, if you're running the 0.5.2 build. Or, Journeyman Smithing if you're running any build after that. This will make a certain objective in the latter part of Clockwork's plot much less crazymaking.
 
-**Note: the auto-start for Clockwork can be slightly buggy. If you do not actually get attacked, you may instead go straight to an objective to check a body for clues. This has been known to happen if you're on a horse when the attack tries to launch. Should you get the objective to search the body without the attack actually happening, activate the quest in your journal to get the marker for where the body is. (Or, if you don't actually want to play Clockwork, ignore it.)**
+**Note: the auto-start for Clockwork can be slightly buggy. If you do not actually get attacked, you may instead go straight to an objective to check a body for clues. This has been known to happen if you're on a horse when the attack tries to launch. Should you get the objective to search the body without the attack actually happening, activate the quest in your journal to get the marker for where Isidor's body is. (Or, if you don't actually want to play Clockwork, ignore it.)**
 
 ## College of Winterhold
 

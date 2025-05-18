@@ -74,7 +74,23 @@ Be mindful that once you're in Clockwork's quest, you will _not_ be able to retu
 
 Also, highly recommend you have Dwarven Smithing unlocked on your skills tree, if you're running the 0.5.2 build. Or, Journeyman Smithing if you're running any build after that. This will make a certain objective in the latter part of Clockwork's plot much less crazymaking.
 
-**Note: the auto-start for Clockwork can be slightly buggy. If you do not actually get attacked, you may instead go straight to an objective to check a body for clues. This has been known to happen if you're on a horse when the attack tries to launch. Should you get the objective to search the body without the attack actually happening, activate the quest in your journal to get the marker for where Isidor's body is. (Or, if you don't actually want to play Clockwork, ignore it.)**
+Note: it is possible for Isidor's attack to be skipped, with the quest Foot of the Mountain automatically launching and immediately proceeding to the objective to search his body for clues. As per the mod's page on Nexus, this can sometimes happen if something intercepts and kills Isidor before he can reach you.
+
+It is also possible that being on a horse when he initially spawns may cause skipping to the objective to search his body.
+
+If you do skip straight to the objective to search his body, and you don't know where it actually _is_, activating the quest Foot of the Mountain in your journal should provide you a quest marker to locate it. Then you can loot Camilla's note off of him, and proceed with the quest normally from there.
+
+Alternately, finding Isidor's body is not critical to launch the quest. You can also proceed straight to the ruin you need to visit, and pick up the quest from there.
+
+<details>
+<summary>Minor spoiler for the location to visit to kick off the Clockwork quest directly...</summary>
+<p>To quote the official [Clockwork mod page](https://www.nexusmods.com/skyrimspecialedition/mods/4155) on Nexus:</p>
+
+<blockquote>
+Q) Where do I go to start the Clockwork quest-line without having to wait for the random wilderness event to trigger? (MINOR SPOILER)
+A) There's a landslide just south-east from Cragwallow Slope in Eastmarch (south by south-east from Windhelm).
+</blockquote>
+</details>
 
 ## College of Winterhold
 

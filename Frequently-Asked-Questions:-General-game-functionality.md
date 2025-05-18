@@ -28,17 +28,22 @@ As of release 1.0.1 these methods are available;
 
 * The Face Sculptor in the Ragged Flagon, in Riften, which will cost you gold. She is vanilla content, although we are running a mod that alters her a bit and lets you buy two tiers of overhaul from her.
 * There is a machine on board the AHO, the Dwemer airship you can get as a reward for running the Project AHO plot. This machine functions very similarly to the Face Sculptor, but would require you to run that plot to get it. On the upside, it's free.
-* As a very last resort, the console command "showracemenu" will bring up the RaceMenu UI. Use this with extreme caution.
+* The Abamath Residential District in the mod Carved Brink includes a Magic Mirror, which also functions very similarly to the Face Sculptor. In release 1.0.1 it is disabled, but we will re-enable it in a future release. See below for more info on this.
+* As a very last resort, the console command "showracemenu" will bring up the RaceMenu UI.
 
-**Important side note: release 1.0.1 disables a fourth known method to change your character appearance, the Magic Mirror in Carved Brink. We initially disabled this because the Mirror lets you change your race when you use it. We _thought_ that this was a Carved Brink bug, but it turns out the same issue also repros in Project AHO and even with the Face Sculptor. The bug is that even though the Race menu is _supposed_ to be disabled, you can still see it when you cycle through the available tabs in the UI.**
+Lastly, note that using any of these methods to alter your character's appearance will _also_ re-launch the Pronouns mod, which normally only launches at character creation. Since Pronouns does allow you to change your pronouns mid-game in the MCM, doing so again here should _in theory_ not cause any issues. However, if you do change your pronouns at this point, please report any subsequent issues you see in #txbn-support.
 
-**We are investigating a fix for this for future releases, but for now, we cannot state this strongly enough:**
+#### IMPORTANT WARNING RE: CHANGING YOUR CHARACTER'S APPEARANCE VIA ANY KNOWN MEANS
+
+The reason the Magic Mirror was disabled is because we discovered a bug that we thought _at first_ to be specific to that mod. We later discovered the same bug reproduces on board the AHO, and even with the Face Sculptor. So the bug actually rests with the UI of RaceMenu itself.
+
+The bug is that even though the Race menu is _supposed_ to be disabled when you change your character's appearance, you can still see it when you cycle through the available tabs in the UI. Specifically, you will not see the Race tab header along the top of the UI; there will be a bit of a space where it normally appears during chargen on startup. But the actual menu is still accessible, and you can see it if you just tab through the various options in the UI!
+
+We are investigating a fix for this for future releases, and this will hopefully involve properly disabling that menu. The Magic Mirror will be reactivated, which will restore it as an option for altering your appearance. But for now, we cannot state this strongly enough:
 
 **DO NOT TRY TO CHANGE YOUR CHARACTER'S RACE AFTER INITIAL STARTUP. THIS CAN HAVE GAME-BREAKING CONSEQUENCES.**
 
-**Intended Skyrim behavior is that you should _only_ be able to change your character's appearance after initial creation, and neither race nor gender should be changeable after you start your game. Please adhere to that. We cannot fix your game for you if you try to set your race to something else.**
-
-Lastly, note that using any of these methods to alter your character's appearance will _also_ re-launch the Pronouns mod, which normally only launches at character creation. Since Pronouns does allow you to change your pronouns mid-game in the MCM, doing so again here should _in theory_ not cause any issues. However, if you do change your pronouns at this point, please report any subsequent issues you see in #txbn-support.
+We cannot fix your game for you if you try to set your race to something else, and anything goes haywire as a result. So _do not do this_.
 
 ### Ways to change your character's skills
 

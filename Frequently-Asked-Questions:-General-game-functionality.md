@@ -14,6 +14,12 @@ If you're going to mod at all on a Deck, having an actual keyboard will make it 
 
 Talk to Annathepiper if you'd like a recommendation for a keyboard to look for.
 
+## "All of a sudden I can't activate anything! Can I fix this?"
+
+This is a known issue, and can basically happen with anything you'd normally interact with by activating it: crafting stations, forges, carriages, etc. It appears to be an issue related to animations.
+
+Fortunately, there is an easy workaround. Unsheathe your spells/weapons (whatever you have wielded), and then sheathe again. You may need to do this a couple of times, and you may find it works better if you temporarily look away from whatever you were trying to interact with.
+
 ## "What ways are available in Tuxborn to respec my character?"
 
 ### Ways to change your character's appearance

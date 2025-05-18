@@ -84,10 +84,10 @@ Alternately, finding Isidor's body is not critical to launch the quest. You can 
 
 <details>
 <summary>Minor spoiler for the location to visit to kick off the Clockwork quest directly...</summary>
-<p>To quote the official [Clockwork mod page](https://www.nexusmods.com/skyrimspecialedition/mods/4155) on Nexus:</p>
+<p>To quote the official <a href="https://www.nexusmods.com/skyrimspecialedition/mods/4155">Clockwork mod page</a> on Nexus:</p>
 
 <blockquote>
-Q) Where do I go to start the Clockwork quest-line without having to wait for the random wilderness event to trigger? (MINOR SPOILER)
+Q) Where do I go to start the Clockwork quest-line without having to wait for the random wilderness event to trigger? (MINOR SPOILER)<br>
 A) There's a landslide just south-east from Cragwallow Slope in Eastmarch (south by south-east from Windhelm).
 </blockquote>
 </details>

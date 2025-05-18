@@ -24,7 +24,7 @@ Fortunately, there is an easy workaround. Unsheathe your spells/weapons (whateve
 
 ### Ways to change your character's appearance
 
-As of release 1.0.1 these methods are available;
+As of release 1.0.1 these methods of changing your appearance exist:
 
 * The Face Sculptor in the Ragged Flagon, in Riften, which will cost you gold. She is vanilla content, although we are running a mod that alters her a bit and lets you buy two tiers of overhaul from her.
 * There is a machine on board the AHO, the Dwemer airship you can get as a reward for running the Project AHO plot. This machine functions very similarly to the Face Sculptor, but would require you to run that plot to get it. On the upside, it's free.

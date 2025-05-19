@@ -49,7 +49,7 @@ If you take any other path through Alternate Start to set up your character, but
 
 So if you go this route, you may wish to purchase Breezehome first or the land to start building Lakeview, just so you can have a starter home while you work on the museum.
 
-#### The Dev Aveza
+### The Dev Aveza
 
 This is the airship you acquire as part of the Legacy of the Dragonborn plotline, and it's likely to be where you spend a lot of your time as you travel the land throughout your playthrough. While it doesn't have all the same custom craft stations the Safehouse does, it does have its own versions of all the vanilla crafting stations.
 
@@ -65,26 +65,30 @@ Here's a usage tip for the airship: if you tell it to use the fast travel marker
 
 **And here's a very important word of warning: The Dev Aveza requires fast travel to be active in order to work. If you are playing Survival Mode, be sure to leave fast travel active even though you can turn it off in the INI file for Starfrost. If you turn off fast travel, the airship will not function. This is not an issue Tuxborn can fix; it's based in a conflict between how LOTD handles the airship, and how Starfrost handles turning off fast travel.**
 
-Requirements for getting the Dev Aveza
+#### Requirements for getting the Dev Aveza
+
 You have to get to the appropriate point of the Legacy of the Dragonborn content in order to get the airship. This requires these milestones to be reached:
 
-You have to complete the main quest at least up to the point of The Way of the Voice
-You need to be at least level 18
-You need at least 70 displays in your museum
+* You have to complete the main quest at least up to the point of The Way of the Voice
+* You need to be at least level 18
+* You need at least 70 displays in your museum
+
 When all three of these are fulfilled, you can pick up a quest from Auryen to go get the Staff of Indarys. The NPC who has it is in the worldspace for Moonpath to Elsweyr, so you have to go run the entire Moonpath to Elsweyr plot.
 
 Once you return from running Moonpath, then a few in-game days after, you will be gifted the Dev Aveza by the Khajiit that you helped out down in Elsweyr.
 
 The LOTD wiki seems to indicate that the Dev Aveza is the same airship you receive as part of the Moonpath to Elsweyr questline ([source](https://legacy-of-the-dragonborn.fandom.com/wiki/Tenmar_Forest_Hideout)), as far as its canon is concerned. However, if that's the case, there's a discrepancy of names for the ship between Moonpath and LOTD, so you may wish to just headcanon that your Khajiit contacts rename it for you when they deliver it to you in Solitude.
 
-Karagas' Tower
+### Karagas' Tower
+
 [Karagas' Tower](https://legacy-of-the-dragonborn.fandom.com/wiki/Ruins_of_Rkund_-_Karagas%27_Tower) is a subset of the Ruins of Rkund. This is a vanilla location greatly expanded by Legacy of the Dragonborn, and one of the major LOTD questlines involves you doing an excavation there with your guild.
 
 You need to run the entire Rkund excavation to get access to the tower. But once you do, you can use it as a player home. You'll acquire a staff to use that will give you instant porting back to the tower if you wish, and you'll also be able to come back on the Dev Aveza.
 
 Note that the tower, unlike the Dev Aveza, does not hook into Safehouse storage. So if access to the storage is important to you, that may be a dealbreaker for using the tower as your home base all by itself. If that is not a dealbreaker for you, and if you also are a fan of Dwemer ruins and don't mind its location, you might consider it.
 
-The Explorer's Society outposts
+### The Explorer's Society outposts
+
 Through the course of the LOTD plotline, if you trigger the correct circumstances, you can receive side quests to build outposts for your Explorer's Society. These are intended to serve as waystations where members of your guild can restock when they're in the field.
 
 The three outposts are all structured the same way, and include a couple of beds as well as all critical crafting stations. Additionally, each one should come with a merchant NPC who will have access to the same inventory carried by Eriana in the main guildhouse. Since they are all very basic, you wouldn't want to use them as primary home bases. But they are excellent places to stop, sleep, and restock if you need to.

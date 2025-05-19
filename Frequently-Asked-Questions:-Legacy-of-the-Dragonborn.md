@@ -143,6 +143,27 @@ The third requirement is from the unofficial patch we're using for Moonpath, wri
 
 This is a bit of a PITA if you prefer to delay running main quest stuff in your playthrough. But if you want the airship provided by Legacy of the Dragonborn, yeah, you'll have to at least do The Way of the Voice. There's no other way to get the Dev Aveza!
 
+## "What followers are available in Legacy of the Dragonborn?"
+
+<details>
+<summary>Overview of Legacy of the Dragonborn followers...</summary>
+<p>All five of the NPCs you recruit for the Explorer's Society can also be recruited as followers:</p>
+
+* [Marassi](https://legacy-of-the-dragonborn.fandom.com/wiki/Professor_Patero_Marassi)
+* [Eriana](https://legacy-of-the-dragonborn.fandom.com/wiki/Eriana)
+* [Latoria](https://legacy-of-the-dragonborn.fandom.com/wiki/Latoria)
+* [Kyre](https://legacy-of-the-dragonborn.fandom.com/wiki/Kyre_Oldenson)
+* [Madras](https://legacy-of-the-dragonborn.fandom.com/wiki/Madras)
+
+How useful they'd actually be as followers, however, is open to debate. At the very least, for RP purposes, keep in mind that all five of these people are in Legacy's story as _relic hunters_, not necessarily as _warriors_. They can and do engage in combat when LOTD's story needs them to, but it's not their main point. And stats-wise, especially as you proceed into middle and later stages of your playthrough, you will very likely be able to do better with other followers.
+
+But still, they are an option to consider. Each of their pages on the LOTD wiki has a little detail of unique things they can do if you happen to use them as followers. In particular, Latoria is described on her page as a capable Destruction mage, so that might be helpful for lower level characters.
+
+At least a couple of these NPCs (Eriana, Latoria) are listed on the LOTD wiki as leveling with the player, as well, without a specified level cap.
+
+**BE ADVISED**: the linked pages here for Marassi and Kyre _do contain major spoilers for the overall Legacy plot_. Do NOT scroll down too far on their pages if you want to avoid those spoilers. Fortunately, you don't need to to see the info about using them as followers.
+</details>
+
 ## "I have an item I'm supposed to be able to make a replica of, but the replica recipe doesn't show up at the station!"
 
 The replica stations have some fairly strict rules about when you can make a replica of something. Two big things to check first are, making sure you don't have it favorited, and also that it's not equipped, tempered, or enchanted. If you want to actually use the original item, make a replica _first_, and then improve the original in whatever way you see fit.

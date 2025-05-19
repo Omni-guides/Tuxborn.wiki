@@ -333,6 +333,17 @@ We have a running list on the [[Player homes available in Tuxborn]] page.
 <li>The Deck of Builders in Legacy of the Dragonborn, which will give you +10 to Smithing, Alchemy, and Enchanting
 <li>The Forgemaster's Fingers, which in many circumstances you'll need to retrieve in order to become Blood-Kin to the Orcs, and which will still work to fortify your smithing
 </ul>
+
+Additionally, there's an extra means available via Legacy of the Dragonborn, but this is a spoiler, so:
+
+<details>
+<summary>A tasty way to get enchantment buffs at the tail end of a Legacy of the Dragonborn quest...</summary>
+<p>If you finish the quest Shattered Legacy, you will get access to a set of gear called Visage of the Dragonborn. And if you have every single piece of this gear equipped, including the Sword of Ancient Tongues which Auryen will give you when you have 550 displays in your museum, you will get the following very tasty bonuses to enchanting:</p>
+
+* Increases magnitude of enchantments by 40%,
+* Increases charge of enchantments by 40%,
+* Increases recharge amount of enchantments by 40%,
+* All items can be enchanted with one extra effect
 </details>
 
 ## Credits

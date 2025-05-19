@@ -107,7 +107,7 @@ The LOTD wiki seems to indicate that the Dev Aveza is the same airship you recei
 
 <details>
 <summary>Overview of Karagas' Tower...</summary>
-<p>&nbsp</p>
+<p>&nbsp;</p>
 [Karagas' Tower](https://legacy-of-the-dragonborn.fandom.com/wiki/Ruins_of_Rkund_-_Karagas%27_Tower) is a subset of the Ruins of Rkund. This is a vanilla location greatly expanded by Legacy of the Dragonborn, and one of the major LOTD questlines involves you doing an excavation there with your guild.
 
 You need to run the entire Rkund excavation to get access to the tower. But once you do, you can use it as a player home. You'll acquire a staff to use that will give you instant porting back to the tower if you wish, and you'll also be able to come back on the Dev Aveza.

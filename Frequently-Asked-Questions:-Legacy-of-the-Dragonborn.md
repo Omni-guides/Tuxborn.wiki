@@ -30,7 +30,9 @@ LOTD is almost entirely self-contained, aside from its support for many other mo
 
 ## "How do I start Legacy of the Dragonborn?"
 
-You have a few options for this.
+<details>
+<summary>Overview of how to start Legacy of the Dragonborn...</summary>
+<p>You have a few options for this.</p>
 
 ### Relic Hunter start
 If you want to do the Relic Hunter start, when you create your character, choose the option that has you arriving in Solitude by ship. Once you exit the starting cell and you arrive on the docks at Solitude, the very first thing you should see is a dialog box asking if you're arriving in Solitude as the relic hunter for the museum. Tell it yes. Then go to the museum, talk to Auryen, and get his initial tour. This will also get you instant access to the Safehouse, and a small quest from Auryen to get him three artifacts to get started. This small quest will give you an excuse to swing by Helgen and get the main quest underway, as well.
@@ -47,6 +49,7 @@ If you do not want to run the Relic Hunter start, then any of these methods will
 Note that none of the options for this path will give you immediate access to the Safehouse. You can, however, unlock the Safehouse once you have 50 displays in your museum. Also, these options will give you a variation on the initial three relics Auryen will want you to get, and this version will not include going to Helgen. So you'll need to go to Helgen separately in this scenario.
 
 Choose whichever route appeals to you.
+</details>
 
 ## "What player homes are available in Legacy of the Dragonborn?"
 
@@ -102,6 +105,9 @@ The LOTD wiki seems to indicate that the Dev Aveza is the same airship you recei
 
 ### Karagas' Tower
 
+<details>
+<summary>Overview of Karagas' Tower...</summary>
+<br>
 [Karagas' Tower](https://legacy-of-the-dragonborn.fandom.com/wiki/Ruins_of_Rkund_-_Karagas%27_Tower) is a subset of the Ruins of Rkund. This is a vanilla location greatly expanded by Legacy of the Dragonborn, and one of the major LOTD questlines involves you doing an excavation there with your guild.
 
 You need to run the entire Rkund excavation to get access to the tower. But once you do, you can use it as a player home. You'll acquire a staff to use that will give you instant porting back to the tower if you wish, and you'll also be able to come back on the Dev Aveza.

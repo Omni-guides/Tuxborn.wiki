@@ -183,27 +183,7 @@ Note also that the requirement for stealing is set to 250, but that means "an it
 
 ## Tools of the Trade
 
-This is a side quest in Legacy of the Dragonborn that can get you access to a whole bunch of tasty useful tools, which are all special Easter eggs that are tributes to various contributors to the mod. Note that the quest is _not_ required to find the items; you do not need to launch it if you already know where to look for them.
-
-However, since Tools of the Trade basically is a scavenger hunt, players not already familiar with it are encouraged to run it at least once to have the RP experience. I will _not_ be calling out the specific locations to look here, to preserve a bit of surprise.
-
-The requirements to launch this quest are:
-
-* Launch Legacy of the Dragonborn and sign on with Auryen as his relic hunter
-* Build the Explorer's Society guildhall, which you can do by talking to Auryen once you have 150 displays in your museum
-* Recruit at minimum Professor Marassi for your guild
-* Look for Kamahl's Map to spawn on the upper floor of the guildhall
-* Use the map to start the quest
-
-LOTD's wiki says that you need to recruit all five members of the guild, but in actual practice, all five of them do not appear to actually be required. I've successfully spawned the map after recruiting _only_ Professor Marassi.
-
-The map will give you quest markers for all 16 tools covered by the quest, and a few of them in particular are highly recommended:
-
-* Rains' Shelter - portable mini-home you can use as a tent, and which also hooks into the Safehouse storage
-* Deano's Bag - green backpack which gives you +200 to carry weight, very useful if you're a loot goblin
-* Picky's Beacon and Picky's Resonator - these two items will allow you to actually remote control the Dev Aveza and bring it to you, but you have to go to Solstheim to get both of them
-
-More info on the various items can be found on [LOTD's wiki page for the quest](https://legacy-of-the-dragonborn.fandom.com/wiki/Tools_of_the_Trade) if you don't mind the spoilers for the object locations.
+This is a side quest in Legacy of the Dragonborn, and highly recommended to acquire certain very tasty items. More on this can be found on the [[Frequently Asked Questions: Legacy of the Dragonborn]] page.
 
 ## The Unquiet Dead (Goldenhills Plantation)
 

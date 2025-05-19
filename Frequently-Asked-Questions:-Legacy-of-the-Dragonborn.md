@@ -54,7 +54,9 @@ So if you go this route, you may wish to purchase Breezehome first or the land t
 
 ### The Dev Aveza
 
-This is the airship you acquire as part of the Legacy of the Dragonborn plotline, and it's likely to be where you spend a lot of your time as you travel the land throughout your playthrough. While it doesn't have all the same custom craft stations the Safehouse does, it does have its own versions of all the vanilla crafting stations.
+<details>
+<summary>Overview of the Dev Aveza...</summary>
+<p>This is the airship you acquire as part of the Legacy of the Dragonborn plotline, and it's likely to be where you spend a lot of your time as you travel the land throughout your playthrough. While it doesn't have all the same custom craft stations the Safehouse does, it does have its own versions of all the vanilla crafting stations.</p>
 
 There's only one safe storage chest, but given that the airship hooks into the Safehouse's on-site storage, this isn't really an issue.
 
@@ -81,6 +83,7 @@ When all three of these are fulfilled, you can pick up a quest from Auryen to go
 Once you return from running Moonpath, then a few in-game days after, you will be gifted the Dev Aveza by the Khajiit that you helped out down in Elsweyr.
 
 The LOTD wiki seems to indicate that the Dev Aveza is the same airship you receive as part of the Moonpath to Elsweyr questline ([source](https://legacy-of-the-dragonborn.fandom.com/wiki/Tenmar_Forest_Hideout)), as far as its canon is concerned. However, if that's the case, there's a discrepancy of names for the ship between Moonpath and LOTD, so you may wish to just headcanon that your Khajiit contacts rename it for you when they deliver it to you in Solitude.
+</details>
 
 ### Karagas' Tower
 

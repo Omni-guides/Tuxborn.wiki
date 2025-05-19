@@ -89,13 +89,7 @@ Here's a usage tip for the airship: if you tell it to use the fast travel marker
 
 #### Requirements for getting the Dev Aveza
 
-You have to get to the appropriate point of the Legacy of the Dragonborn content in order to get the airship. This requires these milestones to be reached:
-
-* You have to complete the main quest at least up to the point of The Way of the Voice
-* You need to be at least level 18
-* You need at least 70 displays in your museum
-
-When all three of these are fulfilled, you can pick up a quest from Auryen to go get the Staff of Indarys. The NPC who has it is in the worldspace for Moonpath to Elsweyr, so you have to go run the entire Moonpath to Elsweyr plot.
+To get the Dev Aveza, you need to pick up a quest from Auryen to go get the Staff of Indarys. The NPC who has it is in the worldspace for Moonpath to Elsweyr, so you have to go run the entire Moonpath to Elsweyr plot. See further down the page for more on this.
 
 Once you return from running Moonpath, then a few in-game days after, you will be gifted the Dev Aveza by the Khajiit that you helped out down in Elsweyr.
 
@@ -132,6 +126,22 @@ You can acquire this tent as part of running the Legacy of the Dragonborn quest 
 **Important note: Rains' Shelter exists in the world even prior to you signing on with the museum, so if you know where to look, it's possible to pick it up and use it even before you begin Legacy of the Dragonborn. However, for RP purposes, this is counter to the intention of the Tools of the Trade quest, a scavenger hunt to find various useful items that are all dedicated to contributors to Legacy of the Dragonborn. So players should decide for themselves if it's more important to get the shelter ASAP, or to preserve the RP of the scavenger hunt. With that in mind, I will not document its location here, in the name of preserving a bit of a sense of surprise and exploration, and to avoid spoilers. I will, however, note that if you don't know where to look, Kamahl's Map will give you quest markers.**
 
 **Also, similarly to turning on the Stash Supplies spell in the LOTD settings, Rains' Shelter gives you access to the Safehouse storage even if you don't have the Safehouse yet. Players should be cautious in taking advantage of this. Any weapons, armor, jewelry, or clothing you stash this way will not be available to you until you actually acquire the Safehouse. So if you have an item in any of these categories that you wish to sell, temper, or enchant so that you can use it, do not stash it until you do so.**
+
+## "How do I run Moonpath to Elsweyr in Legacy of the Dragonborn?"
+
+Moonpath to Elsweyr is bundled with Legacy of the Dragonborn; you cannot run it independently in our load order. So beginning the LOTD questline and making a bit of progress into it is a hard requirement for running Moonpath.
+
+Additional requirements include:
+
+* You have to be at least level 18.
+* You have to have at least 70 displays in your museum for Legacy of the Dragonborn.
+* You have to have completed the quest The Way of the Voice.
+
+The first two requirements are from Legacy of the Dragonborn. You should expect Auryen to greet you with a new quest to go get the Staff of Indarys, and the NPC that has this staff is down in the Elsweyr worldspace, so you then have to go run Moonpath to get to him.
+
+The third requirement is from the unofficial patch we're using for Moonpath, written by the same modder who created Lucien. His reasoning is that it makes no narrative sense for Moonpath's NPCs to call you Dovahkiin, if you're not at least somewhat generally publicly known as the Dragonborn. This requirement should not block the Khajiit caravan from spawning at Falkreath, but even if you do see them, you will not actually be able to talk to them to launch Moonpath until you meet the above requirements.
+
+This is a bit of a PITA if you prefer to delay running main quest stuff in your playthrough. But if you want the airship provided by Legacy of the Dragonborn, yeah, you'll have to at least do The Way of the Voice. There's no other way to get the Dev Aveza!
 
 ## "I have an item I'm supposed to be able to make a replica of, but the replica recipe doesn't show up at the station!"
 

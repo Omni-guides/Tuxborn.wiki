@@ -157,19 +157,7 @@ Go do that, and you'll kick off Midwood's main quest.
 
 ## Moonpath to Elsweyr
 
-Moonpath to Elsweyr is bundled with Legacy of the Dragonborn; you cannot run it independently in our load order. So beginning the LOTD questline and making a bit of progress into it is a hard requirement for running Moonpath.
-
-Additional requirements include:
-
-* You have to be at least level 18.
-* You have to have at least 70 displays in your museum for Legacy of the Dragonborn.
-* You have to have completed the quest The Way of the Voice.
-
-The first two requirements are from Legacy of the Dragonborn. You should expect Auryen to greet you with a new quest to go get the Staff of Indarys, and the NPC that has this staff is down in the Elsweyr worldspace, so you then have to go run Moonpath to get to him.
-
-The third requirement is from the unofficial patch we're using for Moonpath, written by the same modder who created Lucien. His reasoning is that it makes no narrative sense for Moonpath's NPCs to call you Dovahkiin, if you're not at least somewhat generally publicly known as the Dragonborn. This requirement should not block the Khajiit caravan from spawning at Falkreath, but even if you _do_ see them, you will not actually be able to talk to them to launch Moonpath until you meet the above requirements.
-
-This is a bit of a PITA if you prefer to delay running main quest stuff in your playthrough. But if you want the airship provided by Legacy of the Dragonborn, yeah, you'll have to at least do The Way of the Voice. There's no other way to get the Dev Aveza! 
+Moonpath to Elsweyr can't be run independently in our load order. It's bundled with Legacy of the Dragonborn. See the [[Frequently Asked Questions: Legacy of the Dragonborn]] page for information on how to launch this mod.
 
 ## Project AHO
 

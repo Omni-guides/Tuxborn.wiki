@@ -1,3 +1,13 @@
+## "My save load times are getting longer! What's going on?"
+
+We have a known issue with save load times getting progressively longer, between when you hit Continue on the main menu, and when your save finally loads in. This issue has reproduced on all supported platforms and profiles. But it is limited only to players running Legacy of the Dragonborn. Players who haven't launched Legacy should not see this issue.
+
+The cause of this is a mod called Legacy of the Dragonborn Achievements. We confirmed that removal of this mod from the load order eliminates the problem, and also, importantly, that removal of it from the load order should not impact your save. 
+
+Therefore, if you see this issue happening in your playthrough, the solution is to disable the mod in your MO2 prior to clicking the Run button to launch the game. You should find it in the Achievements category of the mod list. Simply uncheck the checkbox next to it, to disable it. Then load your game as normal.
+
+We'll be removing this mod from the load order in the next Tuxborn release.
+
 ## "My game keeps crashing every time I use the console on the Steam Deck! What can I do about this?"
 
 Unfortunately, this is a known issue with Skyrim in general on the Deck, and is not specific to Tuxborn. This is a thing that Bethesda will have to fix, there is very little Tuxborn can do about this.

@@ -29,3 +29,11 @@ We cover this on the [How to start various quests in Tuxborn](https://github.com
 
 ## "How do I get the Safehouse?"
 Consult the Safehouse section of the [Player homes available in Tuxborn](https://github.com/Omni-guides/Tuxborn/wiki/Player-homes-available-in-Tuxborn) page.
+
+## "I have an item I'm supposed to be able to make a replica of, but the replica recipe doesn't show up at the station!"
+
+The replica stations have some fairly strict rules about when you can make a replica of something. Two big things to check first are, making sure you don't have it favorited, and also that it's not equipped, tempered, or enchanted. If you want to actually use the original item, make a replica _first_, and then improve the original in whatever way you see fit.
+
+Also, if the item is a quest item you'll turn in at the end of the quest, you probably won't see a replica option for it at the station until after you've turned in the item.
+
+See the LOTD wiki page for [Replica Stations](https://legacy-of-the-dragonborn.fandom.com/wiki/Replica_Station) for more info.

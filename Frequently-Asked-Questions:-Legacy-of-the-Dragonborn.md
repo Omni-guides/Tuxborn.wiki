@@ -95,18 +95,20 @@ The three outposts are all structured the same way, and include a couple of beds
 
 Requirements to build these outposts are:
 
-You need to have fully launched your guild, so that you have Marassi available to give you the outpost quests.
-To build the outpost near Saarthal, you have to complete The Eye of Magnus in the College of Winterhold questline.
-To build the outpost near Rorikstead, at least a week of game time has to pass after the first outpost is built, and you must also complete No One Escapes From Cidhna Mine.
-To build the outpost near Fort Amol, you should have a similar short delay since building the second outpost, and you must also complete the acquisition of the Gauldur Amulet.
-Rains' Shelter
+* You need to have fully launched your guild, so that you have Marassi available to give you the outpost quests.
+* To build the outpost near Saarthal, you have to complete The Eye of Magnus in the College of Winterhold questline.
+* To build the outpost near Rorikstead, at least a week of game time has to pass after the first outpost is built, and you must also complete No One Escapes From Cidhna Mine.
+* To build the outpost near Fort Amol, you should have a similar short delay since building the second outpost, and you must also complete the acquisition of the Gauldur Amulet.
+
+### Rains' Shelter
+
 This is a player home only in the very loosest sense of the term, because it's not actually a house, it's a tent. But it's a tent that comes very well equipped--and it does hook into Safehouse storage.
 
 You can acquire this tent as part of running the Legacy of the Dragonborn quest Tools of the Trade, which is triggered when you find Kamahl's Map on the upper floor of the Explorer's Society guildhouse. Acquiring the shelter ASAP is highly recommended, as the Tuxborn load order does not include a camping mod, and Rains' Shelter is definitely superior to the Camping functionality included in the AE. Since Rains' Shelter is its own tiny worldspace you port into when you use the Shelter from your inventory, you can use it anywhere. Including places you can't put AE campsites!
 
-Important note: Rains' Shelter exists in the world even prior to you signing on with the museum, so if you know where to look, it's possible to pick it up and use it even before you begin Legacy of the Dragonborn. However, for RP purposes, this is counter to the intention of the Tools of the Trade quest, a scavenger hunt to find various useful items that are all dedicated to contributors to Legacy of the Dragonborn. So players should decide for themselves if it's more important to get the shelter ASAP, or to preserve the RP of the scavenger hunt. With that in mind, I will not document its location here, in the name of preserving a bit of a sense of surprise and exploration, and to avoid spoilers. I will, however, note that if you don't know where to look, Kamahl's Map will give you quest markers.
+**Important note: Rains' Shelter exists in the world even prior to you signing on with the museum, so if you know where to look, it's possible to pick it up and use it even before you begin Legacy of the Dragonborn. However, for RP purposes, this is counter to the intention of the Tools of the Trade quest, a scavenger hunt to find various useful items that are all dedicated to contributors to Legacy of the Dragonborn. So players should decide for themselves if it's more important to get the shelter ASAP, or to preserve the RP of the scavenger hunt. With that in mind, I will not document its location here, in the name of preserving a bit of a sense of surprise and exploration, and to avoid spoilers. I will, however, note that if you don't know where to look, Kamahl's Map will give you quest markers.
 
-Also, similarly to turning on the Stash Supplies spell in the LOTD settings, Rains' Shelter gives you access to the Safehouse storage even if you don't have the Safehouse yet. Players should be cautious in taking advantage of this. Any weapons, armor, jewelry, or clothing you stash this way will not be available to you until you actually acquire the Safehouse. So if you have an item in any of these categories that you wish to sell, temper, or enchant so that you can use it, do not stash it until you do so.
+Also, similarly to turning on the Stash Supplies spell in the LOTD settings, Rains' Shelter gives you access to the Safehouse storage even if you don't have the Safehouse yet. Players should be cautious in taking advantage of this. Any weapons, armor, jewelry, or clothing you stash this way will not be available to you until you actually acquire the Safehouse. So if you have an item in any of these categories that you wish to sell, temper, or enchant so that you can use it, do not stash it until you do so.**
 
 ## "I have an item I'm supposed to be able to make a replica of, but the replica recipe doesn't show up at the station!"
 

@@ -302,9 +302,9 @@ This is the player home you acquire as part of completing Warden of the Coast. I
 
 While playing Moonpath to Elsweyr you get access to a home base, the Tenmar Forest Hideout. This is an open-air jungle hideout, and includes all crafting stations.
 
-However, VERY IMPORTANT CAVEAT: it is not possible to return to the Moonpath worldspace until you get far enough along in Legacy of the Dragonborn that you unlock access to the Ayleid Crossroads. At that point, you will have portal access back to the Tenmar Forest Hideout.
+However, VERY IMPORTANT CAVEAT: it is not possible to return to the Moonpath worldspace once you're done with running Moonpath to Elsweyr.
 
-Because the Hideout is really only accessible during Moonpath and after you get far enough in LOTD, it's not really a good candidate for a player home base. However, keep that portal access in mind for later, since the Hideout _does_ have a couple of displayable items for your museum (Kordir's Skooma and Firebrand Wine). And the portal will allow you to swing back and pick them up, if you forgot to do so during Moonpath's plot.
+Because of this, the Hideout is not really a good candidate for a player home base. And since you _can't_ go back to the space once you're done with the mod's plot, be aware that there are two items at the hideout that are displayable in the Legacy of the Dragonborn museum: Kordir's Skooma and Firebrand Wine. You should make sure to grab these items while you're there.
 
 ### White Pine Lodge
 

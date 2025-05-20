@@ -8,7 +8,7 @@ Since this is reported on the mod's own bugs page, it's not a Tuxborn-specific i
 
 ## "My save load times are getting longer! What's going on?"
 
-We have a known issue with save load times getting progressively longer, between when you hit Continue on the main menu, and when your save finally loads in. This issue has reproduced on all supported platforms and profiles. But it is limited only to players running Legacy of the Dragonborn, and who specifically have started adding displays to their museums.. Players who haven't launched Legacy, or who have launched Legacy but not yet added displays to the museum, should not see this issue.
+We have a known issue with save load times getting progressively longer, between when you hit Continue on the main menu, and when your save finally loads in. This issue has reproduced on all supported platforms and profiles. But it is limited only to players running Legacy of the Dragonborn, and who specifically have started adding displays to their museums. Players who haven't launched Legacy, or who have launched Legacy but not yet added displays to the museum, should not see this issue.
 
 The cause of this is a mod called Legacy of the Dragonborn Achievements. We confirmed that removal of this mod from the load order eliminates the problem, and also, importantly, that removal of it from the load order should not impact your save. 
 

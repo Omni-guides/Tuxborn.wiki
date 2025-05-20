@@ -51,7 +51,7 @@ As of release 1.0.1 these methods of changing your appearance exist:
 
 Lastly, note that using any of these methods to alter your character's appearance will _also_ re-launch the Pronouns mod, which normally only launches at character creation. Since Pronouns does allow you to change your pronouns mid-game in the MCM, doing so again here should _in theory_ not cause any issues. However, if you do change your pronouns at this point, please report any subsequent issues you see in #txbn-support.
 
-#### IMPORTANT WARNING RE: CHANGING YOUR CHARACTER'S APPEARANCE VIA ANY KNOWN MEANS
+#### !!! IMPORTANT WARNING RE: CHANGING YOUR CHARACTER'S APPEARANCE VIA ANY KNOWN MEANS !!!
 
 The reason the Magic Mirror was disabled is because we discovered a bug that we thought _at first_ to be specific to that mod. We later discovered the same bug reproduces on board the AHO, and even with the Face Sculptor. So the bug actually rests with the UI of RaceMenu itself.
 
@@ -59,7 +59,7 @@ The bug is that even though the Race menu is _supposed_ to be disabled when you 
 
 We are investigating a fix for this for future releases, and this will hopefully involve properly disabling that menu. The Magic Mirror will be reactivated, which will restore it as an option for altering your appearance. But for now, we cannot state this strongly enough:
 
-**DO NOT TRY TO CHANGE YOUR CHARACTER'S RACE AFTER INITIAL STARTUP. THIS CAN HAVE GAME-BREAKING CONSEQUENCES.**
+**!!! DO NOT TRY TO CHANGE YOUR CHARACTER'S RACE AFTER INITIAL STARTUP. THIS CAN HAVE GAME-BREAKING CONSEQUENCES. !!!**
 
 We cannot fix your game for you if you try to set your race to something else, and anything goes haywire as a result. So _do not do this_.
 

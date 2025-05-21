@@ -254,6 +254,12 @@ Fourth: If you intend to run Legacy of the Dragonborn, try to get its initial th
 
 Running those fetch quests will give you something to do to work up to a good level range, too.
 
+If you don't want to run Legacy of the Dragonborn, try to get a reason to go hit Silent Moons Camp anyway so you can look for that ring. It should still be there, regardless. There are a few other ways you can get a reason to go to that location:
+
+1. Talking to Proventus for a bounty quest in Whiterun, which may send you there
+2. Talking to Belethor and asking him if he needs any help with anything could also send you off on a bandit bounty quest to that location
+3. If you're running Katana as a follower, and you kick off her personal quest, one of the first things she'll have you to is to talk to Megara in the Drunken Huntsman. And Megara will send you to Silent Moons Camp to kill a specific bandit there.
+
 And fifth: Even if you get Denstagmer's Ring, stock up on any and all Resist Fire potions you can find. Also Cure Disease potions, as the primary means of curing the Death's Grip nerf from Shades of Mortality. If Mirmulnir kills you during the fight, your damage _will_ be nerfed, and you need to fix that ASAP as soon as you come back out of the ethereal state. So having a means to do so is critical.
 
 (Note: we will be adding additional means to cure that nerf in the next release of Tuxborn, but for now, target getting Cure Disease potions from vendors.)
@@ -262,5 +268,5 @@ And fifth: Even if you get Denstagmer's Ring, stock up on any and all Resist Fir
 
 Thanks to the following players on #txbn-general:
 
-* TSP, for commentary on BFCO
+* TSP, for commentary on BFCO, and the tip to get Denstagmer's Ring for the fire resistance, to prep for fighting Mirmulnir
 * LilBeee, for corrections on how the Shipwrecked Off the Coast Alternate Start works

@@ -26,19 +26,23 @@ Other relevant links:
 * [[Save‐safe]]
 * [[Support settings changes]]
 
-## Content and quests guides
+## Content and quests
 
 These pages cover some topics of interest for once your playthrough has started.
 
 * [[Armor and weapons available in Tuxborn]]
-* [[Frequently Asked Questions: Content and quests]]
-* [[Frequently Asked Questions: General game functionality]]
-* [[Frequently Asked Questions: Shades of Mortality]]
 * [[Followers available in Tuxborn]]
 * [[How to start various quests in Tuxborn]]
 * [[Locations and quests to avoid as a low level character]]
 * [[Player homes available in Tuxborn]]
 * [[Starting recommendations for character generation and main quest]]
+
+## Frequently Asked Questions
+
+* [[Frequently Asked Questions: Content and quests]]
+* [[Frequently Asked Questions: General game functionality]]
+* [[Frequently Asked Questions: Legacy of the Dragonborn]]
+* [[Frequently Asked Questions: Shades of Mortality]]
 
 ## Additional links
 

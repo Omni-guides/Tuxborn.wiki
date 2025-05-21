@@ -2,7 +2,7 @@
 
 ***
 
-**Content and quests guides:** [[Armor and weapons available in Tuxborn]] | [[Followers available in Tuxborn]] | [[How to start various quests in Tuxborn ]] | [[Known quest‐blocking bugs in Tuxborn]] | [[Locations and quests to avoid as a low level character]] | [[Player homes available in Tuxborn]] | [[Starting recommendations for character generation and main quest]]
+**Content and quests:** [[Armor and weapons available in Tuxborn]] | [[Followers available in Tuxborn]] | [[How to start various quests in Tuxborn ]] | [[Known quest‐blocking bugs in Tuxborn]] | [[Locations and quests to avoid as a low level character]] | [[Player homes available in Tuxborn]] | [[Starting recommendations for character generation and main quest]]
 
 ***
 

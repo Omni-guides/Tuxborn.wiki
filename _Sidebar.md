@@ -1,5 +1,6 @@
 ## Content and quests
 
+* [[Armor and weapons available in Tuxborn]]
 * [[Known quest‐blocking bugs in Tuxborn]]
 
 ## Frequently asked questions

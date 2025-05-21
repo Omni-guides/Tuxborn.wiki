@@ -16,7 +16,7 @@ UESP does note the absence of Bjormund's body as a known issue, and offers this 
 
 `player.placeatme FE02681C`
 
-This will move Bjormund to you. But you may find him to be _alive_, in which case you'll have to fight him. If he spawns alive, he will attack you on sight.
+This works in Tuxborn, and will move Bjormund to you. But you may find him to be _alive_, in which case you'll have to fight him. If he spawns alive, he will attack you on sight.
 
 Once you kill him, you'll be able to loot his body for the Dragonbone Mail and the Dragonplate Insulated Helmet, Dragonplate Insulated Boots, and Dragonplate Insulated Gauntlets. This should allow you to resolve the quest.
 

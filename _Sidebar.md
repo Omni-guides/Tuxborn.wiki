@@ -1,3 +1,9 @@
+## Installation and config guides
+
+*
+* 
+* 
+
 ## Content and quests
 
 * [[Armor and weapons available in Tuxborn]]

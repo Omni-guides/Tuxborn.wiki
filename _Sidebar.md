@@ -1,6 +1,6 @@
 ## Installation and config guides
 
-*
+* [[Other PC Handhelds]]
 * 
 * 
 

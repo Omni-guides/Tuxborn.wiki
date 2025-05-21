@@ -37,7 +37,7 @@ These pages cover some topics of interest for once your playthrough has started.
 * [[Player homes available in Tuxborn]]
 * [[Starting recommendations for character generation and main quest]]
 
-## Frequently Asked Questions
+## Frequently asked questions
 
 * [[Frequently Asked Questions: Content and quests]]
 * [[Frequently Asked Questions: General game functionality]]

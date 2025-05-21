@@ -230,7 +230,7 @@ It is not critical for you to go talk to innkeepers, though, or to look for Hadv
 </ol>
 </details>
 
-## Level recommendations for Bleak Falls Barrow and fighting Mirmulnir at the watchtower
+## Recommendations for Bleak Falls Barrow and fighting Mirmulnir at the watchtower
 
 Starting the main quest early in your playthrough also means you'll want to think about Bleak Falls Barrow as well as fighting Mirmulnir at the watchtower. In a vanilla game, you could charge all the way through killing Mirmulnir in your very first session. With Tuxborn, though, you should take at least a bit more time than that.
 
@@ -247,6 +247,16 @@ Alternately, consider recruiting one or more followers. Having good backup will 
 So balance out a) how much difficulty you want, b) how many followers you feel like running, and c) how much time you want to spend on leveling up and getting gear before you want to take on the dragon.
 
 There are several followers easily recruitable within range of Whiterun, to help you make that call. Look on the [[Followers available in Tuxborn]] page for more details.
+
+Third: As with going to Helgen (see strategy tips above for Helgen), it will be helpful to have a horse while you're running Bleak Falls Barrow. Because if you loot _everything_ in there, including all of the gear wielded by any draugr you will, you can sell that stuff. Or smelt it down to get an easy source of iron ingots, if you need them for crafting. And anything you can sell will help you gear up for fighting Mirmulnir.
+
+Fourth: If you intend to run Legacy of the Dragonborn, try to get its initial three fetch quests done first, _before_ you fight Mirmulnir. Regardless of whether you're running the Relic Hunter start or not, Silent Moons Camp will be one of the locations you'll need to hit. And inside Silent Moons Camp, you can find Denstagmer's Ring. That ring will grant you 30% Fire Resistance, and that will be incredibly useful for fighting the dragon.
+
+Running those fetch quests will give you something to do to work up to a good level range, too.
+
+And fifth: Even if you get Denstagmer's Ring, stock up on any and all Resist Fire potions you can find. Also Cure Disease potions, as the primary means of curing the Death's Grip nerf from Shades of Mortality. If Mirmulnir kills you during the fight, your damage _will_ be nerfed, and you need to fix that ASAP as soon as you come back out of the ethereal state. So having a means to do so is critical.
+
+(Note: we will be adding additional means to cure that nerf in the next release of Tuxborn, but for now, target getting Cure Disease potions from vendors.)
 
 ## Credits
 

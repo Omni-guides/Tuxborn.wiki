@@ -221,6 +221,15 @@ Note: Alternate Start adds in a few new lines that are _not_ voiced. You will ne
 
 It is not critical for you to go talk to innkeepers, though, or to look for Hadvar or Ralof. If you don't want subtitles on and want to skip those bits so you don't have to worry about unvoiced lines, you can take the camping approach or the Relic Hunter approach. And once you finish investigating, you can also go straight to Riverwood to warn them about the dragon.
 
+<details>
+<summary>Some strategy suggestions for when you investigate Helgen...</summary>
+<ol>
+<li>If at all possible, prior to going to Helgen, get a horse. This will be helpful if you want to loot the place for useful items while you're there. See the [[Frequently Asked Questions: Content and quests]] page for more info on the fastest way to get a horse.
+<li>There is a displayable item in Helgen, for the Legacy of the Dragonborn museum: a bottle of Mead With Juniper Berry. There are actually five of them, but you only need one! These can be found on the upper floor of the destroyed inn. You will not be able to get to them unless you get into the tower next to the inn, and jump through the hole in the wall in that tower, same as you would normally do during a vanilla start.
+<li>Take the time to go through Helgen Keep, the same keep you'd go through if you were doing the vanilla start and following either Hadvar or Ralof to safety. You won't be able to get all the way through, but you can get a fair ways in. Loot everything useful you can find, including gear off the dead Stormcloaks and Imperials. This will probably overload you, but that's what the horse is for. You can sell anything you can carry out of the place, and use the coin to help you gear up for that first dragon fight!
+</ol>
+</details>
+
 ## Level recommendations for Bleak Falls Barrow and fighting Mirmulnir at the watchtower
 
 Starting the main quest early in your playthrough also means you'll want to think about Bleak Falls Barrow as well as fighting Mirmulnir at the watchtower. In a vanilla game, you could charge all the way through killing Mirmulnir in your very first session. With Tuxborn, though, you should take at least a bit more time than that.

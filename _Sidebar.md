@@ -4,6 +4,7 @@
 * [[Followers available in Tuxborn]]
 * [[How to start various quests in Tuxborn]]
 * [[Known quest‐blocking bugs in Tuxborn]]
+* [[Locations and quests to avoid as a low-level character]]
 * [[Player homes available in Tuxborn]]
 
 ## Frequently asked questions

@@ -1,8 +1,8 @@
 ## Installation and config guides
 
 * [[Other PC Handhelds]]
-* 
-* 
+* [[Save‐safe]]
+* [[Support settings changes]]
 
 ## Content and quests
 

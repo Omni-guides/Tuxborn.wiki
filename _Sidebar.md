@@ -1,7 +1,9 @@
 ## Content and quests
 
 * [[Armor and weapons available in Tuxborn]]
+* [[Followers available in Tuxborn]]
 * [[Known quest‐blocking bugs in Tuxborn]]
+* [[Player homes available in Tuxborn]]
 
 ## Frequently asked questions
 

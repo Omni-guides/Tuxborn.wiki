@@ -6,6 +6,20 @@ Here's the running list of issues we know about so far.
 
 ## Vanilla and AE content
 
+### Bjormund Wind-Strider's body doesn't spawn at the top of the tower at Arcwind Point
+
+This is a vanilla/AE bug, it can repro in Skyrim in general, not just in Tuxborn. The bug is what it says in the header: when you try to finish off Bones for a Crow and you get to the top of the tower at Arcwind Point, you may find that Bjormund Wind-Strider's body isn't actually there.
+
+While this is a general Skyrim/AE bug, there is at least one Tuxborn-specific aspect to this. The Rebalancing Anniversary Edition mod sets a level requirement on Bones for a Crow. You can't launch at _at all_ unless you're level 50 or above. So assuming that you meet that level requirement, that is the only change RAE makes to this quest.
+
+UESP does note the absence of Bjormund's body as a known issue, and offers this console command as a solution:
+
+`player.placeatme FE02681C`
+
+This will move Bjormund to you. But you may find him to be _alive_, in which case you'll have to fight him. If he spawns alive, he will attack you on sight.
+
+Once you kill him, you'll be able to loot his body for the Dragonbone Mail and the Dragonplate Insulated Helmet, Dragonplate Insulated Boots, and Dragonplate Insulated Gauntlets. This should allow you to resolve the quest.
+
 ### Target leader doesn't spawn for radiant Companions quests
 
 There are two different radiant quests for the Companions that have known issues with a target you have to kill not actually spawning. These quests are:

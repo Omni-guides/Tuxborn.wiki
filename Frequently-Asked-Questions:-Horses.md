@@ -24,9 +24,11 @@ While the Wild Horses being all set Essential makes this less critical, note tha
 
 ## "Does my horse actually _need_ armor?"
 
-If you're riding one of the Wild Horses, not really! See previous commentary re: the Wild Horses being set Essential. So armor for them would be purely cosmetic.
+If you're riding one of the Wild Horses, or the Unicorn, not really! See previous commentary re: the Wild Horses being set Essential. So armor for them would be purely cosmetic.
 
 Note however that the two types of horse armor, Steel and Elven, _are_ displayable artifacts for the Legacy of the Dragonborn museum. So you may want to pony (aheh) up the septims for each of them, even though your horse won't actually need them.
+
+If you decide to get one of the standard stable horses, though, or have a steward buy a horse for you, then yes, armor will be more critical for any of those horses. Which will _not_ be set Essential.
 
 ## "How do I get my horse to stop following me everywhere? Or summon it?"
 

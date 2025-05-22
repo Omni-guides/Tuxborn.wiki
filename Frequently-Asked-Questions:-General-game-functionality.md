@@ -102,6 +102,12 @@ Note that while you only need _one_ horse, if you're running Legacy of the Drago
 
 It will cost you a bit of additional money if you want to register and rename your horse at a stable, or put a saddle or armor on it. But these things are optional, and can wait until you get enough extra coin.
 
+## "Does my horse actually _need_ armor?"
+
+If you're riding one of the Wild Horses, not really! See previous commentary re: the Wild Horses being set Essential. So armor for them would be purely cosmetic.
+
+Note however that the two types of horse armor, Steel and Elven, _are_ displayable artifacts for the Legacy of the Dragonborn museum. So you may want to pony (aheh) up the septims for each of them, even though your horse won't actually need them.
+
 ## "How do I get my horse to stop following me everywhere? Or summon it?"
 
 We use the Simplest Horses mod to let you manage your horse, and it has a hotkey that controls several basic functions for it. This hotkey is set to H by default.

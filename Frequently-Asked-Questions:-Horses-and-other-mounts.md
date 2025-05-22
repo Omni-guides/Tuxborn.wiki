@@ -203,6 +203,15 @@ So for example, if the console showed you that your horse has Bone Break Fever, 
 
 `removespell 000b877e`
 
+### Putting the horse out of its misery
+
+In certain RP situations, you may decide it's more appropriate for your Dragonborn to just shoot a horse with a disease, and put it out of its misery.
+
+If you want to do this, though, and it's one of the Wild Horses or the Unicorn, you'll have to remove the Essential flag first. Which also requires the console:
+
+1. Open up the console and click on the horse
+2. Type in: `setessential 0`
+
 ### What to do about a horse with a disease if you can't use the console
 
 If for some reason you can't actually use the console (for example, you're a Steam Deck player impacted by the known issue of the console crashing on Steam Decks, and you don't have a physical keyboard), then your only real option for dealing with this is to get another horse.

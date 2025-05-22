@@ -6,6 +6,8 @@ If you're accustomed to horses being fairly useless in Skyrim, though, consider:
 
 A horse can help you in combat, which could be critical for the early game. And if you happen to be a loot goblin, and prone to coming out of dungeons heavily overloaded, being able to mount up on a horse and fast travel wherever you need to get to rather than trudging slowly to your destination is very helpful. You will also be able to load your horse up with some of your stuff, if you need to offload things to get back down under your carry weight limit.
 
+You can move a lot faster on horseback than you can on foot, too. Which can also be critical in the early game, if you need to retreat quickly from something that's about to kill you.
+
 Some followers will mount up on their own custom mounts if they see you get on a horse. Auri and Katana are both known to do this, so if you want to see what their mounts look like, you'll need to have one of your own! And if you play either of them long enough, both Lucien and Gore have RP options that will eventually lead to them getting horses of their own.
 
 ## "How can I get a horse?"

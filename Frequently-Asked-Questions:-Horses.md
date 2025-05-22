@@ -12,6 +12,12 @@ Note that while you only need _one_ horse, if you're running Legacy of the Drago
 
 It will cost you a bit of additional money if you want to register and rename your horse at a stable, or put a saddle or armor on it. But these things are optional, and can wait until you get enough extra coin.
 
+## "What's the best possible horse to get?"
+
+Your two best options will be Shadowmere, or the Unicorn. They have comparable stats.
+
+Shadowmere is of course only available if you run the Dark Brotherhood. His stats are comparable to the Unicorn, and while he is technically not Essential and can die, he also respawns, so this is less of a problem than it would be for any other horse.
+
 ## "How do I get the unicorn?"
 
 There's a unicorn available via the Wild Horses AE content, as well as the seven Wild Horses!
@@ -32,11 +38,9 @@ Note however that the two types of horse armor, Steel and Elven, _are_ displayab
 
 If you decide to get one of the standard stable horses, though, or have a steward buy a horse for you, then yes, armor will be more critical for any of those horses. Which will _not_ be set Essential.
 
-## "What about Frost and Shadowmere? Are they still options in Tuxborn?"
+## "What about Frost? Is he still an option in Tuxborn?"
 
 Yes. Frost should still be available if you choose to run the plot to steal him in such a way that you wind up with the horse, rather than turning him over to Louis Letrush. Stats-wise, Frost is slightly better than the Wild Horses. But he is _not_ marked Essential, according to the UESP. So longer-term, he may not be a good choice.
-
-Shadowmere is of course only available if you run the Dark Brotherhood. His stats are comparable to the Unicorn, and while he is technically not Essential and can die, he also respawns, so this is less of a problem than it would be for any other horse.
 
 ## "I like summonable horses! What are my options in Tuxborn?"
 

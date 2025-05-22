@@ -215,3 +215,14 @@ The replica stations have some fairly strict rules about when you can make a rep
 Also, if the item is a quest item you'll turn in at the end of the quest, you probably won't see a replica option for it at the station until after you've turned in the item.
 
 See the LOTD wiki page for [Replica Stations](https://legacy-of-the-dragonborn.fandom.com/wiki/Replica_Station) for more info.
+
+## "How do I get additional rewards via The Curator's Companion achievements?"
+
+The Curator's Companion, the helper mod we have that adds a bunch of extra functionality to Legacy of the Dragonborn, adds achievements you can unlock for running Legacy. In total, there are fifty achievements. By default, if you unlock one, you will get 1,000 gold deposited into a chest in the master bedroom in the Safehouse, right by the bed.
+
+TCC however includes an optional extra rewards option for achievements, which you can turn on in the Achievements section of TCC's MCM in-game. If you turn this on, it will enable the ability to get _additional_ rewards for unlocking achievements. These can include:
+
+* A perk point to spend on skills
+* Increases to your Health, Magicka, and/or Stamina
+
+Obviously, taking advantage of this option requires you to run Legacy of the Dragonborn.

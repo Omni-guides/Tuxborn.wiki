@@ -30,6 +30,20 @@ Note however that the two types of horse armor, Steel and Elven, _are_ displayab
 
 If you decide to get one of the standard stable horses, though, or have a steward buy a horse for you, then yes, armor will be more critical for any of those horses. Which will _not_ be set Essential.
 
+## "I like summonable horses! What are my options in Tuxborn?"
+
+You have three:
+
+* Arvak, available in the Soul Cairn when you run Dawnguard
+* A Daedric Horse, available via running The Cause in the AE
+* A Spectral Steed, available via the Adept level Conjuration spell Conjure Spectral Steed, provided by the Mysticism mod
+
+Acquiring Arvak works via the usual Dawnguard means in the Soul Cairn.
+
+Acquiring the Daedric Horse requires you to run The Cause, and specifically, to get far enough along in that plot to enter The Deadlands. You'll see a Daedric Horse running around the area, and will have to fight it and its master as part of clearing the place. Once you do so, you should be able to find a spellbook that will give you the Summon Daedric Horse spell.
+
+The Conjure Spectral Steed spell should be available via any spell vendor that sells Conjuration spells, once your Conjuration is high enough level that the spell will be available in their inventories.
+
 ## "How do I get my horse to stop following me everywhere? Or summon it?"
 
 We use the Simplest Horses mod to let you manage your horse, and it has a hotkey that controls several basic functions for it. This hotkey is set to H by default.

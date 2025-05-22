@@ -56,6 +56,12 @@ Even though the Dwarven Horse _is_ a construct, it still makes the same noises a
 
 It does, however, have stats comparable to Shadowmere and the Unicorn, so it is one of the top best horses to get. Also, unlike any other horse in the game, it _cannot take damage_. Which has the side effect that if you're riding the horse, and you happen to fall off a cliff, _you cannot take fall damage_. This can sometimes have hilarious intended RP consequences!
 
+## "What horses are available via Tuxborn mods?"
+
+The following horses are known to be included in the mods in Tuxborn's load order:
+
+* Aerandir is a spectral steed available to you as long as you're in Lastendell, while running the plot for Midwood Isle. Aerandir however cannot be ridden outside of Lastendell.
+
 ## "Does my horse actually _need_ armor?"
 
 If you're riding one of the Wild Horses, or the Unicorn, not really! See previous commentary re: the Wild Horses being set Essential. So armor for them would be purely cosmetic.

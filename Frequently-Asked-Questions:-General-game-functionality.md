@@ -88,54 +88,6 @@ If you are playing on a non-BFCO profile, standard Skyrim functionality should w
 
 If you are playing on a BFCO profile, the same methods should work, but you have to hold down on the key or thumbstick, rather than just clicking them. A short press will lock onto a target, a longer press will change your camera view.
 
-## "How can I get a horse?"
-
-The best and fastest way to get a horse quickly in the early game is to go buy a Wild Horses map from any stable master. This will cost you 250 gold. Once you have that map, then you'll get seven miscellaneous objectives to find and tame seven Wild Horses. Getting one of these is definitely better than just buying a horse directly from a stable, because all the Wild Horses are set Essential and cannot be killed.
-
-To tame any of the Wild Horses, you simply need to try to ride them. This will usually take 2-3 tries, during which the horse will throw you off its back. Expect to see animations of your Dragonborn landing in various uncomfortable ways! Eventually, though, the horse will accept you as its rider.
-
-The two easiest ones to find are the Red Horse just west of Whiterun, and the Dappled Brown Horse, a little ways northwest-ish from Meeko's Shack, south of Solitude. If you do a close to vanilla start, look for the Red Horse. If you do a Solitude-based start, look for the Dappled Brown Horse.
-
-Look on the [UESP page for Wild Horses](https://en.uesp.net/wiki/Skyrim:Wild_Horse) for further info on how to find the rest of them. As that page recommends, consider using the Detect Life spell or the Aura Whisper Shout as aids to help you track down those horses.
-
-Note that while you only need _one_ horse, if you're running Legacy of the Dragonborn, you will get an additional display in your museum for each Wild Horse you tame. And the Wild Horses map is itself a displayable artifact, as well!
-
-It will cost you a bit of additional money if you want to register and rename your horse at a stable, or put a saddle or armor on it. But these things are optional, and can wait until you get enough extra coin.
-
-## "Does my horse actually _need_ armor?"
-
-If you're riding one of the Wild Horses, not really! See previous commentary re: the Wild Horses being set Essential. So armor for them would be purely cosmetic.
-
-Note however that the two types of horse armor, Steel and Elven, _are_ displayable artifacts for the Legacy of the Dragonborn museum. So you may want to pony (aheh) up the septims for each of them, even though your horse won't actually need them.
-
-## "How do I get my horse to stop following me everywhere? Or summon it?"
-
-We use the Simplest Horses mod to let you manage your horse, and it has a hotkey that controls several basic functions for it. This hotkey is set to H by default.
-
-If you use the hotkey while you are _not_ looking at your horse, it will toggle the horse between Wait and Follow. If your horse is not actually near you at the time, and you are toggling to the Follow state, this doubles as a way to summon it to you. It will run to come find you.
-
-Note also that if you toggle to the Wait state, your horse will stay in that exact location until you either mount up and ride someplace else, or toggle it back to Follow. So if you happen to fast travel someplace else and then realize you've misplaced your horse, it might be because you told it to wait somewhere and it's still waiting. Try to toggle back to Follow to get it to come back to you. To get your horse back to you more quickly, try holding down on the H key for an immediate teleport.
-
-If you play on a Steam Deck or other handheld, we recommend you map H to one of your available buttons. If your device is capable of letting you do so, we also recommend setting up a custom menu that you can use to include such hotkeys. Steam Deck players may wish to set up a menu to be triggered off one or the other of the Deck's two trackpads.
-
-The hotkey can be set to something else if you prefer, on the MCM for Simplest Horses.
-
-## "How do I dismount from my horse?"
-
-The same way you would normally do so in vanilla Skyrim, but _hold down_ on the button or key, rather than just clicking it.
-
-If you're on a PC and playing with keyboard and mouse, this means your E key. If you're playing with a controller or on a handheld device, this means your A button.
-
-## "I have several horses now because I tamed all the Wild Horses! Can I manage them all?"
-
-Simplest Horses doesn't have functionality for you to manage more than one horse at once. So if you want to tame all seven of the Wild Horses for Legacy of the Dragonborn purposes, you'll need to do a bit of housekeeping to park whichever horse you're not actively using in an easy to reach location.
-
-See above for info about the H key. You can use that for this purpose. If you know you're going to want to switch horses, then take whatever horse you're currently using to a known location, like a stable or one of your houses. Use the H key to put that horse into a Wait state. It'll stay there until you come back and get it.
-
-Then go find whatever horse you want to ride next, or tame the next Wild Horse if that's your objective.
-
-If you don't take this step, then whatever horse you last rode, when you switch horses, will bugger back off to wherever it originally spawned. And if you want to switch back to that horse later, that would make it a bit of a chore to retrieve it.
-
 ## "Is there a way in Tuxborn to keep smaller sized souls from filling larger sized soul gems?"
 
 This is standard Skyrim functionality, and not something Tuxborn is doing on its own. We don't currently have anything in our load order that would prevent a smaller sized soul from filling a larger sized soul gem, unfortunately.

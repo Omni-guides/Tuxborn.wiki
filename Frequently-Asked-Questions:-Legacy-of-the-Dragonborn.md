@@ -226,7 +226,7 @@ See the LOTD wiki page for [Replica Stations](https://legacy-of-the-dragonborn.f
 
 ## "How do I get additional rewards via The Curator's Companion achievements?"
 
-The Curator's Companion, the helper mod we have that adds a bunch of extra functionality to Legacy of the Dragonborn, adds achievements you can unlock for running Legacy. In total, there are fifty achievements. By default, if you unlock one, you will get 1,000 gold deposited into a chest in the master bedroom in the Safehouse, right by the bed. Certain specific achievements will also grant you special items, such as the Backpack of the Curator, the Blade of the Curator, etc. You can see a list of those special items on [The Curator's Companion page](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Curator%27s_Companion) on the LOTD wiki.
+The Curator's Companion, the helper mod we have that adds a bunch of extra functionality to Legacy of the Dragonborn, includes achievements you can unlock for running Legacy. In total, there are fifty achievements. By default, if you unlock one, you will get 1,000 gold deposited into a chest in the master bedroom in the Safehouse, right by the bed. Certain specific achievements will also grant you special items, such as the Backpack of the Curator, the Blade of the Curator, etc. You can see a list of those special items on [The Curator's Companion page](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Curator%27s_Companion) on the LOTD wiki.
 
 TCC however includes a couple of extra rewards options for achievements, which you can turn on in the Achievements section of TCC's MCM in-game. If you turn this on, it will enable the ability to get _additional_ rewards for unlocking achievements. These can include:
 
@@ -247,7 +247,7 @@ If you want to be awarded attribute increases, you should select your desired op
 
 Increasing all three attributes at once is not an option on the dropdown, so choose wisely!
 
-Players interested in taking advantage of the additional perk points should factor this into their long-term build planning. While you won't get perk points off of every single LOTD achievement (as per what TCC says on its MCM), this will still apply to a majority of them. So a few dozen extra perk points could be a significant balance changer in how your build could work.
+Players interested in taking advantage of the additional perk points should factor this into their long-term build planning. While you won't get perk points off of every single LOTD achievement (as per what TCC says on its MCM), this will still apply to about half of them. So a few dozen extra perk points could be a significant balance changer in how your build could work.
 
 If you feel like the perk points would in fact make you too OP too quickly for your preferences, you could also consider focusing the achievement rewards on your attributes instead. Players with mage builds, for example, might consider this an opportunity to ramp up your available Magicka more quickly.
 

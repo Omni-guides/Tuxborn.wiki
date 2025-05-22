@@ -4,7 +4,7 @@ We have a mod in our load order, Legacy of the Dragonborn Achievements, which wa
 
 All players who want to run LOTD in Tuxborn are advised to heed that warning and deactivate the mod in question.
 
-!!! END WARNING !!!
+**!!! END WARNING !!!**
 
 ## "I've never run Legacy of the Dragonborn before. What's this mod about?"
 

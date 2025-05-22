@@ -80,7 +80,7 @@ There are, however, a few ways through which you can acquire extra perk points a
 1. The Artificer mod in our load order changes the Oghma Infinium to grant you two perk points. As per vanilla Skyrim behavior, you can get this benefit only once, as the book will disappear once you read it.
 2. If you are playing a Redguard, then the Freyr mod allows you to take the power Jinniya of the Lamp at the Shadow Stone. This grants you the ability to make periodic wishes, which include the ability to pick up additional perk points.
 3. If you are playing an Imperial, the Mannaz mod allows you to get two extra perk points to spend to start with.
-4. Last but not least, The Curator's Companion can has an option you can turn on which will allow you to receive perk points when unlocking achievements in Legacy of the Dragonborn. See the [[Frequently Asked Questions: Legacy of the Dragonborn]] page for further details on this.
+4. Last but not least, The Curator's Companion can has an option you can turn on which will allow you to receive perk points when unlocking achievements in Legacy of the Dragonborn. Obviously, to take advantage of this, you would in fact need to run LOTD. See the [[Frequently Asked Questions: Legacy of the Dragonborn]] page for further details on this.
 
 ## "How can I change between first and third person view?"
 

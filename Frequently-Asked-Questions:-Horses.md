@@ -48,6 +48,23 @@ Note however that the two types of horse armor, Steel and Elven, _are_ displayab
 
 If you decide to get one of the standard stable horses, though, or have a steward buy a horse for you, then yes, armor will be more critical for any of those horses. Which will _not_ be set Essential.
 
+## "Can I name my horse something besides Wild Horse or Unicorn?"
+
+Yes. You have two options for this:
+
+1. Any stable master should have a dialogue option for you to let you register and rename the horse
+2. Use the multi-purpose H key in the Simplest Horses mod
+
+The stable master option will only give you names from a randomized list. If you're not particular about what the horse is called, you might go this route.
+
+If you have a specific name in mind, though, the H key is a better option. While looking directly at your horse, hold down the H key (or the equivalent button or radial menu, if you've mapped something to act like an H key on your Steam Deck). This will give you a dialog to use to rename the horse.
+
+## "How do I give my horse stuff to carry?"
+
+This is another use for the H key. While looking directly at your horse, press H (or the equivalent button or radial menu option). This will give you access to the horse's saddlebag, which you can fill with whatever you deem necessary.
+
+Do _not_ hold down on H, that will give you the dialog to rename your horse instead.
+
 ## "What about Frost? Is he still an option in Tuxborn?"
 
 Yes. Frost should still be available if you choose to run the plot to steal him in such a way that you wind up with the horse, rather than turning him over to Louis Letrush. Stats-wise, Frost is slightly better than the Wild Horses. But he is _not_ marked Essential, according to the UESP. So longer-term, he may not be a good choice.

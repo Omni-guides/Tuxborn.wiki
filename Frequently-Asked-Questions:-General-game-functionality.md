@@ -92,6 +92,8 @@ If you are playing on a BFCO profile, the same methods should work, but you have
 
 The best and fastest way to get a horse quickly in the early game is to go buy a Wild Horses map from any stable master. This will cost you 250 gold. Once you have that map, then you'll get seven miscellaneous objectives to find and tame seven Wild Horses. Getting one of these is definitely better than just buying a horse directly from a stable, because all the Wild Horses are set Essential and cannot be killed.
 
+To tame any of the Wild Horses, you simply need to try to ride them. This will usually take 2-3 tries, during which the horse will throw you off its back. Expect to see animations of your Dragonborn landing in various uncomfortable ways! Eventually, though, the horse will accept you as its rider.
+
 The two easiest ones to find are the Red Horse just west of Whiterun, and the Dappled Brown Horse, a little ways northwest-ish from Meeko's Shack, south of Solitude. If you do a close to vanilla start, look for the Red Horse. If you do a Solitude-based start, look for the Dappled Brown Horse.
 
 Look on the [UESP page for Wild Horses](https://en.uesp.net/wiki/Skyrim:Wild_Horse) for further info on how to find the rest of them.

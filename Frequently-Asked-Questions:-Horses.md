@@ -18,13 +18,13 @@ Your two best options will be Shadowmere, or the Unicorn. They have comparable s
 
 Shadowmere is of course only available if you run the Dark Brotherhood. His stats are comparable to the Unicorn, and while he is technically not Essential and can die, he also respawns, so this is less of a problem than it would be for any other horse.
 
-## "How do I get the unicorn?"
+If you don't want to run the Brotherhood, the Unicorn will be a better choice.
 
-There's a unicorn available via the Wild Horses AE content, as well as the seven Wild Horses!
+## "How do I get the Unicorn?"
 
-To get this unicorn, you need access to the Arcanaeum in the College of Winterhold. On the counter near Urag, you should see a book called Soran's Journal. Read that to launch the quest you need, Creature of Legend.
+To get this Unicorn, you need access to the Arcanaeum in the College of Winterhold. On the counter near Urag, you should see a book called Soran's Journal. Read that to launch the quest you need, Creature of Legend.
 
-This will give you a quest marker not far from the front gate of Riften. Follow that quest marker to find the unicorn. You can tame it the same way you'd tame any of the Wild Horses, simply by attempting to ride it a few times.
+This will give you a quest marker not far from the front gate of Riften. Follow that quest marker to find the Unicorn. You can tame it the same way you'd tame any of the Wild Horses, simply by attempting to ride it a few times.
 
 While the Wild Horses being all set Essential makes this less critical, note that the Unicorn does have higher stats, and it's a higher-level creature. So it can do more damage in battle when it fights for you. It's a level 50 creature, versus level 20 for all the Wild Horses. So this is worth considering if you want a mount that'll be more effective for you in battle.
 

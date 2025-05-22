@@ -56,12 +56,13 @@ Even though the Dwarven Horse _is_ a construct, it still makes the same noises a
 
 It does, however, have stats comparable to Shadowmere and the Unicorn, so it is one of the top best horses to get. Also, unlike any other horse in the game, it _cannot take damage_. Which has the side effect that if you're riding the horse, and you happen to fall off a cliff, _you cannot take fall damage_. This can sometimes have hilarious intended RP consequences!
 
-## "What horses are available via Tuxborn mods?"
+## "What horses (or other mounts) are available via Tuxborn mods?"
 
 The following horses are known to be included in the mods in Tuxborn's load order:
 
 * Aerandir is a spectral steed available to you as long as you're in Lastendell, while running the plot for Midwood Isle. Aerandir however cannot be ridden outside of Lastendell.
 * There is a rideable guar in Raven Rock on Solstheim, added in by the Morrowind Creatures SE mod.
+* Project AHO includes a Conjure Jumper spell, which will summon a rideable Dwemer construct
 
 ## "Does my horse actually _need_ armor?"
 
@@ -94,17 +95,20 @@ Yes. Frost should still be available if you choose to run the plot to steal him 
 
 ## "I like summonable horses! What are my options in Tuxborn?"
 
-You have three:
+You have four:
 
 * Arvak, available in the Soul Cairn when you run Dawnguard
 * A Daedric Horse, available via running The Cause in the AE
 * A Spectral Steed, available via the Adept level Conjuration spell Conjure Spectral Steed, provided by the Mysticism mod
+* A Jumper, which is a rideable Dwemer construct
 
 Acquiring Arvak works via the usual Dawnguard means in the Soul Cairn.
 
 Acquiring the Daedric Horse requires you to run The Cause, and specifically, to get far enough along in that plot to enter The Deadlands. You'll see a Daedric Horse running around the area, and will have to fight it and its master as part of clearing the place. Once you do so, you should be able to find a spellbook that will give you the Summon Daedric Horse spell.
 
 The Conjure Spectral Steed spell should be available via any spell vendor that sells Conjuration spells, once your Conjuration is high enough level that the spell will be available in their inventories.
+
+The Conjure Jumper spell is available via a spellbook you can find while running Project AHO.
 
 ## "How do I get my horse to stop following me everywhere?"
 

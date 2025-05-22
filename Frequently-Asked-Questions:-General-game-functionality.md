@@ -136,3 +136,9 @@ Within Tuxborn's current selection of mods, you have two options for dealing wit
 
 1. Be selective about when you soul trap. This would require you to pay active attention to which size soul gems you're carrying. And you'd also need to only use a Soul Trap spell, or wield a weapon with a Soul Trap enchantment, when you're sure you have the necessary size soul gem to contain the soul of your target.
 2. If you're willing to run the Project AHO plot, there is a side quest involved with that content that can get you access to a Dwemer automaton that has a built-in ability to charge soul gems, including ones already filled with smaller souls, up to full capacity. Information about that specific side quest can be found on [the TES Mods wiki page for Crack'n'Chirp](https://tes-mods.fandom.com/wiki/Crack%27n%27Chirp), and [the TES Mods wiki page for Project AHO](https://tes-mods.fandom.com/wiki/Project_AHO).
+
+## "I prefer the vanilla Skyrim menu. Is there any way I can get it back?"
+
+Yes. In the Optionals section of MO2, you should see "Main Menu" listed as the first mod there. Since it classed as an optional mod in the load order, that means it's okay to turn it off if you so choose. Doing so will not invoke Rule 11 and void your access to Tuxborn support.
+
+Turning that mod off will revert to the vanilla Skyrim menu on startup.

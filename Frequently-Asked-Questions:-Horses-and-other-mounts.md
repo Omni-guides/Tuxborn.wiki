@@ -58,11 +58,14 @@ It does, however, have stats comparable to Shadowmere and the Unicorn, so it is 
 
 ## "What horses (or other mounts) are available via Tuxborn mods?"
 
-The following horses are known to be included in the mods in Tuxborn's load order:
+The following mounts are known to be included in the mods in Tuxborn's load order:
 
 * Aerandir is a spectral steed available to you as long as you're in Lastendell, while running the plot for Midwood Isle. Aerandir however cannot be ridden outside of Lastendell.
 * There is a rideable guar in Raven Rock on Solstheim, added in by the Morrowind Creatures SE mod.
 * Project AHO includes a Conjure Jumper spell, which will summon a rideable Dwemer construct. See the section below on summonable mounts for more info.
+* Daumbra, available via the There Is No Umbra mod.
+
+Note that Daumbra is a sword, not a horse or any other kind of rideable creature. However, if you are wielding Daumbra and hold down on your Sprint button, then this triggers an ability to let you jump onto the sword and fly. So Daumbra can function as a mount in a _very_ loose sense. We're noting it here, nonetheless, for completeness of information.
 
 ## "Does my horse actually _need_ armor?"
 

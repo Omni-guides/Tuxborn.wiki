@@ -79,3 +79,15 @@ See above for info about the H key. You can use that for this purpose. If you kn
 Then go find whatever horse you want to ride next, or tame the next Wild Horse if that's your objective.
 
 If you don't take this step, then whatever horse you last rode, when you switch horses, will bugger back off to wherever it originally spawned. And if you want to switch back to that horse later, that would make it a bit of a chore to retrieve it.
+
+## "Can I take a horse to Solstheim, or to any mod area outside of the Skyrim worldspace?"
+
+In vanilla Skyrim, no.
+
+However, in Tuxborn, there are some workarounds for this. If you take the Dev Aveza anywhere, including to Solstheim, Wyrmstooth, Midwood, etc., whatever horse you last rode will port in with you as soon as you disembark from the airship. (We leave it as an exercise for the player as to how exactly you got your horse onto the Dev Aveza!)
+
+The Simplest Horses mod should also let you summon your last ridden horse to you via the H hotkey, as described above. This should still work even if you're on Solstheim or in any mod area with its own worldspace (as long as you're actually outside).
+
+And, of course, the three types of summonable horse are an option in these various spaces as well. If you want to specifically not take your living, physical horse with you to these areas (for example, if you want to RP that you do not in fact have a way to get your horse on board the Dev Aveza), then you can use any of the summonable horses for riding.
+
+If you want to explicitly _not_ take your horse to Solstheim or other such areas, make sure to put your horse into Wait mode via the H key, in whatever spot you want to leave it in. We suggest a stable, or one of your houses.

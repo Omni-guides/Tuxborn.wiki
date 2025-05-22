@@ -38,7 +38,7 @@ The Dwarven Horse is also AE content, and is a Dwemer construct available via a 
 
 To get this Unicorn, you need access to the Arcanaeum in the College of Winterhold. On the counter near Urag, you should see a book called Soran's Journal. Read that to launch the quest you need, Creature of Legend.
 
-This will give you a quest marker not far from the front gate of Riften. Follow that quest marker to find the Unicorn. You can tame it the same way you'd tame any of the Wild Horses, simply by attempting to ride it a few times.
+This will give you a quest marker not far from the front gate of Riften. Follow that quest marker to find the Unicorn. You can tame it the same way you'd tame any of the Wild Horses, just by attempting to ride it a few times.
 
 While the Wild Horses being all set Essential makes this less critical, note that the Unicorn does have higher stats, and it's a higher-level creature. So it can do more damage in battle when it fights for you. It's a level 50 creature, versus level 20 for all the Wild Horses. So this is worth considering if you want a mount that'll be more effective for you in battle.
 
@@ -207,6 +207,6 @@ So for example, if the console showed you that your horse has Bone Break Fever, 
 
 If for some reason you can't actually use the console (for example, you're a Steam Deck player impacted by the known issue of the console crashing on Steam Decks, and you don't have a physical keyboard), then your only real option for dealing with this is to get another horse.
 
-For RP purposes, you might leave the horse at a safe location such as a stable or one of your houses, and simply decide that your Dragonborn realized the horse was too fragile for active adventuring. So maybe you decided to leave it in the care of a stable master, or your personal steward. Whatever works! You can use the H hotkey described above to simply tell the horse to wait in whatever safe location you choose.
+For RP purposes, you might leave the horse at a safe location such as a stable or one of your houses, and decide that your Dragonborn realized the horse was too fragile for active adventuring. So maybe you decided to leave it in the care of a stable master, or your personal steward. Whatever works! You can use the H hotkey described above to tell the horse to wait in whatever safe location you choose.
 
 Once you do that, then you can go acquire whatever new horse you want next, whether it's another of the Wild Horses, the Unicorn, the Dwarven Horse, Shadowmere, etc.

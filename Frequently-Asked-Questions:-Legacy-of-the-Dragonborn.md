@@ -2,6 +2,10 @@
 
 We have a mod in our load order, Legacy of the Dragonborn Achievements, which was identified as the cause of a problem we were having with LOTD players seeing their saves take longer and longer to load, based on how many displays they added to their museums. Further information on what to do about this can be found on [the FAQ for general game functionality](https://github.com/Omni-guides/Tuxborn/wiki/Frequently-Asked-Questions%3A-General-game-functionality#my-save-load-times-are-getting-longer-whats-going-on).
 
+All players who want to run LOTD in Tuxborn are advised to heed that warning and deactivate the mod in question.
+
+!!! END WARNING !!!
+
 ## "I've never run Legacy of the Dragonborn before. What's this mod about?"
 
 Legacy of the Dragonborn adds a museum to Solitude, and has the following notable features:

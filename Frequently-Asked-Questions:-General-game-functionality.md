@@ -103,3 +103,12 @@ Within Tuxborn's current selection of mods, you have two options for dealing wit
 Yes. In the Optionals section of MO2, you should see "Main Menu" listed as the first mod there. Since it is classed as an optional mod in the load order, that means it's okay to turn it off if you so choose. Doing so will not invoke Rule 11 and void your access to Tuxborn support.
 
 Turning that mod off will revert to the vanilla Skyrim menu on startup.
+
+## "I would like to play Tuxborn on two different devices! Can I use the same save?"
+
+Yes, but you will have two major considerations:
+
+1. Which profiles to use
+2. How to move the save files back and forth
+
+Consult the [[Save–safe]] page for information on which profiles are compatible with each other, and which can therefore be used for the same save files. Pick whichever profiles work best for the devices you want to play on. This could mean using Desktop profiles on two different computers, or maybe Desktop + Handheld if one of your devices is a ROG Ally or other non-Steam Deck handheld.

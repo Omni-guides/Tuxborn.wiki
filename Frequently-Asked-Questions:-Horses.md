@@ -85,17 +85,35 @@ Acquiring the Daedric Horse requires you to run The Cause, and specifically, to 
 
 The Conjure Spectral Steed spell should be available via any spell vendor that sells Conjuration spells, once your Conjuration is high enough level that the spell will be available in their inventories.
 
-## "How do I get my horse to stop following me everywhere? Or summon it?"
+## "How do I get my horse to stop following me everywhere?"
 
-We use the Simplest Horses mod to let you manage your horse, and it has a hotkey that controls several basic functions for it. This hotkey is set to H by default.
+Use the H key to toggle the horse out of the Follow state. You would need to do this while not looking directly at the horse. Hitting H will toggle it into a Wait state.
 
-If you use the hotkey while you are _not_ looking at your horse, it will toggle the horse between Wait and Follow. If your horse is not actually near you at the time, and you are toggling to the Follow state, this doubles as a way to summon it to you. It will run to come find you.
+Your horse will stay in that exact location until you either mount up and ride someplace else, or toggle it back to Follow. So if you happen to fast travel someplace else and then realize you've misplaced your horse, it might be because you told it to wait somewhere and it's still waiting. See below for how to bring the horse back to you, in that case.
 
-Note also that if you toggle to the Wait state, your horse will stay in that exact location until you either mount up and ride someplace else, or toggle it back to Follow. So if you happen to fast travel someplace else and then realize you've misplaced your horse, it might be because you told it to wait somewhere and it's still waiting. Try to toggle back to Follow to get it to come back to you. To get your horse back to you more quickly, try holding down on the H key for an immediate teleport.
+## "How can I summon my horse?"
 
-If you play on a Steam Deck or other handheld, we recommend you map H to one of your available buttons. If your device is capable of letting you do so, we also recommend setting up a custom menu that you can use to include such hotkeys. Steam Deck players may wish to set up a menu to be triggered off one or the other of the Deck's two trackpads.
+Non-corporeal horses are of course their own thing and have their spells for summoning them. But in terms of actual living horses, as managed by the Simplest Horses mod, then you can summon any horse you're currently riding to you if you got separated from it.
 
-The hotkey can be set to something else if you prefer, on the MCM for Simplest Horses.
+This is yet another thing you can do with the H hotkey. A quick press will toggle the horse back into the Follow state, and it will come running to find you. Depending on where you last left it, this may take a bit.
+
+If you want a faster port to bring the horse straight to you, hold down on H instead.
+
+## "That H key sure does a lot of things! Can I get a summary?"
+
+The H hotkey is set by default in the Simplest Horses mod, which is what Tuxborn uses to manage horses. It is multi-purpose and does the following things:
+
+If you are looking directly at the horse:
+- Short press gives you access to the horse's saddlebag
+- Long press brings up the dialog to rename the horse
+
+If you are not looking directly at the horse:
+- Short press toggles the horse between Wait and Follow states
+- Long press ports the horse back to you if you got separated from it
+
+You can change what key this hotkey is mapped to in the MCM for Simplest Horses, if you wish.
+
+If you are a Steam Deck player, or playing on any other handheld device that allows for mapping custom buttons or setting up custom menus, we recommend you use that functionality to make the H key immediately accessible. Steam Deck players in particular may wish to map a back button to H, or include it as an option on a custom radial menu.
 
 ## "How do I dismount from my horse?"
 

@@ -252,3 +252,5 @@ Players interested in taking advantage of the additional perk points should fact
 If you feel like the perk points would in fact make you too OP too quickly for your preferences, you could also consider focusing the achievement rewards on your attributes instead. Players with mage builds, for example, might consider this an opportunity to ramp up your available Magicka more quickly.
 
 If you feel like either perk point _or_ attribute increases would make you too OP in general, then you should leave these options off.
+
+More info about which achievements will offer what rewards can be found on [this article for the Curator's Companion mod](https://www.nexusmods.com/skyrimspecialedition/articles/5075%7C%7C) on Nexus. TCC considers this information spoiler-y, so be mindful of that as you click.

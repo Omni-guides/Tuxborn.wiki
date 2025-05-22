@@ -41,6 +41,7 @@ These pages cover some topics of interest for once your playthrough has started.
 
 * [[Frequently Asked Questions: Content and quests]]
 * [[Frequently Asked Questions: General game functionality]]
+* [[Frequently Asked Questions: Horses]]
 * [[Frequently Asked Questions: Legacy of the Dragonborn]]
 * [[Frequently Asked Questions: Shades of Mortality]]
 

@@ -62,7 +62,7 @@ The following horses are known to be included in the mods in Tuxborn's load orde
 
 * Aerandir is a spectral steed available to you as long as you're in Lastendell, while running the plot for Midwood Isle. Aerandir however cannot be ridden outside of Lastendell.
 * There is a rideable guar in Raven Rock on Solstheim, added in by the Morrowind Creatures SE mod.
-* Project AHO includes a Conjure Jumper spell, which will summon a rideable Dwemer construct
+* Project AHO includes a Conjure Jumper spell, which will summon a rideable Dwemer construct. See the section below on summonable mounts for more info.
 
 ## "Does my horse actually _need_ armor?"
 

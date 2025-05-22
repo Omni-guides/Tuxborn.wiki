@@ -22,6 +22,8 @@ This will give you a quest marker not far from the front gate of Riften. Follow 
 
 While the Wild Horses being all set Essential makes this less critical, note that the Unicorn does have higher stats, and it's a higher-level creature. So it can do more damage in battle when it fights for you. It's a level 50 creature, versus level 20 for all the Wild Horses. So this is worth considering if you want a mount that'll be more effective for you in battle.
 
+As with the Wild Horses, taming the Unicorn will get you an additional museum display if you're running Legacy of the Dragonborn. It will show up in the Hall of Wonders.
+
 ## "Does my horse actually _need_ armor?"
 
 If you're riding one of the Wild Horses, or the Unicorn, not really! See previous commentary re: the Wild Horses being set Essential. So armor for them would be purely cosmetic.

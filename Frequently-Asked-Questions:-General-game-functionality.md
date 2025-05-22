@@ -139,6 +139,6 @@ Within Tuxborn's current selection of mods, you have two options for dealing wit
 
 ## "I prefer the vanilla Skyrim menu. Is there any way I can get it back?"
 
-Yes. In the Optionals section of MO2, you should see "Main Menu" listed as the first mod there. Since it classed as an optional mod in the load order, that means it's okay to turn it off if you so choose. Doing so will not invoke Rule 11 and void your access to Tuxborn support.
+Yes. In the Optionals section of MO2, you should see "Main Menu" listed as the first mod there. Since it is classed as an optional mod in the load order, that means it's okay to turn it off if you so choose. Doing so will not invoke Rule 11 and void your access to Tuxborn support.
 
 Turning that mod off will revert to the vanilla Skyrim menu on startup.

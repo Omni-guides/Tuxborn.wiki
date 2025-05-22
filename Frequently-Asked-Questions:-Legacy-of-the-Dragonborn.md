@@ -154,7 +154,7 @@ You can acquire this tent as part of running the Legacy of the Dragonborn quest 
 
 ## "How do I run Moonpath to Elsweyr in Legacy of the Dragonborn?"
 
-Moonpath to Elsweyr is bundled with Legacy of the Dragonborn; you cannot run it independently in our load order. So beginning the LOTD questline and making a bit of progress into it is a hard requirement for running Moonpath.
+While Moonpath to Elsweyr is a separate mod in our load order, the patches we have installed for it mean it can't really be launched independently. So beginning the LOTD questline and making a bit of progress into it is a hard requirement for running Moonpath.
 
 Additional requirements include:
 

@@ -170,3 +170,14 @@ The Simplest Horses mod should also let you summon your last ridden horse to you
 And, of course, the three types of summonable horse are an option in these various spaces as well. If you want to specifically not take your living, physical horse with you to these areas (for example, if you want to RP that you do not in fact have a way to get your horse on board the Dev Aveza), then you can use any of the summonable horses for riding.
 
 If you want to explicitly _not_ take your horse to Solstheim or other such areas, make sure to put your horse into Wait mode via the H key, in whatever spot you want to leave it in. We suggest a stable, or one of your houses.
+
+## "My horse has no stamina! What's wrong?"
+
+It's possible that your horse may have contracted a disease, probably from fighting with a bear or sabre cat that attacked you. The [UESP page for horses](https://en.uesp.net/wiki/Skyrim:Horses) says in its Notes section:
+
+> Horses can catch [diseases](https://en.uesp.net/wiki/Skyrim:Disease). When a horse is in combat with an animal, there is a chance that your horse will catch a disease (your horse will exude a whitish glow similar to when you catch a disease) from whatever animal he was fighting. The disease does affect the horse, although some (such as Witbane) will not have a noticeable effect, some others can be especially detrimental in [Survival Mode](https://en.uesp.net/wiki/Skyrim:Survival_Mode), such as Clipping Rattles which permanently disable the horse's Stamina regen, as there is no way to cure them. Disabling Survival Mode doesn't seem to remove the disease from horses/followers.
+
+So if you see your horse having less stamina than usual (including no stamina at all), or regenerating it more slowly than it should, there's a fair chance that it's contracted a disease.
+
+Vanilla Skyrim does not provide any means of curing a disease contracted by your mount, or any useful way of seeing if they're ill to begin with. Known methods to deal with either of these questions rely upon the console, and ideally, upon the More Informative Console mod, which the Tuxborn load order includes.
+

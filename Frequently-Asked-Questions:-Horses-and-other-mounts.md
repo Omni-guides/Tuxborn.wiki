@@ -181,3 +181,24 @@ So if you see your horse having less stamina than usual (including no stamina at
 
 Vanilla Skyrim does not provide any means of curing a disease contracted by your mount, or any useful way of seeing if they're ill to begin with. Known methods to deal with either of these questions rely upon the console, and ideally, upon the More Informative Console mod, which the Tuxborn load order includes.
 
+### Checking to see if your horse has a disease
+
+If you need to check whether your horse has caught a disease, we recommend these steps:
+
+1. Stand somewhere near your horse
+2. Open the console and click on the horse to make sure it's the current active thing for the console to process
+3. You should get a popup that contains a bunch of information about the horse, including an "Effects" section that's last in the list. If your horse has a disease, it will probably be listed there
+5. Make a note of any disease you see, especially any associated ID for it
+
+### Curing your horse of a disease
+
+The best known means of curing your horse of a disease also requires you to use the console. We recommend:
+
+1. Again, stand somewhere near your horse, open the console, and click on the horse to make sure it's the active console target
+2. If you've just used the console to see that your horse's active effects include a disease, that should already have given you an ID for the disease in question
+3. If you _didn't_ get an ID already, look at the [UESP page on diseases](https://en.uesp.net/wiki/Skyrim:Disease), which includes a chart that has IDs for all the various diseases
+4. Using the ID for the disease your horse has, use the removespell command
+
+So for example, if the console showed you that your horse has Bone Break Fever, with the ID of 000b877e, then you would enter this command:
+
+`removespell 000b877e`

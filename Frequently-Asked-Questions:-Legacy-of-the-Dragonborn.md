@@ -16,6 +16,8 @@ Legacy of the Dragonborn performance is a top goal of this modpack, and we have 
 
 So don't be afraid to give it a try! But also, if you do run into performance issues, please inform us, so that we can work to address them for a future release.
 
+### Performance considerations for Steam Deck players
+
 For best Legacy of the Dragonborn performance, we recommend that Deck players choose the Tuxborn - Deck or TuxBFCO - Deck profiles.
 
 You can _try_ to use the Tuxborn - Handheld or TuxBFCO - Handheld profiles, but you would be at risk of replicating the earlier performance problems if you do so. If and _only_ if you're considering playing the same save on your computer _and_ your Steam Deck, then you could consider using the Handheld profile on your device, since it's compatible with the Desktop profiles and the Deck profiles are not.

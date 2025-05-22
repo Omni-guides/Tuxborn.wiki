@@ -12,6 +12,16 @@ Note that while you only need _one_ horse, if you're running Legacy of the Drago
 
 It will cost you a bit of additional money if you want to register and rename your horse at a stable, or put a saddle or armor on it. But these things are optional, and can wait until you get enough extra coin.
 
+## "How do I get the unicorn?"
+
+There's a unicorn available via the Wild Horses AE content, as well as the seven Wild Horses!
+
+To get this unicorn, you need access to the Arcanaeum in the College of Winterhold. On the counter near Urag, you should see a book called Soran's Journal. Read that to launch the quest you need, Creature of Legend.
+
+This will give you a quest marker not far from the front gate of Riften. Follow that quest marker to find the unicorn. You can tame it the same way you'd tame any of the Wild Horses, simply by attempting to ride it a few times.
+
+While the Wild Horses being all set Essential makes this less critical, note that the Unicorn does have higher stats, and it's a higher-level creature. So it can do more damage in battle when it fights for you. It's a level 50 creature, versus level 20 for all the Wild Horses. So this is worth considering if you want a mount that'll be more effective for you in battle.
+
 ## "Does my horse actually _need_ armor?"
 
 If you're riding one of the Wild Horses, not really! See previous commentary re: the Wild Horses being set Essential. So armor for them would be purely cosmetic.

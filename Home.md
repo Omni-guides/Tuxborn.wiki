@@ -5,7 +5,7 @@ Welcome to the Tuxborn wiki! This collection of pages includes important informa
 ## The Tuxborn team
 
 * [Ouroboros](https://github.com/Ouruboros) - List developer
-* [Omni](https://github.com/Omni-guides) - Guide creator
+* [Omni](https://github.com/Omni-guides) - Linux/Steam Deck compatibility and Guide creator
 * [Annathepiper](https://github.com/annathepiper) - Community helper and wiki writer
 
 ### Tuxborn team Ko-fi pages

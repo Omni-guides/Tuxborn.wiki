@@ -50,6 +50,8 @@ If you're a fan of Dwemer stuff in Skyrim, the Dwarven Horse might be a fun moun
 
 You acquire this horse by running a side quest as part of the Forgotten Seasons AE content, which you launch by going to Runoff Caverns just a short ways west of Lost Valley Redoubt. At the entrance to Runoff Caverns, you'll see the body of the Dwarven Horse. Activate that to launch the side quest to reassemble it, then look for the rest of its parts as you run the main Forgotten Seasons quest. You'll be able to locate them in the Autumn section of the cavern.
 
+If you are running Lucien as a follower, Lucien gets very excited by the prospect of rebuilding this horse. So it's a fun plot to run just to hear his commentary.
+
 Even though the Dwarven Horse _is_ a construct, it still makes the same noises as living horses. Some players may find this distracting.
 
 It does, however, have stats comparable to Shadowmere and the Unicorn, so it is one of the top best horses to get. Also, unlike any other horse in the game, it _cannot take damage_. Which has the side effect that if you're riding the horse, and you happen to fall off a cliff, _you cannot take fall damage_. This can sometimes have hilarious intended RP consequences!

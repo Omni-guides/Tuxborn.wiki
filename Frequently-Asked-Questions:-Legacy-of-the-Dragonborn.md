@@ -218,7 +218,7 @@ See the LOTD wiki page for [Replica Stations](https://legacy-of-the-dragonborn.f
 
 ## "How do I get additional rewards via The Curator's Companion achievements?"
 
-The Curator's Companion, the helper mod we have that adds a bunch of extra functionality to Legacy of the Dragonborn, adds achievements you can unlock for running Legacy. In total, there are fifty achievements. By default, if you unlock one, you will get 1,000 gold deposited into a chest in the master bedroom in the Safehouse, right by the bed.
+The Curator's Companion, the helper mod we have that adds a bunch of extra functionality to Legacy of the Dragonborn, adds achievements you can unlock for running Legacy. In total, there are fifty achievements. By default, if you unlock one, you will get 1,000 gold deposited into a chest in the master bedroom in the Safehouse, right by the bed. Certain specific achievements will also grant you special items, such as the Backpack of the Curator, the Blade of the Curator, etc. You can see a list of those special items on [The Curator's Companion page](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Curator%27s_Companion) on the LOTD wiki.
 
 TCC however includes a couple of extra rewards options for achievements, which you can turn on in the Achievements section of TCC's MCM in-game. If you turn this on, it will enable the ability to get _additional_ rewards for unlocking achievements. These can include:
 

@@ -61,6 +61,7 @@ It does, however, have stats comparable to Shadowmere and the Unicorn, so it is 
 The following horses are known to be included in the mods in Tuxborn's load order:
 
 * Aerandir is a spectral steed available to you as long as you're in Lastendell, while running the plot for Midwood Isle. Aerandir however cannot be ridden outside of Lastendell.
+* There is a rideable guar in Raven Rock on Solstheim, added in by the Morrowind Creatures SE mod.
 
 ## "Does my horse actually _need_ armor?"
 

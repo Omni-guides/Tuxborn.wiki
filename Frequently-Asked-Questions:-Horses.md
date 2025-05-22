@@ -1,6 +1,6 @@
 ## "Do I _need_ a horse?"
 
-Up to you! Some players may prefer to go everywhere on foot, or use transport methods such as the carriages, ferries, the Dev Aveza, or the AHO.
+Up to you! Some players may prefer to go everywhere on foot, or use transport methods such as the carriages, ferries, the Dev Aveza, or the AHO. And some players may just not care about acquiring a horse, in which case, feel free to skip this entire page.
 
 If you're accustomed to horses being fairly useless in Skyrim, though, consider: the AE Wild Horses content provides you options for horses set Essential, so they _cannot_ be killed. Which makes them a lot more useful, because they can stay around for your entire playthrough.
 

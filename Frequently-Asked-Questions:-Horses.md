@@ -12,6 +12,16 @@ Note that while you only need _one_ horse, if you're running Legacy of the Drago
 
 It will cost you a bit of additional money if you want to register and rename your horse at a stable, or put a saddle or armor on it. But these things are optional, and can wait until you get enough extra coin.
 
+## "Do I _need_ a horse?"
+
+Up to you! Some players may prefer to go everywhere on foot, or use transport methods such as the carriages, ferries, the Dev Aveza, or the AHO.
+
+If you're accustomed to horses being fairly useless in Skyrim, though, consider: the AE Wild Horses content provides you options for horses set Essential, so they _cannot_ be killed. Which makes them a lot more useful, because they can stay around for your entire playthrough.
+
+A horse can help you in combat, which could be critical for the early game. And if you happen to be a loot goblin, and prone to coming out of dungeons heavily overloaded, being able to mount up on a horse and fast travel wherever you need to get to rather than trudging slowly to your destination is very helpful. You will also be able to load your horse up with some of your stuff, if you need to offload things to get back down under your carry weight limit.
+
+Some followers will mount up on their own custom mounts if they see you get on a horse. Auri and Katana are both known to do this, so if you want to see what their mounts look like, you'll need to have one of your own! And if you play either of them long enough, both Lucien and Gore have RP options that will eventually lead to them getting horses of their own.
+
 ## "What's the best possible horse to get?"
 
 Your two best options will be Shadowmere, or the Unicorn. They have comparable stats.

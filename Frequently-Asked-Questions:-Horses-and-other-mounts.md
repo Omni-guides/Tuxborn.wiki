@@ -207,6 +207,6 @@ So for example, if the console showed you that your horse has Bone Break Fever, 
 
 If for some reason you can't actually use the console (for example, you're a Steam Deck player impacted by the known issue of the console crashing on Steam Decks, and you don't have a physical keyboard), then your only real option for dealing with this is to get another horse.
 
-For RP purposes, you might leave the horse at a safe location such as a stable or one of your horses, and simply decide that your Dragonborn realized the horse was too fragile for active adventuring. So maybe you decided to leave it in the care of a stable master, or your personal steward. Whatever works! You can use the H hotkey described above to simply tell the horse to wait in whatever safe location you choose.
+For RP purposes, you might leave the horse at a safe location such as a stable or one of your houses, and simply decide that your Dragonborn realized the horse was too fragile for active adventuring. So maybe you decided to leave it in the care of a stable master, or your personal steward. Whatever works! You can use the H hotkey described above to simply tell the horse to wait in whatever safe location you choose.
 
 Once you do that, then you can go acquire whatever new horse you want next, whether it's another of the Wild Horses, the Unicorn, the Dwarven Horse, Shadowmere, etc.

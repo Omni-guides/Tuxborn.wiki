@@ -96,7 +96,7 @@ To tame any of the Wild Horses, you simply need to try to ride them. This will u
 
 The two easiest ones to find are the Red Horse just west of Whiterun, and the Dappled Brown Horse, a little ways northwest-ish from Meeko's Shack, south of Solitude. If you do a close to vanilla start, look for the Red Horse. If you do a Solitude-based start, look for the Dappled Brown Horse.
 
-Look on the [UESP page for Wild Horses](https://en.uesp.net/wiki/Skyrim:Wild_Horse) for further info on how to find the rest of them.
+Look on the [UESP page for Wild Horses](https://en.uesp.net/wiki/Skyrim:Wild_Horse) for further info on how to find the rest of them. As that page recommends, consider using the Detect Life spell or the Aura Whisper Shout as aids to help you track down those horses.
 
 Note that while you only need _one_ horse, if you're running Legacy of the Dragonborn, you will get an additional display in your museum for each Wild Horse you tame. And the Wild Horses map is itself a displayable artifact, as well!
 

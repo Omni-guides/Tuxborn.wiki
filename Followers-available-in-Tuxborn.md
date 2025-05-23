@@ -62,6 +62,7 @@ So be mindful of this, and dismiss followers as necessary when you want to run s
     - Xelzaz (at the gate to Morrowind near Dayspring Canyon's entrance)
 * Riverwood:
     - Aviendha (a short distance to the west of the Riverwood bridge)
+    - Faendal (vanilla follower, if you resolve the plot in A Lovely Letter in his favor)
     - Gorr (usually wandering around the town or in the Sleeping Giant)
 * Solitude:
     - Katana (upstairs in the Winking Skeever)

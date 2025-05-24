@@ -16,6 +16,7 @@
 
 ## Frequently asked questions
 
+* [[Frequently Asked Questions: Character respec]]
 * [[Frequently Asked Questions: Content and quests]]
 * [[Frequently Asked Questions: General game functionality]]
 * [[Frequently Asked Questions: Horses and other mounts]]

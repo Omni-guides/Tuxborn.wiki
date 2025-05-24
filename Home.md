@@ -39,6 +39,7 @@ These pages cover some topics of interest for once your playthrough has started.
 
 ## Frequently asked questions
 
+* [[Frequently Asked Questions: Character respec]]
 * [[Frequently Asked Questions: Content and quests]]
 * [[Frequently Asked Questions: General game functionality]]
 * [[Frequently Asked Questions: Horses and other mounts]]

@@ -14,7 +14,7 @@ The cause of this is a mod called Legacy of the Dragonborn Achievements. We conf
 
 Therefore, if you see this issue happening in your playthrough, the solution is to disable the mod in your MO2 prior to clicking the Run button to launch the game. You should find it in the Achievements category of the mod list. Simply uncheck the checkbox next to it, to disable it. Then load your game as normal.
 
-We'll be removing this mod from the load order in the next Tuxborn release.
+**!!! This mod has been removed from version 1.1 of Tuxborn, so only players with active playthroughs on 1.0 or 1.0.1 need to worry about this. However, all players who intend to maintain playthroughs on those versions, even though 1.1 is now available, should disable Legacy of the Dragonborn Achievements in MO2 if you haven't already! !!!**
 
 ## "My game keeps crashing every time I use the console on the Steam Deck! What can I do about this?"
 

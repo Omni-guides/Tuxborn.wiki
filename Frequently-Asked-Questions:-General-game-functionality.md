@@ -123,3 +123,9 @@ But if you would like to consider options to let you do this automatically rathe
 * [HOWTO: Use Syncthing to sync between devices](https://skyrim.annathepiper.org/2025/05/21/howto-use-syncthing-to-sync-between-devices/)
 
 (DISCLAIMER: These two links are _not_ officially supported Tuxborn content, they are Anna-supported content. So if you have questions about the links, please talk to Annathepiper on the Discord, or drop comments on her blog.)
+
+## "I'm playing a female character, and her hands look really blocky at the wrists in first person when I unsheathe a weapon or spell! Can I fix this?"
+
+Known issue, and not one we can easily fix, unfortunately. We've had reports of this on multiple races, so it's not limited to female characters of any specific race.
+
+Recommended way to deal with this is to get your character gloves, bracers, or gauntlets, which will at least hide the issue.

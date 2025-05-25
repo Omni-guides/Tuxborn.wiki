@@ -11,6 +11,8 @@ Ouroboros will deliver a fix as soon as he can, but until he does, players have 
 1. If you do actually want to use Shades of Mortality in your playthrough but are not comfortable enough with MO2 to update mods in it yourself, you can simply turn off Shades of Mortality temporarily, and turn it back on again when the fix is delivered. Just make sure that you don't have the Death's Grip nerf active on you when you do so.
 2. If you _are_ comfortable with updating a mod yourself directly in MO2, you may go ahead and do so without invoking rule 11. The mod you want is [Resurrection API for Skyrim 1.6](https://www.nexusmods.com/skyrimspecialedition/mods/131625). Pull down the most recent version of this, and install it in your MO2.
 
+If you are on version 1.0 or 1.0.1 of Tuxborn, this issue does not impact you, as you're using the previous version of Shades of Mortality,
+
 ## "Why do I keep turning into a ghost every time something kills me?"
 
 This is because Tuxborn includes a death mechanics mod called Shades of Mortality. Its main impact is that any time you receive a killing blow, instead of actually killing you, it will turn you ethereal for a few seconds and also drop a significant debuff on you that'll nerf your health, magicka, and stamina regeneration rates. It'll also cut down on the amount of damage you're able to do when you come back from being ethereal.

@@ -20,6 +20,14 @@ Then once you have that ID, you can plug that into the following location to fin
 
 Copy or move everything you see in that directory into the correct saves location for whatever profile you're playing on. That would be the "saves" subdirectory, underneath your chosen profile's directory. If you don't already see a "saves" directory there, make one, and copy or move your misplaced files into it. Then you should be good to go.
 
+Until we're able to find a solid fix for this issue, we recommend that all Steam Deck players or PC Linux players do the followling:
+
+1. Spend your first session just doing your character setup
+2. Do your first manual save either right after the museum lists finish building, or just after you enter the world
+3. Close down that session
+4. Go to the default save location described above _immediately_, and move or copy everything in it, as described
+5. Then you should be ready to launch your second session and start playing, whenever you like
+
 ## "I get a mangled quest journal when I try to open the journal with the J key! What's happening?"
 
 We use the [Quest Journal Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/141295) mod, which has a known issue with the vanilla journal trying to load if you use the J key while _also_ playing with a controller. This is called out as a New Issue on that mod's [bugs page](https://www.nexusmods.com/skyrimspecialedition/mods/141295?tab=bugs). Look for the issue reported on March 29th 2025, subject line "can't go back to the other tabs when pressing Rt (gamepad) and it is completly bugged when opening the journal by pressing J".

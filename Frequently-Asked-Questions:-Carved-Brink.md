@@ -56,6 +56,10 @@ Anyone still playing on a 0.5.2 build should also be able to use the mirror.
 
 Yes! You can use them to make Ancient Falmer Robes, Gloves, and Boots at Auriel's Forge in the Abamath Residential District. You'll also need moonstone and leather strips to do that.
 
+Note that the crystals can also be used to improve the Ancient Falmer items later, and you don't need to be at Auriel's Forge to do that. So if you get extras, you can improve those gear pieces all the way up to Legendary if you want.
+
+## "So Auriel's Forge is useful, then? Where is it?"
+
 Auriel's Forge is one of the reasons it's worth it to explore all of the Abamath Residential District. It's down towards the bottom, facing the huge swirling "sun" mechanism that acts as the area's light source.
 
 ## "I'm really confused about how to get to the throne room in the alcazar. Help?"

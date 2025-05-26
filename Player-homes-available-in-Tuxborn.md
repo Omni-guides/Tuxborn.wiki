@@ -264,19 +264,7 @@ We have had issues with the Falskaar worldspace being buggy, with issues with mi
 
 ### House of the Arcane Arts
 
-This is a small, cozy house inside the Abandoned Grotto, the place you need to go to to launch Carved Brink. You do _not_ need to do all of Carved Brink to take control of the house, but you do need to do the introduction that involves fighting some nefarious Khajiit.
-
-You can find the Khajiit in question, a group of Baandari traders acting in service to the Thalmor, at a camp off the road not far from Hillgrund's Tomb. They will likely be challenging for low-level players, so taking them on by yourself is not recommended until you're leveled up some and well-geared, or unless you have a good squad of followers.
-
-The house is nicely designed and has almost all craft stations, but lacks a smelter and any kind of a shrine. It's also not located anywhere particularly useful. So this works pretty well as a starter home, but is not really a contender for a home base.
-
-Still, worth having if you're playing Survival Mode, as _any_ place you can stop and sleep is helpful with that, especially if you're trying to avoid fast travel. And one nice aspect of the cave the house is in is that it's a source of several unusual plants, including scathecraw and others. So if you're inclined to alchemy, it's a good place to harvest ingredients.
-
-There are a _lot_ of books on the shelves in the house, several of which should be displayable in the museum if you haven't already found those titles. So be sure to check the bookcases.
-
-Also, this house is the location to acquire the three pieces of the Altmer Adventurer armor set. There's a piece on the main floor, a piece on the top floor, and a piece down in the safe you have to access during the Carved Brink plot.
-
-And if you do play through the rest of Carved Brink, you'll have continued access to the portal that leads into the Carved Brink worldspace if you want to return there for whatever reason after you're done.
+More on this house on the [[Frequently Asked Questions: Carved Brink]] page.
 
 ### Identity Crisis home
 

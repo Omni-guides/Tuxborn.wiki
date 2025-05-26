@@ -30,6 +30,12 @@ The Mirror should be back in the 1.1 and 1.1.1 builds.
 
 Anyone still playing on a 0.5.2 build should also be able to use the mirror.
 
+## "What are the Ancient Crystals I keep finding? Are they useful for anything?"
+
+Yes! You can use them to make Ancient Falmer Robes, Gloves, and Boots at Auriel's Forge in the Abamath Residential District. You'll also need moonstone and leather strips to do that.
+
+Auriel's Forge is one of the reasons it's worth it to explore all of the Abamath Residential District. It's down towards the bottom, facing the huge swirling "sun" mechanism that acts as the area's light source.
+
 ## "I'm really confused about how to get to the throne room in the alcazar. Help?"
 
 You need to use the True Path spell a lot more in the alcazar to make it to the throne room. If you find that hard to navigate, [this YouTube video](https://www.youtube.com/watch?v=hsXJxUjpAzc) gives a visual walkthrough for how to get there.

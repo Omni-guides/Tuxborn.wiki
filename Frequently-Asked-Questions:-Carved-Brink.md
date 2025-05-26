@@ -4,7 +4,7 @@ This page covers various questions of interest pertaining to the mod Carved Brin
 
 Carved Brink is one of our quest mods that will not auto-launch for you, you have to go out of your way to find and start it. This requires you to find a camp of Khajiit, Baandari peddlers, who are camped by the river near Hillgrund's Tomb, just past the huge tree being used as a bridge across it.
 
-Talk to these Khajiit. Expect it to go badly, and yes, you will need to fight them. They may be challenging for lower level characters, so you may wish to go up against them with a good squad of followers.
+Talk to these Khajiit. Expect it to go badly, and yes, you will need to fight them.
 
 Once you confront them, this will lead you into a nearby cave called the Abandoned Grotto. That's where Carved Brink content really starts properly, since the Khajiit aren't relevant to anything else once you defeat them. Explore the house inside that cave to launch the main plot.
 

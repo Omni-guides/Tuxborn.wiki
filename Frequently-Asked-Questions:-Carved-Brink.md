@@ -24,7 +24,9 @@ For preparation purposes, note that the small player home inside the Abandoned G
 
 ## "Does Carved Brink have any displayable items for Legacy of the Dragonborn's museum?"
 
-It does not include any items unique to it for museum displays, but it _does_ provide an opportunity to get multiple extra copies of the Curate's armor set, which is a full set of the armor you'd normally nab off of Vyrthur at the end of Dawnguard. These are displayable. And also heavily enchanted, so if you get multiple copies of them, they might be good gear to wear until you get something better, and if you like the Ancient Snow Elf armor aesthetic.
+It does not include any items unique to it for museum displays, but it _does_ provide an opportunity to get multiple extra copies of the Curate's armor set, which is a full set of the armor you'd normally nab off of Vyrthur at the end of Dawnguard.
+
+These are displayable. And also heavily enchanted, so if you get multiple copies of them, they might be good gear to wear until you get something better, and if you like the Ancient Snow Elf armor aesthetic.
 
 ## "What are all these powders and paragons lying around in this mod?"
 

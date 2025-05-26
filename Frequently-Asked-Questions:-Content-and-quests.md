@@ -178,7 +178,7 @@ This was a bugfix release, addressing several issues reported during play on 1.0
 This corrected a version mismatch for Resurrection API, used by Shades of Mortality.
 </details>
 
-## Other mods
+## General questions on mods
 <details>
 <summary>Frequently Asked Questions about other mods...</summary>
 <h3>"I don't see my favorite mod that does (fill in the blank) in your load order. Can I add it?"</h3>

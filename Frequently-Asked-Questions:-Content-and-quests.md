@@ -178,18 +178,6 @@ This was a bugfix release, addressing several issues reported during play on 1.0
 This corrected a version mismatch for Resurrection API, used by Shades of Mortality.
 </details>
 
-## Carved Brink
-<details>
-<summary>Frequently Asked Questions about Carved Brink...</summary>
-<h3>"Why don't the Blacksmith's and Enchanter's Powders actually fortify Smithing and Enchanting?"</h3>
-
-Because of the Simonrim mods in our load order. The buffs granted by these powders have been patched to align with the removal of Smithing and Enchanting buffs from almost all sources. The patch just didn't happen to rename the powders in question.
-
-### "Why isn't the Magic Mirror in the Abamath Residental District working?"
-
-It is disabled in the Tuxborn load order on the grounds that it actually lets the player change their character's race, which can have game-breaking consequences. There are other less dangerous ways to alter your character.
-</details>
-
 ## Other mods
 <details>
 <summary>Frequently Asked Questions about other mods...</summary>

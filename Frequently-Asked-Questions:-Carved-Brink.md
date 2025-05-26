@@ -8,6 +8,16 @@ Talk to these Khajiit. Expect it to go badly, and yes, you will need to fight th
 
 Once you confront them, this will lead you into a nearby cave called the Abandoned Grotto. That's where Carved Brink content really starts properly, since the Khajiit aren't relevant to anything else once you defeat them. Explore the house inside that cave to launch the main plot.
 
+## "What are all these powders and paragons lying around in this mod?"
+
+The powders are basically the equivalent of potions, and will have standard and refined versions. Grab all the ones you can find, especially any that restore Health, Magicka, or Stamina. Because here's the thing about those powders: standard potions in Tuxborn are going to restore Health, Magicka, or Stamina _over time_. The powders act a lot more like vanilla potions, though, and will restore Health, Magicka, or Stamina _immediately_. This could be extremely helpful in a fight.
+
+The paragons are the equivalent of soul gems. Stock up on those, too.
+
+## "What are the Falmer paragons?"
+
+Those are _not_ the equivalent of soul gems. You can use four of those to open the various Auriel's Boxes you'll find in assorted places in Faceted Stones.
+
 ## "Why don't the Blacksmith's and Enchanter's Powders actually fortify Smithing and Enchanting?"
 
 Because of the Simonrim mods in our load order. The buffs granted by these powders have been patched to align with the removal of Smithing and Enchanting buffs from almost all sources. The patch just didn't happen to rename the powders in question.

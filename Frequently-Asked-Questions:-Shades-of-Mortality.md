@@ -1,15 +1,17 @@
 This page covers the Shades of Mortality mod in Tuxborn's load order in depth, since this one gets a lot of attention.
 
-## !!! CURRENT KNOWN ISSUE FOR SHADES OF MORTALITY IN VERSION 1.1 OF TUXBORN !!!
+## !!! Current known issue for Shades of Mortality in version 1.1 OF Tuxborn !!!
 
 We have a known issue with Shades of Mortality not working correctly in the Tuxborn 1.1 build. Players have reported that even with Shades active, they're still dying directly after briefly being in the ghost state.
 
-Analysis of this issue revealed that Tuxborn 1.1 did not update the Resurrection API for Skyrim mod, which Shades of Mortality relies on. So since Shades itself delivered a new version but the API was not also updated, we have a version conflict that's keeping Shades from functioning correctly.
+Analysis of this issue revealed that Tuxborn 1.1 did not update the Resurrection API for Skyrim mod, which Shades of Mortality relies on. So since Shades itself delivered a new version but the API was not also updated, this resulted in a version conflict that's keeping Shades from functioning correctly.
 
-Ouroboros will deliver a fix as soon as he can, but until he does, players have two options to deal with this issue:
+Ouroboros delivered hotfix 1.1.1 to address this issue. Players should do one of the following to take care of this problem:
 
-1. If you do actually want to use Shades of Mortality in your playthrough but are not comfortable enough with MO2 to update mods in it yourself, you can simply turn off Shades of Mortality temporarily, and turn it back on again when the fix is delivered. Just make sure that you don't have the Death's Grip nerf active on you when you do so.
-2. If you _are_ comfortable with updating a mod yourself directly in MO2, you may go ahead and do so without invoking rule 11. The mod you want is [Resurrection API for Skyrim 1.6](https://www.nexusmods.com/skyrimspecialedition/mods/131625). Pull down the most recent version of this, and install it in your MO2.
+1. Install the hotfix if you are not comfortable with doing manual updates of mods in MO2 yourself, or,
+2. If you _are_ comfortable with updating mods in MO2 and you don't want to bother to re-run Wabbajack, follow the instructions Ouroboros gave in the announcement in #modlist-announcements on the Discord server. That announcement reads:
+
+>Hotfix is up fixing the out-of-date Resurrection API for Skyrim 1.6: https://www.nexusmods.com/skyrimspecialedition/mods/131625, if you don't want to rerun Wabba you can also install the latest version yourself. On the Steam Deck the easiest way is download the zip file and then using installing it via the file option in the top left of mo2. Just make sure to replace the current version or disable it if you are installing under a new name. How ever you update the mod you need to disable Resurrection API (Disable Together - remove all effects before hand on a running save).
 
 If you are on version 1.0 or 1.0.1 of Tuxborn, this issue does not impact you, as you're using the previous version of Shades of Mortality,
 

@@ -1,6 +1,6 @@
 ## "I made a new character and saved my game! Why is Tuxborn not finding my save file?"
 
-We have a known issue where Tuxborn gets a little confused on initial launch and puts saves in the default Skyrim location, rather than in the directory Tuxborn normally uses. (Which is the "saves" directory under each of the profiles.)
+We have a known issue where Tuxborn gets a little confused on initial launch and puts saves in the default Skyrim location, rather than in the directory it's supposed to normally use. (Which is the "saves" directory under each of the profiles.)
 
 So the save you made isn't gone, it's just in the wrong place. And the good news is, you can copy save files out of that default Skyrim location and put them into Tuxborn's location. Once you do that one time, you should be clear to proceed normally.
 

@@ -14,6 +14,8 @@ Look for the line in its output that corresponds to your Tuxborn install, and ma
 
 `/home/deck/.steam/steam/steamapps/compatdata/your Tuxborn ID goes here/pfx/drive_c/users/steamuser/Documents/My Games/Skyrim Special Edition/Saves`
 
+Copy or move everything you see in that directory into the correct saves location for whatever profile you're playing on. That would be the "saves" subdirectory, underneath your chosen profile's directory. If you don't already see a "saves" directory there, make one, and copy or move your misplaced files into it. Then you should be good to go.
+
 ## "I get a mangled quest journal when I try to open the journal with the J key! What's happening?"
 
 We use the [Quest Journal Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/141295) mod, which has a known issue with the vanilla journal trying to load if you use the J key while _also_ playing with a controller. This is called out as a New Issue on that mod's [bugs page](https://www.nexusmods.com/skyrimspecialedition/mods/141295?tab=bugs). Look for the issue reported on March 29th 2025, subject line "can't go back to the other tabs when pressing Rt (gamepad) and it is completly bugged when opening the journal by pressing J".

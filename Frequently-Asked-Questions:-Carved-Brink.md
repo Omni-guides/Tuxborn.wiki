@@ -76,9 +76,7 @@ Anyone still playing on a 0.5.2 build should also be able to use the mirror.
 
 ## "What are the Ancient Crystals I keep finding? Are they useful for anything?"
 
-Yes! You can use them to make Ancient Falmer Robes, Gloves, and Boots at Auriel's Forge in the Abamath Residential District. You'll also need moonstone and leather strips to do that.
-
-Note that the crystals can also be used to improve the Ancient Falmer items later, and you don't need to be at Auriel's Forge to do that. So if you get extras, you can improve those gear pieces all the way up to Legendary if you want.
+Yes! They're for making the Ancient Falmer armor mentioned above in the section about armor and weapons in Carved Brink.
 
 ## "So Auriel's Forge is useful, then? Where is it?"
 

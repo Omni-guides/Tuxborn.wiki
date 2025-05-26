@@ -36,7 +36,7 @@ The paragons are the equivalent of soul gems. Stock up on those, too.
 
 ## "What are the Falmer paragons?"
 
-Those are _not_ the equivalent of soul gems. You can use four of those to open the various Auriel's Boxes you'll find in assorted places in Faceted Stones.
+Those are _not_ the equivalent of soul gems. You can use four of those to open the Auriel's Boxes you'll find in assorted places in Faceted Stones.
 
 ## "Why don't the Blacksmith's and Enchanter's Powders actually fortify Smithing and Enchanting?"
 

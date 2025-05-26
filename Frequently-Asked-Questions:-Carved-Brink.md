@@ -1,12 +1,24 @@
 This page covers various questions of interest pertaining to the mod Carved Brink.
 
-## How to start Carved Brink
+## "How do I start Carved Brink?"
 
 Carved Brink is one of our quest mods that will not auto-launch for you, you have to go out of your way to find and start it. This requires you to find a camp of Khajiit, Baandari peddlers, who are camped by the river near Hillgrund's Tomb, just past the huge tree being used as a bridge across it.
 
 Talk to these Khajiit. Expect it to go badly, and yes, you will need to fight them. They may be challenging for lower level characters, so you may wish to go up against them with a good squad of followers.
 
 Once you confront them, this will lead you into a nearby cave called the Abandoned Grotto. That's where Carved Brink content really starts properly, since the Khajiit aren't relevant to anything else once you defeat them. Explore the house inside that cave to launch the main plot.
+
+## "What's a good level to start Carved Brink at?"
+
+Carved Brink has no level requirement, but it may be a little challenging for lower-level players. The Khajiit you have to fight to get access to the Abandoned Grotto are heavily armed and armored, and their leader has ebony weapons. So it's likely they _will_ kill you if you're a lower level character. And quite a few of the mobs in Faceted Stones can be challenging for low-level characters, too.
+
+So if you want to go into this mod fairly quickly, try to get a follower squad first. two or three followers will help even the odds against the Khajiit and those later mobs.
+
+If you're feeling ambitious, and you start the main quest fairly early, you can try hitting this quest either on the way to High Hrothgar to meet the Greybeards, or on the way back from that. You might want to consider the latter option specifically so you'll have the first two words of Unrelenting Force.
+
+So if you're feeling ambitious, maybe target hitting the quest around the 8-10 level mark, but bring followers with you. Stock up on means to cure the Death's Grip nerf, if you've kept Shades of Mortality on in your playthrough.
+
+If you're disinclined to bring followers, maybe target the 15-20 range instead. But gear up well, for the challenging fights. And if you stock up on moonstone and leather strips beforehand, you'll find that useful at Auriel's Forge. (See below on why.)
 
 ## "What are all these powders and paragons lying around in this mod?"
 

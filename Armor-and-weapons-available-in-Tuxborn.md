@@ -41,15 +41,7 @@ Several named weapons available in the AE as part of the Ghosts of Tribunal plot
 
 ## Carved Brink armor and weapons
 
-While Carved Brink is primarily of interest as an exploration/quest mod, there are a few named weapons in it, as well as a few armor sets.
-
-The weapons are not really competitive with any other artifacts you may acquire, even early in the game. They are also not displayable in the LOTD museum. So you might use them as early game weapons. But once you're far enough along, you'll be able to do better. Decide at that point if you want to sell the weapons in question, smelt them down into raw materials, or simply put them into your personal loot displays.
-
-The first of the two armor sets in this mod is the Altmer Adventurer set. This consists of a chest piece, gloves, and boots; there is no helmet. It's light leather armor, with a very sleek style, so might be good as a starter set if you run Carved Brink early enough. It's also a potential set you might hand off to a follower if you don't want to wear it yourself. Be aware that since it's leather armor, you may not be able to improve it all the way up to Legendary at a forge, due to the Simonrim mods we're running that eliminate blacksmithing enchantments and potions. This is why for our load order, you won't want to consider this gear your final.
-
-The second armor set is craftable, but you have to find Auriel's Forge to do it. This forge is in the Abamath Residential District in the mod's worldspace, and it will require you to have moonstone, leather strips, and a bunch of the Ancient Crystals you'll find lying around in the worldspace. The resulting gear is very fancy and formal, and is considered light armor, _not_ clothing. So you might not want it for a pure mage build. But it could suit a spellsword, particularly if your Dragonborn is an Altmer, or otherwise prefers an elegant style. Also, this armor _can_ be tempered, as long as you have enough additional mats. If this interests you, collect all the Ancient Crystals you can find to use later.
-
-The last armor set is Curate's armor, which appears to be Carved Brink's renamed versions of the same gear you'd normally see worn by Vyrthur at the end of running the Forgotten Vale in Dawnguard. This set does include all four pieces, unlike the items worn by Vyrthur. Each one is also displayable in the LOTD museum! But if you luck out on loot, you may even find multiple copies of each. So if the look of Snow Elf armor is your jam, and you want to take advantage of the enchantments on the pieces, you may want to claim pieces of it for your own use.
+More info on this can be found on the [[Frequently Asked Questions: Carved Brink]] page.
 
 ## Demon Slayer armor and weapons
 

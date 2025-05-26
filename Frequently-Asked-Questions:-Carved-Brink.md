@@ -22,6 +22,10 @@ If you're disinclined to bring followers, maybe target the 15-20 range instead. 
 
 For preparation purposes, note that the small player home inside the Abandoned Grotto, the House of the Arcane Arts, _does_ include almost all critical crafting stations. So it's a good place to stop and make a bunch of potions if you need them, or temper and/or enchant your gear. The house does _not_ include a smelter, though, so you'll need to make sure you have enough raw materials to work on your gear without smelting anything.
 
+## "Does Carved Brink have any displayable items for Legacy of the Dragonborn's museum?"
+
+It does not include any items unique to it for museum displays, but it _does_ provide an opportunity to get multiple extra copies of the Curate's armor set, which is a full set of the armor you'd normally nab off of Vyrthur at the end of Dawnguard. These are displayable. And also heavily enchanted, so if you get multiple copies of them, they might be good gear to wear until you get something better, and if you like the Ancient Snow Elf armor aesthetic.
+
 ## "What are all these powders and paragons lying around in this mod?"
 
 The powders are basically the equivalent of potions, and will have standard and refined versions. Grab all the ones you can find, especially any that restore Health, Magicka, or Stamina. Because here's the thing about those powders: standard potions in Tuxborn are going to restore Health, Magicka, or Stamina _over time_. The powders act a lot more like vanilla potions, though, and will restore Health, Magicka, or Stamina _immediately_. This could be extremely helpful in a fight.

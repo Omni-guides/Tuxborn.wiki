@@ -1,3 +1,19 @@
+## "I made a new character and saved my game! Why is Tuxborn not finding my save file?"
+
+We have a known issue where Tuxborn gets a little confused on initial launch and puts saves in the default Skyrim location, rather than in the directory Tuxborn normally uses. (Which is the "saves" directory under each of the profiles.)
+
+So the save you made isn't gone, it's just in the wrong place. And the good news is, you can copy save files out of that default Skyrim location and put them into Tuxborn's location. Once you do that one time, you should be clear to proceed normally.
+
+If you're on a Steam Deck, you should do two things.
+
+One, in Desktop mode, open your Konsole app and enter this command:
+
+`protontricks -l`
+
+Look for the line in its output that corresponds to your Tuxborn install, and make a note of the ID it gives. Then once you have that ID, you can plug that into the following location to find your wandering save files:
+
+`/home/deck/.steam/steam/steamapps/compatdata/your Tuxborn ID goes here/pfx/drive_c/users/steamuser/Documents/My Games/Skyrim Special Edition/Saves`
+
 ## "I get a mangled quest journal when I try to open the journal with the J key! What's happening?"
 
 We use the [Quest Journal Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/141295) mod, which has a known issue with the vanilla journal trying to load if you use the J key while _also_ playing with a controller. This is called out as a New Issue on that mod's [bugs page](https://www.nexusmods.com/skyrimspecialedition/mods/141295?tab=bugs). Look for the issue reported on March 29th 2025, subject line "can't go back to the other tabs when pressing Rt (gamepad) and it is completly bugged when opening the journal by pressing J".

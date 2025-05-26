@@ -14,11 +14,15 @@ Carved Brink has no level requirement, but it may be a little challenging for lo
 
 So if you want to go into this mod fairly quickly, try to get a follower squad first. two or three followers will help even the odds against the Khajiit and those later mobs.
 
-If you're feeling ambitious, and you start the main quest fairly early, you can try hitting this quest either on the way to High Hrothgar to meet the Greybeards, or on the way back from that. You might want to consider the latter option specifically so you'll have the first two words of Unrelenting Force.
-
-So if you're feeling ambitious, maybe target hitting the quest around the 8-10 level mark, but bring followers with you. Stock up on means to cure the Death's Grip nerf, if you've kept Shades of Mortality on in your playthrough.
+If you're feeling ambitious, maybe target hitting the quest around the 8-10 level mark, but bring followers with you. If you start the main quest fairly early, you can try hitting this quest either on the way to High Hrothgar to meet the Greybeards, or on the way back from that. You might want to consider the latter option specifically so you'll have the first two words of Unrelenting Force.
 
 If you're disinclined to bring followers, maybe target the 15-20 range instead. But gear up well, for the challenging fights. And if you stock up on moonstone and leather strips beforehand, you'll find that useful at Auriel's Forge. (See below on why.)
+
+## "What should I bring to run Carved Brink?"
+
+Stock up on means to cure the Death's Grip nerf, if you've kept Shades of Mortality on in your playthrough.
+
+Bringing a lot of lockpicks is recommended, as Carved Brink has a _lot_ of loot chests you can get into. Lower-tier spells for lock opening would also be a good idea, as they'll help you avoid using too many of your lockpicks. The Open Novice Lock and Open Apprentice Lock spells should be easily buyable from any spell vendor. You _will_ still need lockpicks even if you have those spells, though, since a lot of Carved Brink's chests will be Adept or Expert tier.
 
 For preparation purposes, note that the small player home inside the Abandoned Grotto, the House of the Arcane Arts, _does_ include almost all critical crafting stations. So it's a good place to stop and make a bunch of potions if you need them, or temper and/or enchant your gear. The house does _not_ include a smelter, though, so you'll need to make sure you have enough raw materials to work on your gear without smelting anything.
 

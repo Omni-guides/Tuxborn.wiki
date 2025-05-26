@@ -28,6 +28,8 @@ It does not include any items unique to it for museum displays, but it _does_ pr
 
 These are displayable. And also heavily enchanted, so if you get multiple copies of them, they might be good gear to wear until you get something better, and if you like the Ancient Snow Elf armor aesthetic.
 
+Now that said, Carved Brink does have several unique named items, they're just not displayable relics for the museum. If you want to keep them anyway because they're unique named items, you might consider putting them in one of the wings of the museum's Armory, or in any of your houses where you have weapons racks.
+
 ## "What are all these powders and paragons lying around in this mod?"
 
 The powders are basically the equivalent of potions, and will have standard and refined versions. Grab all the ones you can find, especially any that restore Health, Magicka, or Stamina. Because here's the thing about those powders: standard potions in Tuxborn are going to restore Health, Magicka, or Stamina _over time_. The powders act a lot more like vanilla potions, though, and will restore Health, Magicka, or Stamina _immediately_. This could be extremely helpful in a fight.

@@ -1,6 +1,6 @@
 This page covers general Frequently Asked Questions not covered by other guides pages. A _lot_ of topics are covered on this page, so we've made the various sections collapsible to manage the length of the page. Scroll down the list of topics and click on the arrow by the one you're interested in to read more.
 
-## What's in the load order for Tuxborn 1.0.1
+## What's in the load order for Tuxborn 1.1.1
 
 All players should be advised that while there is [a page for Tuxborn](https://loadorderlibrary.com/lists/tuxborn) on loadorderlibrary.com, that link is for the 0.5.2 version of the load order, and is therefore out of date.
 
@@ -70,15 +70,15 @@ That quest is disabled in our load order by Legacy of the Dragonborn patches, an
 We have the 10th anniversary edition of the Gray Cowl of Nocturnal mod, and patches that make that version of the Gray Cowl take precedence over the one that appears at the end of the AE plot. Run the mod plot to get the Gray Cowl.
 </details>
 
-## Tuxborn content changes between 0.5.2 and 1.0.1
+## Tuxborn content changes between 0.5.2 and 1.1.1
 
-Tuxborn's current version is 1.0.1. If you last played Tuxborn on version 0.5.2, here's an overview of the content changes between the two versions.
+Tuxborn's current version is 1.1.1. If you last played Tuxborn on version 0.5.2, here's an overview of the content changes between the two versions.
 
 <details>
 <summary>Overview of changes between the two major public versions of Tuxborn...</summary>
 <h3>Restructuring of the available setup profiles</h3>
 
-Tuxborn 1.0.1 has a different arrangement of profiles available for players to choose from. There are still two major groups, one for the BFCO combat system and the other that uses Blade and Blunt. However, inside each of those groups, the previous CS profiles have been removed. Instead of a separate CS profile, the two groups now include a Desktop, a Handheld, and a Deck profile.
+Tuxborn 1.1.1 has a different arrangement of profiles available for players to choose from. There are still two major groups, one for the BFCO combat system and the other that uses Blade and Blunt. However, inside each of those groups, the previous CS profiles have been removed. Instead of a separate CS profile, the two groups now include a Desktop, a Handheld, and a Deck profile.
 
 All profiles have Community Shaders.
 
@@ -114,12 +114,13 @@ These followers were removed due to their mods being removed from Nexus:
 
 ### Update of mod versions
 
-All previously existing mods that were in 0.5.2 and have carried over to 1.0 should be updated to most recent versions.
+All previously existing mods that were in 0.5.2 and have carried over to 1.1.1 should be updated to most recent versions.
 
 ### Changes in mods that alter Skyrim mechanics
 
 * Honed Metal was removed
-* Deadly Dragon was replaced by Dragon War
+* Deadly Dragon was replaced by Dragon War for version 1.0
+* Dragon War was dropped for version 1.1, since it was causing crashes
 * Nether's Follower Framework was swapped out for Underwhelming Multiple Followers (UMF)
 * Vokrii was replaced by Adamant
 * Skyrim is Luminous was dropped
@@ -144,9 +145,7 @@ So basically you either a) need to have subtitles on, at least long enough to ge
 
 ### Wintersun replaced by Pilgrim
 
-Tuxborn 0.5.2 and the first of the two public 1.0 test builds had Wintersun. However, we swapped to Pilgrim for the final release. So we're swapping from Enarim's religions mod over to Simonrim's, instead.
-
-Players familiar with Wintersun and _not_ familiar with Pilgrim should now brush up on the latter.
+Tuxborn 0.5.2 and the first of the two public 1.0 test builds had Wintersun. However, we swapped to Pilgrim for the 1.0 release, and Pilgrim has been maintained up to 1.1.1. So we're swapping from Enarim's religions mod over to Simonrim's, instead.
 
 The first main difference between Wintersun and Pilgrim is that Pilgrim doesn't require you to regularly pray in order to maintain favor with your god. Nor do you have to commit to following a specific god. Instead, blessings from shrines are powered by the Pilgrim perk in Restoration, or the Cultist perk in Conjuration. Choose wisely. Prayer _does_ still exist, but instead of bumping favor with a specific god, it refreshes the blessing you got from the last shrine you prayed at.
 
@@ -156,7 +155,7 @@ Anyone playing LOTD in this load order, take note that the switch to Pilgrim mea
 
 ### QuickLoot
 
-1.0's load order includes a mod called QuickLoot, which lets you, as you might expect from the name, loot stuff more quickly. This includes chests and other containers, as well as corpses. If you roll your crosshair over something lootable, you should see a little popup appear showing you all the various things you can loot. Note that if a chest is locked, you won't see this popup until you unlock the chest.
+1.1.1's load order includes a mod called QuickLoot, which lets you, as you might expect from the name, loot stuff more quickly. This includes chests and other containers, as well as corpses. If you roll your crosshair over something lootable, you should see a little popup appear showing you all the various things you can loot. Note that if a chest is locked, you won't see this popup until you unlock the chest.
 
 Steam Deck players or PC players who use a controller, you can use your DPad buttons to navigate up and down the list in the popup if you don't want to just take everything.
 
@@ -169,6 +168,14 @@ We added an optional death mechanics mod to the Tuxborn load order, called Shade
 ### Hotfix for 1.0.1
 
 Shortly after 1.0 was officially released, we had to put out a hotfix to fix a crash in the BFCO profiles that could reproduce when the player was fighting Falmer.
+
+### Changes for 1.1
+
+This was a bugfix release, addressing several issues reported during play on 1.0 and 1.0.1. The main changes for this release were the removal of Dragon War, and the removal of all mods related to Achievement Injector. The Legacy of the Dragonborn Achievements mod for Achievement Injector was causing issues with save load times.
+
+### Hotfix for 1.1.1
+
+This corrected a version mismatch for Resurrection API, used by Shades of Mortality.
 </details>
 
 ## Carved Brink

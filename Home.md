@@ -39,6 +39,7 @@ These pages cover some topics of interest for once your playthrough has started.
 
 ## Frequently asked questions
 
+* [[Frequently Asked Questions: Carved Brink]]
 * [[Frequently Asked Questions: Character respec]]
 * [[Frequently Asked Questions: Content and quests]]
 * [[Frequently Asked Questions: General game functionality]]

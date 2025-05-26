@@ -38,11 +38,19 @@ The second armor set is craftable, but you have to find Auriel's Forge to do it.
 
 The last armor set is Curate's armor, which appears to be Carved Brink's renamed versions of the same gear you'd normally see worn by Vyrthur at the end of running the Forgotten Vale in Dawnguard. This set does include all four pieces, unlike the items worn by Vyrthur. Each one is also displayable in the LOTD museum! But if you luck out on loot, you may even find multiple copies of each. So if the look of Snow Elf armor is your jam, and you want to take advantage of the enchantments on the pieces, you may want to claim pieces of it for your own use.
 
-## "Does Carved Brink have _any_ displayable items for Legacy of the Dragonborn's museum?"
+## "What player homes are available in Carved Brink?"
 
-It does not include any items unique to it for museum displays, but it _does_ provide an opportunity to get multiple extra copies of the Curate's armor set, as noted above.
+One: the House of the Arcane Arts. This is a small, cozy house inside the Abandoned Grotto, the place you need to go to to launch Carved Brink. You do _not_ need to do all of Carved Brink to take control of the house, but you do need to do the introduction that involves fighting some nefarious Khajiit. (See above in the section about how to start the mod.)
 
-Also, the House of the Arcane Arts has a _lot_ of bookcases in it. These can be looted for a bunch of books. If you're fairly early on in your game when you get there, you will probably find a lot of books you can display in the museum.
+The house is nicely designed and has almost all craft stations, but lacks a smelter and any kind of a shrine. It's also not located anywhere particularly useful. So this works pretty well as a starter home, but is not really a contender for a home base.
+
+Still, worth having if you're playing Survival Mode, as _any_ place you can stop and sleep is helpful with that, especially if you're trying to avoid fast travel. And one nice aspect of the cave the house is in is that it's a source of several unusual plants, including scathecraw and others. So if you're inclined to alchemy, it's a good place to harvest ingredients.
+
+There are a _lot_ of books on the shelves in the house, several of which should be displayable in the museum if you haven't already found those titles. So be sure to check the bookcases.
+
+Also, this house is the location to acquire the three pieces of the Altmer Adventurer armor set. There's a piece on the main floor, a piece on the top floor, and a piece down in the safe you have to access during the Carved Brink plot.
+
+And if you do play through the rest of Carved Brink, you'll have continued access to the portal that leads into the Carved Brink worldspace if you want to return there for whatever reason after you're done.
 
 ## "What are all these powders and paragons lying around in this mod?"
 

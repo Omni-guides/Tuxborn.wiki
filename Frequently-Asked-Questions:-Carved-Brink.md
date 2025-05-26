@@ -50,10 +50,56 @@ You need to use the True Path spell a lot more in the alcazar to make it to the 
 
 ## "I've finished Carved Brink's quest. How do I get out of Faceted Stones?"
 
-You have two options.
+You have two options, both of which are spoilers.
 
 ### Go back out the long way
 
+<details>
+<summary>Getting out the long way...</summary>
 The long way is to go back out the way you came, using the True Path spell to navigate the various levels of Faceted Stones. You'd need to go back through the Abamath Atrium to get out of the part where the Blue Horn goblins live, and back into the part where the Lasting Bones goblins live. Once you're back in Lasting Bones' part of Faceted Stones, you can continue to use True Path to finally get back to the original portal you opened to get into Faceted Stones in the first place.
+</details>
 
 ### Go out through a maze
+
+<details>
+<summary>Getting out through a maze...</summary>
+<p>When you finish Carved Brink's main quest, you'll be punted back out into the Borderland Pits area. There are more ways out of there than are immediately obvious, if you just came in following quest markers. One of the ways out leads to an area called Seeker's Path, and this contains a maze you can traverse to get a staff that can port you back to Skyrim.</p>
+
+Be warned: this maze is full of jangling black clouds that <i>will kill you if they hit you</i>, so you need to navigate this maze with care. Listen for the audio cue of one of these clouds heading your way, and avoid it at all costs.
+
+If you don't like mazes, or if you feel like the added pressure of having to avoid the death clouds will make it too complicated for you to maneuver, then skip this part and take the long way back out of Faceted Stones.
+
+If however you do want to tackle the maze, [this YouTube video]( https://www.youtube.com/watch?v=lcBVIEoEQPg) gives a walkthrough of how to get through it.
+
+<details>
+<summary>Textual summary of what's in the video...</summary>
+<ol>
+<li>Down the stairs
+<li>East
+<li>Immediately south
+<li>Turn around a slight bend to the west but keep aiming south
+<li>Aim back around to the east very slightly
+<li>Then veer south again
+<li>Head towards a lantern to the southwest
+<li>Then veer south again towards another lantern on the left
+<li>Once you get to that lantern, veer west
+<li>Keep heading west past three lanterns, third is just to the north
+<li>Veer to the south, you should see two lanterns
+<li>Looking up should show a gap in the roof
+<li>Go south until you can’t south anymore
+<li>Go west to a lantern, then south
+<li>Get to another lantern, then east
+<li>Go very briefly east, then turn south again, you should see two more lanterns in front of you
+<li>Turn east at the second lantern
+<li>Turn south again to another lantern
+<li>Pass that one, then turn west
+<li>Head south from that lantern, to a split in the wall
+<li>Take the lantern on the left, that sends you east again
+<li>Veer north briefly, then east
+<li>Go south towards another lantern
+<li>Keep going more or less south, you should soon get to the final area
+</ol>
+</details>
+
+Once you get the Staff of Transitions, then you can use that to return to Skyrim. You'll need to zap it three times, and the third zap will land you in a randomly selected location. Which may or may not be a part of the map you've been to yet!
+</details>

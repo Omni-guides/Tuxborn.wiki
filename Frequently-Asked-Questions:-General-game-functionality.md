@@ -1,16 +1,20 @@
 ## "I made a new character and saved my game! Why is Tuxborn not finding my save file?"
 
-We have a known issue where Tuxborn gets a little confused on initial launch and puts saves in the default Skyrim location, rather than in the directory it's supposed to normally use.
+We have a known issue where Tuxborn gets a little confused on initial launch and puts saves in the default Skyrim location, rather than in the directory it's supposed to normally use. At this time, this issue is known to be specific to Tuxborn setup on Proton, which would mean only Steam Deck players should be impacted, or PC players if and _only_ if you are running Linux.
 
 So the save you made isn't gone, it's just in the wrong place. And the good news is, you can copy save files out of that default Skyrim location and put them into Tuxborn's location. Once you do that one time, you should be clear to proceed normally.
 
-If you're on a Steam Deck, you should do two things.
+Players impacted by this issue should do two things.
 
-One, in Desktop mode, open your Konsole app and enter this command:
+Steam Deck players: in Desktop mode, open your Konsole app and enter this command:
 
 `protontricks -l`
 
-Look for the line in its output that corresponds to your Tuxborn install, and make a note of the ID it gives. Then once you have that ID, you can plug that into the following location to find your wandering save files:
+Look for the line in its output that corresponds to your Tuxborn install, and make a note of the ID it gives.
+
+Linux players on PC: you'll want to use the same command in your terminal.
+
+Then once you have that ID, you can plug that into the following location to find your wandering save files:
 
 `/home/deck/.steam/steam/steamapps/compatdata/your Tuxborn ID goes here/pfx/drive_c/users/steamuser/Documents/My Games/Skyrim Special Edition/Saves`
 

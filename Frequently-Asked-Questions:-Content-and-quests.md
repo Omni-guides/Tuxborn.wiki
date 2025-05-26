@@ -180,7 +180,7 @@ This corrected a version mismatch for Resurrection API, used by Shades of Mortal
 
 ## General questions on mods
 <details>
-<summary>Frequently Asked Questions about other mods...</summary>
+<summary>Frequently Asked Questions about mods...</summary>
 <h3>"I don't see my favorite mod that does (fill in the blank) in your load order. Can I add it?"</h3>
 
 Please be aware that if you make any of your own changes to the modpack, our devs' policy is that this will void your access to official support from them if you run into any trouble. Players who wish to make any of their own changes to the Tuxborn modpack are therefore asked to direct any questions about that to the #modlist-modifications channel on our Discord.

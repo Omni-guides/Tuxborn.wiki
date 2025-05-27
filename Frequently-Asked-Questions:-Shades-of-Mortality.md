@@ -46,7 +46,7 @@ The nerf from Shades of Mortality is _not_ permanent, but it won't go away on it
     * Potion of Ultimate Healing
 * The Grand Healing Restoration spell
 
-The following vanilla means of curing diseases will _not_ work to cure Death's Grip, because other mods in our load order turn them off:
+The following vanilla means of curing diseases will _not_ work to cure Death's Grip, because other mods in our load order turn off their ability to do so:
 
 * Praying at shrines or altars
 * Eating Garlic Bread

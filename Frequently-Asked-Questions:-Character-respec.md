@@ -38,7 +38,7 @@ Tuxborn does not at this time include any standalone mod that allows you to gain
 There are, however, a few ways through which you can acquire extra perk points as part of the functionality of other mods. These are:
 
 1. The Artificer mod in our load order changes the Oghma Infinium to grant you two perk points. As per vanilla Skyrim behavior, you can get this benefit only once, as the book will disappear once you read it.
-2. If you are playing a Redguard, then the Freyr mod allows you to take the power Jinniya of the Lamp at the Shadow Stone. This grants you the ability to make periodic wishes, which include the ability to pick up additional perk points.
+2. If you are playing a Redguard, then the Freyr mod allows you to take the power Jinniya of the Lamp at the Shadow Stone. This grants you the ability to make periodic wishes, which include the ability to pick up additional perk points. You can only use this ability every 1,001 minutes (16 hours, 41 minutes). And that's _real_ time, not _game_ time. So depending on how often you play, realistically, you can maybe use this power only once a week.
 3. If you are playing an Imperial, the Mannaz mod allows you to get two extra perk points to spend to start with.
 4. If you complete the main quest for Midwood Isle, two perk points are included in your quest rewards for that.
 5. If you play Unslaad, that includes an NPC who has the ability to convert dragon souls into other things for you, including perk points. This does however require you to start Unslaad and find that NPC.

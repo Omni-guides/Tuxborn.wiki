@@ -26,6 +26,10 @@ Bringing a lot of lockpicks is recommended, as Carved Brink has a _lot_ of loot 
 
 For preparation purposes, note that the small player home inside the Abandoned Grotto, the House of the Arcane Arts, _does_ include almost all critical crafting stations. So it's a good place to stop and make a bunch of potions if you need them, or temper and/or enchant your gear. The house does _not_ include a smelter, though, so you'll need to make sure you have enough raw materials to work on your gear without smelting anything.
 
+One additional preparation step you might want to take is to temporarily disable QuickLoot while running Carved Brink. QuickLoot's MCM has options for setting hotkeys to do exactly that, though it has _two_ options, one hotkey for disabling and one for re-enabling.
+
+The reason you might want to consider setting those hotkeys is, something about QuickLoot's interaction with the chests in Carved Brink is known to periodically cause crashes. We don't have a solution for this at this time. But if you use QuickLoot's hotkeys to let you disable the mod when you want to, this workaround will let you avoid the problem.
+
 And if you stock up on moonstone and leather strips beforehand, you'll find that useful at Auriel's Forge. (See below on why.)
 
 ## "What armor and weapons are available in Carved Brink?"

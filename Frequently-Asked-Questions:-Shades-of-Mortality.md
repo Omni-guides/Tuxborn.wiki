@@ -33,12 +33,27 @@ Turn off all three of these things in MO2 to disable the mod completely.
 
 ## "How can I get rid of the Death's Grip nerf?"
 
-The nerf from Shades of Mortality is _not_ permanent, but it won't go away on its own, you have to cure it. There are two ways to do this:
+The nerf from Shades of Mortality is _not_ permanent, but it won't go away on its own, you have to cure it. There are a few ways to do this offered in the keywords INI files included with the mod:
 
-1. Quaff a Cure Disease potion. This must be a potion you buy, _not_ a potion you craft. The reason for this is that the debuff from the mod is technically a "disease" in the game code, even though you're not really diseased, you're seriously injured. So you need a Cure Disease potion to get rid of it. And it has to specifically be a purchased potion, because the mod assigns a keyword to the ID of that specific potion type to allow it to get rid of the debuff. Crafted potions won't work because they don't have the same ID.
-2. Sleep it off. By default, you can sleep in any safe location for 8+ hours, and that should cure the debuff.
+* Anything that triggers the "Cure Disease" magic effect should work, including:
+    * Asking a Vigilant of Stendarr to cure you
+    * Cure Disease potions, whether they are ones you buy, or ones you craft
+    * The Cure Disease spells you can acquire if you run either Project AHO or Wyrmstooth
+* All potions of "Well-Being" provided in the game via Dragonborn
+* The three highest-tier healing potions available via vanilla content:
+    * Potion of Vigorous Healing
+    * Potion of Extreme Healing
+    * Potion of Ultimate Healing
+* The Grand Healing Restoration spell
 
-Because of this, it is _highly_ recommended that you stock up on as many Cure Disease potions as you have spare gold to buy.
+The following vanilla means of curing diseases will _not_ work to cure Death's Grip, because other mods in our load order turn them off:
+
+* Praying at shrines or altars
+* Eating Garlic Bread
+
+If you want to use this mod in your load order, it is highly recommended to stock up on means to cure the debuff as soon as you can, and start with whatever items are easiest for you to get first. This will probably be Cure Disease potions.
+
+Additionally, you can cure this debuff by sleeping it off. By default, sleeping in a safe location such as an inn or one of your houses, for eight or more hours, will cure the debuff for you.
 
 ## "I like the mod's idea, but I don't like some of what it does. Can I customize it?"
 

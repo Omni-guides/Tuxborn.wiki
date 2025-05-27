@@ -82,7 +82,9 @@ Yes! They're for making the Ancient Falmer armor mentioned above in the section 
 
 ## "So Auriel's Forge is useful, then? Where is it?"
 
-Auriel's Forge is one of the reasons it's worth it to explore all of the Abamath Residential District. It's down towards the bottom, facing the huge swirling "sun" mechanism that acts as the area's light source.
+Auriel's Forge is _semi-useful_. It's only able to make the Ancient Falmer Robes, Gloves, and Boots; it doesn't function as a full forge, so you can't make anything else there.
+
+However, if you do want that Ancient Falmer set, explore down to the bottom of the Abamath Residential District. You should find Auriel's Forge up a small flight of steps, facing the huge swirling "sun" mechanism that acts as the area's light source.
 
 ## "I'm really confused about how to get to the throne room in the alcazar. Help?"
 

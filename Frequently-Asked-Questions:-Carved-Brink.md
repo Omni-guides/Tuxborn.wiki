@@ -116,7 +116,7 @@ You need to use the True Path spell a lot more in the alcazar to make it to the 
 
 ## "I've finished Carved Brink's quest. How do I get out of Faceted Stones?"
 
-You have two options, both of which are spoilers.
+You have two options:
 
 ### Go back out the long way
 

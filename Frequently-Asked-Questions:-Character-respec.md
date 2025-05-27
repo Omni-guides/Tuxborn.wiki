@@ -6,7 +6,7 @@ As of release 1.1 these methods of changing your appearance exist:
 
 1. The Face Sculptor in the Ragged Flagon, in Riften, which will cost you gold. She is vanilla content, although we are running a mod that alters her a bit and lets you buy two tiers of overhaul from her.
 2. There is a machine on board the AHO, the Dwemer airship you can get as a reward for running the Project AHO plot. This machine functions very similarly to the Face Sculptor, but would require you to run that plot to get it. On the upside, it's free.
-3. The Abamath Residential District in the mod Carved Brink includes a Magic Mirror, which also functions very similarly to the Face Sculptor. In release 1.0.1 it is disabled, but we will re-enable it in a future release. See below for more info on this.
+3. The Abamath Residential District in the mod Carved Brink includes a Magic Mirror, which also functions very similarly to the Face Sculptor. In release 1.0.1 it is disabled, but we re-enabled it in 1.1. See below for more info on this.
 4. As a very last resort, the console command "showracemenu" will bring up the RaceMenu UI.
 
 Lastly, note that using any of these methods to alter your character's appearance will _also_ re-launch the Pronouns mod, which normally only launches at character creation. Since Pronouns does allow you to change your pronouns mid-game in the MCM, doing so again here should _in theory_ not cause any issues. However, if you do change your pronouns at this point, please report any subsequent issues you see in #txbn-support.
@@ -17,7 +17,7 @@ The reason the Magic Mirror was disabled is because we discovered a bug that we 
 
 The bug is that even though the Race menu is _supposed_ to be disabled when you change your character's appearance at any time after game start, you can still see it when you cycle through the available tabs in the UI. Specifically, you will not see the Race tab header along the top of the UI; there will be a bit of a space where it normally appears during chargen on startup. But the actual menu is still accessible, and you can see it if you just tab through the various options in the UI!
 
-We are investigating a fix for this for future releases, and this will hopefully involve properly disabling that menu. The Magic Mirror will be reactivated, which will restore it as an option for altering your appearance. But for now, we cannot state this strongly enough:
+We cannot state this strongly enough:
 
 **!!! DO NOT TRY TO CHANGE YOUR CHARACTER'S RACE AFTER INITIAL STARTUP. THIS CAN HAVE GAME-BREAKING CONSEQUENCES. !!!**
 

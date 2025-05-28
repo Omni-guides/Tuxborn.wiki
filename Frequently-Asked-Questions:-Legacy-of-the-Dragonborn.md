@@ -287,7 +287,7 @@ Worst case scenario, you may need to spawn copies of the missing armors in your 
 
 ## "I already displayed an item, but another item of that same type tells me it's still displayable, is this a bug...?"
 
-LOTD is known to be a little flaky when trying to process items for display where there are known possible variations of the item. So far this is known to happen only with items put into the game by the AE.
+LOTD is known to be a little flaky when trying to process items for display where there are known possible variations of the item. This most commonly happens with items added to Skyrim by the Anniversary Edition, but is _not_ limited to those.
 
 Example AE items where this is known to reproduce include but are not limited to:
 
@@ -299,5 +299,9 @@ Example AE items where this is known to reproduce include but are not limited to
 Tuxborn has no way to fix this, since it's an LOTD-side issue. Suggested way to handle this is to limit your display of such items to a known specific type of that item. For example, display only the AE backpacks that have no bedrolls. Or, limit the dual-school mage robes to only one skill level, such as Novice.
 
 Refer to the given links for the specific AE Creations for which this is known to be a problem. A full list of [all AE Creations](https://en.uesp.net/wiki/Skyrim:Creation_Club) is available on the UESP, and you can use that for reference, in case you run into any AE items not mentioned specifically here.
+
+Base game items where this is known to also be a problem include:
+
+* Mythic Dawn Robes (there are two versions, with and without a hood)
 
 Please do report to Annathepiper any other items that show this behavior, whether or not they are part of the wiki, and she'll update this page to add them.

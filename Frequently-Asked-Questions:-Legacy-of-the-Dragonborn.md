@@ -226,13 +226,19 @@ At least a couple of these NPCs (Eriana, Latoria) are listed on the LOTD wiki as
 **BE ADVISED**: the linked pages here for Marassi and Kyre _do contain major spoilers for the overall Legacy plot_. Do NOT scroll down too far on their pages if you want to avoid those spoilers. Fortunately, you don't need to to see the info about using them as followers.
 </details>
 
-## "I have an item I'm supposed to be able to make a replica of, but the replica recipe doesn't show up at the station!"
+## "I want to make a replica of something, but the replica recipe doesn't show up at the station!"
 
-The replica stations have some fairly strict rules about when you can make a replica of something. Two big things to check first are, making sure you don't have it favorited, and also that it's not equipped, tempered, or enchanted. If you want to actually use the original item, make a replica _first_, and then improve the original in whatever way you see fit.
+The replica stations have some fairly strict rules about when you can make a replica of a displayable item. Two big things to check first are, making sure you don't have it favorited, and also that it's not equipped, tempered, or enchanted. If you want to actually use the original item, make a replica _first_, and then improve the original in whatever way you see fit.
 
 Also, if the item is a quest item you'll turn in at the end of the quest, you probably won't see a replica option for it at the station until after you've turned in the item.
 
+Last but not least, some items just will flat out not have replica recipes. Not all displayable items do.
+
 See the LOTD wiki page for [Replica Stations](https://legacy-of-the-dragonborn.fandom.com/wiki/Replica_Station) for more info.
+
+If you are not sure whether the item you want to make a replica of actually has a recipe to do so, look that item up on [the LOTD wiki](https://legacy-of-the-dragonborn.fandom.com/wiki/Legacy_of_the_Dragonborn_Wiki). LOTD's official wiki is generally good about stating whether or not you can make a replica of something at all. So if the wiki doesn't say you can, assume this is intended behavior on LOTD's part.
+
+If you have your heart set on both using and displaying an item that doesn't have an actual replica you can use at the station, your only real solution for this will be to get into the console and spawn an extra copy. Best practice for that would be to, again, doublecheck the item on LOTD's wiki. They will most likely have the relevant item ID included under Technical Info for the item, in a sidebar.
 
 ## "How do I get additional rewards via The Curator's Companion achievements?"
 

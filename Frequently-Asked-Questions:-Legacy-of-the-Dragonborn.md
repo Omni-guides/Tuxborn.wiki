@@ -271,3 +271,10 @@ We are using Sons of Skyrim in our load order, which changes up all the various 
 
 * For Whiterun, Mirmulnir will drop the vanilla-style Whiterun pieces as loot when you take him out at the watchtower.
 * For Solitude, Beirand the blacksmith sells displayable versions of the Solitude armor pieces. There are also loose Solitude armor pieces lying around his forge as well as around the corner in Castle Dour, but those _are_ marked "Steal". So if you want to nab them, take appropriate precautions before you try to pick them up.
+
+Other possible things to check:
+
+* Armor pieces may show up as loot in chests
+* Visit blacksmiths _or_ general vendors in all of the rest of the holds to see whether or not they include displayable armor pieces in their inventories
+
+Worst case scenario, you may need to spawn copies of the missing armors in your console. We'll add more info on how to do that as we confirm it.

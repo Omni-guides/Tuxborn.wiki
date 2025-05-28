@@ -412,6 +412,8 @@ There is also a side quest you can run on the island which will result in your a
 <summary>Overview of Xelzaz...</summary>
 <p>Here's another follower highly recommended amongst the Tuxborn playerbase. If you ever say to yourself, "gosh, I wish Skyrim had more Argonian followers available," then <a href="https://www.nexusmods.com/skyrimspecialedition/mods/62893">Xelzaz</a> is here to solve that problem for you!</p>
 
+Xelzaz can be found down in the very bottom right corner of the map, by the gate to Morrowind. (For values of "to Morrowind" meaning, purely in-character, as the gate in question doesn't actually go anywhere, it's right on the very edge of the Skyrim map). If you don't know how to get to that spot on your own, you can go into the Bee and Barb in Riften and look for the merchant note on the counter which mentions Xelzaz. That will give you a quest marker you can use to find him.
+
 Given his connection to House Telvanni in Morrowind, this may also make him interesting to fans of that part of Tamriel. Particularly if you take him to Solstheim while running Dragonborn. He'll interact a _lot_ with Neloth in Tel Mithryn.
 
 He is another highly reactive follower, with known commentary to much of the vanilla Skyrim content. And he's also is on record as pairing very well both Remiel and Lucien.
@@ -431,12 +433,14 @@ It is recommended to pick up Xel early in your playthrough if you want to run hi
 
 We don't yet have a confirmation on how Xelzaz deals with your being a werewolf, if you choose to join the Companions.
 
-Also, it is _not_ recommended to launch his personal quest immediately after recruiting him. The reason for this is a spoiler, so...
+Also, it is _not_ recommended to launch his personal quest immediately after recruiting him. The reason for this is a slight spoiler, so...
 
 <details>
 <summary>Why you shouldn't do Xelzax's personal quest too quickly...</summary>
 If you immediately take Xelzaz to the border of Hammerfell, and your Speech and/or rapport with him isn't yet high enough, he <i>will</i> permanently leave your game.
 </details>
+
+Last but not least, if you're playing a character that's actively hostile to necromancy, Xel may be a bad fit for you. He _is_ a necromancer, and will raise undead to help him in combat, similar to Serana. Take that into account when deciding if you want him as a follower! 
 </details>
 
 ## Credits

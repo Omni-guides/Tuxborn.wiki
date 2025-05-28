@@ -264,3 +264,10 @@ If you feel like the perk points would in fact make you too OP too quickly for y
 If you feel like either perk point _or_ attribute increases would make you too OP in general, then you should leave these options off.
 
 More info about which achievements will offer what rewards can be found on [this article for the Curator's Companion mod](https://www.nexusmods.com/skyrimspecialedition/articles/5075%7C%7C) on Nexus. TCC considers this information spoiler-y, so be mindful of that as you click.
+
+## "How can I get displayable versions of all the guard armor sets for the Armory?"
+
+We are using Sons of Skyrim in our load order, which changes up all the various hold guard armors. Gear you might get off a dead guard is _not_ going to be displayable by default, usually. So here are the known methods you can use to get displayable versions of those armor pieces for your museum:
+
+* For Whiterun, Mirmulnir will drop the vanilla-style Whiterun pieces as loot when you take him out at the watchtower.
+* For Solitude, Beirand the blacksmith sells displayable versions of the Solitude armor pieces. There are also loose Solitude armor pieces lying around his forge as well as around the corner in Castle Dour, but those _are_ marked "Steal". So if you want to nab them, take appropriate precautions before you try to pick them up.

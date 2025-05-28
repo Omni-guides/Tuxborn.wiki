@@ -305,3 +305,13 @@ Base game items where this is known to also be a problem include:
 * Mythic Dawn Robes (there are two versions, with and without a hood)
 
 Please do report to Annathepiper any other items that show this behavior, whether or not they are part of the wiki, and she'll update this page to add them.
+
+## "Are Fate Cards useful for something? They aren't displayable...?"
+
+Individual Fate Cards aren't useful for anything, but full decks of them _are_. Each full deck of Fate Cards gives a buff to the player, as documented [on the LOTD wiki](https://legacy-of-the-dragonborn.fandom.com/wiki/Fate_Cards).
+
+The various decks of Fate Cards are also all displayable. So even if you don't care about the buff available off any given deck, you can still display it in your museum.
+
+Individual cards drop all over the game as loot. There are also some loose ones lying around in the Safehouse.
+
+And if you are missing any specific cards, you can go visit [Varicio the Collector](https://legacy-of-the-dragonborn.fandom.com/wiki/Varicio_the_Collector), who hangs out in the New Gnisis Cornerclub in Windhelm. He'll trade cards with you. So you can use him as a means to try to get any specific cards you want.

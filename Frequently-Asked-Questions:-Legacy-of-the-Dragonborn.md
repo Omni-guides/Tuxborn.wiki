@@ -308,7 +308,7 @@ Please do report to Annathepiper any other items that show this behavior, whethe
 
 ## "Are Fate Cards useful for something? They aren't displayable...?"
 
-Individual Fate Cards aren't useful for anything, but full decks of them _are_. Each full deck of Fate Cards gives a buff to the player, as documented [on the LOTD wiki](https://legacy-of-the-dragonborn.fandom.com/wiki/Fate_Cards). Players who like to do crafting may want the Deck of Builders in particular, as this is one of the few ways in Tuxborn's load order to buff your Smithing, Alchemy, and Enchanting.
+Individual Fate Cards aren't useful for anything, but full decks of them _are_. Each full deck of Fate Cards gives a buff to the player, as documented [on the LOTD wiki](https://legacy-of-the-dragonborn.fandom.com/wiki/Fate_Cards). Players who like to do crafting may want the Deck of Builders in particular, as this is one of the few ways in Tuxborn's load order to buff your Smithing, Alchemy, and Enchanting. Thieves may well want the Deck of Shadows. And loot goblins, the Deck of Travelers.
 
 The various decks of Fate Cards are also all displayable. So even if you don't care about the buff available off any given deck, you can still display it in your museum.
 

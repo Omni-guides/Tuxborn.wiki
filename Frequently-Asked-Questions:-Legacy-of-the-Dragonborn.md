@@ -291,9 +291,13 @@ LOTD is known to be a little flaky when trying to process items for display wher
 
 Example AE items where this is known to reproduce include but are not limited to:
 
-* All AE backpacks
-* Necromancer robes
-* All five versions of the dual-school mage robes
-* Brawler gauntlets (museum display can take both enchanted and unenchanted versions of these, so that counts as multiple versions)
+* [Backpacks](https://en.uesp.net/wiki/Skyrim:Adventurer%27s_Backpack)
+* [Necromancer robes](https://en.uesp.net/wiki/Skyrim:Necromantic_Grimoire)
+* All five versions of the [dual-school mage robes](https://en.uesp.net/wiki/Skyrim:Arcane_Accessories)
+* [Brawler gauntlets](https://en.uesp.net/wiki/Skyrim:Fearsome_Fists) (museum display can take both enchanted and unenchanted versions of these, so that counts as multiple versions)
 
 Tuxborn has no way to fix this, since it's an LOTD-side issue. Suggested way to handle this is to limit your display of such items to a known specific type of that item. For example, display only the AE backpacks that have no bedrolls. Or, limit the dual-school mage robes to only one skill level, such as Novice.
+
+Refer to the given links for the specific AE Creations for which this is known to be a problem. A full list of [all AE Creations](https://en.uesp.net/wiki/Skyrim:Creation_Club) is available on the UESP, and you can use that for reference, in case you run into any AE items not mentioned specifically here.
+
+Please do report to Annathepiper any other items that show this behavior, whether or not they are part of the wiki, and she'll update this page to add them.

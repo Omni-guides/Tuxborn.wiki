@@ -238,7 +238,7 @@ See the LOTD wiki page for [Replica Stations](https://legacy-of-the-dragonborn.f
 
 If you are not sure whether the item you want to make a replica of actually has a recipe to do so, look that item up on [the LOTD wiki](https://legacy-of-the-dragonborn.fandom.com/wiki/Legacy_of_the_Dragonborn_Wiki). LOTD's official wiki is generally good about stating whether or not you can make a replica of something at all. So if the wiki doesn't say you can, assume this is intended behavior on LOTD's part.
 
-If you have your heart set on both using and displaying an item that doesn't have an actual replica you can use at the station, your only real solution for this will be to get into the console and spawn an extra copy. Best practice for that would be to, again, doublecheck the item on LOTD's wiki. They will most likely have the relevant item ID included under Technical Info for the item, in a sidebar.
+If you have your heart set on both using and displaying an item that doesn't have an actual replica recipe you can use at the station, your only real solution for this will be to get into the console and spawn an extra copy. Best practice for that would be to, again, doublecheck the item on LOTD's wiki. They will most likely have the relevant item ID included under Technical Info for the item, in a sidebar.
 
 ## "How do I get additional rewards via The Curator's Companion achievements?"
 

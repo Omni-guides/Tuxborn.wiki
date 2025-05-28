@@ -287,7 +287,7 @@ Worst case scenario, you may need to spawn copies of the missing armors in your 
 
 ## "I already displayed an item, but another item of that same type tells me it's still displayable, is this a bug...?"
 
-LOTD is known to be a little flaky when trying to process items for display where there are known possible variations of the item. This happens most frequently with items put into the game by the AE.
+LOTD is known to be a little flaky when trying to process items for display where there are known possible variations of the item. So far this is known to happen only with items put into the game by the AE.
 
 Example AE items where this is known to reproduce include but are not limited to:
 

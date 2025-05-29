@@ -35,7 +35,7 @@ These pages cover some topics of interest for once your playthrough has started.
 * [[How to start various quests in Tuxborn]]
 * [[Locations and quests to avoid as a low level character]]
 * [[Player homes available in Tuxborn]]
-* [[Starting recommendations for character generation and main quest]]
+* [[Starting recommendations for character generation]]
 
 ## Frequently asked questions
 
@@ -45,6 +45,7 @@ These pages cover some topics of interest for once your playthrough has started.
 * [[Frequently Asked Questions: General game functionality]]
 * [[Frequently Asked Questions: Horses and other mounts]]
 * [[Frequently Asked Questions: Legacy of the Dragonborn]]
+* [[Frequently Asked Questions: Main quest]]
 * [[Frequently Asked Questions: Shades of Mortality]]
 
 ## Additional links

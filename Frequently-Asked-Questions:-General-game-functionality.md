@@ -18,7 +18,7 @@ If you choose to stay on this build, though, and if you want to play Legacy of t
 
 ### If you're on 1.1
 
-If you just recently installed the 1.1 release, you may then be asking if you should install the 1.1.1 hotfix. Answer: it's not critical, since you can take manual steps to fix the issue addressed by the 1.1.1 fix if you don't want to bother to re-run Wabbajack.
+If you just recently installed the 1.1 release, you may then be asking if you should install the 1.1.1 hotfix. Answer: it's not critical, since you can take manual steps to fix the issue addressed by the 1.1.1 fix if you don't want to bother to re-run Wabbajack. More info on this can be found over on [the Shades of Mortality page](https://github.com/Omni-guides/Tuxborn/wiki/Frequently-Asked-Questions%3A-Shades-of-Mortality#-current-known-issue-for-shades-of-mortality-in-version-11-of-tuxborn-fixed-in-version-111-).
 
 ## "I made a new character and saved my game! Why is Tuxborn not finding my save file?"
 

@@ -2,8 +2,8 @@
 
 ***
 
-**Content and quests:** [[Armor and weapons available in Tuxborn]] | [[Followers available in Tuxborn]] | [[How to start various quests in Tuxborn ]] | [[Known quest‐blocking bugs in Tuxborn]] | [[Locations and quests to avoid as a low level character]] | [[Player homes available in Tuxborn]] | [[Starting recommendations for character generation and main quest]]
+**Content and quests:** [[Armor and weapons available in Tuxborn]] | [[Followers available in Tuxborn]] | [[How to start various quests in Tuxborn ]] | [[Known quest‐blocking bugs in Tuxborn]] | [[Locations and quests to avoid as a low level character]] | [[Player homes available in Tuxborn]] | [[Starting recommendations for character generation]]
 
 ***
 
-**Frequently asked questions:** [[Frequently Asked Questions: Carved Brink]] | [[Frequently Asked Questions: Character respec]] | [[Frequently Asked Questions: Content and quests]] | [[Frequently Asked Questions: General game functionality]] | [[Frequently Asked Questions: Horses and other mounts]] | [[Frequently Asked Questions: Legacy of the Dragonborn]] | [[Frequently Asked Questions: Shades of Mortality]]
+**Frequently asked questions:** [[Frequently Asked Questions: Carved Brink]] | [[Frequently Asked Questions: Character respec]] | [[Frequently Asked Questions: Content and quests]] | [[Frequently Asked Questions: General game functionality]] | [[Frequently Asked Questions: Horses and other mounts]] | [[Frequently Asked Questions: Legacy of the Dragonborn]] | [[Frequently Asked Questions: Main quest]] | [[Frequently Asked Questions: Shades of Mortality]]

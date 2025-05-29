@@ -54,7 +54,7 @@ If you are running Lucien as a follower, Lucien gets very excited by the prospec
 
 Even though the Dwarven Horse _is_ a construct, it still makes the same noises as living horses. Some players may find this distracting.
 
-It does, however, have stats comparable to Shadowmere and the Unicorn, so it is one of the top best horses to get. Also, unlike any other horse in the game, it _cannot take damage_. Which has the side effect that if you're riding the horse, and you happen to fall off a cliff, _you cannot take fall damage_. This can sometimes have hilarious intended RP consequences!
+It does, however, have stats comparable to Shadowmere and the Unicorn, so it is one of the top best horses to get. Also, unlike any other horse in the game, it _cannot take damage_. Which has the side effect that if you're riding the horse, and you happen to fall off a cliff, _you cannot take fall damage_. This can sometimes have hilarious unintended RP consequences!
 
 ## "What horses (or other mounts) are available via Tuxborn mods?"
 

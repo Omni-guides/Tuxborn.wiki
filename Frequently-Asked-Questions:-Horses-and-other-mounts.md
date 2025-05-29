@@ -107,7 +107,7 @@ You have four:
 
 Acquiring Arvak works via the usual Dawnguard means in the Soul Cairn.
 
-Acquiring the Daedric Horse requires you to run The Cause, and specifically, to get far enough along in that plot to enter The Deadlands. You'll see a Daedric Horse running around the area, and will have to fight it and its master as part of clearing the place. Once you do so, you should be able to find a spellbook that will give you the Summon Daedric Horse spell.
+Acquiring the Daedric Horse requires you to run The Cause, and specifically, to get far enough along in that plot to enter The Deadlands. You'll see a Daedric Horse running around the area, and will have to fight it and its master as part of clearing the place. Once you do so, you should be able to find a spellbook that will give you the appropriate spell. In vanilla AE it is called Summon Daedric Horse, but in Tuxborn's patches, it's renamed to Conjure Nightmare Courser. You should find the spell tome inside one of the lootable "Punished" containers.
 
 The Conjure Spectral Steed spell should be available via any spell vendor that sells Conjuration spells, once your Conjuration is high enough level that the spell will be available in their inventories.
 

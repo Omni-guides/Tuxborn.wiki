@@ -12,6 +12,7 @@ Content known to expect you to be the Dragonborn includes:
 Content known to rely upon you being the Dragonborn for narrative purposes includes:
 
 * Project AHO
+* If you're running Lucien as a follower, the latter stages of his personal quest
 
 Thus, playing without ever launching the main quest is not recommended.
 

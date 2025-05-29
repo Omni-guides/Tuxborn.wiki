@@ -4,9 +4,20 @@ Technically, yes. But be aware that several of our mods actively expect you to b
 
 Thus, playing without ever launching the main quest is not recommended.
 
-## "If I can't really avoid running the main quest, can I at least delay it?"
+## "If I can't really avoid running the main quest, can I at least delay it? When should I start it?"
 
-Yes. Given that Tuxborn does raise the general difficulty level of the game, this might even be desirable. You might want to doublecheck what mods you're interested in require you to run through The Way of the Voice, and what their other requirements are, and take that into account as you plan your playthrough.
+It is a common player preference to hold off on running Skyrim's main quest line, and that _is_ possible in Tuxborn.
+
+However, be aware that several of our mods expect you to proceed through the main quest at least to the point of finishing The Way of the Voice, when you have your first visit to the Greybeards. These mods are:
+
+* Legacy of the Dragonborn. You do not need to launch the main quest in order to run LOTD in general, but you do need to play through The Way of the Voice as a requirement for getting the Dev Aveza. See the [[Player homes available in Tuxborn]] page for more specific details on that
+* Midwood Isle
+* Warden of the Coast
+* Wyrmstooth
+
+So take this into consideration when planning how your playthrough should go.
+
+If you don't specifically _want_ to delay running the main quest, we do recommend you launch it as early as possible, if nothing else to unlock the ability to get Shouts, as well as Lydia as an early follower. We're running the Improved Follower Dialogue - Lydia mod, which is a Lydia overhaul, and adds a lot more characterization to her! So that's worth doing at least once, if you're not already familiar with that mod, just to experience its changes to everybody's first housecarl. (See the Lydia section of the [[Followers available in Tuxborn]] page for a more in-depth look at her changes.)
 
 ## "How should I start the main quest?"
 

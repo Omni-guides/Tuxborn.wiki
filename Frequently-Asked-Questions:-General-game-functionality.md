@@ -16,6 +16,10 @@ The main consideration for players on those versions is, are you experiencing is
 
 If you choose to stay on this build, though, and if you want to play Legacy of the Dragonborn on it, you should disable the Legacy of the Dragonborn Achievements mod. Scroll down this page to [here](https://github.com/Omni-guides/Tuxborn/wiki/Frequently-Asked-Questions:-General-game-functionality#my-save-load-times-are-getting-longer-whats-going-on) for further information on why you should do this, and how.
 
+### If you're on 1.1
+
+If you just recently installed the 1.1 release, you may then be asking if you should install the 1.1.1 hotfix. Answer: it's not critical, since you can take manual steps to fix the issue addressed by the 1.1.1 fix if you don't want to bother to re-run Wabbajack.
+
 ## "I made a new character and saved my game! Why is Tuxborn not finding my save file?"
 
 We have a known issue where Tuxborn gets a little confused on initial launch and puts saves in the default Skyrim location, rather than in the directory it's supposed to normally use. At this time, this issue is known to be specific to Tuxborn setup on Proton, which would mean only Steam Deck players should be impacted, or PC players if and _only_ if you are running Linux.

@@ -1,4 +1,4 @@
-This page covers several recommendations for creating your character in Tuxborn, and things to keep in mind as you plan for when you should launch Skyrim's main quest.
+This page covers several recommendations for creating your character in Tuxborn.
 
 ## RaceMenu suggestions
 
@@ -191,21 +191,6 @@ Initial startup of the game needs to take several extra minutes to generate a bu
 `Museum list building complete.`
 
 And you actually do need to dismiss this alert, so you can't miss it. So hang out in the starting cell until you can see and dismiss this alert. Then you should be able to use the bed in the cell to proceed with your chosen start option, or, lockpick your way out of the cell if you want to go that route.
-
-## When you should start the main quest
-
-It is a common player preference to hold off on running Skyrim's main quest line, and that _is_ possible in Tuxborn.
-
-However, be aware that several of our mods expect you to proceed through the main quest at least to the point of finishing The Way of the Voice, when you have your first visit to the Greybeards. These mods are:
-
-* Legacy of the Dragonborn. You do not need to launch the main quest in order to run LOTD in general, but you do need to play through The Way of the Voice as a requirement for getting the Dev Aveza. See the [[Player homes available in Tuxborn]] page for more specific details on that.
-* Midwood Isle
-* Warden of the Coast
-* Wyrmstooth
-
-So take this into consideration when planning how your playthrough should go.
-
-If you don't specifically _want_ to delay running the main quest, we do recommend you launch it as early as possible, if nothing else to unlock the ability to get Shouts, as well as Lydia as an early follower. We're running the Improved Follower Dialogue - Lydia mod, which is a Lydia overhaul, and adds a lot more characterization to her! So that's worth doing at least once, if you're not already familiar with that mod, just to experience its changes to everybody's first housecarl. (See the Lydia section of the [[Followers available in Tuxborn]] page for a more in-depth look at her changes.)
 
 ## Credits
 

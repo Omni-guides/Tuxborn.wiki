@@ -8,7 +8,7 @@ If you don't specifically _want_ to delay running Skyrim's main quest, we recomm
 
 ## Launch Legacy of the Dragonborn
 
-If you're interested in running Legacy of the Dragonborn, we recommend launching that early. Doing so will give you three immediate fetch quests to run for Auryen, the museum curator. And it will also get you access to the Safehouse, the primary player home offered by LOTD. See the [[Frequently Asked Questions: Legacy of the Dragonborn]] page for more details.
+If you're interested in running Legacy of the Dragonborn, we recommend launching that early. Doing so will give you three immediate fetch quests to run for Auryen, the museum curator. And it will also get you reasonably quick access to the Safehouse, the primary player home offered by LOTD, once you have 50 displays in your museum. (You get it immediately if you do the Relic Hunter start!) See the [[Frequently Asked Questions: Legacy of the Dragonborn]] page for more details.
 
 ## Find some favor quests or bounties
 

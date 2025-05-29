@@ -68,7 +68,7 @@ If you play carefully, you can take out Mirmulnir around level 8, in one go, at 
 
 Alternately, consider recruiting one or more followers. Having good backup will help your chances of taking out Mirmulnir faster, especially if your squad has bows and/or Destruction magic. This could help you keep the level range for the fight a bit lower, even if you're on higher difficulty levels.
 
-So balance out a) how much difficulty you want, b) how many followers you feel like running, and c) how much time you want to spend on leveling up and getting gear before you want to take on the dragon.
+So balance out a) how much difficulty you want, b) how many followers you feel like running, and c) how much time you want to spend on leveling up and getting gear before you take on the dragon.
 
 There are several followers easily recruitable within range of Whiterun, to help you make that call. Look on the [[Followers available in Tuxborn]] page for more details.
 

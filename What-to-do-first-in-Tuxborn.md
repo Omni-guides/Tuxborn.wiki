@@ -1,6 +1,6 @@
 Once you come out of chargen, you may be asking yourself, "What do I do now?"
 
-Your options are many. This page is to go over what some of those options are.
+You have options! This page is to go over what some of those options are.
 
 ## Main quest
 

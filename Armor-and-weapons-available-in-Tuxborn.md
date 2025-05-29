@@ -89,7 +89,7 @@ We are also running various patches that retexture these armor sets, so they won
 
 ## Legacy of the Dragonborn armor and weapons
 
-LOTD is such a huge mod that it's impossible to list all of the various weapons and armor sets it makes available to the player. Suffice to say that LOTD adds a _lot_ of weapons, several of which actually overlap with artifacts in the AE, but many of which do _not_. Players familiar with earlier Elder Scrolls games, particularly Morrowind or Oblivion, may well recognize a lot of the artifact weapons LOTD adds to Skyrim.
+LOTD is such a huge mod that it's impossible to list all of the various weapons and armor sets it makes available to the player. Suffice to say that LOTD adds a _lot_ of weapons, several of which overlap with artifacts in the AE, but many of which do _not_. Players familiar with earlier Elder Scrolls games, particularly Morrowind or Oblivion, may well recognize a lot of the artifact weapons LOTD adds to Skyrim.
 
 Take a stroll around the Hall of Heroes in your museum, and you can get an idea of the various weapons and armor you can display there. Anything you want to learn more about, you can look up on the [Legacy of the Dragonborn wiki](https://legacy-of-the-dragonborn.fandom.com/wiki/Legacy_of_the_Dragonborn_Wiki).
 
@@ -119,7 +119,7 @@ There are two tiers to this weapon, the regular one, and the Aetherium Telvanni 
 
 You will also be able to acquire Ancient Dwarven Swords and Ancient Dwarven Greatswords as part of loot drops during the latter stages of the mod. These are not craftable, but they have better stats than standard Dwarven weapons. So you might consider them if you favor swords.
 
-Lastly, Telvanni Hybrid Armor and Boots are available as displayable museum artifacts, if you don't want to wear them. They are similar in style to Telvanni robes, only more armor-like. These can be found either on board the AHO once you acquire it, or inside Hla Fang if you buy that house.
+Lastly, Telvanni Hybrid Armor and Boots are available as displayable museum artifacts, if you don't want to wear them. They are similar in style to Telvanni robes, only more armor-like. These can be found on board the AHO once you acquire it. Note that there is also a non-displayable Telvanni Hybrid Armor piece inside Hla Fang if you acquire that house, but Hla Fang does _not_ include an extra pair of the boots.
 
 ## Seasoned Traveller armor
 
@@ -138,7 +138,9 @@ The backpacks in this gear set give +100 to carry weight, so they're better than
 
 The hood allows for wearing circlets underneath it, but also still counts as light armor, so you can improve it at a forge if you wish.
 
-The pickaxe and walking stick do not appear to have any special functions. And in particular, the pickaxe doesn't seem to behave differently than a vanilla pickaxe, it just looks different. But if you haven't already gotten a pickaxe and want one, it's an option to consider just to vary things up a bit from the standard pickaxe.
+The pickaxe doesn't behave differently than a vanilla pickaxe, it just looks different. But if you haven't already gotten a pickaxe and want one, it's an option to consider just to vary things up a bit from the standard pickaxe.
+
+The walking stick will give you a small bump to your Stamina. You could also use it to block damage like you would with a shield, if you equip it in your left hand.
 
 You will need to stock up on corundum to make items in this set. Go hunting for corundum veins, or spend some coin to buy ingots from your favorite blacksmith.
 

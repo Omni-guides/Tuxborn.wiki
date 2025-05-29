@@ -12,7 +12,7 @@
 * [[Known quest‐blocking bugs in Tuxborn]]
 * [[Locations and quests to avoid as a low-level character]]
 * [[Player homes available in Tuxborn]]
-* [[Starting recommendations for character generation and main quest]]
+* [[Starting recommendations for character generation]]
 
 ## Frequently asked questions
 

@@ -196,5 +196,5 @@ And you actually do need to dismiss this alert, so you can't miss it. So hang ou
 
 Thanks to the following players on #txbn-general:
 
-* TSP, for commentary on BFCO, and the tip to get Denstagmer's Ring for the fire resistance, to prep for fighting Mirmulnir
+* TSP, for commentary on BFCO
 * LilBeee, for corrections on how the Shipwrecked Off the Coast Alternate Start works

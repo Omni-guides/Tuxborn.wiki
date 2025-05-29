@@ -8,5 +8,63 @@ Thus, playing without ever launching the main quest is not recommended.
 
 Yes. Given that Tuxborn does raise the general difficulty level of the game, this might even be desirable. You might want to doublecheck what mods you're interested in require you to run through The Way of the Voice, and what their other requirements are, and take that into account as you plan your playthrough.
 
+## "How should I start the main quest?"
+
+Since Tuxborn includes Alternate Start and none of the options in our list includes the vanilla start, you will need to take steps to go to Helgen on your own. No matter which option you choose in Alternate Start, you'll have an objective in your journal that won't go away until you do finally go to Helgen, so there's another reason to get that done early.
+
+You have a few ways to do this:
+
+1. The camping start option will put you just a short walk away from Helgen. As soon as you get close enough to Helgen, you'll see Alduin immediately, and can investigate what happened as he flies off.
+2. If you take the Relic Hunter option for Legacy of the Dragonborn, once you meet Auryen, he'll include Helgen in a list of places he asks you to go to get some initial relics. (Note: of course Helgen will be destroyed when you get there; you are not expected to actually FIND the relic Auryen asks for. This is just LOTD's way of giving you an excuse to go there.)
+3. Ask the nearest innkeeper about rumors, and you should learn about Imperial activity near Helgen, and get an objective to go check it out.
+
+Note: Alternate Start adds in a few new lines that are _not_ voiced. You will need to have subtitles activated in order to see the lines in question! These include the rumor line from innkeepers, as well as dialogue with Hadvar and Ralof once you investigate Helgen, if you choose to go looking for them in the cave.
+
+It is not critical for you to go talk to innkeepers, though, or to look for Hadvar or Ralof. If you don't want subtitles on and want to skip those bits so you don't have to worry about unvoiced lines, you can take the camping approach or the Relic Hunter approach. And once you finish investigating, you can also go straight to Riverwood to warn them about the dragon.
+
+<details>
+<summary>Some strategy suggestions for when you investigate Helgen...</summary>
+<ol>
+<li>If at all possible, prior to going to Helgen, get a horse. This will be helpful if you want to loot the place for useful items while you're there. See the [[Frequently Asked Questions: General game functionality]] page for more info on the fastest way to get a horse.
+<li>There is a displayable item in Helgen, for the Legacy of the Dragonborn museum: a bottle of Mead With Juniper Berry. There are actually five of them, but you only need one! These can be found on the upper floor of the destroyed inn. You will not be able to get to them unless you get into the tower next to the inn, and jump through the hole in the wall in that tower, same as you would normally do during a vanilla start.
+<li>Take the time to go through Helgen Keep, the same keep you'd go through if you were doing the vanilla start and following either Hadvar or Ralof to safety. You won't be able to get all the way through, but you can get a fair ways in. Loot everything useful you can find, including gear off the dead Stormcloaks and Imperials. This will probably overload you, but that's what the horse is for. You can sell anything you can carry out of the place, and use the coin to help you gear up for that first dragon fight!
+</ol>
+</details>
+
+## Recommendations for Bleak Falls Barrow and fighting Mirmulnir at the watchtower
+
+Starting the main quest early in your playthrough also means you'll want to think about Bleak Falls Barrow as well as fighting Mirmulnir at the watchtower. In a vanilla game, you could charge all the way through killing Mirmulnir in your very first session. With Tuxborn, though, you should take at least a bit more time than that.
+
+First and foremost: Tuxborn's load order and configuration makes things more difficult by default than in vanilla Skyrim. Both of the available combat overhauls make combat more difficult, no matter which profile you want to play. Roughly speaking, you should expect each level of difficulty in vanilla Skyrim to map to the next highest tier in Tuxborn. So for our load order, the default "Adept" Difficulty will actually be "Apprentice" in our load order.
+
+If you want to see the actual numbers for these difficulty levels, you can do so in the MCM for Custom Difficulty UI, under System -> Mod Configuration -> Custom Difficulty UI. In that same location, you can also adjust those numbers if you want to.
+
+You should also go into System Menu -> Settings -> Gameplay, and make sure the vanilla Difficulty setting is where you want it to be. In a default clean install of Tuxborn, it should still say "Adept" since that's the default for vanilla Skyrim. Change it at this point if you want it to be something else.
+
+Second: once you're comfortable with your difficulty settings, then assuming you're on Novice or Apprentice, I personally recommend you target somewhere in the 5-8 range for level before you try to take on Bleak Falls Barrow, and especially before you try to fight Mirmulnir at the watchtower. I've been able to take out Mirmulnir at level 8 in one go in Tuxborn. Adjust that range higher if you want to play at higher difficulty levels, to give yourself more time to get appropriate gear and training of your skills.
+
+Alternately, consider recruiting one or more followers. Having good backup will help your chances of taking out Mirmulnir faster, especially if your squad has bows and/or Destruction magic. This could help you keep the level range for the fight a bit lower, even if you're on higher difficulty levels.
+
+So balance out a) how much difficulty you want, b) how many followers you feel like running, and c) how much time you want to spend on leveling up and getting gear before you want to take on the dragon.
+
+There are several followers easily recruitable within range of Whiterun, to help you make that call. Look on the [[Followers available in Tuxborn]] page for more details.
+
+Third: As with going to Helgen (see strategy tips above for Helgen), it will be helpful to have a horse while you're running Bleak Falls Barrow. Because if you loot _everything_ in there, including all of the gear wielded by any draugr you will, you can sell that stuff. Or smelt it down to get an easy source of iron ingots, if you need them for crafting. And anything you can sell will help you gear up for fighting Mirmulnir.
+
+Fourth: If you intend to run Legacy of the Dragonborn, try to get its initial three fetch quests done first, _before_ you fight Mirmulnir. Regardless of whether you're running the Relic Hunter start or not, Silent Moons Camp will be one of the locations you'll need to hit. And inside Silent Moons Camp, you can find Denstagmer's Ring. That ring will grant you 30% Fire Resistance, and that will be incredibly useful for fighting the dragon.
+
+Running those fetch quests will give you something to do to work up to a good level range, too.
+
+If you don't want to run Legacy of the Dragonborn, try to get a reason to go hit Silent Moons Camp anyway so you can look for that ring. It should still be there, regardless. There are a few other ways you can get a reason to go to that location:
+
+1. Talking to Proventus for a bounty quest in Whiterun, which may send you there
+2. Talking to Belethor and asking him if he needs any help with anything could also send you off on a bandit bounty quest to that location
+3. If you're running Katana as a follower, and you kick off her personal quest, one of the first things she'll have you to is to talk to Megara in the Drunken Huntsman. And Megara will send you to Silent Moons Camp to kill a specific bandit there.
+
+And fifth: Even if you get Denstagmer's Ring, stock up on any and all Resist Fire potions you can find. Also Cure Disease potions, as the primary means of curing the Death's Grip nerf from Shades of Mortality. If Mirmulnir kills you during the fight, your damage _will_ be nerfed, and you need to fix that ASAP as soon as you come back out of the ethereal state. So having a means to do so is critical.
+
+(Note: we will be adding additional means to cure that nerf in the next release of Tuxborn, but for now, target getting Cure Disease potions from vendors.)
+
+
 
 

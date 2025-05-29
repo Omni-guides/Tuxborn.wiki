@@ -35,4 +35,4 @@ Further details on both of these can be found on the [[How to start various ques
 
 ## Get a horse
 
-You don't _absolutely_ need a horse, but it's worth considering. See the [[Frequently Asked Questions: Horses and other mounts]] page for details.
+You don't absolutely _need_ a horse, but it's worth considering. See the [[Frequently Asked Questions: Horses and other mounts]] page for details.

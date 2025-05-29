@@ -14,7 +14,7 @@ By default, the UI should take you to the correct directory immediately. You sho
 
 ### Loading your own presets
 
-If you have your own previously made preset files you'd like to use, in .jslot format, this is also an option.
+If you have your own previously made preset files you'd like to use, _or_ presets acquired from other creators, this is also an option. As long as the preset file is in .jslot format, you should be able to include it in your Tuxborn files.
 
 You will need to manually place any such files you want to use in the following path in the Tuxborn install, once it's completed:
 

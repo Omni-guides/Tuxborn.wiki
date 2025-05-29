@@ -64,9 +64,13 @@ The powders are basically the equivalent of potions, and will have standard and 
 
 The paragons are the equivalent of soul gems. Stock up on those, too.
 
-## "What are the Falmer paragons?"
+## "What about the Falmer paragons?"
 
 Those are _not_ the equivalent of soul gems. You can use four of those to open the Auriel's Boxes you'll find in assorted places in Faceted Stones.
+
+## "So what are the Auriel's Boxes?"
+
+You'll see several short decorative pillars in various places around Faceted Stones, with a sun decoration on top. These are Auriel's Boxes. Opening them with four Falmer paragons will have random results. You can get randomly selected loot, but you can _also_ catch a disease off of them. This is another reason to stock up on Cure Disease potions before you start the mod!
 
 ## "Why don't the Blacksmith's and Enchanter's Powders actually fortify Smithing and Enchanting?"
 

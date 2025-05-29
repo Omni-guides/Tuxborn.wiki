@@ -12,6 +12,14 @@ However, UMF can manage any vanilla followers, _or_ any mod followers that are k
 
 Consult the provided Nexus link for more info on how UMF works.
 
+## How many followers you can run at once
+
+As noted above, UMF can manage up to three followers at once, as long as they're running vanilla code. This basically means, any of the known vanilla followers, plus followers provided by the Interesting NPCs mod.
+
+Pretty much every other follower in Tuxborn is going to have their own custom follower code. And none of those followers care about how many other followers you may happen to have. In fact, several followers will actually have additional dialogue depending on who else you're running! See details on the various followers below, for tips on which custom followers are good to run in combo with others.
+
+So for all intents and purposes, you can run pretty much as many followers as you like. It's entirely up to you.
+
 ## Summoning followers to you if they get lost
 
 Just about all of the custom followers in Tuxborn have their own custom AIs. Methods vary on how to summon a custom follower back to you, if they get separated from you.

@@ -89,6 +89,7 @@ Here's a list of followers known to be good for specific roles, to help you in y
 
 * Alchemy:
     - Remiel
+    - **Xelzaz**
 * Archery/ranged non-magical fighting:
     - **Auri**
     - Inigo

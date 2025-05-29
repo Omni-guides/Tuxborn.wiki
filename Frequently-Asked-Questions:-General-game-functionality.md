@@ -38,7 +38,7 @@ Linux players on PC: you'll want to use the same command in your terminal.
 
 Then once you have that ID, you can plug that into the following location to find your wandering save files:
 
-`/home/deck/.steam/steam/steamapps/compatdata/your Tuxborn ID goes here/pfx/drive_c/users/steamuser/Documents/My Games/Skyrim Special Edition/Saves`
+`/home/deck/.steam/steam/steamapps/compatdata/**your Tuxborn ID goes here**/pfx/drive_c/users/steamuser/Documents/My Games/Skyrim Special Edition/Saves`
 
 Copy or move everything you see in that directory into the correct saves location for whatever profile you're playing on. That would be the "saves" subdirectory, underneath your chosen profile's directory. If you don't already see a "saves" directory there, make one, and copy or move your misplaced files into it. Then you should be good to go.
 

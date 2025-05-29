@@ -80,4 +80,8 @@ If you don't want to run Legacy of the Dragonborn, try to get a reason to go hit
 
 And even if you get Denstagmer's Ring, stock up on any and all Resist Fire potions you can find. Also Cure Disease potions, as the primary means of curing the Death's Grip nerf from Shades of Mortality. If Mirmulnir kills you during the fight, your damage _will_ be nerfed, and you need to fix that ASAP as soon as you come back out of the ethereal state. So having a means to do so is critical.
 
+## Credits
 
+Thanks to the following players on #txbn-general:
+
+* TSP, for the tip to get Denstagmer's Ring for the fire resistance, to prep for fighting Mirmulnir

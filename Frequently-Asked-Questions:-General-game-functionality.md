@@ -42,7 +42,7 @@ Then once you have that ID, you can plug that into the following location to fin
 
 Copy or move everything you see in that directory into the correct saves location for whatever profile you're playing on. That would be the "saves" subdirectory, underneath your chosen profile's directory. If you don't already see a "saves" directory there, make one, and copy or move your misplaced files into it. Then you should be good to go.
 
-Until we're able to find a solid fix for this issue, we recommend that all Steam Deck players or PC Linux players do the followling:
+Until we're able to find a solid fix for this issue, we recommend that all Steam Deck players or PC Linux players do the following:
 
 1. Spend your first session just doing your character setup
 2. Do your first manual save either right after the museum lists finish building, or just after you enter the world

@@ -20,7 +20,7 @@ If you're disinclined to bring followers, maybe target the 15-20 range instead. 
 
 ## "What should I bring to run Carved Brink?"
 
-Stock up on means to cure the Death's Grip nerf, if you've kept Shades of Mortality on in your playthrough.
+Stock up on means to cure the Death's Grip nerf, if you've kept Shades of Mortality on in your playthrough. Cure Disease potions would be most immediately useful, not only for curing this nerf, but also for the Auriel's Boxes you'll find. (See below on more about those.)
 
 Bringing a lot of lockpicks is recommended, as Carved Brink has a _lot_ of loot chests you can get into. Lower-tier spells for lock opening would also be a good idea, as they'll help you avoid using too many of your lockpicks. The Open Novice Lock and Open Apprentice Lock spells should be easily buyable from any spell vendor. You _will_ still need lockpicks even if you have those spells, though, since a lot of Carved Brink's chests will be Adept or Expert tier.
 

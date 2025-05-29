@@ -2,18 +2,22 @@
 
 Technically, yes. But be aware that several of our mods actively expect you to be the Dragonborn. And at minimum, to play through the main quest up through finishing The Way of The Voice. So if you don't launch the main quest, you'll be blocked out of some content, and other content may make much less narrative sense even if you can launch it.
 
-Thus, playing without ever launching the main quest is not recommended.
-
-## "If I can't really avoid running the main quest, can I at least delay it? When should I start it?"
-
-It is a common player preference to hold off on running Skyrim's main quest line, and that _is_ possible in Tuxborn.
-
-However, be aware that several of our mods expect you to proceed through the main quest at least to the point of finishing The Way of the Voice, when you have your first visit to the Greybeards. These mods are:
+Content known to expect you to be the Dragonborn includes:
 
 * Legacy of the Dragonborn. You do not need to launch the main quest in order to run LOTD in general, but you do need to play through The Way of the Voice as a requirement for getting the Dev Aveza. See the [[Player homes available in Tuxborn]] page for more specific details on that
 * Midwood Isle
 * Warden of the Coast
 * Wyrmstooth
+
+Content known to rely upon you being the Dragonborn for narrative purposes includes:
+
+* Project AHO
+
+Thus, playing without ever launching the main quest is not recommended.
+
+## "If I can't really avoid running the main quest, can I at least delay it? When should I start it?"
+
+It is a common player preference to hold off on running Skyrim's main quest line, and that _is_ possible in Tuxborn. This may be even desirable, given that Tuxborn's default difficulty level is higher than vanilla.
 
 So take this into consideration when planning how your playthrough should go.
 

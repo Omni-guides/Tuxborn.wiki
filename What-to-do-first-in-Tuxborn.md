@@ -28,3 +28,7 @@ You can always start in on any Skyrim faction you're interested in joining. Most
 * If you want to join the Thieves Guild, you will need to do some preliminary crime before Brynjolf will talk to you in Riften, so plan for that
 
 Further details on both of these can be found on the [[How to start various quests in Tuxborn]] page.
+
+## Get a horse
+
+You don't _absolutely_ need a horse, but it's worth considering. See the [[Frequently Asked Questions: Horses and other mounts]] page for details.

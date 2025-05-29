@@ -1,3 +1,21 @@
+## "I have an older build of Tuxborn. Should I upgrade?"
+
+It depends on what version of Tuxborn you have, and what platform you're playing on, and whether you have a playthrough in progress you care about keeping.
+
+### If you're on 0.5.2
+
+0.5.2 is no longer actively supported by the Tuxborn devs, but it had certain mods in it that later builds of Tuxborn don't have, such as Nether's Follower Framework and Wintersun. So if you actually like 0.5.2's load order better, you might want to keep it.
+
+If you're a Steam Deck player in particular, though, updating to a current build of Tuxborn is highly recommended, especially if you want to run Legacy of the Dragonborn. 0.5.2 has heavy performance issues with the LOTD museum that have been addressed in the newer versions.
+
+### If you're on 1.0 or 1.0.1
+
+Updating is less critical if you're on 1.0 or 1.0.1.
+
+The main consideration for players on those versions is, are you experiencing issues with Dragon War crashing on you. If you are, you might want to go ahead and update to 1.1.1.
+
+If you choose to stay on this build, though, and if you want to play Legacy of the Dragonborn on it, you should disable the Legacy of the Dragonborn Achievements mod. Scroll down this page for further information on why you should do this, and how.
+
 ## "I made a new character and saved my game! Why is Tuxborn not finding my save file?"
 
 We have a known issue where Tuxborn gets a little confused on initial launch and puts saves in the default Skyrim location, rather than in the directory it's supposed to normally use. At this time, this issue is known to be specific to Tuxborn setup on Proton, which would mean only Steam Deck players should be impacted, or PC players if and _only_ if you are running Linux.

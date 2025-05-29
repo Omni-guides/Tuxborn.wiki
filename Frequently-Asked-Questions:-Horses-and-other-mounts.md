@@ -22,7 +22,7 @@ Look on the [UESP page for Wild Horses](https://en.uesp.net/wiki/Skyrim:Wild_Hor
 
 Note that while you only need _one_ horse, if you're running Legacy of the Dragonborn, you will get an additional display in your museum for each Wild Horse you tame. And the Wild Horses map is itself a displayable artifact, as well!
 
-It will cost you a bit of additional money if you want to register and rename your horse at a stable, or put a saddle or armor on it. But these things are optional, and can wait until you get enough extra coin.
+It will cost you a bit of additional money if you want to put a saddle or armor on your horse. But these things are optional, and can wait until you get enough extra coin.
 
 ## "What's the best possible horse to get?"
 

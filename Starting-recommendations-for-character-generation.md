@@ -22,6 +22,12 @@ You will need to manually place any such files you want to use in the following 
 
 You should place such files _before_ starting the game, so that RaceMenu will actually see them.
 
+#### Suggested external preset packs
+
+The following is a list of preset packs recommended by Tuxborn players as working out of the box with the modpack. Pick and choose from these at your discretion, and be sure to review each to doublecheck whether their suggested mods to achieve the desired look are all completely covered by Tuxborn's load order. Results may vary, for example, if they want hairstyle, eye, or other mods we do not have.
+
+* [Duneborne](https://www.nexusmods.com/skyrimspecialedition/mods/92750) - An assortment of male Redguard presets
+
 ### Saving a new preset
 
 Once you get your character design the way you want it, if you want to do so, you can save out a new preset with that design for later use.
@@ -203,3 +209,4 @@ Thanks to the following players on #txbn-general:
 
 * TSP, for commentary on BFCO
 * LilBeee, for corrections on how the Shipwrecked Off the Coast Alternate Start works
+* HardenedSteel, for recommending the Duneborne preset pack

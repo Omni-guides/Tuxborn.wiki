@@ -104,6 +104,7 @@ Within Tuxborn's current selection of mods, you have two options for dealing wit
 
 1. Be selective about when you soul trap. This would require you to pay active attention to which size soul gems you're carrying. And you'd also need to only use a Soul Trap spell, or wield a weapon with a Soul Trap enchantment, when you're sure you have the necessary size soul gem to contain the soul of your target.
 2. If you're willing to run the Project AHO plot, there is a side quest involved with that content that can get you access to a Dwemer automaton that has a built-in ability to charge soul gems, including ones already filled with smaller souls, up to full capacity. Information about that specific side quest can be found on [the TES Mods wiki page for Crack'n'Chirp](https://tes-mods.fandom.com/wiki/Crack%27n%27Chirp), and [the TES Mods wiki page for Project AHO](https://tes-mods.fandom.com/wiki/Project_AHO).
+3. Vanilla Skyrim functionality allows you to simply drop a filled soul gem, which will cause it to empty. If you don't have Snippy (see previous option in this list), you can use this as an alternate method to clear out any soul gems that have the wrong size of soul in them.
 
 ## "I prefer the vanilla Skyrim menu. Is there any way I can get it back?"
 
@@ -136,3 +137,9 @@ But if you would like to consider options to let you do this automatically rathe
 Known issue, and not one we can easily fix, unfortunately. We've had reports of this on multiple races, so it's not limited to female characters of any specific race.
 
 Recommended way to deal with this is to get your character gloves, bracers, or gauntlets, which will at least hide the issue.
+
+## Credits
+
+Thanks to the following users on #txbn-general for content on this page:
+
+* Ugo for pointing out that you can drop a filled soul gem to empty it out

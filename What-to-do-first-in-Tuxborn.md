@@ -20,6 +20,10 @@ Some ways you can do this, including both vanilla and Tuxborn-specific ones:
 * Shopkeepers will also have a dialogue option on them for you to ask if they need help with anything, this can be another way to get bounties on bandits.
 * Depending on which innkeeper you talk to, they may have multiple ways of asking them about rumors around town. These are generally hooks into content for Interesting NPCs, or for finding certain followers.
 
+## Talk to unfamiliar NPCs
+
+If you're only familiar with vanilla Skyrim, then there will be a _lot_ of NPCs wandering around that you won't recognize. A bunch of them are added to the game just by Interesting NPCs, all by itself. If you see an unfamiliar NPC go by, talk to them! You may get just a conversation out of them. But you may also get a quest! Chat with anybody you don't recognize, and find out which.
+
 ## Find some followers
 
 If you like the idea of having a follower squad, one of the first things you might want to do is go find the followers you're interested in. See [[Followers available in Tuxborn]] for details, and overviews on all the major custom followers we're running.

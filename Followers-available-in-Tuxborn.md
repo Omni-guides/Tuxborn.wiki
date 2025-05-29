@@ -40,7 +40,7 @@ So be mindful of this, and dismiss followers as necessary when you want to run s
 <summary>Known content where it's a bad idea to have followers with you...</summary>
 <p>Content known to be a risk of this includes:<p>
 
-* Most of Dawnguard: If you have a vanilla follower with you when you take Serana to Castle Volkihar to search for her mother, Serana will refuse to follow you. She will not, however, be aware of any custom followers.
+* Most of Dawnguard: If you have a vanilla follower with you when you take Serana to Castle Volkihar to search for her mother, Serana will refuse to follow you. She will not, however, be aware of any custom followers. So for RP purposes, if nothing else, you may need to dismiss custom followers on your own, if you want to maintain the idea of Serana refusing to go anywhere with you if you have other people around she doesn't trust.
 * Cidhna Mine: Gore and Remiel are both known to react to you being thrown into Cidhna Mine and behave as if they're arrested and thrown in with you. Other followers may just port in to join you, which can be extremely weird if you're supposed to be a prisoner and you wind up having multiple armed and armored followers with you!
 * Forgotten City: Without getting into spoilers, this mod very, very much expects you to be alone, and one big part of it towards the end in particular makes little sense if you have anyone at all following you.
 * Project AHO: Again, avoiding spoilers, this mod's entire point is pretty much built around you being by yourself. You can't trigger Project AHO in Tuxborn by accident, you have to go looking for it. So since you have that opportunity, dismiss followers appropriately _first_ before you launch this mod.

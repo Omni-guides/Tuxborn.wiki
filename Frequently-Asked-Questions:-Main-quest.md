@@ -31,9 +31,9 @@ It is not critical for you to go talk to innkeepers, though, or to look for Hadv
 </ol>
 </details>
 
-## Recommendations for Bleak Falls Barrow and fighting Mirmulnir at the watchtower
+## "When should I go to Bleak Falls Barrow?"
 
-Starting the main quest early in your playthrough also means you'll want to think about Bleak Falls Barrow as well as fighting Mirmulnir at the watchtower. In a vanilla game, you could charge all the way through killing Mirmulnir in your very first session. With Tuxborn, though, you should take at least a bit more time than that.
+Once you get the quest to go to Bleak Falls Barrow, if you're still early in your game, you might want to take a bit of time to gear up first. In a vanilla game, you could charge all the way through killing Mirmulnir in your very first session. With Tuxborn, though, you should take at least a bit more time than that.
 
 First and foremost: Tuxborn's load order and configuration makes things more difficult by default than in vanilla Skyrim. Both of the available combat overhauls make combat more difficult, no matter which profile you want to play. Roughly speaking, you should expect each level of difficulty in vanilla Skyrim to map to the next highest tier in Tuxborn. So for our load order, the default "Adept" Difficulty will actually be "Apprentice" in our load order.
 
@@ -41,7 +41,15 @@ If you want to see the actual numbers for these difficulty levels, you can do so
 
 You should also go into System Menu -> Settings -> Gameplay, and make sure the vanilla Difficulty setting is where you want it to be. In a default clean install of Tuxborn, it should still say "Adept" since that's the default for vanilla Skyrim. Change it at this point if you want it to be something else.
 
-Second: once you're comfortable with your difficulty settings, then assuming you're on Novice or Apprentice, I personally recommend you target somewhere in the 5-8 range for level before you try to take on Bleak Falls Barrow, and especially before you try to fight Mirmulnir at the watchtower. I've been able to take out Mirmulnir at level 8 in one go in Tuxborn. Adjust that range higher if you want to play at higher difficulty levels, to give yourself more time to get appropriate gear and training of your skills.
+Second: once you're comfortable with your difficulty settings, then assuming you're on Novice or Apprentice, I personally recommend you target somewhere in the 5-8 range for level before you try to take on Bleak Falls Barrow. Adjust that higher if you want to play on higher Difficulty levels. Or maybe a little lower if you bring in multiple followers.
+
+Third: As with going to Helgen (see strategy tips above for Helgen), it will be helpful to have a horse while you're running Bleak Falls Barrow. Because if you loot _everything_ in there, including all of the gear wielded by any draugr you kill, you can sell that stuff. Or smelt it down to get an easy source of iron ingots, if you need them for crafting. And anything you can sell will help you gear up for fighting Mirmulnir.
+
+## "How can I prep for fighting Mirmulnir at the watchtower?"
+
+Fighting Mirmulnir will be a bigger deal than Bleak Falls Barrow. Since we have a higher overall difficulty in this modpack, that does extend to fighting dragons.
+
+If you play carefully, you can take out Mirmulnir around level 8, in one go, at Apprentice level difficulty. Adjust that range higher if you want to play at higher difficulty levels, to give yourself more time to get appropriate gear and training of your skills.
 
 Alternately, consider recruiting one or more followers. Having good backup will help your chances of taking out Mirmulnir faster, especially if your squad has bows and/or Destruction magic. This could help you keep the level range for the fight a bit lower, even if you're on higher difficulty levels.
 
@@ -49,9 +57,7 @@ So balance out a) how much difficulty you want, b) how many followers you feel l
 
 There are several followers easily recruitable within range of Whiterun, to help you make that call. Look on the [[Followers available in Tuxborn]] page for more details.
 
-Third: As with going to Helgen (see strategy tips above for Helgen), it will be helpful to have a horse while you're running Bleak Falls Barrow. Because if you loot _everything_ in there, including all of the gear wielded by any draugr you will, you can sell that stuff. Or smelt it down to get an easy source of iron ingots, if you need them for crafting. And anything you can sell will help you gear up for fighting Mirmulnir.
-
-Fourth: If you intend to run Legacy of the Dragonborn, try to get its initial three fetch quests done first, _before_ you fight Mirmulnir. Regardless of whether you're running the Relic Hunter start or not, Silent Moons Camp will be one of the locations you'll need to hit. And inside Silent Moons Camp, you can find Denstagmer's Ring. That ring will grant you 30% Fire Resistance, and that will be incredibly useful for fighting the dragon.
+If you intend to run Legacy of the Dragonborn, try to get its initial three fetch quests done first, _before_ you fight Mirmulnir. Regardless of whether you're running the Relic Hunter start, Silent Moons Camp will be one of the locations you'll need to hit. And inside Silent Moons Camp, you can find Denstagmer's Ring. That ring will grant you 30% Fire Resistance, and that will be incredibly useful for fighting the dragon.
 
 Running those fetch quests will give you something to do to work up to a good level range, too.
 
@@ -61,10 +67,6 @@ If you don't want to run Legacy of the Dragonborn, try to get a reason to go hit
 2. Talking to Belethor and asking him if he needs any help with anything could also send you off on a bandit bounty quest to that location
 3. If you're running Katana as a follower, and you kick off her personal quest, one of the first things she'll have you to is to talk to Megara in the Drunken Huntsman. And Megara will send you to Silent Moons Camp to kill a specific bandit there.
 
-And fifth: Even if you get Denstagmer's Ring, stock up on any and all Resist Fire potions you can find. Also Cure Disease potions, as the primary means of curing the Death's Grip nerf from Shades of Mortality. If Mirmulnir kills you during the fight, your damage _will_ be nerfed, and you need to fix that ASAP as soon as you come back out of the ethereal state. So having a means to do so is critical.
-
-(Note: we will be adding additional means to cure that nerf in the next release of Tuxborn, but for now, target getting Cure Disease potions from vendors.)
-
-
+And even if you get Denstagmer's Ring, stock up on any and all Resist Fire potions you can find. Also Cure Disease potions, as the primary means of curing the Death's Grip nerf from Shades of Mortality. If Mirmulnir kills you during the fight, your damage _will_ be nerfed, and you need to fix that ASAP as soon as you come back out of the ethereal state. So having a means to do so is critical.
 
 

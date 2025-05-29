@@ -28,8 +28,8 @@ If you like the idea of having a follower squad, one of the first things you mig
 
 You can always start in on any Skyrim faction you're interested in joining. Most of the standard Skyrim factions still have the same methods as vanilla for joining, with a couple of exceptions:
 
-* If you want to join the College of Winterhold, there will be some initial extra quests you'll need to do between when you talk to Faralda on the bridge, and when Tolfdir will take you to Saarthal
-* If you want to join the Thieves Guild, you will need to do some preliminary crime before Brynjolf will talk to you in Riften, so plan for that
+* If you want to join the College of Winterhold, there will be some initial extra quests you'll need to do between when you talk to Faralda on the bridge, and when Tolfdir will take you to Saarthal.
+* If you want to join the Thieves Guild, you will need to do some preliminary crime before Brynjolf will talk to you in Riften, so plan for that.
 
 Further details on both of these can be found on the [[How to start various quests in Tuxborn]] page.
 

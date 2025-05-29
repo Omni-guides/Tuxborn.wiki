@@ -6,6 +6,10 @@ You have options! This page is to go over what some of those options are.
 
 If you don't specifically _want_ to delay running Skyrim's main quest, we recommend starting that. See the [[Frequently Asked Questions: Main quest]] page for details.
 
+## Launch Legacy of the Dragonborn
+
+If you're interested in running Legacy of the Dragonborn, we recommend launching that early. Doing so will give you three immediate fetch quests to run for Auryen, the museum curator. And it will also get you access to the Safehouse, the primary player home offered by LOTD. See the [[Frequently Asked Questions: Legacy of the Dragonborn]] page for more details.
+
 ## Find some favor quests or bounties
 
 Wherever you land on the map coming out of chargen, consider going to the nearest city and looking for NPCs to give you fetch quests or bounties. This can give you some immediate things to do to start building up your gold, so you can pay for gear.

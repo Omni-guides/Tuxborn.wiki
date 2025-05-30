@@ -4,9 +4,9 @@ It depends on what version of Tuxborn you have, and what platform you're playing
 
 ### If you're on 0.5.2
 
-0.5.2 is no longer actively supported by the Tuxborn devs, but it had certain mods in it that later builds of Tuxborn don't have, such as Nether's Follower Framework and Wintersun. So if you still have a viable 0.5.2 build installed, and you actually like 0.5.2's load order better than later builds, there's mostly no reason not to keep it around if you enjoy playing on it.
+0.5.2 is no longer supported by the Tuxborn devs, but it had certain mods in it that later builds of Tuxborn don't have, such as Nether's Follower Framework and Wintersun. So if you still have a viable 0.5.2 build installed, and you like 0.5.2's load order better than later builds, there's _mostly_ no reason not to keep it around if you enjoy playing on it.
 
-With one major exception: if you are a Steam Deck player, you will continue to have performance issues in the Legacy of the Dragonborn museum. We cannot provide support for that build anymore, so if you want to take advantage of the performance fixes for the museum, you should definitely upgrade to the latest Tuxborn version.
+With one major exception: if you are a Steam Deck player, you will continue to have performance issues in the Legacy of the Dragonborn museum. Since we cannot provide support for that build anymore, if you want to take advantage of the performance fixes for the museum, you should definitely upgrade to the latest Tuxborn version.
 
 ### If you're on 1.0 or 1.0.1
 

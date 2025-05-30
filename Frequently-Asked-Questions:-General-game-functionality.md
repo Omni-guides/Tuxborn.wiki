@@ -16,7 +16,7 @@ We recommend staying on 0.5.2 if and _only_ if:
 - You have an active playthrough in progress you're still enjoying playing
 - You are playing on something besides a Steam Deck and not impacted by the Legacy of the Dragonborn performance issues in that build
 - Or, you _are_ playing on a Steam Deck and are prepared to deal with the performance issues
-- You're prepared to handle 0.5.2 no longer being supported, and are prepared to try to fix any problems with it on your own
+- You're prepared to handle 0.5.2 no longer being supported, and to try to fix any problems with it on your own
 
 Otherwise, we recommend upgrading. Consider the listed pros and cons when making your call on this!
 

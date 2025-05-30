@@ -10,7 +10,7 @@ Pros of upgrading:
 
 Cons of upgrading:
 - If you like some of the mods that were only in Tuxborn's 0.5.2 build, such as Nether's Follower Framework or Wintersun, you will lose those in later builds
-- You will have to give up any playthroughs you still have in progress on 0.5.2, since upgrading will not be save safe
+- You will have to give up any playthroughs you still have in progress on 0.5.2, since upgrading will not be save safe (unless you have enough drive space available to do a separate Tuxborn install)
 
 We recommend staying on 0.5.2 if and _only_ if:
 - You have an active playthrough in progress you're still enjoying playing

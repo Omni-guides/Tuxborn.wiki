@@ -24,9 +24,10 @@ You should place such files _before_ starting the game, so that RaceMenu will ac
 
 #### Suggested external preset packs
 
-The following is a list of preset packs recommended by Tuxborn players as working out of the box with the modpack. Pick and choose from these at your discretion, and be sure to review each to doublecheck whether their suggested mods to achieve the desired look are all completely covered by Tuxborn's load order. Results may vary, for example, if they want hairstyle, eye, or other mods we do not have.
+The following is a list of preset packs confirmed by Tuxborn players as working out of the box with the modpack. Pick and choose from these at your discretion. Tuxborn may or may not have all mods necessary in its load order to achieve the same results portrayed by the screenshots on these pages, but if it's linked here, you can assume it'll deliver at least playable results.
 
 * [Duneborne](https://www.nexusmods.com/skyrimspecialedition/mods/92750) - An assortment of male Redguard presets
+* [Duncan De la Fonte](https://www.nexusmods.com/skyrimspecialedition/mods/19946) - A Breton male preset
 
 ### Saving a new preset
 

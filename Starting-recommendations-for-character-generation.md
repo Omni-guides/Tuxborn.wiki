@@ -211,3 +211,4 @@ Thanks to the following players on #txbn-general:
 * TSP, for commentary on BFCO
 * LilBeee, for corrections on how the Shipwrecked Off the Coast Alternate Start works
 * HardenedSteel, for recommending the Duneborne preset pack
+* F0R35TS, for confirming functionality of the Duncan De la Fonte preset

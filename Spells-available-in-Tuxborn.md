@@ -11,8 +11,8 @@ These mods all add new spells to the game.
 
 ### Dareni spells
 
-* Abyss
-* Arcane
+* [Abyss](https://www.nexusmods.com/skyrimspecialedition/mods/83329)
+* [Arcane](https://www.nexusmods.com/skyrimspecialedition/mods/91602)
 * Arclight
 * Ascension
 * Bloodmoon

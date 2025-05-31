@@ -43,7 +43,7 @@ Several of our available custom followers use spells as means to configure them,
 
 ## Where to purchase spells
 
-Vanilla means of purchasing spells all still apply:
+### Vanilla means of purchasing spells
 
 * All five trainers at the College of Winterhold:
     * Colette, for Restoration spells
@@ -59,7 +59,7 @@ Vanilla means of purchasing spells all still apply:
     * Wuunferth the Unliving at the Palace of the Kings in Windhelm
     * Wylandriah at Mistveil Keep in Riften
 
-Additionally, the Dareni spell mods add the following vendors:
+### Vendors added by the Dareni spell mods
 
 * Sells the Abyss spells:
     * Josiette at Anise's Cabin

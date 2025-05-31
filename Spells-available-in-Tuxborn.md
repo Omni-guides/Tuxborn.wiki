@@ -36,3 +36,24 @@ The following quest mods include new spells in their available content:
 * Project AHO - Adds five new spells that the player can pick up while running this mod
 * Wyrmstooth - Also adds several new spells
 
+### Follower mods that add spells
+
+Several of our available custom followers use spells as means to configure them, or summon them to you if they get lost. Such spells are useful only in the context of dealing with those followers, and not for general game-wide use.
+
+## Where to purchase spells
+
+Vanilla means of purchasing spells all still apply:
+
+* All five trainers at the College of Winterhold:
+    * Colette, for Restoration spells
+    * Dravis, for Illusion spells
+    * Faralda, for Destruction spells
+    * Phinis, for Conjuration spells
+    * Tolfdir, for Alteration spells
+* All court wizards in various holds:
+    * Calcelmo at Understone Keep in Markarth
+    * Farengar at Dragonsreach in Whiterun
+    * Madena at the White Hall in Dawnstar
+    * Sybille Stentor at the Blue Palace in Solitude
+    * Wuunferth the Unliving at the Palace of the Kings in Windhelm
+    * Wylandriah at Mistveil Keep in Riften

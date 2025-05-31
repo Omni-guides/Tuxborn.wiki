@@ -32,6 +32,7 @@ The following quest mods include new spells in their available content:
 
 * Carved Brink - Adds a True Path spell useful for navigating through Faceted Stones while running this mod, but not useful outside of it
 * Clockwork - Adds a recall spell you can use to return to Clockwork's player house from elsewhere in the world
+* Depths of the Reach - Adds a total of ten new spells
 * Project AHO - Adds five new spells that the player can pick up while running this mod
 * Wyrmstooth - Also adds several new spells
 

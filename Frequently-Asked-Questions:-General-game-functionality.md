@@ -151,8 +151,31 @@ Known issue, and not one we can easily fix, unfortunately. We've had reports of 
 
 Recommended way to deal with this is to get your character gloves, bracers, or gauntlets, which will at least hide the issue.
 
+## "Can I run FrameGen on the Steam Deck?"
+
+We have labeled FrameGen as currently broken on the Steam Deck in MO2, but Tuxborn devs and a small number of players have been conducting additional testing and can now report that Steam Deck players who take certain steps can get FrameGen working. These steps should be considered experimental, which is why FrameGen will remain off by default in Tuxborn until further notice. If you want to try it, please do the following:
+
+1. Open up SSEDisplayTweaks.ini in Tuxborn - Settings
+2. Find the line that reads: `DisableBufferResizing = false`
+3. Change false to true so it should look like this: `DisableBufferResizing = true`
+4. In the Optionals section in MO2, find Frame Generation and turn on the checkbox next to it
+5. Launch the game as normal
+
+Additionally:
+
+1. Capping Tuxborn's FPS at 60fps is recommended, aiming higher than that will get more unpredictable results. You can do this on the Deck by using the built-in Performance settings, available when you hit the three-dot button underneath the right trackpad
+2. You may periodically boot into a black screen and never make it to the main menu. So far in testing, this has been resolved by either exiting completely out of MO2, or by restarting the Deck
+3. You may periodically observe slight jitteriness of quest markers, or when scrolling along the in-game map. This is a known issue with FrameGen that we can't fix, and results from the created frames not being entirely a match for the real frames
+4. These tests have given best results on the most recent build of Tuxborn, 1.0 or 1.0.1 may not be able to handle them as well
+
+Players who want to try this, we again emphasize that this is _experimental_, so we cannot guarantee the ability to fix any issues that arise. If you do try these steps, let the devs know your findings, either positive or negative, as this will help us decide whether to activate this functionality by default in the future. Thank you!
+
+Reference link: [Reddit post that mentioned the fix for SSEDisplayTweaks.ini](https://www.reddit.com/r/skyrimmods/comments/1jm2ghh/getting_a_black_screen_when_using_community/)
+
 ## Credits
 
 Thanks to the following users on #txbn-general for content on this page:
 
 * Ugo for pointing out that you can drop a filled soul gem to empty it out
+* Moofen for giving us the heads up about the Reddit link with the SSEDisplayTweaks.ini fix for FrameGen
+* skype, LandD, and jbuggydroid for helping with FrameGen testing

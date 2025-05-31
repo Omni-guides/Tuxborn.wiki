@@ -51,10 +51,19 @@ Vanilla means of purchasing spells all still apply:
     * Faralda, for Destruction spells
     * Phinis, for Conjuration spells
     * Tolfdir, for Alteration spells
-* All court wizards in various holds:
+* Court wizards in various holds:
     * Calcelmo at Understone Keep in Markarth
     * Farengar at Dragonsreach in Whiterun
     * Madena at the White Hall in Dawnstar
     * Sybille Stentor at the Blue Palace in Solitude
     * Wuunferth the Unliving at the Palace of the Kings in Windhelm
     * Wylandriah at Mistveil Keep in Riften
+
+Additionally, the Dareni spell mods add the following vendors:
+
+* Sells the Abyss spells:
+    * Josiette at Anise's Cabin
+    * Thernven at the Adventurer's Campsite east of Chillwind Depths
+* Sells the Arcane spells:
+    * Mirailde in the Windpeak Inn in Dawnstar
+    * Dryore in the Bee and Barb in Riften

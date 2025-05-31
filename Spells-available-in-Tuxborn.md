@@ -59,7 +59,7 @@ Several of our available custom followers use spells as means to configure them,
     * Wuunferth the Unliving at the Palace of the Kings in Windhelm
     * Wylandriah at Mistveil Keep in Riften
 
-### Vendors added by the Dareni spell mods
+### Vendors added by the individual Dareni spell mods
 
 * Sells the Abyss spells:
     * Josiette at Anise's Cabin
@@ -67,3 +67,12 @@ Several of our available custom followers use spells as means to configure them,
 * Sells the Arcane spells:
     * Mirailde in the Windpeak Inn in Dawnstar
     * Dryore in the Bee and Barb in Riften
+
+### Vendors added by the Dareni spells merchant mod
+
+* Aniside in the Windpeak Inn, Dawnstar - Sells spells from Abyss, Desecration, and Necrotic
+* Brognak in the Moorside Inn, Morthal - Sells spells from Bloodmoon, Desecration, Flames of Coldharbour, and Necrotic
+* Didstan in the the Frozen Hearth, Winterhold - Sells spells from Arcane and Arclight
+* Qa'ashi in the Temple of Mara, Riften - Sells spells from Inquisition, Lunaris, and Stellaris
+* Tanuaso in the the Retching Netch, Ravenrock - Sells spells from Necrom and Vulcano
+

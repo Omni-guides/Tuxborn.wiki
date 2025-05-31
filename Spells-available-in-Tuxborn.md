@@ -19,11 +19,11 @@ These mods all add new spells to the game.
 * [Flames of Coldharbour](https://www.nexusmods.com/skyrimspecialedition/mods/85425)
 * [Inquisition](https://www.nexusmods.com/skyrimspecialedition/mods/74302)
 * [Lunaris](https://www.nexusmods.com/skyrimspecialedition/mods/80852)
-* Natura
-* Necrom
-* Necrotic
-* Stellaris
-* Vulcano
+* [Natura](https://www.nexusmods.com/skyrimspecialedition/mods/77826)
+* [Necrom](https://www.nexusmods.com/skyrimspecialedition/mods/86292)
+* [Necrotic](https://www.nexusmods.com/skyrimspecialedition/mods/101898)
+* [Stellaris](https://www.nexusmods.com/skyrimspecialedition/mods/86833)
+* [Vulcano](https://www.nexusmods.com/skyrimspecialedition/mods/88689)
 
 ### Quest mods that add their own custom spells
 
@@ -66,6 +66,9 @@ Several of our available custom followers use spells as means to configure them,
 * Sells the Arcane spells:
     * Mirailde in the Windpeak Inn in Dawnstar
     * Dryore in the Bee and Barb in Riften
+* Sells the Natura spells:
+    * Multiple NPCs, who can be found in the inns of Solitude, Falkreath, Markarth, Winterhold, and Morthal
+    * One can be also found in the Eldergleam Sanctuary
 
 ### Vendors added by the Dareni spells merchant mod
 

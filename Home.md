@@ -35,6 +35,7 @@ These pages cover some topics of interest for once your playthrough has started.
 * [[How to start various quests in Tuxborn]]
 * [[Locations and quests to avoid as a low level character]]
 * [[Player homes available in Tuxborn]]
+* [[Spells available in Tuxborn]]
 * [[Starting recommendations for character generation]]
 * [[What to do first in Tuxborn]]
 

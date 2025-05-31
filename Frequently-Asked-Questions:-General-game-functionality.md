@@ -159,7 +159,15 @@ We have labeled FrameGen as currently broken on the Steam Deck in MO2, but Tuxbo
 2. Find the line that reads: `DisableBufferResizing = false`
 3. Change false to true so it should look like this: `DisableBufferResizing = true`
 4. In the Optionals section in MO2, find Frame Generation and turn on the checkbox next to it
-5. Launch the game as normal
+5. Before you launch the game, if you don't have a physical keyboard available and you haven't already done this, adjust Tuxborn's controller settings and do one of the following to give yourself the ability to launch Community Shaders:
+    * Map the End key to a back button
+    * If you have a radial menu set up, add the End key as an option to that
+6. Launch the game as normal
+7. Once you make it to the main menu, launch Community Shaders via whichever means you gave yourself to do so in Step 5
+8. Click on Display in the Community Shaders settings and scroll down to the Frame Generation section
+9. Make sure all three settings there are set to Enabled
+10. Now restart the game again
+11. This time you should be able to load your save and play
 
 Additionally:
 

@@ -44,6 +44,8 @@ Several of our available custom followers use spells as means to configure them,
 
 ### Vanilla means of purchasing spells
 
+Vanilla vendors should be able to sell you not only the known vanilla spells, but also spells from Apocalypse and Mysticism. These vendors include:
+
 * All five trainers at the College of Winterhold:
     * Colette, for Restoration spells
     * Dravis, for Illusion spells

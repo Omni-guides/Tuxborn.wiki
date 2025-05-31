@@ -33,11 +33,16 @@ The following quest mods include new spells in their available content:
 * Clockwork - Adds a recall spell you can use to return to Clockwork's player house from elsewhere in the world
 * Demon Slayer Armor Mashup - Includes a number of powerful Conjuration spells to summon undead, as part of final boss loot
 * Depths of the Reach - Adds a total of ten new spells
+* Falskaar
 * Midwood Isle - Adds a total of nine new spells
 * Project AHO - Adds five new spells that the player can pick up while running this mod
 * Wyrmstooth - Also adds several new spells
 
 Of particular interest: both Project AHO and Wyrmstooth include Cure Disease spells, and these _can_ work to cure the Death's Grip debuff from Shades of Mortality. The two spells are _not_ identical; in theory, Project AHO's version can also cure diseases on allies as well as the player. Practically speaking, however, your followers are not likely to need this.
+
+Project AHO also includes a Conjure Food spell, which may be of interest to players running Survival Mode.
+
+Wyrmstooth includes an Ease Burden spell which can temporarily increase your carry weight, as well as a Night Eye spell that can let you see in the dark, similar to how a vampire or Khajiit would do.
 
 ### Follower mods that add spells
 

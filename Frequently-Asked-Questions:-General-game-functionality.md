@@ -168,7 +168,7 @@ Additionally:
 3. You may periodically observe slight jitteriness of quest markers, or when scrolling along the in-game map. This is a known issue with FrameGen that we can't fix, and results from the created frames not being entirely a match for the real frames
 4. These tests have given best results on the most recent build of Tuxborn, 1.0 or 1.0.1 may not be able to handle them as well
 
-Players who want to try this, we again emphasize that this is _experimental_, so we cannot guarantee the ability to fix any issues that arise. If you do try these steps, let the devs know your findings, either positive or negative, as this will help us decide whether to activate this functionality by default in the future. Thank you!
+Players who want to try this, we again emphasize that this is _experimental_, so we cannot guarantee the ability to fix any issues that arise. If you do try these steps, let the devs know your findings, either positive or negative, as this will help us decide whether to activate this functionality by default in the future. We have an open research ticket for this on #txbn-support, subject line "Research post for testing FrameGen on SteamDeck". Thank you!
 
 Reference link: [Reddit post that mentioned the fix for SSEDisplayTweaks.ini](https://www.reddit.com/r/skyrimmods/comments/1jm2ghh/getting_a_black_screen_when_using_community/)
 

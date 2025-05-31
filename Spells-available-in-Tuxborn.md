@@ -13,7 +13,7 @@ These mods all add new spells to the game.
 
 * [Abyss](https://www.nexusmods.com/skyrimspecialedition/mods/83329)
 * [Arcane](https://www.nexusmods.com/skyrimspecialedition/mods/91602)
-* Arclight
+* [Arclight](https://www.nexusmods.com/skyrimspecialedition/mods/90405)
 * Ascension
 * Bloodmoon
 * Desecration

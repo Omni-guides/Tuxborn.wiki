@@ -89,3 +89,4 @@ The Pilgrim mod turns one priest or priestess in each of the five major cities i
 * A unique sword and spell tome are added to Halldir's Cairn by the Descration mod
 * Running Project AHO will give you access to two different "Typewriter" machines you can use to create your own spell books, as long as you have enough soul gems and spell cubes for the machines
 * Flames of Coldharbour adds additional spell tomes and staves are added to the Atronach Forge in the College of Winterhold
+* Dareni spells may show up as loot when you slay hostile mages in combat

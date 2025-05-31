@@ -171,10 +171,10 @@ We have labeled FrameGen as currently broken on the Steam Deck in MO2, but Tuxbo
 
 Additionally:
 
-1. Capping Tuxborn's FPS at 60fps is recommended, aiming higher than that will get more unpredictable results. You can do this on the Deck by using the built-in Performance settings, available when you hit the three-dot button underneath the right trackpad
-2. You may periodically boot into a black screen and never make it to the main menu. So far in testing, this has been resolved by either exiting completely out of MO2, or by restarting the Deck
-3. You may periodically observe slight jitteriness of quest markers, or when scrolling along the in-game map. This is a known issue with FrameGen that we can't fix, and results from the created frames not being entirely a match for the real frames
-4. These tests have given best results on the most recent build of Tuxborn, 1.0 or 1.0.1 may not be able to handle them as well
+1. Capping Tuxborn's FPS at 60 FPS is recommended. If you set a higher cap than that, or leave FPS completely uncapped (which will put the Steam Deck at 90 FPS), you will likely see a wider range of FPS results. Capping at 60 seems to provide a much more focused, stable experience. You can set your FPS cap on the Deck by using the built-in Performance settings, available when you hit the three-dot button underneath the right trackpad.
+2. You may periodically boot into a black screen and never make it to the main menu. So far in testing, this has been resolved by either exiting completely out of MO2, or by restarting the Deck.
+3. You may periodically observe slight jitteriness of quest markers, or when scrolling along the in-game map. This is a known issue with FrameGen that we can't fix, and results from the created frames not being entirely a match for the real frames.
+4. These tests have given best results on the most recent build of Tuxborn, 1.0 or 1.0.1 may not be able to handle them as well.
 
 Players who want to try this, we again emphasize that this is _experimental_, so we cannot guarantee the ability to fix any issues that arise. If you do try these steps, let the devs know your findings, either positive or negative, as this will help us decide whether to activate this functionality by default in the future. We have an open research ticket for this on #txbn-support, subject line "Research post for testing FrameGen on SteamDeck". Thank you!
 

@@ -16,7 +16,7 @@ These mods all add new spells to the game.
 * [Arclight](https://www.nexusmods.com/skyrimspecialedition/mods/90405)
 * [Bloodmoon](https://www.nexusmods.com/skyrimspecialedition/mods/84304)
 * [Desecration](https://www.nexusmods.com/skyrimspecialedition/mods/90832)
-* Flames of Coldharbour
+* [Flames of Coldharbour](https://www.nexusmods.com/skyrimspecialedition/mods/85425)
 * Inquisition
 * Lunaris
 * Natura
@@ -85,3 +85,4 @@ The Pilgrim mod turns one priest or priestess in each of the five major cities i
 
 * A unique sword and spell tome are added to Halldir's Cairn by the Descration mod
 * Running Project AHO will give you access to two different "Typewriter" machines you can use to create your own spell books, as long as you have enough soul gems and spell cubes for the machines
+* Flames of Coldharbour adds additional spell tomes and staves are added to the Atronach Forge in the College of Winterhold

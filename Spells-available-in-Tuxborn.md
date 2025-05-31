@@ -37,6 +37,8 @@ The following quest mods include new spells in their available content:
 * Project AHO - Adds five new spells that the player can pick up while running this mod
 * Wyrmstooth - Also adds several new spells
 
+Of particular interest: both Project AHO and Wyrmstooth include Cure Disease spells, and these _can_ work to cure the Death's Grip debuff from Shades of Mortality. The two spells are _not_ identical; in theory, Project AHO's version can also cure diseases on allies as well as the player. Practically speaking, however, your followers are not likely to need this.
+
 ### Follower mods that add spells
 
 Several of our available custom followers use spells as means to configure them, or summon them to you if they get lost. Such spells are useful only in the context of dealing with those followers, and not for general game-wide use.
@@ -95,3 +97,4 @@ The Pilgrim mod turns one priest or priestess in each of the five major cities i
 * Dareni spells may show up as loot when you slay hostile mages in combat
 * Running Wyrmstooth through the course of its normal play should let you find its various new spells as random loot
 * Running Depths of the Reach should give you access to various pieces of void, which you can use at smelters to create spell tomes
+* Running Midwood Isle will give you several opportunities to find spells, often as rewards for running side quests

@@ -75,9 +75,12 @@ Several of our available custom followers use spells as means to configure them,
 * Qa'ashi in the Temple of Mara, Riften - Sells spells from Inquisition, Lunaris, and Stellaris
 * Tanuaso in the the Retching Netch, Ravenrock - Sells spells from Necrom and Vulcano
 
+### Vendors added by Pilgrim
+
+The Pilgrim mod turns one priest or priestess in each of the five major cities into a vendor, from whom you can purchase assorted Restoration-related materials. These will include at least a few spell tomes in the Restoration school. These vendors include:
+    * Danica Pure-Spring in Whiterun
+
 ## Other means of acquiring spells
 
 * A unique sword and spell tome are added to Halldir's Cairn by the Descration mod
-* Running Project AHO will give you access to two different "Typewriter" machines you can use to create your own spell books
-* Pilgrim turns several priest/priestess characters into vendors from whom you can purchase Restoration-related spells and potions:
-    * Danica Pure-Spring in Whiterun
+* Running Project AHO will give you access to two different "Typewriter" machines you can use to create your own spell books, as long as you have enough soul gems and spell cubes for the machines

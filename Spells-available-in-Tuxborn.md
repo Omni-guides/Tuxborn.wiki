@@ -17,8 +17,8 @@ These mods all add new spells to the game.
 * [Bloodmoon](https://www.nexusmods.com/skyrimspecialedition/mods/84304)
 * [Desecration](https://www.nexusmods.com/skyrimspecialedition/mods/90832)
 * [Flames of Coldharbour](https://www.nexusmods.com/skyrimspecialedition/mods/85425)
-* Inquisition
-* Lunaris
+* [Inquisition](https://www.nexusmods.com/skyrimspecialedition/mods/74302)
+* [Lunaris](https://www.nexusmods.com/skyrimspecialedition/mods/80852)
 * Natura
 * Necrom
 * Necrotic

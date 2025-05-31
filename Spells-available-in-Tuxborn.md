@@ -78,7 +78,8 @@ Several of our available custom followers use spells as means to configure them,
 ### Vendors added by Pilgrim
 
 The Pilgrim mod turns one priest or priestess in each of the five major cities into a vendor, from whom you can purchase assorted Restoration-related materials. These will include at least a few spell tomes in the Restoration school. These vendors include:
-    * Danica Pure-Spring in Whiterun
+
+* Danica Pure-Spring in Whiterun
 
 ## Other means of acquiring spells
 

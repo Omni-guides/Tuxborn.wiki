@@ -29,6 +29,7 @@ These mods all add new spells to the game.
 
 The following quest mods include new spells in their available content:
 
+* Beyond Reach
 * Carved Brink - Adds a True Path spell useful for navigating through Faceted Stones while running this mod, but not useful outside of it
 * Clockwork - Adds a recall spell you can use to return to Clockwork's player house from elsewhere in the world
 * Demon Slayer Armor Mashup - Includes a number of powerful Conjuration spells to summon undead, as part of final boss loot

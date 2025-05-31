@@ -82,7 +82,7 @@ Vanilla vendors should be able to sell you not only the known vanilla spells, bu
 
 ### Vendors added by Pilgrim
 
-The Pilgrim mod turns one priest or priestess in each of the five major cities into a vendor, from whom you can purchase assorted Restoration-related materials. These will include at least a few spell tomes in the Restoration school. These vendors include:
+The Pilgrim mod turns one priest or priestess in each of the five major cities into a vendor, from whom you can purchase assorted Restoration-related materials. These will include at least a few spell tomes in the Restoration school. These vendors are so far known to include:
 
 * Danica Pure-Spring in Whiterun
 

@@ -35,7 +35,7 @@ The following quest mods include new spells in their available content:
 * Demon Slayer Armor Mashup - Includes a number of powerful Conjuration spells to summon undead, as part of final boss loot
 * Depths of the Reach - Adds a total of ten new spells
 * Falskaar
-* [Gravewind](https://www.nexusmods.com/skyrimspecialedition/mods/129582) - Adds several new spells
+* [Gravewind](https://www.nexusmods.com/skyrimspecialedition/mods/129582) - Adds several new spells, detailed on the mod's Nexus page
 * Midwood Isle - Adds a total of nine new spells
 * Project AHO - Adds five new spells that the player can pick up while running this mod
 * Sleepwalking Into a Nightmare - Adds "Detect Sleeping" and "Encase in Nightmares" spells, with "Greater" and "Lesser" versions of the latter

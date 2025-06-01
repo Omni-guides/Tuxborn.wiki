@@ -35,8 +35,10 @@ The following quest mods include new spells in their available content:
 * Demon Slayer Armor Mashup - Includes a number of powerful Conjuration spells to summon undead, as part of final boss loot
 * Depths of the Reach - Adds a total of ten new spells
 * Falskaar
+* [Gravewind](https://www.nexusmods.com/skyrimspecialedition/mods/129582) - Adds several new spells
 * Midwood Isle - Adds a total of nine new spells
 * Project AHO - Adds five new spells that the player can pick up while running this mod
+* Sleepwalking Into a Nightmare - Adds "Detect Sleeping" and "Encase in Nightmares" spells, with "Greater" and "Lesser" versions of the latter
 * Wyrmstooth - Also adds several new spells
 
 Of particular interest: both Project AHO and Wyrmstooth include Cure Disease spells, and these _can_ work to cure the Death's Grip debuff from Shades of Mortality. The two spells are _not_ identical; in theory, Project AHO's version can also cure diseases on allies as well as the player. Practically speaking, however, your followers are not likely to need this.
@@ -104,3 +106,9 @@ The Pilgrim mod turns one priest or priestess in each of the five major cities i
 * Running Wyrmstooth through the course of its normal play should let you find its various new spells as random loot
 * Running Depths of the Reach should give you access to various pieces of void, which you can use at smelters to create spell tomes
 * Running Midwood Isle will give you several opportunities to find spells, often as rewards for running side quests
+
+## Credits
+
+Thanks to the following players on #txbn-general for contributing to this page:
+
+* piquod, for information on the spells added by Gravewind and by Sleepwalking into a Nightmare

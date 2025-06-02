@@ -2,13 +2,12 @@ This page covers general Frequently Asked Questions not covered by other guides 
 
 ## What's in the load order for Tuxborn 1.1.1
 
-All players should be advised that while there is [a page for Tuxborn](https://loadorderlibrary.com/lists/tuxborn) on loadorderlibrary.com, that link is for the 0.5.2 version of the load order, and is therefore out of date.
+Our page on Load Order Library is now up to date for version 1.1.1 of the modpack. All players can review [that page](https://loadorderlibrary.com/lists/tuxborn) for an organized list of what content 1.1.1 contains.
 
-That site is broken for the moment and users cannot log into it, so Ouroboros and Omni have not been able to update our listing there. The dev for the site is working on a complete rewrite, according to [this issue reported on Github](https://github.com/phinocio/loadorderlibrary-frontend/issues/23). When the site is available again, we'll be able to update there.
+Additionally, our [Changelog](https://github.com/Omni-guides/Tuxborn/blob/main/Changelog.md) provides a running history of how the load order has changed across Tuxborn's various updates.
 
-In the meantime, the most definitive source of truth for what's in our load order is our [Changelog](https://github.com/Omni-guides/Tuxborn/blob/main/Changelog.md). You can still refer to the loadorderlibrary.com link for much of Tuxborn's content, but anything on it should be cross-checked against the Changelog to confirm if it's still in the list.
+We also have a [search link](https://www.wabbajack.org/search/Tuxborn/Tuxborn) available on wabbajack.org.
 
-We also have a [search link](https://www.wabbajack.org/search/Tuxborn/Tuxborn) available on wabbajack.org. This is not the most user-friendly interface in the world, and is not nicely sorted into categories like Load Order Library. However, it _should_ provide a current overview of Tuxborn content.
 ## Anniversary Edition content changes
 <details>
 <summary>Frequently Asked Questions about Anniversary Edition content...</summary>

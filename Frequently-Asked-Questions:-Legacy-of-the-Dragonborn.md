@@ -34,7 +34,7 @@ However, if you do that, we suggest that you restrict all action at the museum (
 
 ### Steps to take if you're seeing performance issues on the Deck in LOTD
 
-Some players are starting to see signs of performance issues surfacing on the Deck, with a display count in the 400-500 range. We don't know yet if this is a matter of Tuxborn needing more work in this area, possible changes introduced by the latest SteamOS update, or maybe both. Players who see this consistently, do please report this to the #txbn-support channel, so that Ouroboros and Omni can track the issue and start working out the scope of the problem. 
+Some players are starting to see signs of performance issues surfacing on the Deck, even with the Deck profiles, with a display count in the 400-500 range. We don't know yet if this is a matter of Tuxborn needing more work in this area, possible changes introduced by the latest SteamOS update, or maybe both. Players who see this consistently, do please report this to the #txbn-support channel, so that Ouroboros and Omni can track the issue and start working out the scope of the problem. 
 
 In the meantime, Deck players may also wish to try one or more of these suggested workarounds if you start seeing performance issues in your museum:
 

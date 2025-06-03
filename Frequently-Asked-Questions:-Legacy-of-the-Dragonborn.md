@@ -24,13 +24,33 @@ Legacy of the Dragonborn performance is a top goal of this modpack, and we have 
 
 So don't be afraid to give it a try! But also, if you do run into performance issues, please inform us, so that we can work to address them for a future release.
 
-### Performance considerations for Steam Deck players
+### Which profile Steam Deck players should use to play LOTD
 
 For best Legacy of the Dragonborn performance, we recommend that Deck players choose the Tuxborn - Deck or TuxBFCO - Deck profiles.
 
 You can _try_ to use the Tuxborn - Handheld or TuxBFCO - Handheld profiles, but you would be at risk of replicating the earlier performance problems if you do so. If and _only_ if you're considering playing the same save on your computer _and_ your Steam Deck, then you could consider using the Handheld profile on your device, since it's compatible with the Desktop profiles and the Deck profiles are not.
 
 However, if you do that, we suggest that you restrict all action at the museum (and if you want to be extra cautious, action inside any building in Solitude) to your computer. Outside of Solitude, performance should be normal on the Deck.
+
+### Steps to take if you're seeing performance issues on the Deck in LOTD
+
+Some players are starting to see signs of performance issues surfacing on the Deck, with a display count in the 400-500 range. We don't know yet if this is a matter of Tuxborn needing more work in this area, possible changes introduced by the latest SteamOS update, or maybe both. Players who see this consistently, do please report this to the #txbn-support channel, so that Ouroboros and Omni can track the issue and start working out the scope of the problem. 
+
+In the meantime, Deck players may also wish to try one or more of these suggested workarounds if you start seeing performance issues in your museum:
+
+1. Try to structure any given play session so that you do museum business first thing. The museum does seem to perform worse after you do a long session of adventuring.
+2. Similarly, consider cutting down the average length of your play session. If you've been playing for three hours or so, you might want to save and come back again later.
+3. If you are running more than one follower at a time, consider leaving them elsewhere before you enter the museum. One of these approaches should work:
+    * Tell them all to wait for you in the Explorer's Society guildhall
+    * Tell them to wait for you out in Solitude proper
+    * Leave them somewhere else entirely
+4. There are three settings in LOTD's main MCM you may wish to dial down to minimum values. These are all under General > Visitor Settings:
+    * Daily Tour Chance
+    * Vanilla visitors chance
+    * Idle Frequency
+5. If you start to see issues in the Safehouse in particular, consider avoiding loading up the Sell Cart with too much at once, as that's one of the big performance hits.
+6. Minimize the amount of food you store in the Safehouse, since the dining room and kitchen have dynamic displays that update depending on what food you have in storage.
+7. The smelter in the crafting room has a switch you can toggle on that shows an actual fire. Recommend leaving this off if your Safehouse starts being cranky. Ditto for the lights and fireplace.
 
 ## "Do I have to run Legacy of the Dragonborn in Tuxborn? What will I miss if I don't?"
 

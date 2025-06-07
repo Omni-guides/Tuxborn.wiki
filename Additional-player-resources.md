@@ -2,7 +2,7 @@ This page is a roundup of additional resources that may be useful to Tuxborn's p
 
 ## Mod completion checklist spreadsheet
 
-User Kok0 has kindly created a very thorough spreadsheet players can use to track their progress through Tuxborn's quest content. Here's what this spreadsheet is about in KokO's own words:
+User Kok0 has kindly created a very thorough spreadsheet players can use to track their progress through Tuxborn's quest content. Here's what this spreadsheet is about in Kok0's own words:
 
 > This is a spreadsheet of almost all content mods in Tuxborn; I'm still making sure no mod that adds quests of sorts is left out. Everything you need to do is to make a copy and use it as a checklist for the mods you have completed and displays filled; I've implemented a couple of filters to help find the mod you're most interested and each mod comes with enough info on how to get it started and main functionalities it adds
 

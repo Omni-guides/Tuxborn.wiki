@@ -340,3 +340,9 @@ The various decks of Fate Cards are also all displayable. So even if you don't c
 Individual cards drop all over the game as loot. There are also some loose ones lying around in the Safehouse.
 
 And if you are missing any specific cards, you can go visit [Varicio the Collector](https://legacy-of-the-dragonborn.fandom.com/wiki/Varicio_the_Collector), who hangs out in the New Gnisis Cornerclub in Windhelm. He'll trade cards with you. So you can use him as a means to try to get any specific cards you want.
+
+## Credits
+
+Many thanks to the following players on #txbn-general for contributions to this page:
+
+* Vengerq for the tip about the Reset Airship activator in the Safehouse

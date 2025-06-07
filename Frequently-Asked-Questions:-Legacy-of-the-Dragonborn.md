@@ -137,7 +137,6 @@ To get the Dev Aveza, you need to pick up a quest from Auryen to go get the Staf
 Once you return from running Moonpath, then a few in-game days after, you will be gifted the Dev Aveza by the Khajiit that you helped out down in Elsweyr.
 
 The LOTD wiki seems to indicate that the Dev Aveza is the same airship you receive as part of the Moonpath to Elsweyr questline ([source](https://legacy-of-the-dragonborn.fandom.com/wiki/Tenmar_Forest_Hideout)), as far as its canon is concerned. However, if that's the case, there's a discrepancy of names for the ship between Moonpath and LOTD, so you may wish to just headcanon that your Khajiit contacts rename it for you when they deliver it to you in Solitude.
-</details>
 
 #### How to dock the Dev Aveza
 
@@ -145,6 +144,7 @@ If you use the Dev Aveza to return to Solitude and just travel to the markers fo
 
 1. On board the airship, go belowdecks, to the console that shows the maps, in the bow of the ship. Look immediately to the left of the maps, and there should be an activator there to tell the ship to return to the museum and dock.
 2. If you return to the museum and forgot you left the Dev Aveza someplace else, there is a means inside the Safehouse that will bring the airship home and dock it. Look on the hearth in the Safehouse's living room, immediately to the left of the plaque for Avram's sword. You should see a ship-in-a-bottle model, and if you roll your pointer over that, it'll give you an activator labeled "Reset Airship". Activating this will prompt you about whether you want to bring the airship back to dock at the Explorers Society Dock.
+</details>
 
 ### Karagas' Tower
 

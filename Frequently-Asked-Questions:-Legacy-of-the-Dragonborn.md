@@ -128,9 +128,7 @@ So the Dev Aveza might serve as a complement to an on-ground home base, if a hou
 
 The airship can go anywhere on the map you've already discovered, and for which there is a fast travel marker. This includes alternate worldspaces, such as Wyrmstooth, Solstheim, and Midwood. For Solstheim in particular, if you can arrange to go there prior to launching Dragonborn, do so! Because then, you'll be able to use the Dev Aveza to return to Solstheim later, and that will give you a very handy way to store loot and craft supplies until you run the plot to get Severin Manor.
 
-Here's a usage tip for the airship: if you tell it to use the fast travel marker for the Dragonborn Gallery to return there for relic dropoff or a stop in the Safehouse, then the Dev Aveza will drop a ladder down near the museum's front gate. If you want it to dock behind the Explorer's Society Guildhouse, you can't do that off the airship's main navigation. You need to go belowdecks, to the console that shows the maps, in the bow of the ship. Look immediately to the left of the maps, and there should be an activator there to tell the ship to return to the museum and dock.
-
-**And here's a very important word of warning: The Dev Aveza requires fast travel to be active in order to work. If you are playing Survival Mode, be sure to leave fast travel active even though you can turn it off in the INI file for Starfrost. If you turn off fast travel, the airship will not function. This is not an issue Tuxborn can fix; it's based in a conflict between how LOTD handles the airship, and how Starfrost handles turning off fast travel.**
+**A very important word of warning: The Dev Aveza requires fast travel to be active in order to work. If you are playing Survival Mode, be sure to leave fast travel active even though you can turn it off in the INI file for Starfrost. If you turn off fast travel, the airship will not function. This is not an issue Tuxborn can fix; it's based in a conflict between how LOTD handles the airship, and how Starfrost handles turning off fast travel.**
 
 #### Requirements for getting the Dev Aveza
 
@@ -140,6 +138,13 @@ Once you return from running Moonpath, then a few in-game days after, you will b
 
 The LOTD wiki seems to indicate that the Dev Aveza is the same airship you receive as part of the Moonpath to Elsweyr questline ([source](https://legacy-of-the-dragonborn.fandom.com/wiki/Tenmar_Forest_Hideout)), as far as its canon is concerned. However, if that's the case, there's a discrepancy of names for the ship between Moonpath and LOTD, so you may wish to just headcanon that your Khajiit contacts rename it for you when they deliver it to you in Solitude.
 </details>
+
+#### How to dock the Dev Aveza
+
+If you use the Dev Aveza to return to Solitude and just travel to the markers for Solitude or the Dragonborn Gallery on your airship map, this will not actually make the airship dock itself behind your guildhall. If you want to do this, there are two different known ways to do so:
+
+1. On board the airship, go belowdecks, to the console that shows the maps, in the bow of the ship. Look immediately to the left of the maps, and there should be an activator there to tell the ship to return to the museum and dock.
+2. If you return to the museum and forgot you left the Dev Aveza someplace else, there is a means inside the Safehouse that will bring the airship home and dock it. Look on the hearth in the Safehouse's living room, immediately to the left of the plaque for Avram's sword. You should see a ship-in-a-bottle model, and if you roll your pointer over that, it'll give you an activator labeled "Reset Airship". Activating this will prompt you about whether you want to bring the airship back to dock at the Explorers Society Dock.
 
 ### Karagas' Tower
 

@@ -30,6 +30,7 @@ Other relevant links:
 
 These pages cover some topics of interest for once your playthrough has started.
 
+* [[Additional player resources]]
 * [[Armor and weapons available in Tuxborn]]
 * [[Followers available in Tuxborn]]
 * [[How to start various quests in Tuxborn]]

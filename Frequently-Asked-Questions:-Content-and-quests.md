@@ -49,6 +49,8 @@ RAE makes it so that you have to be at least level 50, _and_ have Dragon smithin
 
 That quest is disabled in our load order by Legacy of the Dragonborn patches, and because we have the Tools of Kagrenac mod in our load order as well. So if you want Sunder and Wraithguard, you'll need to run the Tools of Kagrenac mod.
 
+More information on this can be found on the [[Frequently Asked Questions: Tools of Kagrenac]] page.
+
 ### "I ran The Gray Cowl Returns, but didn't get the Gray Cowl of Nocturnal at the end, what happened?"
 
 We have the 10th anniversary edition of the Gray Cowl of Nocturnal mod, and patches that make that version of the Gray Cowl take precedence over the one that appears at the end of the AE plot. Run the mod plot to get the Gray Cowl.

@@ -27,3 +27,4 @@
 * [[Frequently Asked Questions: Legacy of the Dragonborn]]
 * [[Frequently Asked Questions: Main quest]]
 * [[Frequently Asked Questions: Shades of Mortality]]
+* [[Frequently Asked Questions: Tools of Kagrenac]]

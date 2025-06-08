@@ -53,4 +53,4 @@ You use them to make some of the items from the mod at the Aetherium Forge, and 
 
 ## "How do I find aetherium ore to make ingots?"
 
-As per LOTD's wiki items on various gear pieces from this mod, loose aetherium ore pieces should be findable in the Silent Ruins in Blackreach.
+As per LOTD's wiki items on various gear pieces from this mod, loose aetherium ore pieces should be findable in the Silent Ruins in Blackreach. Smelting this ore into ingots should be done at the Aetherium Forge as well.

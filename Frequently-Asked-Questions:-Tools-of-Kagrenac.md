@@ -34,7 +34,7 @@ A couple of days in-game after finishing "Arniel's Endeavor", you should get a c
 
 ### MCM way
 
-As per the mod's page on Nexus, there should be an Alternate Start toggle in the MCM which will allow you to bypass the starting requirements and kick off the quest immediately. Players who wish to avoid putting off the main quest as long as possible might want to consider this option, if nothing else to bypass the requirement to complete The Way of the Voice.
+On the MCM for this mod, you should be able to find an Alternate Start toggle which will allow you to bypass the starting requirements and kick off the quest immediately. Players who wish to avoid putting off the main quest as long as possible might want to consider this option, if nothing else to bypass the requirement to complete The Way of the Voice. If you toggle the alternate start on, as per the description given on the toggle, the quest will commence as soon as you pick up any item.
 
 ### Additional suggestions
 
@@ -67,3 +67,10 @@ As per LOTD's wiki items on various gear pieces from this mod, loose aetherium o
 Smelting this ore into ingots should be done at the Aetherium Forge as well.
 
 No other locations are known to have aetherium ore at this time, but we'll update this page if players report additional ones.
+
+## Credits
+
+Shoutout to the following players on #txbn-general for contributing to this information:
+
+* Kok0 for confirming info on aetherium ingots and armor
+* Dinosaurusbaby for confirming the presence of the MCM toggle

@@ -19,6 +19,7 @@ Quests covered on this page include:
 * Midwood Isle
 * Thieves Guild
 * Tools of the Trade
+* Tools of Kagrenac
 * The Unquiet Dead (Goldenhills Plantation quest)
 * Warden of the Coast
 * Wheels of Lull
@@ -180,6 +181,10 @@ Note also that the requirement for stealing is set to 250, but that means "an it
 ## Tools of the Trade
 
 This is a side quest in Legacy of the Dragonborn, and highly recommended to acquire certain very tasty items. More on this can be found on the [[Frequently Asked Questions: Legacy of the Dragonborn]] page.
+
+## Tools of Kagrenac
+
+Information on how to launch this quest can be found on the [[Frequently Asked Questions: Tools of Kagrenac]] page.
 
 ## The Unquiet Dead (Goldenhills Plantation)
 

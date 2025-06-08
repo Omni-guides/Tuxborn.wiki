@@ -22,7 +22,7 @@ The book "Auryen's Notes on the Tools of Kagrenac", which should eventually spaw
 
 ## "How do I start The Tools of Kagrenac?"
 
-There are two requirements you need to fulfill before this quest can launch:
+There are three requirements you need to fulfill before this quest can launch:
 
 1. You need to complete The Way of the Voice in the main quest (so yes, this is another mod that expects you to be the Dragonborn)
 2. You need to join the College of Winterhold and play through all of its questline, as you'll need to have completed The Eye of Magnus before you can unlock Part 3 of Arniel Gane's side quest.

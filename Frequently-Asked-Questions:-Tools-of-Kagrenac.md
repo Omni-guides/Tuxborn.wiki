@@ -47,6 +47,13 @@ In addition to the requirements listed above, players may wish to do the followi
 
 In addition to the actual tools themselves, the mod includes a full set of Aetherial gear, including armor, jewelry, and one spell. A list of known items can be found in [this article on Nexus](https://www.nexusmods.com/skyrim/articles/51203).
 
+All of the items listed in the linked article should also be displayable in the LOTD museum. However, only the following items are known to have replica recipes, so plan accordingly depending on which of the items you actually might want to use:
+
+* Keening
+* Ring of the Wind
+* Sunder
+* Wraithguard
+
 ## "I found aetherium ingots as part of this mod, what do I do with them?"
 
 You use them to make some of the items from the mod at the Aetherium Forge, and to improve the armor items.

@@ -6,6 +6,7 @@ Content known to expect you to be the Dragonborn includes:
 
 * Legacy of the Dragonborn. You do not need to launch the main quest in order to run LOTD in general, but you do need to play through The Way of the Voice as a requirement for getting the Dev Aveza. See the [[Player homes available in Tuxborn]] page for more specific details on that
 * Midwood Isle
+* Tools of Kagrenac
 * Warden of the Coast
 * Wyrmstooth
 

@@ -36,6 +36,21 @@ A couple of days in-game after finishing "Arniel's Endeavor", you should get a c
 
 As per the mod's page on Nexus, there should be an Alternate Start toggle in the MCM which will allow you to bypass the starting requirements and kick off the quest immediately. Players who wish to avoid putting off the main quest as long as possible might want to consider this option, if nothing else to bypass the requirement to complete The Way of the Voice.
 
+### Additional suggestions
+
+In addition to the requirements listed above, players may wish to do the following prior to kicking off this quest:
+
+1. Running "Lost to the Ages", which lets you help the ghost of Katria and find the Aetherium Forge, will give you a guaranteed fast travel marker for getting into the forge later
+2. Overlapping Tools of Kagrenac with the portion of the main quest that requires you to get the Elder Scroll out of Mzark will give you a guaranteed means to get down into Blackreach
+
 ## "What custom items are in The Tools of Kagrenac?"
 
 In addition to the actual tools themselves, the mod includes a full set of Aetherial gear, including armor, jewelry, and one spell. A list of known items can be found in [this article on Nexus](https://www.nexusmods.com/skyrim/articles/51203).
+
+## "I found aetherium ingots as part of this mod, what do I do with them?"
+
+You use them to make some of the items from the mod at the Aetherium Forge, and to improve the armor items.
+
+## "How do I find aetherium ore to make ingots?"
+
+As per LOTD's wiki items on various gear pieces from this mod, loose aetherium ore pieces should be findable in the Silent Ruins in Blackreach.

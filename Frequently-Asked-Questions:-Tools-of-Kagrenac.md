@@ -35,3 +35,7 @@ A couple of days in-game after finishing "Arniel's Endeavor", you should get a c
 ### MCM way
 
 As per the mod's page on Nexus, there should be an Alternate Start toggle in the MCM which will allow you to bypass the starting requirements and kick off the quest immediately. Players who wish to avoid putting off the main quest as long as possible might want to consider this option, if nothing else to bypass the requirement to complete The Way of the Voice.
+
+## "What custom items in The Tools of Kagrenac?"
+
+In addition to the actual tools themselves, the mod includes a full set of Aetherial gear, including armor, jewelry, and one spell. A list of known items can be found in [this article on Nexus](https://www.nexusmods.com/skyrim/articles/51203).

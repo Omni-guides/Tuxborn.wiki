@@ -52,6 +52,7 @@ What it says on the tin. These links all complement the previous section, but wi
 * [[Frequently Asked Questions: Legacy of the Dragonborn]]
 * [[Frequently Asked Questions: Main quest]]
 * [[Frequently Asked Questions: Shades of Mortality]]
+* [[Frequently Asked Questions: Tools of Kagrenac]]
 
 ## Additional links
 

@@ -19,3 +19,13 @@ The Tools of Kagrenac takes precedence in this conflict. The AE quest "Legends L
 LOTD normally has its own versions of Sunder and Wraithguard. As with the AE's versions, LOTD's will be superseded by the Tools of Kagrenac.
 
 The book "Auryen's Notes on the Tools of Kagrenac", which should eventually spawn on Auryen's desk in the office of the Hall of Heroes, should still work to give you an unmarked quest to find the tools.
+
+## "How do I start The Tools of Kagrenac?"
+
+There are two requirements you need to fulfill before this quest can launch:
+
+1. You need to complete The Way of the Voice in the main quest (so yes, this is another mod that expects you to be the Dragonborn)
+2. You need to join the College of Winterhold and play through all of its questline, as you'll need to have completed The Eye of Magnus before you can unlock Part 3 of Arniel Gane's side quest.
+3. You also need to finish Arniel's side quest, "Arniel's Endeavor".
+
+A couple of days in-game after finishing "Arniel's Endeavor", you should get a courier with a letter to kick off the quest.

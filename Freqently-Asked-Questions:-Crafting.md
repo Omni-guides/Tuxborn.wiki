@@ -10,9 +10,9 @@ This information can be considered spoilers. But for players who'd like the help
 <summary>Known replacements of vanilla potion types for Tuxborn types, and how to make them...</summary>
 <p>This is a table of what vanilla potions have been dropped, and what Tuxborn potions replace them.</p>
 
-Note that some vanilla potion types actually have multiple rows in the table. This is because what type of potion you'll get in Tuxborn for any given vanilla potion type, will depend on what ingredients you use.
+Some vanilla potions map to multiple different new potion types. This is dependent upon what specific ingredients you're using at your Alchemy station.
 
-Any item with a question mark needs confirmation.
+We're following the convention here that the UESP uses, and listing all possible ingredients to make a particular potion type. You do not need each and every ingredient in the list, just two of them.
 
 | Vanilla Potion | Tuxborn Potion | Required Ingredients |
 | --- | --- | --- |

@@ -26,9 +26,9 @@ This information can be considered spoilers. But for players who'd like the help
 | Fortify Heavy Armor | Muffle | Ice Wraith Teeth, Redwort Flower, Sabre Cat Tooth, White Cap |
 | Fortify Light Armor | Fortify Power Attacks | TBD |
 | Fortify Smithing | Fortify Armor Rating | Blisterwort, Glowing Mushroom |
-| Ravage Health | Calm | TBD |
+| Ravage Health | Calm | Eye of Sabre Cat, Jazbay Grapes, Silverside Perch, Skeever Tail |
 | Ravage Magicka | Silence | Frost Mirriam, Lavender, Spawn Ash |
-| Ravage Stamina | Calm | Bone Meal, Eye of Sabre Cat, Jazbay Grapes, Silverside Perch, Skeever Tail | 
+| Ravage Stamina | Calm | Bone Meal, Jazbay Grapes | 
 | Ravage Stamina | Command | TBD |
 | **Resist Magic** | Fortify Armor Rating | TBD |
 | Slow | Burden | Large Antlers, Salt |

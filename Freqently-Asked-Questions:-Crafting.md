@@ -19,7 +19,7 @@ This information can be considered spoilers. But for players who'd like the help
 | --- | --- | --- |
 | Damage Magicka Regen | Damage Armor | Bear Claws, Chaurus Hunter Antennae, Human Heart, Spriggan Sap |
 | Damage Magicka Regen | Damage Weapon | Hanging Moss |
-| Damage Stamina | Become Ethereal | Bone Meal, Giant's Toe, Rock Warbler Egg |
+| **Damage Stamina** | Become Ethereal | Bone Meal, Giant's Toe, Rock Warbler Egg |
 | Damage Stamina Regen | Fortify Unarmed | Creep Cluster, Daedra Heart, Frost Mirriam |
 | Damage Stamina Regen | Fortify Shouts | Giant's Toe, Histcarp |
 | Fortify Enchanting | Fortify Sneak Attacks | Chaurus Hunter Antennae, Hagraven Claw, Snowberries, Spawn Ash, Spriggan Sap |

@@ -27,7 +27,7 @@ Any item with a question mark needs confirmation.
 | Fortify Smithing | Fortify Armor Rating | TBD |
 | Ravage Health | Calm | TBD |
 | Ravage Magicka | Silence | TBD |
-| Ravage Stamina | Calm | TBD | 
+| Ravage Stamina | Calm | Bone Meal, Eye of Sabre Cat, Jazbay Grapes, Silverside Perch, Skeever Tail | 
 | Ravage Stamina | Command | TBD |
 | Resist Magic | Fortify Armor Rating | TBD |
 | Slow | Burden | Large Antlers, Salt |

@@ -21,7 +21,7 @@ Any item with a question mark needs confirmation.
 | Damage Stamina | Become Ethereal | Bone Meal, Giant's Toe, Rock Warbler Egg |
 | Damage Stamina Regen | Fortify Unarmed | TBD |
 | Damage Stamina Regen | Fortify Shouts | Giant's Toe, Histcarp |
-| Fortify Enchanting | Fortify Sneak Attacks | TBD |
+| Fortify Enchanting | Fortify Sneak Attacks | Chaurus Hunter Antennae, Hagraven Claw, Snowberries, Spawn Ash, Spriggan Sap |
 | Fortify Heavy Armor | Muffle | TBD |
 | Fortify Light Armor | Fortify Power Attacks | TBD |
 | Fortify Smithing | Fortify Armor Rating | Blisterwort, Glowing Mushroom |

@@ -33,5 +33,5 @@ Any item with a question mark needs confirmation.
 | Slow | Burden | Large Antlers, Salt |
 | Slow | Fortify Speed | TBD |
 | Weakness to Magic | Reflect Damage | TBD |
-| Weakness to Poison | Fortify Speed | TBD |
+| Weakness to Poison | Fortify Speed | Bleeding Crown, Pine Thrush Egg |
 | Weakness to Poison | Fortify Unarmed | TBD |

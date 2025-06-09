@@ -20,7 +20,7 @@ Any item with a question mark needs confirmation.
 | Damage Magicka Regen | Damage Weapon | Hanging Moss |
 | Damage Stamina | Become Ethereal | Bone Meal, Giant's Toe, Rock Warbler Egg |
 | Damage Stamina Regen | Fortify Unarmed | TBD |
-| Damage Stamina Regen | Fortify Shouts | TBD |
+| Damage Stamina Regen | Fortify Shouts | Giant's Toe, Histcarp |
 | Fortify Enchanting | Fortify Sneak Attacks | TBD |
 | Fortify Heavy Armor | Muffle | TBD |
 | Fortify Light Armor | Fortify Power Attacks | TBD |

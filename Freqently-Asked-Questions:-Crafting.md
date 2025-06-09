@@ -16,7 +16,7 @@ Any item with a question mark needs confirmation.
 
 | Vanilla Potion | Tuxborn Potion | Required Ingredients |
 | --- | --- | --- |
-| Damage Magicka Regen | Damage Armor | TBD |
+| Damage Magicka Regen | Damage Armor | Bear Claws, Chaurus Hunter Antennae, Human Heart, Spriggan Sap |
 | Damage Magicka Regen | Damage Weapon | TBD |
 | Damage Stamina | Become Ethereal | Bone Meal, Giant's Toe, Rock Warbler Egg |
 | Damage Stamina Regen | Fortify Unarmed | TBD |

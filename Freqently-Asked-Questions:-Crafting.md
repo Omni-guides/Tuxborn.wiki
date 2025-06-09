@@ -12,7 +12,8 @@ This information can be considered spoilers. But for players who'd like the help
 
 1. Some vanilla potion types have multiple lines in this table, because they map to different Tuxborn potions depending on what ingredients you're using.
 2. Likewise, some vanilla potion types not actually removed by Apothecary nonetheless map to a Tuxborn potion type, again depending on what ingredients you're using.
-3. We are following the convention used by the UESP here, and listing all known ingredients that result in the given potion. You do not need each and every ingredient in the list, just two of them.
+3. Vanilla potion types that have _not_ been removed by Apothecary are highlighted here in bold.
+4. We are following the convention used by the UESP here, and listing all known ingredients that result in the given potion. You do not need each and every ingredient in the list, just two of them.
 
 | Vanilla Potion | Tuxborn Potion | Required Ingredients |
 | --- | --- | --- |
@@ -29,9 +30,9 @@ This information can be considered spoilers. But for players who'd like the help
 | Ravage Magicka | Silence | Frost Mirriam, Lavender, Spawn Ash |
 | Ravage Stamina | Calm | Bone Meal, Eye of Sabre Cat, Jazbay Grapes, Silverside Perch, Skeever Tail | 
 | Ravage Stamina | Command | TBD |
-| Resist Magic | Fortify Armor Rating | TBD |
+| *Resist Magic* | Fortify Armor Rating | TBD |
 | Slow | Burden | Large Antlers, Salt |
 | Slow | Fortify Speed | TBD |
-| Weakness to Magic | Reflect Damage | Creep Cluster, Dwarven Oil, Jazbay Grapes, Rock Warbler Egg, Salt Pile, Taproot |
-| Weakness to Poison | Fortify Speed | Bleeding Crown, Pine Thrush Egg |
-| Weakness to Poison | Fortify Unarmed | TBD |
+| *Weakness to Magic* | Reflect Damage | Creep Cluster, Dwarven Oil, Jazbay Grapes, Rock Warbler Egg, Salt Pile, Taproot |
+| *Weakness to Poison* | Fortify Speed | Bleeding Crown, Pine Thrush Egg |
+| *Weakness to Poison* | Fortify Unarmed | TBD |

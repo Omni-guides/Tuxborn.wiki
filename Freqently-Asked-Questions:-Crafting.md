@@ -17,14 +17,14 @@ Any item with a question mark needs confirmation.
 | Vanilla Potion | Tuxborn Potion | Required Ingredients |
 | --- | --- | --- |
 | Damage Magicka Regen | Damage Armor | Bear Claws, Chaurus Hunter Antennae, Human Heart, Spriggan Sap |
-| Damage Magicka Regen | Damage Weapon | TBD |
+| Damage Magicka Regen | Damage Weapon | Hanging Moss |
 | Damage Stamina | Become Ethereal | Bone Meal, Giant's Toe, Rock Warbler Egg |
 | Damage Stamina Regen | Fortify Unarmed | TBD |
 | Damage Stamina Regen | Fortify Shouts | TBD |
 | Fortify Enchanting | Fortify Sneak Attacks | TBD |
 | Fortify Heavy Armor | Muffle | TBD |
 | Fortify Light Armor | Fortify Power Attacks | TBD |
-| Fortify Smithing | Fortify Armor Rating | TBD |
+| Fortify Smithing | Fortify Armor Rating | Blisterwort, Glowing Mushroom |
 | Ravage Health | Calm | TBD |
 | Ravage Magicka | Silence | TBD |
 | Ravage Stamina | Calm | Bone Meal, Eye of Sabre Cat, Jazbay Grapes, Silverside Perch, Skeever Tail | 

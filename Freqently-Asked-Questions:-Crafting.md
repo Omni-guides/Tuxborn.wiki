@@ -30,9 +30,9 @@ This information can be considered spoilers. But for players who'd like the help
 | Ravage Magicka | Silence | Frost Mirriam, Lavender, Spawn Ash |
 | Ravage Stamina | Calm | Bone Meal, Eye of Sabre Cat, Jazbay Grapes, Silverside Perch, Skeever Tail | 
 | Ravage Stamina | Command | TBD |
-| *Resist Magic* | Fortify Armor Rating | TBD |
+| **Resist Magic** | Fortify Armor Rating | TBD |
 | Slow | Burden | Large Antlers, Salt |
 | Slow | Fortify Speed | TBD |
-| *Weakness to Magic* | Reflect Damage | Creep Cluster, Dwarven Oil, Jazbay Grapes, Rock Warbler Egg, Salt Pile, Taproot |
-| *Weakness to Poison* | Fortify Speed | Bleeding Crown, Pine Thrush Egg |
-| *Weakness to Poison* | Fortify Unarmed | TBD |
+| **Weakness to Magic** | Reflect Damage | Creep Cluster, Dwarven Oil, Jazbay Grapes, Rock Warbler Egg, Salt Pile, Taproot |
+| **Weakness to Poison** | Fortify Speed | Bleeding Crown, Pine Thrush Egg |
+| **Weakness to Poison** | Fortify Unarmed | TBD |

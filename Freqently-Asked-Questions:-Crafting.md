@@ -1,0 +1,37 @@
+## "How can I make the new potions added by the Apothecary mod?"
+
+[Apothecary](https://www.nexusmods.com/skyrimspecialedition/mods/52130), the Simonrim overhaul mod we're using for Alchemy, removes a bunch of potions from the game, but also adds a bunch. As a consequence, this means a bunch of the alchemical ingredients in Tuxborn aren't going to do the same things you expect them to do if you're only familiar with vanilla Skyrim.
+
+Consult the linked Nexus page for an overview of the changes the mod makes. However, the mod page does _not_ call out what ingredients you need to make these new types of potions. So for the convenience of Tuxborn players, we're doing so here.
+
+This information can be considered spoilers. But for players who'd like the help on what all the various alchemical ingredients do now, here's what we know.
+
+<details>
+<summary>Known replacements of vanilla potion types for Tuxborn types...</summary>
+<p>This is a table of what vanilla potions have been dropped, and what Tuxborn potions replace them.</p>
+
+Note that some vanilla potion types actually have multiple rows in the table. This is because what type of potion you'll get in Tuxborn for any given vanilla potion type, will depend on what ingredients you use.
+
+Any item with a question mark needs confirmation.
+
+| Vanilla Potion | Tuxborn Potion | Required Ingredients |
+| --- | --- | --- |
+| Damage Magicka Regen | Damage Armor | TBD |
+| Damage Magicka Regen | Damage Weapon | TBD |
+| Damage Stamina | Become Ethereal? | TBD |
+| Damage Stamina Regen | Fortify Unarmed | TBD |
+| Damage Stamina Regen | Fortify Shouts | TBD |
+| Fortify Enchanting | Fortify Sneak Attacks | TBD |
+| Fortify Heavy Armor | Muffle | TBD |
+| Fortify Light Armor | Fortify Power Attacks | TBD |
+| Fortify Smithing | Fortify Armor Rating | TBD |
+| Ravage Health | Calm | TBD |
+| Ravage Magicka | Silence | TBD |
+| Ravage Stamina | Calm | TBD | 
+| Ravage Stamina | Command | TBD |
+| Resist Magic | Fortify Armor Rating | TBD |
+| Slow | Burden | TBD |
+| Slow | Fortify Speed | TBD |
+| Weakness to Magic | Reflect Damage | TBD |
+| Weakness to Poison | Fortify Speed | TBD |
+| Weakness to Poison | Fortify Unarmed | TBD |

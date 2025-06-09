@@ -30,7 +30,7 @@ Any item with a question mark needs confirmation.
 | Ravage Stamina | Calm | TBD | 
 | Ravage Stamina | Command | TBD |
 | Resist Magic | Fortify Armor Rating | TBD |
-| Slow | Burden | TBD |
+| Slow | Burden | Large Antlers, Salt |
 | Slow | Fortify Speed | TBD |
 | Weakness to Magic | Reflect Damage | TBD |
 | Weakness to Poison | Fortify Speed | TBD |

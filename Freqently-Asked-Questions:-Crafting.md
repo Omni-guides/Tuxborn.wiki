@@ -1,3 +1,32 @@
+## "Why can't I find or craft potions or create enchantments to fortify Blacksmithing, Alchemy, or Enchanting?"
+
+These are removed by the Simonrim mods we're running.
+
+## "But I really like crafting! Are there any other ways to fortify my skill at that?"
+
+The following are known means you can still use to fortify your crafting skills.
+
+### Vanilla means
+
+* The Forgemaster's Fingers, which in many circumstances you'll need to retrieve in order to become Blood-Kin to the Orcs, and which will still work to fortify your Smithing
+
+### Legacy of the Dragonborn means
+
+* The Deck of Builders in Legacy of the Dragonborn, which will give you +10 to Smithing, Alchemy, and Enchanting.
+* The dragon priest mask [Vahlok](https://legacy-of-the-dragonborn.fandom.com/wiki/Vahlok) still works to buff your enchanting. As per the LOTD wiki, it buffs it by 20%.
+
+Additionally, there's an extra means available via Legacy of the Dragonborn, but this is a spoiler, so:
+
+<details>
+<summary>A tasty way to get enchantment buffs at the tail end of a Legacy of the Dragonborn quest...</summary>
+<p>If you finish the quest Shattered Legacy, you will get access to a set of gear called Visage of the Dragonborn. And if you have every single piece of this gear equipped, including the Sword of Ancient Tongues which Auryen will give you when you have 550 displays in your museum, you will get the following very tasty bonuses to enchanting:</p>
+
+* Increases magnitude of enchantments by 40%
+* Increases charge of enchantments by 40%
+* Increases recharge amount of enchantments by 40%
+* All items can be enchanted with one extra effect
+</details>
+
 ## "How can I make the new potions added by the Apothecary mod?"
 
 [Apothecary](https://www.nexusmods.com/skyrimspecialedition/mods/52130), the Simonrim overhaul mod we're using for Alchemy, removes a bunch of potions from the game, but also adds a bunch. As a consequence, this means many of the alchemical ingredients in Tuxborn aren't going to do the same things you expect them to do if you're only familiar with vanilla Skyrim.

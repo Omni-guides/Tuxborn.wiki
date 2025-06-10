@@ -2,7 +2,11 @@
 
 These are removed by the Simonrim mods we're running.
 
-## "But I really like crafting! Are there any other ways to fortify my skill at that?"
+## "Does this mean I can't improve my gear up to Legendary?"
+
+It does not mean that. You should still be able to reasonably improve all your gear as long as you unlock all relevant perks in Smithing and Enchanting. You may not be able to do multiple iterations of Legendary as you would in vanilla, but Legendary in general, yes.
+
+## "But I really like crafting! Are there _any_ ways to fortify my skill at that?"
 
 The following are known means you can still use to fortify your crafting skills.
 

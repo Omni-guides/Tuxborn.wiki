@@ -63,7 +63,7 @@ This information can be considered spoilers. But for players who'd like the help
 | Ravage Health | Calm | Eye of Sabre Cat, Jazbay Grapes, Silverside Perch, Skeever Tail |
 | Ravage Health | Fortify Unarmed | Gold Kanet |
 | Ravage Magicka | Silence | Frost Mirriam, Orange Dartwing, Lavender, Spawn Ash |
-| Ravage Stamina | Calm | Bone Meal, Jazbay Grapes | 
+| Ravage Stamina | Calm | Bone Meal, Jazbay Grapes, Skeever Tail | 
 | Ravage Stamina | Command | Bee, Deathbell, Spawn Ash |
 | **Resist Magic** | Fortify Armor Rating | TBD |
 | Slow | Burden | Large Antlers, Salt |

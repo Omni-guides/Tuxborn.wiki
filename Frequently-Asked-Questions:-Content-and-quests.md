@@ -261,34 +261,6 @@ Our load order means that the marker for her pod will not be auto-discovered. Fo
 We have a running list on the [[Player homes available in Tuxborn]] page.
 </details>
 
-## Crafting
-<details>
-<summary>Frequently Asked Questions on crafting...</summary>
-<h3>"Why can't I find or craft potions or create enchantments to fortify Blacksmithing, Alchemy, or Enchanting?"</h3>
-
-<p>These are removed by the Simonrim mods we're running.</p>
-
-<h3>"But I really like crafting! Are there any other ways to fortify my skill at that?"</h3>
-
-<p>Two known ways that you can still use to fortify crafting skills are:</p>
-
-<ul>
-<li>The Deck of Builders in Legacy of the Dragonborn, which will give you +10 to Smithing, Alchemy, and Enchanting
-<li>The Forgemaster's Fingers, which in many circumstances you'll need to retrieve in order to become Blood-Kin to the Orcs, and which will still work to fortify your smithing
-</ul>
-
-Additionally, there's an extra means available via Legacy of the Dragonborn, but this is a spoiler, so:
-
-<details>
-<summary>A tasty way to get enchantment buffs at the tail end of a Legacy of the Dragonborn quest...</summary>
-<p>If you finish the quest Shattered Legacy, you will get access to a set of gear called Visage of the Dragonborn. And if you have every single piece of this gear equipped, including the Sword of Ancient Tongues which Auryen will give you when you have 550 displays in your museum, you will get the following very tasty bonuses to enchanting:</p>
-
-* Increases magnitude of enchantments by 40%,
-* Increases charge of enchantments by 40%,
-* Increases recharge amount of enchantments by 40%,
-* All items can be enchanted with one extra effect
-</details>
-
 ## Credits
 
 Thanks to the following users on #txbn-general for suggestions as to what to add to this page:

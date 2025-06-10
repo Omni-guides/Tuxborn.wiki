@@ -58,7 +58,7 @@ This information can be considered spoilers. But for players who'd like the help
 | Fortify Enchanting | Fortify Sneak Attacks | Blue Butterfly Wing, Chaurus Hunter Antennae, Hagraven Claw, Snowberries, Spawn Ash, Spriggan Sap |
 | Fortify Heavy Armor | Muffle | Ice Wraith Teeth, Redwort Flower, Sabre Cat Tooth, White Cap |
 | Fortify Heavy Armor | Fortify Shouts | Goldfish |
-| Fortify Light Armor | Fortify Power Attacks | Skeever Tail |
+| Fortify Light Armor | Fortify Power Attacks | Luna Moth Wing, Skeever Tail |
 | Fortify Smithing | Fortify Armor Rating | Blisterwort, Glowing Mushroom |
 | Ravage Health | Calm | Eye of Sabre Cat, Jazbay Grapes, Silverside Perch, Skeever Tail |
 | Ravage Health | Fortify Unarmed | Gold Kanet |

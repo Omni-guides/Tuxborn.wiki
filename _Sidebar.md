@@ -22,6 +22,7 @@
 * [[Frequently Asked Questions: Carved Brink]]
 * [[Frequently Asked Questions: Character respec]]
 * [[Frequently Asked Questions: Content and quests]]
+* [[Frequently Asked Questions: Crafting]]
 * [[Frequently Asked Questions: General game functionality]]
 * [[Frequently Asked Questions: Horses and other mounts]]
 * [[Frequently Asked Questions: Legacy of the Dragonborn]]

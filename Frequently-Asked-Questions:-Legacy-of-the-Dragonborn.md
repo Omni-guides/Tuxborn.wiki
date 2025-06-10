@@ -214,7 +214,7 @@ This one auto-launches once you have fulfilled the following requirements:
 
 The quest will start once you encounter the NPC Byron.
 
-Shattered Legacy is a major part of LOTD's content, and should be a considered mid-to-late-game quest. It'll take you a while to work through all of the necessary parts of it before you finally finish it off, but doing it sooner rather than later is recommended. Shattered Legacy does have several significant quest rewards that you may well want for the latter stages of your playthrough. These include but are not limited to:
+[Shattered Legacy](https://legacy-of-the-dragonborn.fandom.com/wiki/Shattered_Legacy_(SSE)) is a major part of LOTD's content, and should be a considered mid-to-late-game quest. It'll take you a while to work through all of the necessary parts of it before you finally finish it off, but doing it sooner rather than later is recommended. Shattered Legacy does have several significant quest rewards that you may well want for the latter stages of your playthrough. These include but are not limited to:
 
 * The full set of [Visage of the Dragonborn](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Visage_of_the_Dragonborn_(SSE)) gear
 * Access to the Dragonsoul Forge

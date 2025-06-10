@@ -203,6 +203,26 @@ The third requirement is from the unofficial patch we're using for Moonpath, wri
 
 This is a bit of a PITA if you prefer to delay running main quest stuff in your playthrough. But if you want the airship provided by Legacy of the Dragonborn, yeah, you'll have to at least do The Way of the Voice. There's no other way to get the Dev Aveza!
 
+## "How do I launch the Shattered Legacy quest?"
+
+This one auto-launches once you have fulfilled the following requirements:
+
+* At least 550 displays in your museum
+* Auryen has given you the Sword of Ancient Tongues
+* You've finished The Way of the Voice
+* You've finished the LOTD quest Shadows of One's Past
+
+The quest will start once you encounter the NPC Byron.
+
+Shattered Legacy is a major part of LOTD's content, and should be a considered mid-to-late-game quest. It'll take you a while to work through all of the necessary parts of it before you finally finish it off, but doing it sooner rather than later is recommended. Shattered Legacy does have several significant quest rewards that you may well want for the latter stages of your playthrough. These include but are not limited to:
+
+* The full set of [Visage of the Dragonborn](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Visage_of_the_Dragonborn_(SSE)) gear
+* Access to the Dragonsoul Forge
+* Use of the Ayleid Waystone, which will be useful later to give you access to the Ayleid Crossroads
+* Access to Sancre Tor, which will in turn get you access to several significant relics, not only for the ones directly related to this plot, but also the Bow of Shadows
+
+The Visage of the Dragonborn gear alone is worth doing this entire quest for, so put some thought into when you want to aim to do this quest in your playthrough. Because even if you don't use the gear as your final armor, it will significantly boost your ability to achieve the final armor you actually want.
+
 ## "How do I launch the Tools of the Trade quest?"
 
 <details>

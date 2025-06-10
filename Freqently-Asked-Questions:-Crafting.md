@@ -17,19 +17,20 @@ This information can be considered spoilers. But for players who'd like the help
 
 | Vanilla Potion | Tuxborn Potion | Required Ingredients |
 | --- | --- | --- |
-| Damage Magicka Regen | Damage Armor | Bear Claws, Chaurus Hunter Antennae, Human Heart, Spriggan Sap |
-| Damage Magicka Regen | Damage Weapon | Hanging Moss |
+| Damage Magicka Regen | Damage Armor | Bear Claws, Chaurus Hunter Antennae, Human Heart, Nightshade, Spriggan Sap |
+| Damage Magicka Regen | Damage Weapon | Blue Butterfly Wing, Chokeberry, Hanging Moss |
 | **Damage Stamina** | Become Ethereal | Bone Meal, Giant's Toe, Rock Warbler Egg |
 | Damage Stamina Regen | Fortify Unarmed | Creep Cluster, Daedra Heart, Frost Mirriam |
 | Damage Stamina Regen | Fortify Shouts | Giant's Toe, Histcarp |
-| Fortify Enchanting | Fortify Sneak Attacks | Chaurus Hunter Antennae, Hagraven Claw, Snowberries, Spawn Ash, Spriggan Sap |
+| Fortify Enchanting | Fortify Sneak Attacks | Blue Butterfly Wing, Chaurus Hunter Antennae, Hagraven Claw, Snowberries, Spawn Ash, Spriggan Sap |
 | Fortify Heavy Armor | Muffle | Ice Wraith Teeth, Redwort Flower, Sabre Cat Tooth, White Cap |
-| Fortify Light Armor | Fortify Power Attacks | TBD |
+| Fortify Light Armor | Fortify Power Attacks | Skeever Tail |
 | Fortify Smithing | Fortify Armor Rating | Blisterwort, Glowing Mushroom |
 | Ravage Health | Calm | Eye of Sabre Cat, Jazbay Grapes, Silverside Perch, Skeever Tail |
+| Ravage Health | Fortify Unarmed | Gold Kanet |
 | Ravage Magicka | Silence | Frost Mirriam, Lavender, Spawn Ash |
 | Ravage Stamina | Calm | Bone Meal, Jazbay Grapes | 
-| Ravage Stamina | Command | Spawn Ash |
+| Ravage Stamina | Command | Bee, Deathbell, Spawn Ash |
 | **Resist Magic** | Fortify Armor Rating | TBD |
 | Slow | Burden | Large Antlers, Salt |
 | Slow | Fortify Speed | TBD |

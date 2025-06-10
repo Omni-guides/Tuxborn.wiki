@@ -62,7 +62,7 @@ This information can be considered spoilers. But for players who'd like the help
 | Fortify Smithing | Fortify Armor Rating | Blisterwort, Glowing Mushroom |
 | Ravage Health | Calm | Eye of Sabre Cat, Jazbay Grapes, Silverside Perch, Skeever Tail |
 | Ravage Health | Fortify Unarmed | Gold Kanet |
-| Ravage Magicka | Silence | Frost Mirriam, Lavender, Spawn Ash |
+| Ravage Magicka | Silence | Frost Mirriam, Orange Dartwing, Lavender, Spawn Ash |
 | Ravage Stamina | Calm | Bone Meal, Jazbay Grapes | 
 | Ravage Stamina | Command | Bee, Deathbell, Spawn Ash |
 | **Resist Magic** | Fortify Armor Rating | TBD |

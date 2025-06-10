@@ -122,17 +122,17 @@ Yes, but you will need to manually include them.
 
 Shades of Mortality in Tuxborn 1.1 includes an extra file with cures, and the contents of that file are as follows:
 
-`keyword = CureInjury|Magic Effect|AlchCureDisease|100`
-`keyword = CureInjury|Potion|DLC2RestoreAll01|100`
-`keyword = CureInjury|Potion|DLC2RestoreAll02|100`
-`keyword = CureInjury|Potion|DLC2RestoreAll03|100`
-`keyword = CureInjury|Potion|DLC2RestoreAll04|100`
-`keyword = CureInjury|Potion|DLC2RestoreAll05|100`
-`keyword = CureInjury|Potion|DLC2RestoreAll06|100`
-`keyword = CureInjury|Potion|RestoreHealth04|100`
-`keyword = CureInjury|Potion|RestoreHealth05|100`
-`keyword = CureInjury|Potion|RestoreHealth06|100`
-`keyword = CureInjury|Magic Effect|RestoreHealthFFSelfArea|100`
+<pre>keyword = CureInjury|Magic Effect|AlchCureDisease|100
+keyword = CureInjury|Potion|DLC2RestoreAll01|100
+keyword = CureInjury|Potion|DLC2RestoreAll02|100
+keyword = CureInjury|Potion|DLC2RestoreAll03|100
+keyword = CureInjury|Potion|DLC2RestoreAll04|100
+keyword = CureInjury|Potion|DLC2RestoreAll05|100
+keyword = CureInjury|Potion|DLC2RestoreAll06|100
+keyword = CureInjury|Potion|RestoreHealth04|100
+keyword = CureInjury|Potion|RestoreHealth05|100
+keyword = CureInjury|Potion|RestoreHealth06|100
+keyword = CureInjury|Magic Effect|RestoreHealthFFSelfArea|100</pre>
 
 Do the following to add these cures to your 1.0 or 1.0.1 Tuxborn run:
 

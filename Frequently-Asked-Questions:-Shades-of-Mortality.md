@@ -137,7 +137,7 @@ keyword = CureInjury|Magic Effect|RestoreHealthFFSelfArea|100</pre>
 Do the following to add these cures to your 1.0 or 1.0.1 Tuxborn run:
 
 1. Make sure Tuxborn isn't running.
-2. Find the keyword file described immediately above.
+2. Find the keyword file described immediately above, shade-of-mortality_KID.ini.
 3. Open that file and add all of the above quoted keyword lines to it.
 4. Save the file.
 5. Relaunch Tuxborn. The additional cures should now be available to you for the next time you need to get rid of the Death's Grip debuff.

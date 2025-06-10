@@ -1,10 +1,10 @@
 ## "Can I play Tuxborn without being the Dragonborn?"
 
-Technically, yes. But be aware that several of our mods actively expect you to be the Dragonborn. And at minimum, to play through the main quest up through finishing The Way of The Voice. So if you don't launch the main quest, you'll be blocked out of some content, and other content may make much less narrative sense even if you can launch it.
+Technically, yes. But be aware that several of our mods actively expect you to be the Dragonborn. And at minimum, to play through the main quest up through finishing The Way of The Voice. So if you don't launch the main quest, you'll be blocked out of a considerable amount of content, and other content may make much less narrative sense even if you can launch it.
 
-Content known to expect you to be the Dragonborn, and to have played at least up through Way of the Voice, includes:
+Content known to expect you to be the Dragonborn, and to have played at least up through The Way of the Voice, includes:
 
-* Legacy of the Dragonborn. You do not need to launch the main quest in order to run LOTD in general, but you do need to play through The Way of the Voice as a requirement for getting the Dev Aveza. See the [[Player homes available in Tuxborn]] page for more specific details on that
+* Legacy of the Dragonborn. You do not need to launch the main quest in order to launch LOTD in general, but you do need to play through The Way of the Voice as a requirement for getting the airship Dev Aveza, as well as for running the quest Shattered Legacy
 * Midwood Isle
 * Tools of Kagrenac
 * Warden of the Coast

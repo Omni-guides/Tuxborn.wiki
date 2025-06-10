@@ -116,7 +116,7 @@ You can also add items from mods, but getting the relevant IDs for that may take
 
 _Do not_ touch this file if the necessary syntax doesn't make sense to you!
 
-## "I'm still playing 1.0 of Tuxborn, can I get the additional cures for Death's Grip?"
+### "I'm still playing 1.0 of Tuxborn, can I get the additional cures for Death's Grip?"
 
 Yes, but you will need to manually include them.
 
@@ -137,7 +137,7 @@ keyword = CureInjury|Magic Effect|RestoreHealthFFSelfArea|100</pre>
 Do the following to add these cures to your 1.0 or 1.0.1 Tuxborn run:
 
 1. Make sure Tuxborn isn't running.
-2. Find the file shade-of-mortality_KID.ini in the Shades of Mortality settings. You can either edit it directly in MO2, or if you want to edit it from the command line or desktop, the path to it is as follows: `/mods/Shades of Mortality - Death Alternative SKSE (Disable Together - remove all effects before hand on a running save)/shade-of-mortality_KID.ini`
+2. Find the keyword file described immediately above.
 3. Open that file and add all of the above quoted keyword lines to it.
 4. Save the file.
 5. Relaunch Tuxborn. The additional cures should now be available to you for the next time you need to get rid of the Death's Grip debuff.

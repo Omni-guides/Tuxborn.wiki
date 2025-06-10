@@ -25,7 +25,7 @@ Otherwise, we recommend upgrading. Consider the listed pros and cons when making
 
 Updating is less critical if you're on 1.0 or 1.0.1.
 
-The main consideration for players on those versions is, are you experiencing issues with Dragon War crashing on you. If you are, you might want to go ahead and update to 1.1.1.
+The main consideration for players on those versions is, are you experiencing issues with Dragon War crashing on you. If you are, you should go ahead and update to 1.1.1.
 
 If you choose to stay on this build, though, and if you want to play Legacy of the Dragonborn on it, you should disable the Legacy of the Dragonborn Achievements mod. Scroll down this page to [here](https://github.com/Omni-guides/Tuxborn/wiki/Frequently-Asked-Questions:-General-game-functionality#my-save-load-times-are-getting-longer-whats-going-on) for further information on why you should do this, and how.
 

@@ -118,7 +118,7 @@ _Do not_ touch this file if the necessary syntax doesn't make sense to you!
 
 ### "I'm still playing 1.0 of Tuxborn, can I get the additional cures for Death's Grip?"
 
-Yes, but you will need to manually include them.
+Yes, but you will need to manually include them. This is a specific example of how to edit the keyword file without having to worry about looking up specific cure IDs, and to retroactively apply the 1.1 cures to 1.0 playthroughs. Use these instructions if you'd like to do that.
 
 Shades of Mortality in Tuxborn 1.1 includes an extra file with cures, and the contents of that file are as follows:
 

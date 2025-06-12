@@ -6,6 +6,25 @@ Here's the running list of issues we know about so far.
 
 ## Vanilla and AE content
 
+### Battle of the Champions quest doesn't start even if you meet our load order's requirements
+
+Since we are running Rebalancing Anniversary Edition in our load order, this means that if you want to run the Civil War Champions content, you need to meet the following requirements:
+
+* You need to be at least level 20
+* You have to have joined a side in the Skyrim civil war, you cannot be neutral
+
+However, even if you meet these requirements, you may see that the Battle of the Champions quest doesn't start for you, and you may not even see the expected notice on the counter of the Drunken Huntsman. If this happens, the following console command should let you proceed to launch the quest:
+
+`setstage FE01B927 20`
+
+This command should also work:
+
+`setstage ccFFBSSE001_Quest 20`
+
+We recommend stage 20 specifically as that's most relevant to the requirements specified above.
+
+Once you use this command to kickstart the quest, it should proceed normally.
+
 ### Bjormund Wind-Strider's body doesn't spawn at the top of the tower at Arcwind Point
 
 This is a vanilla/AE bug, it can repro in Skyrim in general, not just in Tuxborn. The bug is what it says in the header: when you try to finish off Bones for a Crow and you get to the top of the tower at Arcwind Point, you may find that Bjormund Wind-Strider's body isn't actually there.
@@ -87,3 +106,4 @@ Thanks to the following players on #txbn-general:
 * TSP for reporting the issue with the lever on the Atronach Forge during the Daumbra mod
 * locoron for additional detective work on the Daumbra mod problem
 * Kyaralys for reporting the issue with the Companions quests
+* Vengerq for reporting the issue with the Battle of the Champions quest

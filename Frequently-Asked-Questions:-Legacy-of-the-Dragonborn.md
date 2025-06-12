@@ -361,6 +361,25 @@ Individual cards drop all over the game as loot. There are also some loose ones 
 
 And if you are missing any specific cards, you can go visit [Varicio the Collector](https://legacy-of-the-dragonborn.fandom.com/wiki/Varicio_the_Collector), who hangs out in the New Gnisis Cornerclub in Windhelm. He'll trade cards with you. So you can use him as a means to try to get any specific cards you want.
 
+## "How can I get the Imperial Dragon and Storm-Bear armor sets for display without running Battle of the Champions?"
+
+Our load order blocks players from running Battle of the Champions without committing to a side in the civil war. However, if you don't _want_ to run the civil war, the armor pieces in question have also been distributed out to officers on both sides, both named and generic. So it should still be possible for you to acquire the pieces.
+
+Captain Aldis in Castle Dour wears the Imperial Dragon armor, and he is _not_ set Essential. So if he happens to die during a dragon attack on Solitude, you should be able to get those pieces that way. Since dragons are very likely to strafe Solitude during an LOTD run, any sufficiently high-level dragon that attacks within range of Castle Dour should cause Aldis and other Imperials to join the fight. Aldis is therefore your likely best bet as a source for the Imperial pieces.
+
+The Stormcloak pieces would take a bit more luck and work. You may find officers spawning, alive or dead, as part of the following world encounters:
+
+* Imperials vs. Stormcloaks
+* Imperial patrol (with or without prisoner)
+* Stormcloak patrol
+* Thalmor vs. Stormcloaks
+* Scavenger looting dead Imperial and Stormcloak soldiers
+* Bandits wearing stolen Imperial armor who hit you up for gold, and then attack you
+
+It's also possible that Valmir may spawn with one set or the other of the pieces, if you run Forelhost in the Rift.
+
+Last but not least, players inclined to thievery may be able to outright steal the pieces from named officers, with Security maxed out to 100 and the Perfect Touch perk unlocked. There should be at least one named officer in all cities in Skyrim. With the exception of Aldis, almost all of these officers will be set Essential. So you won't be able to get their armor unless you steal it off of them.
+
 ## Credits
 
 Many thanks to the following players on #txbn-general for contributions to this page:

@@ -365,7 +365,7 @@ And if you are missing any specific cards, you can go visit [Varicio the Collect
 
 Our load order blocks players from running Battle of the Champions without committing to a side in the civil war. However, if you don't _want_ to run the civil war, the armor pieces in question have also been distributed out to officers on both sides, both named and generic. So it should still be possible for you to acquire the pieces.
 
-Captain Aldis in Castle Dour wears the Imperial Dragon armor, and he is _not_ set Essential. So if he happens to die during a dragon attack on Solitude, you should be able to get those pieces that way. Since dragons are very likely to strafe Solitude during an LOTD run, any dragon that attacks within range of Castle Dour should cause Aldis and other Imperials to join the fight. And a suitably high-level dragon may in fact kill Aldis. Aldis is therefore your likely best bet as a source for the Imperial pieces.
+Captain Aldis in Castle Dour wears the Imperial Dragon armor, and he is _not_ set Essential. Since dragons are very likely to strafe Solitude during an LOTD run, any dragon that attacks within range of Castle Dour should cause Aldis and other Imperials to join the fight. And a suitably high-level dragon may in fact kill Aldis. Aldis is therefore your likely best bet as a source for the Imperial pieces.
 
 The Stormcloak pieces would take a bit more luck and work. You may find officers spawning, alive or dead, as part of the following world encounters:
 

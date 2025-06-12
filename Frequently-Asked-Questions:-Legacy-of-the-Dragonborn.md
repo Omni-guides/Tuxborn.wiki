@@ -378,7 +378,7 @@ The Stormcloak pieces would take a bit more luck and work. You may find officers
 
 It's also possible that Valmir may spawn with one set or the other of the pieces, if you run Forelhost in the Rift.
 
-Last but not least, players inclined to thievery may be able to outright steal the pieces from named officers, with Security maxed out to 100 and the Perfect Touch perk unlocked. There should be at least one named officer in all cities in Skyrim. With the exception of Aldis, almost all of these officers will be set Essential. So you won't be able to get their armor unless you steal it off of them.
+Last but not least, players inclined to thievery may be able to outright steal the pieces from named officers, with Security maxed out to 100 and the Perfect Touch perk unlocked. There should be at least one named officer in all cities in Skyrim, as well as the various military camps. With the exception of Aldis, almost all of these officers will be set Essential. So you won't be able to get their armor unless you steal it off of them.
 
 ## Credits
 

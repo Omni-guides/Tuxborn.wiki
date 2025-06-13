@@ -28,7 +28,8 @@ Other relevant links:
 
 ## Help and modding
 
-* [[Known quest-blocking bugs in Tuxborn]]
+* [[Known quest‐blocking bugs in Tuxborn]]
+* [[Modding Tuxborn and You]]
 
 ## Content and quests
 

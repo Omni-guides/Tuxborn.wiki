@@ -7,6 +7,7 @@
 ## Help and Modding
 
 * [[Known quest‐blocking bugs in Tuxborn]]
+* [[Making your own NPC Merge]]
 
 ## Content and quests
 

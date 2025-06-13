@@ -26,7 +26,7 @@ Other relevant links:
 * [[Save‐safe]]
 * [[Support settings changes]]
 
-## Help and modding
+## Help and Modding
 
 These pages cover general help topics, for known issues in Tuxborn as well as questions people often ask about certain types of modifications to the list.
 

@@ -2,6 +2,10 @@
 
 ***
 
+[[Known quest‐blocking bugs in Tuxborn]] | [[Modding Tuxborn and You]] | [[Making your own NPC Merge]] | [[Replacing CS with ENB]]
+
+***
+
 **Content and quests:** [[Additional player resources]] | [[Armor and weapons available in Tuxborn]] | [[Followers available in Tuxborn]] | [[How to start various quests in Tuxborn ]] | [[Known quest‐blocking bugs in Tuxborn]] | [[Locations and quests to avoid as a low level character]] | [[Player homes available in Tuxborn]] | [[Spells available in Tuxborn]] | [[Starting recommendations for character generation]] | [[What to do first in Tuxborn]]
 
 ***

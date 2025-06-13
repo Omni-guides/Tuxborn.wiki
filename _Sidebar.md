@@ -4,7 +4,7 @@
 * [[Save‐safe]]
 * [[Support settings changes]]
 
-## Help and Tips
+## Help and Modding
 
 * [[Known quest‐blocking bugs in Tuxborn]]
 

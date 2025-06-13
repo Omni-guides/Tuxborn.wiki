@@ -72,6 +72,12 @@ Those are _not_ the equivalent of soul gems. You can use four of those to open t
 
 You'll see several short decorative pillars in various places around Faceted Stones, with a sun decoration on top. These are Auriel's Boxes. Opening them with four Falmer paragons will have random results. You can get randomly selected loot, but you can _also_ catch a disease off of them. This is another reason to stock up on Cure Disease potions before you start the mod!
 
+## "What are the statuettes I keep finding?"
+
+These will give you a single increase to a randomly selected skill, so they are useful to pick up. There are a number of these scattered around Carved Brink's playspace, so be on the lookout for them.
+
+You should be able to sell them later once you've gotten the random skill bump off of each one.
+
 ## "Why don't the Blacksmith's and Enchanter's Powders actually fortify Smithing and Enchanting?"
 
 Because of the Simonrim mods in our load order. The buffs granted by these powders have been patched to align with the removal of Smithing and Enchanting buffs from almost all sources. The patch just didn't happen to rename the powders in question.

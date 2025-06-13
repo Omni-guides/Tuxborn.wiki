@@ -193,3 +193,4 @@ Thanks to the following users on #txbn-general for content on this page:
 * Ugo for pointing out that you can drop a filled soul gem to empty it out
 * Moofen for giving us the heads up about the Reddit link with the SSEDisplayTweaks.ini fix for FrameGen
 * skype, LandD, and jbuggydroid for helping with FrameGen testing
+* Gully, for the question about subtitles behavior

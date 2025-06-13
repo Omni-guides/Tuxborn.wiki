@@ -30,7 +30,8 @@ Other relevant links:
 
 * [[Known quest‐blocking bugs in Tuxborn]]
 * [[Modding Tuxborn and You]]
-* [[Making Your Own NPC Merge]]
+* [[Making your own NPC Merge]]
+* [[Replacing CS with ENB]]
 
 ## Content and quests
 

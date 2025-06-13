@@ -26,6 +26,10 @@ Other relevant links:
 * [[Save‐safe]]
 * [[Support settings changes]]
 
+## Help and modding
+
+* [[Known quest-blocking bugs in Tuxborn]]
+
 ## Content and quests
 
 These pages cover some topics of interest for once your playthrough has started.

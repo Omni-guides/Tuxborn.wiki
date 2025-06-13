@@ -30,6 +30,7 @@ Other relevant links:
 
 * [[Known quest‐blocking bugs in Tuxborn]]
 * [[Modding Tuxborn and You]]
+* [[Making Your Own NPC Merge]]
 
 ## Content and quests
 

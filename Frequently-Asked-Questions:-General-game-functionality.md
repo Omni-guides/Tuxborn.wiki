@@ -180,6 +180,12 @@ Players who want to try this, we again emphasize that this is _experimental_, so
 
 Reference link: [Reddit post that mentioned the fix for SSEDisplayTweaks.ini](https://www.reddit.com/r/skyrimmods/comments/1jm2ghh/getting_a_black_screen_when_using_community/)
 
+## "I have subtitles turned off in the game. Why am I still seeing subtitles?"
+
+We're running the [Subtitles](https://www.nexusmods.com/skyrimspecialedition/mods/113214) mod, which still shows subtitles in situations where multiple people are speaking at the same time. For example, you might see subtitles pop up if you're walking through a city market and all the vendors are calling out their pitches for their wares. Or, if you're running multiple followers and they fire off their random chat lines at the same time.
+
+If you have subtitles otherwise off, however, they should stay off outside of those specific types of situations. If you do see subtitles in other situations, do please report it to #txbn-support so we can have a look at the problem.
+
 ## Credits
 
 Thanks to the following users on #txbn-general for content on this page:

@@ -4,13 +4,16 @@
 * [[Save‐safe]]
 * [[Support settings changes]]
 
+## Help and Tips
+
+* [[Known quest‐blocking bugs in Tuxborn]]
+
 ## Content and quests
 
 * [[Additional player resources]]
 * [[Armor and weapons available in Tuxborn]]
 * [[Followers available in Tuxborn]]
 * [[How to start various quests in Tuxborn]]
-* [[Known quest‐blocking bugs in Tuxborn]]
 * [[Locations and quests to avoid as a low-level character]]
 * [[Player homes available in Tuxborn]]
 * [[Spells available in Tuxborn]]

@@ -84,9 +84,7 @@ Because of the Simonrim mods in our load order. The buffs granted by these powde
 
 ## "Why isn't the Magic Mirror in the Abamath Residental District working?"
 
-The Magic Mirror was temporarily disabled for Tuxborn version 1.0 and the 1.0.1 hotfix. The reason for this is a RaceMenu issue we discovered, and which is covered in more depth on the [[Frequently Asked Questions: Character respec]] page.
-
-The Mirror should be back in the 1.1 and 1.1.1 builds.
+The Magic Mirror was temporarily disabled for Tuxborn version 1.0 and the 1.0.1 hotfix. The reason for this is a RaceMenu issue we discovered, and which is covered in more depth on the [[Frequently Asked Questions: Character respec]] page. We will be restoring its functionality in a forthcoming Tuxborn release.
 
 Anyone still playing on a 0.5.2 build should also be able to use the mirror.
 

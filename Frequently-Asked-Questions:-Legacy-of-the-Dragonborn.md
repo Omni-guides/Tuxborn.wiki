@@ -380,6 +380,29 @@ It's also possible that Valmir may spawn with one set or the other of the pieces
 
 Last but not least, players inclined to thievery may be able to outright steal the pieces from named officers, with Security maxed out to 100 and the Perfect Touch perk unlocked. There should be at least one named officer in all cities in Skyrim, as well as the various military camps. With the exception of Aldis, almost all of these officers will be set Essential. So you won't be able to get their armor unless you steal it off of them.
 
+## "How do I use the custom skill trees included in Legacy of the Dragonborn?"
+
+Three of the custom skill trees you'll see in the UI are for skill lines added by Legacy of the Dragonborn, as outlined [on their wiki page for Archaeology skills](https://legacy-of-the-dragonborn.fandom.com/wiki/Archaeology_Skills_(SSE)). The three skill lines in question are Excavation, Expedition, and Academia.
+
+As LOTD's wiki says, you gain perk points to advance these skills by either excavating a [dig site](https://legacy-of-the-dragonborn.fandom.com/wiki/Excavation_Sites), or constructing an object at any [Archaeology station](https://legacy-of-the-dragonborn.fandom.com/wiki/Archaeology_Station).
+
+LOTD's wiki page linked to above calls out what known mod dungeons will have sites as well, if the appropriate patches are installed. This includes both AE/CC content, as well as mods. The following AE/CC content and other mods should include excavation sites in our load order:
+
+* Clockwork
+* Champion's Rest (Umbra)
+* Falskaar
+* Gray Cowl of Nocturnal
+* Helgen Reborn
+* Konahrik's Accoutrements
+* Moon and Star
+* Runoff Caverns (for the Forgotten Seasons AE/CC quest)
+
+When you get 5 Archaeology points, you will gain a new perk point to spend on any of the three skill trees. You should be able to do so via the following means:
+
+* The Archaeology tab of the main LOTD MCM
+* The booklets on the table in the main room of the Explorers Society guildhall
+* The Custom Skills icon on the main UI, which appears to the right of the Skills icon
+
 ## Credits
 
 Many thanks to the following players on #txbn-general for contributions to this page:

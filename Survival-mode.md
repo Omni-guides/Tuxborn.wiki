@@ -19,7 +19,7 @@ Read up on these if you want some information in advance to plan your Survival M
 
 Fast travel is not turned off by default in Survival Mode in our load order. It _is_ possible to turn it off, in the appropriate INI file.
 
-However, we very strongly recommend you do _not_ turn off fast travel. If you do, it will break the Dev Aveza in Legacy of the Dragonborn, which relies on fast travel being active in order to work.
+However, we very strongly recommend you do _not_ turn off fast travel. If you do, it will break the Dev Aveza in Legacy of the Dragonborn, which relies on fast travel being active in order to work. This is not an issue Tuxborn can fix, since it's a conflict of functionality between how LOTD handles the airship, and how Survival Mode Improved handles turning off fast travel.
 
 If and *only if* you don't actually care about running LOTD in general or getting the Dev Aveza in particular, and you _do_ care about having fast travel explicitly disabled, then the INI file you want is SurvivalModeImproved.ini under "Tuxborn - Settings". You can edit it in MO2 directly, or, edit it from your command line or file explorer at the following path:
 
@@ -31,3 +31,12 @@ Inside that file, the very first option is the one that toggles fast travel:
 
 But again: **DO NOT TOUCH THIS SETTING IF YOU WANT THE DEV AVEZA TO WORK.**
 
+## How to handle your travel without disabling fast travel
+
+Not disabling fast travel does present a problem for any players who might really want to run a no-fast-travel playthrough, we know! First and foremost, it does mean you'll need to simply develop the habit of not launching fast travel on your own.
+
+But fortunately, our load order does include some additional options to travel around the map, and to make doing so in Survival Mode less onerous. These options include:
+
+* Carriage drivers available in the smaller holds as well as the larger cities
+* Ferryboat operators on the largest bodies of water (Lake Honrich, Lake Ilinalta, etc.)
+* The Dev Aveza and the AHO, both of which not only serve as in-character means of transport, but also as mobile player homes, which could be hugely beneficial in a Survival Mode run

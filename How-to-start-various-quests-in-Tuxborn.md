@@ -230,3 +230,4 @@ When you reach level 10, you'll be met by a messenger who wants you to come to t
 Thank you to the following players on #txbn-general:
 
 * Arlemy, for bringing to my attention that the Thieves Guild Requirements mod wants you to steal one thing worth 250 septims, not 250 things
+* Kok0, for pointing out that you need to launch Way of the Voice in order to be able to run The Gray Cowl of Nocturnal

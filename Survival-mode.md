@@ -40,3 +40,4 @@ But fortunately, our load order does include some additional options to travel a
 * Carriage drivers available in the smaller holds as well as the larger cities
 * Ferryboat operators on the largest bodies of water (Lake Honrich, Lake Ilinalta, etc.)
 * The Dev Aveza and the AHO, both of which not only serve as in-character means of transport, but also as mobile player homes, which could be hugely beneficial in a Survival Mode run
+* Major DLC-sized mods that take you out of the main Skyrim worldspace generally will have in-character means to reach them, such as ships at the Solitude Docks, or wagons you can take to get to your target location (such as with Moonpath to Elsweyr, or Beyond Reach)

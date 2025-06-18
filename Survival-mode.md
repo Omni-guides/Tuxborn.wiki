@@ -11,6 +11,7 @@ The following mods are the ones of most interest in our load order for a Surviva
 * [Starfrost](https://www.nexusmods.com/skyrimspecialedition/mods/97536)
 * [Survival Mode Improved](https://www.nexusmods.com/skyrimspecialedition/mods/78244), which Starfrost is based off of
 * [Gourmet](https://www.nexusmods.com/skyrimspecialedition/mods/96876), the cooking overhaul, since food is of much greater importance in Survival Mode
+* [Blade and Blunt](https://www.nexusmods.com/skyrimspecialedition/mods/34549), because if you're running Survival Mode, Blade and Blunt's injury system will turn on
 
 Read up on these if you want some information in advance to plan your Survival Mode run.
 

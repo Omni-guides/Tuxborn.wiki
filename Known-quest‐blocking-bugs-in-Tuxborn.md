@@ -70,6 +70,20 @@ If this issue triggers for you, you should be able to get past it with this cons
 
 `setstage ccBGSSSE058_MiscQuest 40`
 
+## Legacy of the Dragonborn
+
+### Cannot talk to the Khajiit in Falkreath to launch Moonpath to Elsweyr
+
+We've had a couple of players report an issue with not being able to launch Moonpath to Elsweyr, even if they meet the known requirements for doing so (at least level 18, The Way of the Voice completed, 70+ displays). They were blocked by not being able to talk to either Verina or Ku'rana, by their wagon in Falkreath.
+
+If this happens to you, then try these steps to resolve:
+
+1. Wait for 24 hours in-game
+2. Save your game
+3. Relaunch
+
+This should hopefully make you able to talk to the Khajiit and successfully launch Moonpath.
+
 ## OLD FIXES, issues resolved in curent build or in a upcoming update 
 
 **Battle of the Champions quest doesn't start even if you meet our load order's requirements**

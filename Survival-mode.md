@@ -21,7 +21,7 @@ Fast travel is not turned off by default in Survival Mode in our load order. It 
 
 However, we very strongly recommend you do _not_ turn off fast travel. If you do, it will break the Dev Aveza in Legacy of the Dragonborn, which relies on fast travel being active in order to work.
 
-If you don't actually care about running LOTD in general or getting the Dev Aveza in particular, and you _do_ care about having fast travel explicitly disabled, then the INI file you want is SurvivalModeImproved.ini under "Tuxborn - Settings". You can edit it in MO2 directly, or, edit it from your command line or file explorer at the following path:
+If and *only if* you don't actually care about running LOTD in general or getting the Dev Aveza in particular, and you _do_ care about having fast travel explicitly disabled, then the INI file you want is SurvivalModeImproved.ini under "Tuxborn - Settings". You can edit it in MO2 directly, or, edit it from your command line or file explorer at the following path:
 
 `/mods/Tuxborn - Settings/SKSE/Plugins/SurvivalModeImproved.ini`
 
@@ -30,3 +30,4 @@ Inside that file, the very first option is the one that toggles fast travel:
 `bDisableFastTravel=0`
 
 But again: **DO NOT TOUCH THIS SETTING IF YOU WANT THE DEV AVEZA TO WORK.**
+

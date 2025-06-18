@@ -92,3 +92,4 @@ And even if you get Denstagmer's Ring, stock up on any and all Resist Fire potio
 Thanks to the following players on #txbn-general:
 
 * TSP, for the tip to get Denstagmer's Ring for the fire resistance, to prep for fighting Mirmulnir
+* Kok0, for pointing out that you need to run The Way of the Voice in order to be able to launch The Gray Cowl of Nocturnal

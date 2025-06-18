@@ -1,0 +1,5 @@
+## How to launch Survival Mode
+
+Our load order does not prompt you at the beginning of your game about whether you want to turn on Survival Mode, but that doesn't mean it's not available! The option to turn it on is still available in the main game settings, the same as in the vanilla Anniversary Edition.
+
+If you forget to turn on Survival Mode immediately as soon as you launch your playthrough, it should be safe for you to do so at any time. Take note, depending on what Alternate Start option you choose in chargen, it might be specifically wise to not turn on Survival Mode immediately! See the [Shipwrecked Off the Coast](https://github.com/Omni-guides/Tuxborn/wiki/Starting-recommendations-for-character-generation#shipwrecked-off-the-coast) section of the [[Starting recommendations for character generation page]] for details.

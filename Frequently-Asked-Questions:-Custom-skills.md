@@ -1,4 +1,4 @@
-This page covers information about how custom skill trees work in Tuxborn. These are the various additional skill trees you see in the game when you 
+This page covers information about how custom skill trees work in Tuxborn. These are the various additional skill trees you see in the game when you click on the Custom Skills icon in the UI, to the right of the Skills icon.
 
 ## Legacy of the Dragonborn skills
 

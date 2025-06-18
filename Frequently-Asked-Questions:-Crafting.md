@@ -51,14 +51,14 @@ This information can be considered spoilers. But for players who'd like the help
 | Vanilla Potion | Tuxborn Potion | Required Ingredients |
 | --- | --- | --- |
 | Damage Magicka Regen | Damage Armor | Bear Claws, Blue Mountain Flower, Chaurus Hunter Antennae, Human Heart, Nightshade, Spriggan Sap |
-| Damage Magicka Regen | Damage Weapon | Blue Butterfly Wing, Chokeberry, Hanging Moss |
+| Damage Magicka Regen | Damage Weapon | Blue Butterfly Wing, Chicken's Egg, Chokeberry, Hanging Moss |
 | **Damage Stamina** | Become Ethereal | Bone Meal, Giant's Toe, Rock Warbler Egg |
 | Damage Stamina Regen | Fortify Unarmed | Creep Cluster, Daedra Heart, Frost Mirriam, Juniper Berries |
 | Damage Stamina Regen | Fortify Shouts | Giant's Toe, Histcarp |
 | Fortify Enchanting | Fortify Sneak Attacks | Blue Butterfly Wing, Chaurus Hunter Antennae, Hagraven Claw, Snowberries, Spawn Ash, Spriggan Sap |
 | Fortify Heavy Armor | Muffle | Ice Wraith Teeth, Redwort Flower, Sabre Cat Tooth, White Cap |
 | Fortify Heavy Armor | Fortify Shouts | Goldfish |
-| Fortify Light Armor | Fortify Power Attacks | Luna Moth Wing, Skeever Tail |
+| Fortify Light Armor | Fortify Power Attacks | Ash Hopper Jelly, Luna Moth Wing, Skeever Tail |
 | Fortify Smithing | Fortify Armor Rating | Blisterwort, Glowing Mushroom |
 | Ravage Health | Calm | Eye of Sabre Cat, Jazbay Grapes, Silverside Perch, Skeever Tail |
 | Ravage Health | Fortify Unarmed | Gold Kanet |
@@ -66,8 +66,8 @@ This information can be considered spoilers. But for players who'd like the help
 | Ravage Stamina | Calm | Bone Meal, Jazbay Grapes, Skeever Tail | 
 | Ravage Stamina | Command | Bee, Deathbell, Spawn Ash |
 | **Resist Magic** | Fortify Armor Rating | TBD |
-| Slow | Burden | Large Antlers, Salt |
+| Slow | Burden | Large Antlers, Salt, Trama Root |
 | Slow | Fortify Speed | TBD |
 | **Weakness to Magic** | Reflect Damage | Creep Cluster, Dwarven Oil, Jazbay Grapes, Rock Warbler Egg, Salt Pile, Taproot |
-| **Weakness to Poison** | Fortify Speed | Bleeding Crown, Pine Thrush Egg |
+| **Weakness to Poison** | Fortify Speed | Bleeding Crown, Deathbell, Pine Thrush Egg |
 | **Weakness to Poison** | Fortify Unarmed | TBD |

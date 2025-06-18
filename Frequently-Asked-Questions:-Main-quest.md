@@ -4,6 +4,7 @@ Technically, yes. But be aware that several of our mods actively expect you to b
 
 Content known to expect you to be the Dragonborn, and to have played at least up through The Way of the Voice, includes:
 
+* The Gray Cowl of Nocturnal
 * Legacy of the Dragonborn. You do not need to launch the main quest in order to launch LOTD in general, but you do need to play through The Way of the Voice as a requirement for getting the airship Dev Aveza, as well as for running the quest Shattered Legacy
 * Midwood Isle
 * Tools of Kagrenac

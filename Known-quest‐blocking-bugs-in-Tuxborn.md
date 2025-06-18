@@ -123,3 +123,4 @@ Thanks to the following players on #txbn-general:
 * locoron for additional detective work on the Daumbra mod problem
 * Kyaralys for reporting the issue with the Companions quests
 * Vengerq for reporting the issue with the Battle of the Champions quest
+* Millie for the tip about the workaround to unblock talking to the Khajiit for Moonpath to Elsweyr

@@ -132,7 +132,13 @@ Final note: the enchanted items worn by the Orc you kill as part of this quest a
 
 ## The Gray Cowl of Nocturnal
 
-The only requirement to start this mod is that you have to steal something. Once you do, you will get a vision of a place you need to go to.
+The following requirements must be met to launch The Gray Cowl of Nocturnal:
+
+* You must complete The Way of the Voice in the main quest
+* You must be at least level 10
+* You must steal or pickpocket something
+
+Once all of these requirements are met, you should get a vision of a place you need to go to.
 
 This mod may or may not interest you depending on whether you plan to play a thief. If you _are_ planning to play a thief, then you will meet the requirements to start this mod anyway, as you need to do some preliminary theft in order to get Brynjolf to pay attention to you and launch the Thieves Guild main quest.
 

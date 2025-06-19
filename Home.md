@@ -47,6 +47,7 @@ These pages cover some topicrs of interest for once your playthrough has started
 * [[Player homes available in Tuxborn]]
 * [[Spells available in Tuxborn]]
 * [[Starting recommendations for character generation]]
+* [[Survival mode]]
 * [[What to do first in Tuxborn]]
 
 ## Frequently asked questions

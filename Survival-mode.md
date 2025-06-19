@@ -47,3 +47,23 @@ But fortunately, our load order does include some additional options to travel a
     * Wagons you can take to get to your target location (Moonpath to Elsweyr, Beyond Reach)
     * Portal (such as with Gray Cowl of Nocturnal)
     * Transport machine to go back and forth between Clockwork Castle and major Skyrim locations, once you finish the Clockwork mod
+
+## Camping in Survival Mode
+
+Tuxborn does not include a standalone camping mod, but we do have a couple of options to consider if you want to plan to camp in Survival Mode, especially if you're doing a no-fast-travel run and you haven't acquired either the airship or the AHO yet.
+
+### AE Camping
+
+The Camping content of the Anniversary Edition is still available. This lets you create a set of Camping Supplies at any forge, with a piece of leather and three pieces of firewood. Using any set of Camping Supplies will create a small campsite for you, including a campfire, a crate to sit on, and a lean-to with a bedroll to sleep in.
+
+However, there are three things to be aware of when making Camping Supplies. 
+
+1. Each set of Camping Supplies is good for only one use. You will have to keep making new ones to create different places to camp.
+2. A camp made with Camping Supplies will persist until you either explicitly break camp, _or_ use a different set of Camping Supplies to camp someplace else, in which case your previous camp will despawn.
+3. Camping Supplies are _heavy_. Be mindful of this in Survival Mode since your carry weight will be nerfed.
+
+### Rains' Shelter
+
+Rains' Shelter is the superior choice for camping, with or without Survival Mode active. This is an item available via Legacy of the Dragonborn, and you don't even have to launch LOTD beforehand if you know where to look. 
+
+See [this section](https://github.com/Omni-guides/Tuxborn/wiki/Frequently-Asked-Questions:-Legacy-of-the-Dragonborn#rains-shelter) of the [[Frequently Asked Questions: Legacy of the Dragonborn]] page for details.

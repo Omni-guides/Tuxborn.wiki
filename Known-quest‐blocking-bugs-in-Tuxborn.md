@@ -88,13 +88,15 @@ This should hopefully make you able to talk to the Khajiit and successfully laun
 
 ### Blocked while running Fixing the Transmuter quest in The Midden - Expanded
 
+This is _not_ a guaranteed repro, since this reproed in 0.5.2 and so far has _not_ reproed in 1.1.1 in our testing. But noting it in here in case any player sees it. If anyone does repro this in Tuxborn's current build, please report it to #txbn-support.
+
 Once you acquire the Arcane Grotto in the mod The Midden - Expanded, there's a side quest you can run involving fixing a transmuter machine located in one of that home's rooms. It will expect you to find the door into the basement of the Winterhold Astronomy Tower, a door which you can locate just to the west of the bridge that leads up to the college.
 
-However, partway through, you may find that the trail goes cold. Casting the Clairvoyance spell will lead you into a chamber with a couple of upright draugr sarcophagi set into the icy wall, to the left of a low shelf. The spell's path will point straight at the sarcophagus to the immediate left of the shelf, but there will be no way to activate this sarcophagus.
+However, partway through, this possible bug may come into play. If it does, what will happen is that the trail goes cold. Casting the Clairvoyance spell will lead you into a chamber with a couple of upright draugr sarcophagi set into the icy wall, to the left of a low shelf. The spell's path will point straight at the sarcophagus to the immediate left of the shelf, but there will be no way to activate this sarcophagus.
 
 [This YouTube video](https://www.youtube.com/watch?v=_mEfZaL0Y3U) shows, at about seven minutes in, what's _supposed_ to happen: the sarcophagus should fall open on its own, and the draugr it contains should try to attack you.
 
-If this does not happen, you will likely not be able to activate the sarcophagus on your own. This workaround should unblock you:
+If the bug occurs, and the sarcophagus doesn't open, then you'll be blocked from proceeding since you _do_ have to go through that sarcophagus to get to the next area for the quest. This workaround should unblock you:
 
 1. Stand in front of the sarcophagus and open up the console
 2. Click on the center of the sarcophagus lid to make sure it's the active object for console commands

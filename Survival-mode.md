@@ -41,4 +41,9 @@ But fortunately, our load order does include some additional options to travel a
 * Ferryboat operators on the largest bodies of water (Lake Honrich, Lake Ilinalta, Sea of Ghosts, etc.)
 * Gjalund Salt-Sage's ship the Northern Maiden is still available to take you to Solstheim
 * The Dev Aveza and the AHO, both of which not only serve as in-character means of transport, but also as mobile player homes, which could be hugely beneficial in a Survival Mode run
-* Major DLC-sized mods that take you out of the main Skyrim worldspace generally will have in-character means to reach them, such as ships at the Solitude Docks, or wagons you can take to get to your target location (such as with Moonpath to Elsweyr, or Beyond Reach), or a relevant portal (such as with Gray Cowl of Nocturnal)
+* In Legacy of the Dragonborn, one of the customization options you can buy for the Safehouse is a [Teleporter](https://legacy-of-the-dragonborn.fandom.com/wiki/Safehouse_Teleporter) that will let you immediately teleport to any other city in Skyrim besides Solitude
+* Major DLC-sized mods that take you out of the main Skyrim worldspace generally will have in-character means to reach them:
+    * Ships at the Solitude Docks (Wyrmstooth, Midwood Isle)
+    * Wagons you can take to get to your target location (Moonpath to Elsweyr, Beyond Reach)
+    * Portal (such as with Gray Cowl of Nocturnal)
+    * Transport machine to go back and forth between Clockwork Castle and major Skyrim locations, once you finish the Clockwork mod

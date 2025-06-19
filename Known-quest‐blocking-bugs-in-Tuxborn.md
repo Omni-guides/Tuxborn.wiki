@@ -84,7 +84,7 @@ If this happens to you, then try these steps to resolve:
 
 This should hopefully make you able to talk to the Khajiit and successfully launch Moonpath.
 
-## Mod bugs
+## Other mods
 
 ### Blocked while running Fixing the Transmuter quest in The Midden - Expanded
 

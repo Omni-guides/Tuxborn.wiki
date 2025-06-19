@@ -1,6 +1,6 @@
 This page covers the Shades of Mortality mod in Tuxborn's load order in depth, since this one gets a lot of attention.
 
-## !!! Current known issue for Shades of Mortality in version 1.1 of Tuxborn (fixed in version 1.1.1) !!!
+## ‼️ Current known issue for Shades of Mortality in version 1.1 of Tuxborn (fixed in version 1.1.1) ‼️
 
 We have a known issue with Shades of Mortality not working correctly in the Tuxborn 1.1 build. Players have reported that even with Shades active, they're still dying directly after briefly being in the ghost state.
 

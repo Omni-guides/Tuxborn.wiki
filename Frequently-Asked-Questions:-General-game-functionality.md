@@ -103,6 +103,8 @@ This is a known issue, and can basically happen with anything you'd normally int
 
 Fortunately, there is an easy workaround. Unsheathe your spells/weapons (whatever you have wielded), and then sheathe again. You may need to do this a couple of times, and you may find it works better if you temporarily look away from whatever you were trying to interact with.
 
+If simply unsheathing and then sheathing doesn't work for you, you may need to try to swinging your melee weapon either through the air, _or_ at the thing you're trying to interact with. (We do not, however, recommend hitting a carriage driver.)
+
 ## "How can I change between first and third person view?"
 
 If you are playing on a non-BFCO profile, standard Skyrim functionality should work for this. If you are playing on a PC and using a keyboard and mouse, that means your F key. If you play with a controller on PC, or are playing on a Steam Deck or any other handheld device, click your right thumbstick.

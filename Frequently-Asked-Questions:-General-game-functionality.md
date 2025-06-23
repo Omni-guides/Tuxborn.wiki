@@ -188,6 +188,15 @@ We're running the [Subtitles](https://www.nexusmods.com/skyrimspecialedition/mod
 
 If you have subtitles otherwise off, however, they should stay off outside of those specific types of situations. If you do see subtitles in other situations, do please report it to #txbn-support so we can have a look at the problem.
 
+## "Can I still make a skill Legendary in Tuxborn?"
+
+Yes. However, note that given how the Experience and Static Skill Leveling mods work, the ability to make a skill Legendary is less useful in Tuxborn than it is in regular Skyrim.
+
+Also note if you play on a handheld, or if you play on PC with a controller, you will probably trigger a known issue in PC builds of Skyrim involving not being able to make a skill Legendary with controller buttons. Even though the UI will ask you to hit a button, that button will not work. The underlying code appears to expect you to use the keyboard, regardless of what the UI says. So the workaround for this is to use the spacebar instead, which still works. Handheld players should solve this problem by either of these two options:
+
+* Having a Bluetooth keyboard handy to connect with your device, via USB or Bluetooth
+* Mapping the spacebar to an available button or radial menu
+
 ## Credits
 
 Thanks to the following users on #txbn-general for content on this page:

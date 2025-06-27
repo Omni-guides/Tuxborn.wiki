@@ -12,7 +12,7 @@ User Kok0 has kindly created a very thorough spreadsheet players can use to trac
 
 > But the list is already complete with all the mods that have displays in the museum and are included in the New Content of the modlist
 
-Koko's spreadsheet is available via Google Docs [at this link](https://docs.google.com/spreadsheets/d/1iiztDhk008Wz1v8O57g0qFppR6FJ9Ky_SaxZrP4J7Sc/edit?gid=2051322462#gid=2051322462). Enjoy!
+Koko's spreadsheet is available via Google Docs [at this link](https://docs.google.com/spreadsheets/d/1HzoB06GWpWGvLCa3qLuvxmsM4Q5IZp-GYvYIKLLCM1A/edit?usp=sharing). Enjoy!
 
 ## Credits
 

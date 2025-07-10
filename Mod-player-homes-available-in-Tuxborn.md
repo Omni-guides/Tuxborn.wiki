@@ -8,6 +8,7 @@ Here are the player homes confirmed available in mods in the Tuxborn load order.
 
 * The Safehouse, the Dev Aveza, Karagas' Tower, the Explorer's Society Outposts, and Rains' Shelter - Legacy of the Dragonborn
 * The AHO and/or Hla Fang (depending on your plot choices) - Project AHO
+* The Asylum - Identity Crisis
 * Arcane Grotto - The Midden - Expanded
 * Clockwork Castle - Clockwork
 * Fort Valus - Wyrmstooth
@@ -15,7 +16,6 @@ Here are the player homes confirmed available in mods in the Tuxborn load order.
 * Greenmore Manor - Beyond Reach
 * Horndew Lodge - Falskaar
 * House of the Arcane Arts - Carved Brink
-* Identity Crisis - In mod of same name
 * Krovaxis - In mod of same name
 * Shanta Filibb - The Gray Cowl of Nocturnal - 10th anniversary
 * Shadowdrift Estate - Warden of the Coast
@@ -64,6 +64,10 @@ Hla Fang is a house in Sadrith Kegran, the primary setting where Project AHO tak
 Project AHO does not really give you any serious reason to return to Sadrith Kegran once its plot is done. So whether it's worth it to pay the 20,000 gold to get the house is very much a matter of your opinion of the ending of the plot, how kindly disposed you are to the leaders of the settlement, and whether you're enough of a completist player to want every single house in the game!
 
 ## Other mod homes
+
+### The Asylum
+
+Details TBD, as I have yet to play that portion of Tuxborn.
 
 ### The Arcane Grotto
 
@@ -117,10 +121,6 @@ We have had issues with the Falskaar worldspace being buggy, with issues with mi
 
 More on this house on the [[Frequently Asked Questions: Carved Brink]] page.
 
-### Identity Crisis home
-
-Details TBD, as I have yet to play that portion of Tuxborn.
-
 ### Krovaxis
 
 More details TBD, but, briefly: this player home is very remote, in Winterhold. And will probably not be appropriate as a home base unless you are explicitly playing a vampire, and/or a follower of Molag Bal.
@@ -160,6 +160,3 @@ Many thanks to the following users on the #txbn-general Discord channel:
 * kennyloggins for initiating the original thread on #txbn-general where I originally posted most of this information
 * LilBeee for additional information about Greenmore Manor, for pointing out the player home available in The Gray Cowl of Nocturnal - 10th anniversary, and for reporting in on Shadowdrift Estate
 * locoron for the tip about Rains' Shelter existing in the world prior to beginning LOTD
-* Kok0 for the additional details about Gallows Hall
-
-Also, credit to the UESP, Legacy of the Dragonborn wiki, and the TES Mods wiki for their content linked to here.

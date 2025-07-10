@@ -67,7 +67,11 @@ Project AHO does not really give you any serious reason to return to Sadrith Keg
 
 ### The Asylum
 
-Details TBD, as I have yet to play that portion of Tuxborn.
+The Asylum is the player home you can get as part of playing the Identity Crisis mod. As you might guess from the name, the mod centers on Sheogorath, and the house is appropriately themed. It uses a bunch of the same assets as the dungeon in the Saints and Seducers Creation, so if you've played that as part of the Anniversary Edition, the Asylum will probably look familiar. It is located northeast of Windhelm, at the Abandoned Stable.
+
+You will be given a quest objective to obtain the house, but other things you'll need to do to complete the mod must be discovered via player exploration.
+
+The house comes with all crafting stations, and an assortment of storage chests and mannequins. Portals can be opened from the house back to Skyrim, and you will be expected to open the portals as part of completing the mod. A fourth custom one can also be added for a non-monetary price, which you will need to discover as part of the mod as well.
 
 ### The Arcane Grotto
 
@@ -160,3 +164,4 @@ Many thanks to the following users on the #txbn-general Discord channel:
 * kennyloggins for initiating the original thread on #txbn-general where I originally posted most of this information
 * LilBeee for additional information about Greenmore Manor, for pointing out the player home available in The Gray Cowl of Nocturnal - 10th anniversary, and for reporting in on Shadowdrift Estate
 * locoron for the tip about Rains' Shelter existing in the world prior to beginning LOTD
+* Kok0 for information about the Asylum, 

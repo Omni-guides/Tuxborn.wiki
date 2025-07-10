@@ -20,6 +20,7 @@ Here are the player homes confirmed available in mods in the Tuxborn load order.
 * Shanta Filibb - The Gray Cowl of Nocturnal - 10th anniversary
 * Shadowdrift Estate - Warden of the Coast
 * Tenmar Forest Hideout - Moonpath to Elsweyr
+* The Tower of Eyes - Waking Nightmare
 * White Pine Lodge - Beyond Skyrim - Bruma
 
 ## More on Legacy of the Dragonborn homes
@@ -149,6 +150,20 @@ However, VERY IMPORTANT CAVEAT: it is not possible to return to the Moonpath wor
 
 Because of this, the Hideout is not really a good candidate for a player home base. And since you _can't_ go back to the space once you're done with the mod's plot, be aware that there are two items at the hideout that are displayable in the Legacy of the Dragonborn museum: Kordir's Skooma and Firebrand Wine. You should make sure to grab these items while you're there.
 
+### The Tower of Eyes
+
+This is the home you can get as part of running the Waking Nightmare mod. It's located in the Underkeep in the Ratway, next to Shadowfoot Sanctum. However, this house's theme is Vaermina. Which would suit a Dragonborn who explicitly follows that Daedric Prince, but any Dragonborn that does _not_ may not find this the most suitable abode to acquire. As always, YMMV.
+
+The design of the house is vertically oriented, suiting its name.
+
+Amenities the house offers include:
+
+* Access from anywhere via spell
+* An unlockable merchant at the entrance if you perform a ritual involving a black soul gem, hagraven feathers, and a bone hawk skull
+* A brazier at the very bottom of the house that can grant you temporary fortifications to a selected school of magic, which requires the Skull of Corruption to activate
+* A Pool of Reflection, which grants you aetherial access to the various Jarls' palaces, and which even lets you fight the Jarls
+* A full suite of crafting stations, and assorted containers
+
 ### White Pine Lodge
 
 White Pine Lodge is the player home available in the worldspace for Beyond Skyrim - Bruma. You have to play all of the main Bruma plot before you get permission to buy the house. But once you get that permission, acquisition and furnishing is similar to Breezehome in Whiterun, in that you pay gold to the city steward for it.
@@ -164,4 +179,4 @@ Many thanks to the following users on the #txbn-general Discord channel:
 * kennyloggins for initiating the original thread on #txbn-general where I originally posted most of this information
 * LilBeee for additional information about Greenmore Manor, for pointing out the player home available in The Gray Cowl of Nocturnal - 10th anniversary, and for reporting in on Shadowdrift Estate
 * locoron for the tip about Rains' Shelter existing in the world prior to beginning LOTD
-* Kok0 for information about the Asylum, 
+* Kok0 for information about the Asylum, the Tower of Eyes

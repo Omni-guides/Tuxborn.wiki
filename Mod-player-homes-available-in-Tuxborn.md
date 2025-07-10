@@ -1,6 +1,6 @@
 # Overview
 
-If your Dragonborn is hunting for a place to call home, and you're specifically interested in the player homes added by the mods in Tuxborn's load order, this is the page to go over those. If you want to look up info about the vanilla/AE homes, look at the [[Vanilla player homes in Tuxborn]] page instead.
+If your Dragonborn is hunting for a place to call home, and you're specifically interested in the player homes added by the mods in Tuxborn's load order, this is the page to go over those. If you want to look up info about the vanilla/AE homes, look at the [[Vanilla player homes available in Tuxborn]] page instead.
 
 ## Mod homes
 

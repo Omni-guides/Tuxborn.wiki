@@ -146,3 +146,11 @@ _Great_ vibe if you're playing a thief, the hidden loot chamber is fantastic. Al
 #### Tundra Homestead
 
 Very pretty and cozy, but also very optional if you already have Breezehome in Whiterun. Storage for weapons and armor is not as extensive as other AE homes.
+
+## Credits
+
+Many thanks to the following players from the #txbn-general channel for contributions to this info:
+
+* Kok0 for the additional details about Gallows Hall
+
+Also, credit to the UESP for their content linked to here.

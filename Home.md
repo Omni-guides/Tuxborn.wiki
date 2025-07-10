@@ -44,10 +44,11 @@ These pages cover some topicrs of interest for once your playthrough has started
 * [[Followers available in Tuxborn]]
 * [[How to start various quests in Tuxborn]]
 * [[Locations and quests to avoid as a low level character]]
-* [[Player homes available in Tuxborn]]
+* [[Mod player homes available in Tuxborn]]
 * [[Spells available in Tuxborn]]
 * [[Starting recommendations for character generation]]
 * [[Survival mode]]
+* [[Vanilla player homes available in Tuxborn]]
 * [[What to do first in Tuxborn]]
 
 ## Frequently asked questions

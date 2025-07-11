@@ -130,6 +130,19 @@ More on this house on the [[Frequently Asked Questions: Carved Brink]] page.
 
 More details TBD, but, briefly: this player home is very remote, in Winterhold. And will probably not be appropriate as a home base unless you are explicitly playing a vampire, and/or a follower of Molag Bal.
 
+If you're game to try it, you will get a marker and quest objective leading to this house after you complete the House of Horrors quest.
+
+Once you unlock the Stone of Reprisal, the house is yours. 
+
+As per the [mod's page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/34750), it has the following features:
+
+* The vampire Elder Saaruk will inflict the player with Sanguinare Vampiris should they desire (Note: I made the decision NOT to include a Vampire Lord option to avoid conflicts with the Dawnguard DLC).
+* Unwholesome Flesh will allow the enterprising vampire to feed without end.
+* The Stone of Reprisal will allow the player to travel between the Riften and Solitude Halls of the Dead and back again.
+* 3 custom storage containers (Cabinet of Curiosities, Embalming Station, and Ancient Weapon Cache) as well as 3 burial urns.
+* 4 mannequins, 4 bookcases, 8 weapon racks, 1 bed (the Shrine Tender's Repose)
+* All vanilla crafting including a custom smelter, enchanting table, and alchemy lab (Furnace, Shrine of Molag Bal, and Antiquitous Research)
+
 ### Shanta Filibb
 
 This is the player home available in the 10th anniversary edition of The Gray Cowl of Nocturnal, which Tuxborn includes in its load order. It has a selection of upgrades you can purchase for it at the emporium in Ben Arai, including an armory, smithing stations, and an enchanting station. The basement includes several mannequins and weapons racks. Design-wise, it has a mostly outdoor focus, though this can be problematic when sandstorms come in!

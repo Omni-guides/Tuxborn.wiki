@@ -128,7 +128,7 @@ More on this house on the [[Frequently Asked Questions: Carved Brink]] page.
 
 ### Krovaxis
 
-More details TBD, but, briefly: this player home is very remote, in Winterhold. And will probably not be appropriate as a home base unless you are explicitly playing a vampire, and/or a follower of Molag Bal.
+This player home is very remote, in Winterhold. And will probably not be appropriate as a home base unless you are explicitly playing a vampire, and/or a follower of Molag Bal.
 
 If you're game to try it, you will get a marker and quest objective leading to this house after you complete the House of Horrors quest.
 

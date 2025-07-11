@@ -8,6 +8,7 @@ Here are the player homes confirmed available in mods in the Tuxborn load order.
 
 * The Safehouse, the Dev Aveza, Karagas' Tower, the Explorer's Society Outposts, and Rains' Shelter - Legacy of the Dragonborn
 * The AHO and/or Hla Fang (depending on your plot choices) - Project AHO
+* The Annals - Tsatampra Xiros
 * The Asylum - Identity Crisis
 * Arcane Grotto - The Midden - Expanded
 * Clockwork Castle - Clockwork
@@ -65,6 +66,20 @@ Hla Fang is a house in Sadrith Kegran, the primary setting where Project AHO tak
 Project AHO does not really give you any serious reason to return to Sadrith Kegran once its plot is done. So whether it's worth it to pay the 20,000 gold to get the house is very much a matter of your opinion of the ending of the plot, how kindly disposed you are to the leaders of the settlement, and whether you're enough of a completist player to want every single house in the game!
 
 ## Other mod homes
+
+### The Annals
+
+The Annals is a section of Apocrypha that you can claim as part of running the Tsatampra Xiros mod. 
+
+It includes the following features:
+
+* The Antiquarian, a sort of mini-Hermaeus-Mora you can summon to guard the Annals
+* A spell that teleports you to the Annals and back
+* A Lurker familiar
+* A Seeker familiar
+* If and only if you have the Oghma Infinium, you can get a +5 skill buff to either the Warrior, Thief, or Mage skills, and can swap which buffs you get around
+
+Finding the Annals and kicking off the mod happens at the Derelict Shanty overlooking the Sea of Ghosts.
 
 ### The Asylum
 
@@ -192,4 +207,4 @@ Many thanks to the following users on the #txbn-general Discord channel:
 * kennyloggins for initiating the original thread on #txbn-general where I originally posted most of this information
 * LilBeee for additional information about Greenmore Manor, for pointing out the player home available in The Gray Cowl of Nocturnal - 10th anniversary, and for reporting in on Shadowdrift Estate
 * locoron for the tip about Rains' Shelter existing in the world prior to beginning LOTD
-* Kok0 for information about the Asylum, the Tower of Eyes
+* Kok0 for information about the Asylum, the Tower of Eyes, Krovaxis, and the Annals

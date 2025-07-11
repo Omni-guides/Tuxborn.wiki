@@ -60,13 +60,13 @@ This information can be considered spoilers. But for players who'd like the help
 | Fortify Heavy Armor | Fortify Shouts | Goldfish |
 | Fortify Light Armor | Fortify Power Attacks | Ash Hopper Jelly, Luna Moth Wing, Skeever Tail |
 | Fortify Smithing | Fortify Armor Rating | Blisterwort, Glowing Mushroom |
-| Ravage Health | Calm | Eye of Sabre Cat, Jazbay Grapes, Silverside Perch, Skeever Tail |
+| Ravage Health | Calm | Eye of Sabre Cat, Jazbay Grapes, Scathecraw, Silverside Perch, Skeever Tail |
 | Ravage Health | Fortify Unarmed | Gold Kanet |
-| Ravage Magicka | Silence | Frost Mirriam, Orange Dartwing, Lavender, Spawn Ash |
-| Ravage Stamina | Calm | Bone Meal, Jazbay Grapes, Skeever Tail | 
-| Ravage Stamina | Command | Bee, Deathbell, Spawn Ash |
+| Ravage Magicka | Silence | Frost Mirriam, Orange Dartwing, Lavender, Scathecraw, Spawn Ash, White Cap |
+| Ravage Stamina | Calm | Bone Meal, Jazbay Grapes, Scathecraw, Silverside Perch, Skeever Tail | 
+| Ravage Stamina | Command | Bee, Berit's Ashes, Deathbell, Scathecraw, Spawn Ash |
 | **Resist Magic** | Fortify Armor Rating | TBD |
-| Slow | Burden | Large Antlers, Salt, Trama Root |
+| Slow | Burden | Large Antlers, River Betty, Salt, Trama Root |
 | Slow | Fortify Speed | TBD |
 | **Weakness to Magic** | Reflect Damage | Creep Cluster, Dwarven Oil, Jazbay Grapes, Rock Warbler Egg, Salt Pile, Taproot |
 | **Weakness to Poison** | Fortify Speed | Bleeding Crown, Deathbell, Pine Thrush Egg |

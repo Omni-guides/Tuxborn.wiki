@@ -56,7 +56,7 @@ This information can be considered spoilers. But for players who'd like the help
 | Damage Stamina Regen | Fortify Unarmed | Creep Cluster, Daedra Heart, Frost Mirriam, Juniper Berries |
 | Damage Stamina Regen | Fortify Shouts | Giant's Toe, Histcarp |
 | Fortify Enchanting | Fortify Sneak Attacks | Blue Butterfly Wing, Chaurus Hunter Antennae, Hagraven Claw, Snowberries, Spawn Ash, Spriggan Sap |
-| Fortify Heavy Armor | Muffle | Ice Wraith Teeth, Redwort Flower, Sabre Cat Tooth, White Cap |
+| Fortify Heavy Armor | Muffle | Ice Wraith Teeth, Redwort Flower, Sabre Cat Tooth, Thistle Branch, White Cap |
 | Fortify Heavy Armor | Fortify Shouts | Goldfish |
 | Fortify Light Armor | Fortify Power Attacks | Ash Hopper Jelly, Luna Moth Wing, Skeever Tail |
 | Fortify Smithing | Fortify Armor Rating | Blisterwort, Glowing Mushroom |
@@ -64,7 +64,7 @@ This information can be considered spoilers. But for players who'd like the help
 | Ravage Health | Fortify Unarmed | Gold Kanet |
 | Ravage Magicka | Silence | Frost Mirriam, Orange Dartwing, Lavender, Scathecraw, Spawn Ash, White Cap |
 | Ravage Stamina | Calm | Bone Meal, Jazbay Grapes, Scathecraw, Silverside Perch, Skeever Tail | 
-| Ravage Stamina | Command | Bee, Berit's Ashes, Deathbell, Scathecraw, Spawn Ash |
+| Ravage Stamina | Command | Bee, Berit's Ashes, Deathbell, Scathecraw, Spawn Ash, Thistle Branch |
 | **Resist Magic** | Fortify Armor Rating | TBD |
 | Slow | Burden | Large Antlers, River Betty, Salt, Trama Root |
 | Slow | Fortify Speed | TBD |

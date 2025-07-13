@@ -89,9 +89,15 @@ You may wish to periodically check this folder and clean out any screenshots you
 
 ## "Are there any reasons to use standard Steam functionality for screenshots instead of Photo Mode for all of them?"
 
-If sharing your screenshots up on Steam's website is important to you, then you may wish to stick to the standard Steam method, F12. Or, if you're on a Steam Deck, the Steam + R1 combo. Only with standard Steam functionality will you have screenshots automatically syncing up to your Steam account.
+There are a few reasons why players may wish to use standard screenshot functionality rather than Photo Mode, including:
 
-Note that you can even mix and match standard functionality and Photo Mode! For example, you can use Photo Mode to turn off the UI and apply any desired camera angles or effects, but then use standard Steam functionality to take the actual screenshot.
+* Anyone in the habit of sending their screenshots up to the Steam cloud for sharing
+* If you want the highest quality uncompressed screenshots, and you find that Steam's ability to save uncompressed copies gives you better quality shots than Photo Mode does
+* If you don't want to hunt through multiple locations for screenshots, especially if you're playing more than one Tuxborn profile at once
+
+If any of these reasons apply to you, you may wish to stick to standard Steam-based or Skyrim-based screenshot taking.
+
+However, do note that you can mix and match! You can use Photo Mode's features to get the shot looking the way you want with any desired angles or effects, but then just use the standard screenshot functionality to take the shot. If you want Photo Mode's abilities to set angles and effects, but don't care necessarily about your screenshots showing up as loading screens, a mixed approach might work for you.
 
 ## Credits
 

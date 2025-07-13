@@ -47,6 +47,7 @@ Turning this setting on is entirely optional. But some situations where you migh
 
 1. You might want to pick and choose good ones for use as desktop backgrounds
 2. Sharing the highest quality ones with friends or on social media
+3. You want to have a known custom location for all your screenshots
 
 To turn this setting on, do the following:
 

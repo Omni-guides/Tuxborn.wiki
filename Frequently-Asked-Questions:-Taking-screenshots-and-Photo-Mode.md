@@ -57,6 +57,8 @@ Look in your Tuxborn install, in the following path:
 
 `/overwrite/textures/photomode`
 
+You may wish to periodically check this folder and clean out any screenshots you don't want to keep, especially if you're using the Photo Mode option that lets you use your Photo Mode pics as loading screens. Nobody wants a bad screenshot for a loading screen, after all!
+
 ## Credits
 
 Many thanks to the following players on #txbn-general for contributing to this page:

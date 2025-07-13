@@ -61,7 +61,7 @@ If you're playing on a Steam Deck, you can activate this setting in Steam in Des
 There are a few different ways to do this:
 
 1. Photo Mode is included as an option on the in-game system menu, and you can launch it from there.
-2. The Photo Mode MCM includes options to set a hotkey to activate, both for keyboard and for gamepad, so you can use whichever setting is appropriate for you.
+2. The Photo Mode MCM includes options to set a hotkey to activate, both for keyboard and for gamepad/controller, so you can use whichever setting is appropriate for you.
 3. If you're playing on a handheld device and you have the ability to set up a radial or other kind of menu, the Photo Mode hotkey you set in the MCM would be a good candidate for an item on that menu.
 
 ## "What will Photo Mode get me that standard screenshots won't?"

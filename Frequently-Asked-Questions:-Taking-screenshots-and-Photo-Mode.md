@@ -85,6 +85,12 @@ Look in your Tuxborn install, in the following path:
 
 You may wish to periodically check this folder and clean out any screenshots you don't want to keep, especially if you're using the Photo Mode option that lets you use your Photo Mode pics as loading screens. Nobody wants a bad screenshot for a loading screen, after all!
 
+## "Are there any reasons to use standard Steam functionality for screenshots instead of Photo Mode for all of them?"
+
+If sharing your screenshots up on Steam's website is important to you, then you may wish to stick to the standard Steam method, F12. Or, if you're on a Steam Deck, the Steam + R1 combo. Only with standard Steam functionality will you have screenshots automatically syncing up to your Steam account.
+
+Note that you can even mix and match standard functionality and Photo Mode! For example, you can use Photo Mode to turn off the UI and apply any desired camera angles or effects, but then use standard Steam functionality to take the actual screenshot.
+
 ## Credits
 
 Many thanks to the following players on #txbn-general for contributing to this page:

@@ -19,8 +19,9 @@ In a vanilla Skyrim install, the Print Screen key will take a screenshot and sav
 
 If you play Skyrim in Windows (whether on a PC or on a handheld), your default screenshot location will be here:
 
-`C:\Program Files (x86)\Steam\userdata\*89291692*\760\remote\489830\screenshots`
+`C:\Program Files (x86)\Steam\userdata\<userid>\760\remote\489830\screenshots`
 
+The <userid> part of this path will change depending on your system, so we're not specifying a number in this example. Your path should otherwise match this example.
 
 ## "Where is Steam's default screenshot location on Linux?"
 

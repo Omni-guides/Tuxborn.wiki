@@ -75,7 +75,7 @@ Photo Mode adds a _lot_ of extra features to taking screenshots. Some immediatel
 
 So it's definitely worth exploring, to see which features of it appeal to you most. At the very least, the ability to turn off the UI is super helpful to improve screenshot quality.
 
-Interested players should read over the [Photo Mode] page on Nexus to learn more about its features.
+Interested players should read over the [Photo Mode](https://www.nexusmods.com/skyrimspecialedition/mods/91701) page on Nexus to learn more about its features.
 
 ## "Where does Photo Mode store its screenshots?"
 

@@ -12,6 +12,9 @@ Standard means of taking screenshots still apply, including but not limited to:
     * You can also map the system function of taking a screenshot to a back button or radial menu, if you are so inclined
 * If you're playing on a ROG Ally:
     * M1 or M2 (buttons on back of device) + A button
+    * You can also assign one of the back buttons to take a screenshot
+        * Uses the XBOX game bar to do the capture
+        * Resulting screenshot is placed in the path `users/<your account name>/videos/captures`
 
 ## "Where is Skyrim's default screenshot location?"
 
@@ -108,3 +111,4 @@ However, do note that you can mix and match! You can use Photo Mode's features t
 Many thanks to the following players on #txbn-general for contributing to this page:
 
 * Seriouszombie, for confirming behavior of default Skyrim screenshot functionality still working in Tuxborn, as well as the default Steam screenshot location in Windows
+* Syotic, for the information about how to assign a back button on the ROG Ally to take screenshots, and where the resulting screenshots are placed

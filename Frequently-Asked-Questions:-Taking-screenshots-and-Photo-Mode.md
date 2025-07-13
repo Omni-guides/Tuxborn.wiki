@@ -23,7 +23,7 @@ If you play Skyrim in Windows (whether on a PC or on a handheld), your default s
 
 `C:\Program Files (x86)\Steam\userdata\<userid>\760\remote\489830\screenshots`
 
-The <userid> part of this path will change depending on your system, so we're not specifying a number in this example. Your path should otherwise match this example.
+The &lt;userid&gt; part of this path will change depending on your system, so we're not specifying a number in this example. Your path should otherwise match this example.
 
 ## "Where is Steam's default screenshot location on Linux?"
 
@@ -31,9 +31,9 @@ If you play Skyrim in Linux (whether on a PC with a Linux install, a Steam Deck,
 
 `.local/share/Steam/userdata/<userid>/760/remote/<id of your Tuxborn install>`
 
-As with the Windows example, the <userid> portion of this path is going to vary for every user.
+As with the Windows example, the &lt;userid&gt; portion of this path is going to vary for every user.
 
-The <id of your Tuxborn install> portion of the path will also vary for every user. If you don't already know the ID number of your Tuxborn install, you can find it by entering the command `protontricks -l` in a terminal window.
+The &lt;id of your Tuxborn install&gt; portion of the path will also vary for every user. If you don't already know the ID number of your Tuxborn install, you can find it by entering the command `protontricks -l` in a terminal window.
 
 The path given here should be assumed to start from your home directory. If you are on a Steam Deck, this means you should be in the `/home/deck` directory. Any other Linux install, you'd be in the appropriate directory for whatever user you've set up to use.
 

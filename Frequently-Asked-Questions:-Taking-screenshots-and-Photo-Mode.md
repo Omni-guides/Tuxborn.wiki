@@ -87,7 +87,7 @@ Look in your Tuxborn install, in the following path:
 
 You may wish to periodically check this folder and clean out any screenshots you don't want to keep, especially if you're using the Photo Mode option that lets you use your Photo Mode pics as loading screens. Nobody wants a bad screenshot for a loading screen, after all!
 
-## "Are there any reasons to use standard Steam functionality for screenshots instead of Photo Mode for all of them?"
+## "Are there any reasons to use standard functionality for screenshots instead of Photo Mode?"
 
 There are a few reasons why players may wish to use standard screenshot functionality rather than Photo Mode, including:
 

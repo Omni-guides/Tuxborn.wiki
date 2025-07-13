@@ -13,20 +13,14 @@ Standard means of taking screenshots still apply, including but not limited to:
 
 ## "Where is Skyrim's default screenshot location?"
 
-In a vanilla Skyrim install, the Print Screen key will take a screenshot and save it into your main Skyrim folder. 
-
-### ⁇ Information needed from PC players ⁇
-
-If any PC player can verify the following for me, I will add it to this page:
-
-1. Does hitting the Print Screen key on your keyboard create a screenshot as per vanilla Skyrim?
-2. If it does, where does the resulting screenshot appear? The "Game Root" directory in your Tuxborn directory is the most likely place to look.
+In a vanilla Skyrim install, the Print Screen key will take a screenshot and save it into your main Skyrim folder. This same functionality still works in Tuxborn. The resulting screenshot should be dropped as a loose file into the "Game Root" directory of your Tuxborn install.
 
 ## "Where is Steam's default screenshot location on Windows?"
 
 If you play Skyrim in Windows (whether on a PC or on a handheld), your default screenshot location will be here:
 
-TBD
+`C:\Program Files (x86)\Steam\userdata\*89291692*\760\remote\489830\screenshots`
+
 
 ## "Where is Steam's default screenshot location on Linux?"
 
@@ -61,3 +55,9 @@ Interested players should read over the [Photo Mode] page on Nexus to learn more
 Look in your Tuxborn install, in the following path:
 
 `/overwrite/textures/photomode`
+
+## Credits
+
+Many thanks to the following players on #txbn-general for contributing to this page:
+
+* Seriouszombie, for confirming behavior of default Skyrim screenshot functionality still working in Tuxborn, as well as the default Steam screenshot location in Windows

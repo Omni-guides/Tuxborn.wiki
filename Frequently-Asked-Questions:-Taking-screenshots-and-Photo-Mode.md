@@ -12,7 +12,7 @@ Standard means of taking screenshots still apply, including but not limited to:
     * You can also map the system function of taking a screenshot to a back button or radial menu, if you are so inclined
 * If you're playing on a ROG Ally:
     * M1 or M2 (buttons on back of device) + A button
-    * You can also assign one of the back buttons to take a screenshot
+    * On a ROG Ally X, you can also assign one of the back buttons to take a screenshot
         * Uses the XBOX game bar to do the capture
         * Resulting screenshot is placed in the path `users/<your account name>/videos/captures`
 

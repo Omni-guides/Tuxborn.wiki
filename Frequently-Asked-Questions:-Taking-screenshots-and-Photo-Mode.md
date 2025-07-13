@@ -13,7 +13,7 @@ Standard means of taking screenshots still apply, including but not limited to:
 
 ## "Where is Skyrim's default screenshot location?"
 
-In a vanilla Skyrim install, the Print Screen key will take a screenshot and save it into your main Skyrim folder. This same functionality still works in Tuxborn. The resulting screenshot should be dropped as a loose file into the "Game Root" directory of your Tuxborn install.
+In a vanilla Skyrim install, the Print Screen key will take a screenshot and save it into your main Skyrim folder. This same functionality still works in Tuxborn. The resulting screenshot should be dropped as a loose PNG file into the "Game Root" directory of your Tuxborn install. If you take more than one screenshot with this method, they will be sequentially numbered.
 
 Given that we have several other means of taking screenshots available, this one is arguably the least useful. But we're documenting it here anyway, for the sake of being thorough. And it can always be used as a fallback option, in case the other screenshot approaches don't work for some reason!
 

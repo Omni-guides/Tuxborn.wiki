@@ -46,6 +46,16 @@ Turning this setting on is entirely optional. But some situations where you migh
 1. You might want to pick and choose good ones for use as desktop backgrounds
 2. Sharing the highest quality ones with friends or on social media
 
+To turn this setting on, do the following:
+
+1. In your Steam, go to Preferences
+2. Select In-Game settings
+3. Scroll down to the Screenshots section of the settings
+4. Turn on the toggle for "Save an external copy of my screenshots"
+5. Specify the folder you want to use in the setting for "External screenshots folder"
+
+If you're playing on a Steam Deck, you can activate this setting in Steam in Desktop mode.
+
 ## "How can I activate Photo Mode to use it to take screenshots?"
 
 There are a few different ways to do this:

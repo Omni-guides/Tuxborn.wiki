@@ -56,7 +56,7 @@ To turn this setting on, do the following:
 4. Turn on the toggle for "Save an external copy of my screenshots"
 5. Specify the folder you want to use in the setting for "External screenshots folder"
 
-If you're playing on a Steam Deck, you can activate this setting in Steam in Desktop mode.
+If you're playing on a Steam Deck, you can activate this setting in Steam in Desktop mode. Once you activate it from Desktop mode, it will apply to Gaming mode as well, but you have to turn it on in Desktop first.
 
 ## "How can I activate Photo Mode to use it to take screenshots?"
 
@@ -93,7 +93,9 @@ There are a few reasons why players may wish to use standard screenshot function
 
 * Anyone in the habit of sending their screenshots up to the Steam cloud for sharing
 * If you want the highest quality uncompressed screenshots, and you find that Steam's ability to save uncompressed copies gives you better quality shots than Photo Mode does
-* If you don't want to hunt through multiple locations for screenshots, especially if you're playing more than one Tuxborn profile at once
+* If you save all your screenshots to a single standard location, for whatever reason, such as:
+    * You don't want to hunt through multiple locations for screenshots
+    * You're saving screenshots out to a location on an external drive, a network drive on your house network, or to a cloud account
 
 If any of these reasons apply to you, you may wish to stick to standard Steam-based or Skyrim-based screenshot taking.
 

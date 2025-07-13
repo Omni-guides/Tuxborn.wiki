@@ -44,6 +44,14 @@ Turning this setting on is entirely optional. But some situations where you migh
 1. You might want to pick and choose good ones for use as desktop backgrounds
 2. Sharing the highest quality ones with friends or on social media
 
+## "How can I activate Photo Mode to use it to take screenshots?"
+
+There are a few different ways to do this:
+
+1. Photo Mode is included as an option on the in-game system menu, and you can launch it from there.
+2. The Photo Mode MCM includes options to set a hotkey to activate, both for keyboard and for gamepad, so you can use whichever setting is appropriate for you.
+3. If you're playing on a handheld device and you have the ability to set up a radial or other kind of menu, the Photo Mode hotkey you set in the MCM would be a good candidate for an item on that menu.
+
 ## "What will Photo Mode get me that standard screenshots won't?"
 
 Photo Mode adds a _lot_ of extra features to taking screenshots. Some immediately useful ones to consider are:

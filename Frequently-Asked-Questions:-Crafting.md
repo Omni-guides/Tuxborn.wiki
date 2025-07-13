@@ -54,7 +54,7 @@ This information can be considered spoilers. But for players who'd like the help
 | Damage Magicka Regen | Damage Weapon | Blue Butterfly Wing, Chicken's Egg, Chokeberry, Hanging Moss |
 | **Damage Stamina** | Become Ethereal | Bone Meal, Giant's Toe, Rock Warbler Egg |
 | Damage Stamina Regen | Fortify Unarmed | Creep Cluster, Daedra Heart, Frost Mirriam, Juniper Berries |
-| Damage Stamina Regen | Fortify Shouts | Giant's Toe, Histcarp |
+| Damage Stamina Regen | Fortify Shouts | Giant's Toe, Histcarp, Silverside Perch, Skeever Tail |
 | Fortify Enchanting | Fortify Sneak Attacks | Blue Butterfly Wing, Chaurus Hunter Antennae, Hagraven Claw, Snowberries, Spawn Ash, Spriggan Sap |
 | Fortify Heavy Armor | Muffle | Ice Wraith Teeth, Redwort Flower, Sabre Cat Tooth, Thistle Branch, White Cap |
 | Fortify Heavy Armor | Fortify Shouts | Goldfish |

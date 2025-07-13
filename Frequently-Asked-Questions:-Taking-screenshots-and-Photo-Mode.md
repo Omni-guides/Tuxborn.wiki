@@ -96,10 +96,11 @@ There are a few reasons why players may wish to use standard screenshot function
 * If you save all your screenshots to a single standard location, for whatever reason, such as:
     * You don't want to hunt through multiple locations for screenshots
     * You're saving screenshots out to a location on an external drive, a network drive on your house network, or to a cloud account
+* You have a third-party tool you like for screenshots, and you want to use its location for screenshot storage
 
-If any of these reasons apply to you, you may wish to stick to standard Steam-based or Skyrim-based screenshot taking.
+If any of these reasons apply to you, you may wish to stick to standard Steam-based or Skyrim-based screenshot taking, or to whatever chosen custom tool you might be using.
 
-However, do note that you can mix and match! You can use Photo Mode's features to get the shot looking the way you want with any desired angles or effects, but then just use the standard screenshot functionality to take the shot. If you want Photo Mode's abilities to set angles and effects, but don't care necessarily about your screenshots showing up as loading screens, a mixed approach might work for you.
+However, do note that you can mix and match! You can use Photo Mode's features to get the shot looking the way you want with any desired angles or effects, but then just use your preferred screenshot functionality to take the shot. If you want Photo Mode's abilities to set angles and effects, but don't care necessarily about your screenshots showing up as loading screens, a mixed approach might work for you.
 
 ## Credits
 

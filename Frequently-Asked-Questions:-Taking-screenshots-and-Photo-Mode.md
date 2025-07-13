@@ -10,8 +10,10 @@ Standard means of taking screenshots still apply, including but not limited to:
 * If you're playing on a Steam Deck:
     * Steam button + R1 button (right bumper) is the standard Steam Deck shortcut for screenshots
     * You can also map the system function of taking a screenshot to a back button or radial menu, if you are so inclined
+* If you're playing on a ROG Ally:
+    * M1 or M2 (buttons on back of device) + A button
 
-## "Where is Skyrim's default screenshot location?"
+## "Where is Skyrim's default screenshot locaion?"
 
 In a vanilla Skyrim install, the Print Screen key will take a screenshot and save it into your main Skyrim folder. This same functionality still works in Tuxborn. The resulting screenshot should be dropped as a loose PNG file into the "Game Root" directory of your Tuxborn install. If you take more than one screenshot with this method, they will be sequentially numbered.
 

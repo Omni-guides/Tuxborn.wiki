@@ -19,3 +19,8 @@ Remove the no kill move esp from blade and blunt + hide the auto run file you ca
 # MCO based animation with BFCO
 
 Yes you can do this, but you will need to patch them to work. A quick google should point you the correct way.
+
+
+# Ini settings keep reseting
+
+Yes that is normal, a dll is changing to hit a fps target. Disable FPS Stabilizer to 'fix' this.

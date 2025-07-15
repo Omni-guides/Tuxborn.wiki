@@ -32,6 +32,20 @@ There are three known ways to change your assigned perks on your skill trees in 
 2. Running Legacy of the Dragonborn in far enough will eventually get you to a point where you are asked to help build a planetarium in the museum. Once you get far enough in LOTD's plotline, you can acquire a control cube for this planetarium, which will give you access to your skill trees as well. Disadvantage: you do have to get fairly far in on LOTD's plotline before you can do this. Advantage: does not require you to be on Solstheim to work. You just have to visit your museum.
 3. Depending on your plot choices in Vigilant, you may also trigger a third way to respec your character. We will _not_ go into detail on this, because spoilers. Suffice to say that since this depends upon your plot choices, it is not a guaranteed means to respec.
 
+## Ways to get additional skill points
+
+You have several options if you want to get additional skill points to spend.
+
+1. The Bards College still works to give you a bump in every single skill in your tree, once you run the quest Tending the Flames and bring back the three instruments for the Bards College trainers.
+2. Paying gold to trainers also still works, as per vanilla functionality. Note that since we're running [Adamant](https://www.nexusmods.com/skyrimspecialedition/mods/30191) and its Hand to Hand addon, some of the trainers have been adjusted a bit to account for the Security skill tree, and the addition of the Hand to Hand skill tree. Consult that mod's page for further details.
+3. Vanilla favor quests are still worth running, to pick up skill points from citizens who can give you those. There are several of these, so pick and choose the ones you like the best. They're good to run anyway as part of picking up the thaneship in a hold.
+4. [Malrus' Codex](https://legacy-of-the-dragonborn.fandom.com/wiki/Malrus'_Codex) in Legacy of the Dragonborn, available as the quest reward for running the quest [The Book of Wonders](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Book_of_Wonders), will give you a randomly assigned skill point for every 20 locations you've discovered. You can study the book once a day to do this. The quest to find the Codex is easy to launch and easy to do, and it's recommended for the early stretches of a Legacy of the Dragonborn run.
+5. If you run Project AHO, any time you find a Dwemer Statuette and pick it up, it will bump every single one of your skills by a point. There are several of these statuettes in the mod space, so be on the lookout for them.
+6. If you run Carved Brink, a similar Statuette (not Dwemer, just Statuette) will bump a randomly selected skill by a point. As with Project AHO, there are several of these statuettes all over the mod space, so be sure to look for them.
+7. Certain side quests on Midwood Isle give skill points as rewards.
+
+Last but not least, note that while the combo of the Experience and Static Skill Leveling mods in Tuxborn turns off skills leveling as you use them by default, Static Skill Leveling does include an option in the MCM to turn that back on if you prefer. It is the very last option in the Static Skill Leveling MCM, called simply "Toggle skill leveling". By default this option is on, and it means that skills will not level as you use them. Turn the toggle off to let skills level as you use them.
+
 ## Ways to get additional perk points
 
 Tuxborn does not at this time include any standalone mod that allows you to gain extra perk points regularly, such as by trading in dragon souls. 

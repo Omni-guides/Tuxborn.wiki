@@ -2,7 +2,7 @@ This page covers the known ways to respec your character in Tuxborn.
 
 ## Ways to change your character's appearance
 
-As of release 1.1 these methods of changing your appearance exist:
+As of release 1.2 these methods of changing your appearance exist:
 
 1. The Face Sculptor in the Ragged Flagon, in Riften, which will cost you gold. She is vanilla content, although we are running a mod that alters her a bit and lets you buy two tiers of overhaul from her.
 2. There is a machine on board the AHO, the Dwemer airship you can get as a reward for running the Project AHO plot. This machine functions very similarly to the Face Sculptor, but would require you to run that plot to get it. On the upside, it's free.
@@ -57,4 +57,4 @@ There are, however, a few ways through which you can acquire extra perk points a
 3. If you are playing an Imperial, the Mannaz mod allows you to get two extra perk points to spend to start with.
 4. If you complete the main quest for Midwood Isle, two perk points are included in your quest rewards for that.
 5. If you play Unslaad, that includes an NPC who has the ability to convert dragon souls into other things for you, including perk points. This does however require you to start Unslaad and find that NPC.
-6. Last but not least, The Curator's Companion can has an option you can turn on which will allow you to receive perk points when unlocking achievements in Legacy of the Dragonborn. Obviously, to take advantage of this, you would in fact need to run LOTD. See the [[Frequently Asked Questions: Legacy of the Dragonborn]] page for further details on this.
+6. Last but not least, The Curator's Companion mod has an option you can turn on which will allow you to receive perk points when unlocking achievements in Legacy of the Dragonborn. Obviously, to take advantage of this, you would in fact need to run LOTD. See the [[Frequently Asked Questions: Legacy of the Dragonborn]] page for further details on this.

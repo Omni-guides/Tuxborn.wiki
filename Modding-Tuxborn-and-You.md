@@ -30,4 +30,4 @@ When you have made marjor changes to a wordspace or added new one, if you want t
 
 # Ini settings keep reseting
 
-Yes that is normal, a dll is changing to hit a fps target. Disable FPS Stabilizer to 'fix' this.
+Yes that is normal, a dll is changing the settings hit a fps target. Disable FPS Stabilizer to 'fix' this.

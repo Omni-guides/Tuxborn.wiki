@@ -32,6 +32,10 @@ When you have made marjor changes to a wordspace or added new one, if you want t
 
 Yes that is normal, a dll is changing the settings hit a fps target. Disable FPS Stabilizer to 'fix' this.
 
+# Changing Inputs on BFCO
+
+For keyboard: BFCO mcm does powerattack, TK Dodge mcm does dodge, Dual Wield Parrying SKSE and Valhalla handels the extra blok key. With a controller this is also true, but you will need to make or find a controlmap.txt. This is a pain and needs you to edit all the input codes by hand, if you make error with your game will CTD.
+
 # Know how to use MO2 and read the info it gives you
 
 Again read the guides from the readme of search for a good vidoe guide, MO2 gives you a lot of invormations that helps you to prevent and solve issues.

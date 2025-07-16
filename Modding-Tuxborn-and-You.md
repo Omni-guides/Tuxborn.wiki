@@ -1,5 +1,9 @@
 Modding in any way shape or form will break rule 11 with Tuxborn, anything you break is on you and if you need help stick the to modlist-modifactions and not the support channels of Tuxborn. The same is true if you want to know how to remove something. If you are new to modding or now to mo2 look at the guides at the end of the readme. What you find on the page is some info and tips on how Tuxborn is put together and how that is related to Rule 11 it.
 
+# Just watch this
+
+Yes realy watch this, https://www.youtube.com/watch?v=izGoHgO4izc 
+
 # Mo2 Profiles
 
 Profiles are one of the unsung heroes of using mo2, make good use of them. Never edit one of the base profiles, instead make a copy and start going hog wild in there. If you plan on changing a lot of stuff make a back-up copy of your rule 11 profile whenever you hit a milestone. 
@@ -20,6 +24,9 @@ Remove the no kill move esp from blade and blunt + hide the auto run file you ca
 
 Yes you can do this, but you will need to patch them to work. A quick google should point you the correct way.
 
+# When should you rerun the Grass cach
+
+When you have made marjor changes to a wordspace or added new one, if you want to. Another easier options is disabling grass caching if you pc can handel it, only way to know is to try and see (see: https://www.nexusmods.com/skyrimspecialedition/mods/42161)
 
 # Ini settings keep reseting
 

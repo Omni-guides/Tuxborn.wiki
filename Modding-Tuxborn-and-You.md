@@ -31,3 +31,7 @@ When you have made marjor changes to a wordspace or added new one, if you want t
 # Ini settings keep reseting
 
 Yes that is normal, a dll is changing the settings hit a fps target. Disable FPS Stabilizer to 'fix' this.
+
+# Know how to use MO2 and read the info it gives you
+
+Again read the guides from the readme of search for a good vidoe guide, MO2 gives you a lot of invormations that helps you to prevent and solve issues.

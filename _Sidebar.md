@@ -38,3 +38,4 @@
 * [[Frequently Asked Questions: Shades of Mortality]]
 * [[Frequently Asked Questions: Taking screenshots and Photo Mode]]
 * [[Frequently Asked Questions: Tools of Kagrenac]]
+* [[Frequently Asked Questions: Wheels of Lull]]

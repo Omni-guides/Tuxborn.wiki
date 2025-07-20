@@ -90,3 +90,22 @@ You are absolutely going to want a reliable means of fire resistance. Preferably
 If you have high skill in Alteration, then there are two spells that could also help. The Adept-level spell Fire Shell will kick your Fire Resistance up by 50%. The Master-level spell Flame Shield will kick it up by 75%. Both spells last only for 120 seconds, however. And since they're higher-level spells, you'd need enough skill in Alteration to cast them, and enough Magicka to keep them going.
 
 High Sneak will be useful for the "Sky Spy" quest. Even better, a high enough Illusion skill so that you can cast Invisibility and/or Muffle.
+
+## Potential issues to be on the lookout for
+
+### Shades of Mortality vs. the Sehtic Security Pack
+
+The Sehtic Security Pack intercepts the Skyrim death mechanic, since its purpose is to teleport you back to the beginning of an area, rather than having you outright die and revert to your last save file. Since we are _also_ running Shades of Mortality, these two things may collide depending on how exactly you trigger a death in the mod. This could in turn cause you problems if you fall somewhere that doesn't give you an easy way back to where you need to be.
+
+There are two potential ways to handle this:
+
+1. If you did not disable Shades of Mortality in MO2 and are running it in your playthrough, you may wish to temporarily disable it and the Resurrection API, for as long as you're running Wheels of Lull. Then reactivate those two things once you're done with the mod.
+2. If you fall into certain areas of the mod and Shades of Mortality kicks in rather than the Security Pack, you might have to resort to using the `tcl` command in the console to get back to where you need to be.
+
+### Wearing the Microclock may make your hands disappear in older Tuxborn builds
+
+There is a piece of gear called a Microclock in Wheels of Lull, which essentially looks like a fancy clockwork watch (although it doesn't actually do anything).
+
+If you're still running an 0.5.2 install of Tuxborn, _and_ you're playing a female Dragonborn, you may run into an issue where equipping the Microclock makes your hands disappear. This has been fixed in the mod since Tuxborn's 0.5.2 release, so this in theory _should not_ show up in Tuxborn's current build, as we did update what version of Wheels of Lull we're running.
+
+As of the Wheels of Lull version included in 0.5.2, the Microclock was in theory able to be worn alongside other gloves. As of the version included in Tuxborn's current build, however, this is not the case. You will not be able to wear other gloves/gauntlets/bracers if you wish to wear the Microclock, so keep that in mind as you decide how much of the Wheels of Lull gear you want to actually use.

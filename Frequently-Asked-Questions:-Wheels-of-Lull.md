@@ -13,7 +13,7 @@ Wheels of Lull will auto-start on you once you hit level 20, and enter any of th
 * Shor's Stone
 * Winterhold
 
-You will be approached and force-greeted by a character called Millisecond Llavados. Play through his initial scene to launch the mod.
+You should see a popup message which will tell you that the world has "shifted". Shortly after, a strange individual called Millisecond Llavados will approach you, urge you to go rescue someone for treasure, and tell you to go to Stonehole Mine in the Pale. He'll also collapse, apparently dead, and you'll need to take a glowing object from his "corpse". The object will continue to speak to you in this character's voice.
 
 ## "Does Wheels of Lull have displayable artifacts for the LOTD museum?"
 
@@ -50,3 +50,20 @@ The harqebus variants include:
 There is an entire set of Chronographer gear available, and other unique pieces as well. Almost all of these are displayable in the museum.
 
 The main one that is plot-relevant is the Magnusian Visor.
+
+## "What are some recommendations for running Wheels of Lull?"
+
+### Followers
+
+There is nothing in Wheels of Lull that outright blocks you from bringing followers, if you're inclined to run a squad. However, some parts of its quest line make having multiple followers actively problematic. These include:
+
+* The "Sky Spy" quest, which specifically requires stealth, and also includes a scripted bit where you're captured. If you have multiple followers with you, the capture makes much less sense. Not to mention it'll likely ruin your chances of stealth.
+* The quest "The Boiling Foundry" will send you into a dungeon that's essentially a giant platformer level. If you have too many followers with you, you will find it a lot more difficult to make it through this area.
+
+### Recommended gear
+
+There is a particular piece of gear that Avarri the smith in Lull-Mor can make for you, called a Sehtic Security Pack. You will _definitely_ want one of these. Its purpose is to teleport you back to the beginning of an area if you run into something that would otherwise kill you. And this will be especially critical when you run "The Boiling Foundry".
+
+### Recommended resistances
+
+You are absolutely going to want a reliable means of fire resistance. Preferably via enchantment of some sort on your armor and/or jewelry. And if you're under-enchanted for that, all the Resist Fire potions you can get and/or make.

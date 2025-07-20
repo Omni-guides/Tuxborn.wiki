@@ -68,6 +68,6 @@ There is a particular piece of gear that Avarri the smith in Lull-Mor can make f
 
 You are absolutely going to want a reliable means of fire resistance. Preferably via enchantment of some sort on your armor and/or jewelry. And if you're under-enchanted for that, all the Resist Fire potions you can get and/or make.
 
-### Recommended skills
+### Recommended skills and spells
 
 High Sneak will be useful for the "Sky Spy" quest, and even better, the Invisibility and/or Muffle spells if you're able to cast them.

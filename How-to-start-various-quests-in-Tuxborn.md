@@ -1,6 +1,6 @@
 This page covers how to start various important quests available in the Tuxborn modpack.
 
-Some of this information duplicates what's on the [[Player homes available in Tuxborn]] page, but since those cases are relevant on both pages, I've called them out on both.
+Some of this information duplicates what's on the [[Vanilla player homes available in Tuxborn]] and [[Mod player homes available in Tuxborn]] pages, but since those cases are relevant here, I've called them out here as well.
 
 Quests covered on this page include:
 
@@ -217,9 +217,7 @@ Dispatch these thugs, and read the leader's orders. You'll get an objective to g
 
 ## Wheels of Lull
 
-This mod auto-starts at level 20, and will trigger an encounter scene if you enter any of the following locations: Dawnstar, Dragon Bridge, Falkreath, Ivarstead, Karthwasten, Morthal, Riverwood, Rorikstead, Shor's Stone, or Winterhold.
-
-You should see a popup message which will tell you that the world has "shifted". Shortly after, a strange individual called Millisecond Llavados will approach you, urge you to go rescue someone for treasure, and tell you to go to Stonehole Mine in the Pale. He'll also collapse, apparently dead, and you'll need to take a glowing object from his "corpse". The object will continue to speak to you in this character's voice.
+See the [[Frequently Asked Questions: Wheels of Lull]] page for more info on this.
 
 ## Wyrmstooth
 

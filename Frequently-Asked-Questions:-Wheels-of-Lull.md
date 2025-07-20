@@ -23,7 +23,7 @@ Yes. Three dozen, in fact. You can find a list of all the displayable artifacts 
 
 Several clockwork-themed melee weapons, and several clockwork-themed projectile weapons as well.
 
-The most notable melee weapon is a Clockwork Sword. If you run a particular side quest to acquire dyes for its standard form, you can create alternate colored versions of this weapon, as well. All of the color variants are displayable in the museum, so if you're aiming to try to get as many displays in your museum as possible, then you'll want to run the side quest to get the dyes, [Dye Trader](https://tes-mods.fandom.com/wiki/Dye_Trader).
+The most notable melee weapon is a Clockwork Sword. If you run a particular side quest to acquire dyes for its standard form, you can create alternate colored versions of this weapon, as well. All of the color variants are displayable in the museum, so if you're aiming to try to get as many displays in your museum as possible, then you'll want to run the side quest to get the dyes, [Dye Trader](https://tes-mods.fandom.com/wiki/Dye_Trader). Pro tip: you will need human hearts for this.
 
 The projectile weapons are rifle-like, _not_ crossbows, as you might normally expect in a Skyrim context. These come in six different varieties. Avarri in Lull-Mor sells the standard harqebus, and as you progress through the Wheels of Lull quest line, you'll get access to info on the various materials needed to make all the variants. Once you know what materials are required, you can bring those materials to Avarri to make the other types of harqebus. Some of them, such as the Targetian Harqebus, are potential loot as you run the quest line as well.
 

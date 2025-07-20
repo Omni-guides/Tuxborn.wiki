@@ -235,8 +235,14 @@ No, unfortunately. The author of Katana's mod calls this out explicitly on the [
 
 ### "Are there any other types of gun available in Tuxborn?"
 
-The only other known gun-type projectile weapons in the modpack are related to the Glenmoril mod. 
+There are two known ways to get gun-like weaponry in our load order:
 
+1. Run Wheels of Lull
+2. Run Glenmoril
+
+Wheels of Lull includes a weapon called a harqebus in its content. This weapon is rifle-like, and comes in six different forms, all of which are displayable in the LOTD museum. More information about these weapons can be found on the [[Frequently Asked Questions: Wheels of Lull]] page.
+
+Glenmoril's weapons are available only once you run that mod. The ammo for its weapons should be the various types of shot you can see as options to craft at any forge.
 </details>
 
 ## Followers

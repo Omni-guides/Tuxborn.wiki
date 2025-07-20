@@ -1,3 +1,20 @@
+## "How do you start Wheels of Lull?"
+
+Wheels of Lull will auto-start on you once you hit level 20, and enter any of the following locations:
+
+* Dawnstar
+* Dragon Bridge
+* Falkreath
+* Ivarstead
+* Karthwasten
+* Morthal
+* Riverwood
+* Rorikstead
+* Shor's Stone
+* Winterhold
+
+You will be approached and force-greeted by a character called Millisecond Llavados. Play through his initial scene to launch the mod.
+
 ## "Does Wheels of Lull have displayable artifacts for the LOTD museum?"
 
 Yes. Three dozen, in fact. You can find a list of all the displayable artifacts from this mod on the LOTD wiki page for the Hall of Lost Empires, in [its Wheels of Lull Display section](https://legacy-of-the-dragonborn.fandom.com/wiki/Hall_of_Lost_Empires_(SSE)#Wheels_of_Lull_Display).
@@ -27,3 +44,9 @@ The harqebus variants include:
     * Craftable by Avarri if you bring him the right materials, and in this case, mind the advice given on the linked LOTD page to go about acquiring this one
 * [Rotational Harqebus](https://legacy-of-the-dragonborn.fandom.com/wiki/Rotational_Harquebus)
     * Craftable by Avarri if you bring him the right materials
+
+## "What kinds of armor are available in Wheels of Lull?"
+
+There is an entire set of Chronographer gear available, and other unique pieces as well. Almost all of these are displayable in the museum.
+
+The main one that is plot-relevant is the Magnusian Visor.

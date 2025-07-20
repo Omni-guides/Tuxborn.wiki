@@ -15,6 +15,16 @@ Wheels of Lull will auto-start on you once you hit level 20, and enter any of th
 
 You should see a popup message which will tell you that the world has "shifted". Shortly after, a strange individual called Millisecond Llavados will approach you, urge you to go rescue someone for treasure, and tell you to go to Stonehole Mine in the Pale. He'll also collapse, apparently dead, and you'll need to take a glowing object from his "corpse". The object will continue to speak to you in this character's voice.
 
+## "Does Wheels of Lull have level requirements?"
+
+As noted above, you have to be at least level 20 to launch the mod in general, and run the first stage of its main quest. The main quest has seven stages. Of the remaining six, three of those also have level requirements as follows:
+
+* "The Mer in the High Castle": Level 25
+* "The Brass Forest": Level 30
+* "At the Bottom of the World": Level 35
+
+Dialogue you get from a central NPC in this quest line sets up the idea of you going off and doing other things in between the quests in question. So if you happen to start Wheels of Lull at a later stage of your playthrough, this may be a bit of a bumpy narrative experience. So keep this in mind as you work out how you want to play through this mod, spacing it through your playthrough vs. playing straight through, however you prefer.
+
 ## "Does Wheels of Lull have displayable artifacts for the LOTD museum?"
 
 Yes. Three dozen, in fact. You can find a list of all the displayable artifacts from this mod on the LOTD wiki page for the Hall of Lost Empires, in [its Wheels of Lull Display section](https://legacy-of-the-dragonborn.fandom.com/wiki/Hall_of_Lost_Empires_(SSE)#Wheels_of_Lull_Display).

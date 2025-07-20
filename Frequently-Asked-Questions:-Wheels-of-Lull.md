@@ -64,10 +64,18 @@ There is nothing in Wheels of Lull that outright blocks you from bringing follow
 
 There is a particular piece of gear that Avarri the smith in Lull-Mor can make for you, called a Sehtic Security Pack. You will _definitely_ want one of these. Its purpose is to teleport you back to the beginning of an area if you run into something that would otherwise kill you. And this will be especially critical when you run "The Boiling Foundry".
 
-### Recommended resistances
+Depending on what enchantments you have available on your gear and what your Skills tree is looking like, you may also wish to stock up on the following potions:
 
-You are absolutely going to want a reliable means of fire resistance. Preferably via enchantment of some sort on your armor and/or jewelry. And if you're under-enchanted for that, all the Resist Fire potions you can get and/or make.
+* Resist Fire
+* Invisibility
+* Muffle
+* Fortify Speed
+* Fortify Sneak
 
-### Recommended skills and spells
+### Recommended resistances, spells, and skills
 
-High Sneak will be useful for the "Sky Spy" quest, and even better, the Invisibility and/or Muffle spells if you're able to cast them.
+You are absolutely going to want a reliable means of fire resistance. Preferably via enchantment of some sort on your armor and/or jewelry. 
+
+If you have high skill in Alteration, then there are two spells that could also help. The Adept-level spell Fire Shell will kick your Fire Resistance up by 50%. The Master-level spell Flame Shield will kick it up by 75%. Both spells last only for 120 seconds, however. And since they're higher-level spells, you'd need enough skill in Alteration to cast them, and enough Magicka to keep them going.
+
+High Sneak will be useful for the "Sky Spy" quest. Even better, a high enough Illusion skill so that you can cast Invisibility and/or Muffle.

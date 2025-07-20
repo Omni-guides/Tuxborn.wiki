@@ -99,7 +99,7 @@ The Sehtic Security Pack intercepts the Skyrim death mechanic, since its purpose
 
 There are two potential ways to handle this:
 
-1. If you did not disable Shades of Mortality in MO2 and are running it in your playthrough, you may wish to temporarily disable it and the Resurrection API, for as long as you're running Wheels of Lull. Or, at the very least, disable Shades during the specific quests "The Boiling Foundry" and "The Brass Forest", since those two quests in particular are the parts where you're most at risk of falling to your death and triggering this problem. Once you're past those two quests, you should be able to safely re-enable Shades of Mortality.f
+1. If you did not disable Shades of Mortality in MO2 and are running it in your playthrough, you may wish to temporarily disable it and the Resurrection API, for as long as you're running Wheels of Lull. Or, at the very least, disable Shades during the specific quests "The Boiling Foundry" and "The Brass Forest", since those two quests in particular are the parts where you're most at risk of falling to your death and triggering this problem. Once you're past those two quests, you should be able to safely re-enable Shades of Mortality.
 2. If you fall in such a way that Shades of Mortality kicks in rather than the Security Pack, you may need to resort to the `tcl` command in the console so that you can move yourself back to where you need to be. Use the command once to turn off collision, then use it again to re-enable collision once you're back on track.
 
 ### Wearing the Microclock may make your hands disappear in older Tuxborn builds

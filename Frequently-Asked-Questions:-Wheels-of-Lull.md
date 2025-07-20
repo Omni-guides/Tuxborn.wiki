@@ -72,6 +72,17 @@ Depending on what enchantments you have available on your gear and what your Ski
 * Fortify Speed
 * Fortify Sneak
 
+You should also have a reliable light source, as multiple parts of this mod are _quite_ dark. Consider any of the following light sources:
+
+* Any of the three types of wearable lantern
+* The Candlelight or Magelight spells
+* Torches
+* [Sands' Torch](https://legacy-of-the-dragonborn.fandom.com/wiki/Sands'_Torch) from LOTD
+* [Snippy](https://tes-mods.fandom.com/wiki/Snippy) from Project AHO
+* A Circlet of Light, or a Necklace of Light, if you're able to buy either from a vendor that sells jewelry, or if you know the enchantment and can make one yourself
+
+You may also need to invoke the Azurite Meditation power in your Powers list to adjust the lighting in the darkest parts of the mod, if you find that the above light sources still don't make things navigable enough for you.
+
 ### Recommended resistances, spells, and skills
 
 You are absolutely going to want a reliable means of fire resistance. Preferably via enchantment of some sort on your armor and/or jewelry. 

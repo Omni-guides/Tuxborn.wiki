@@ -63,12 +63,29 @@ The main one that is plot-relevant is the Magnusian Visor.
 
 ## "What are some recommendations for running Wheels of Lull?"
 
+### Walkthroughs
+
+One of this mod's big points is its focus on puzzles and problem solving, vs. combat. If that's not your forte in Skyrim, and especially if you find some of the more complex levels difficult to figure out, you might need to check walkthroughs.
+
+There are two different wikis you can consult for walkthrough info for this mod:
+
+* [Trainwiz Mods quest overview page](https://trainwiz.fandom.com/wiki/The_Wheels_of_Lull_-_Quest_Overview) - this is the wiki maintained by the creator of the mod
+* [Wheels of Lull page](https://tes-mods.fandom.com/wiki/The_Wheels_of_Lull) on TES Mods wiki
+
+The TES mods wiki has pretty much the same walkthroughs as the Trainwiz mods wiki, so use whichever you prefer.
+
+There are also multiple walkthrough videos for the Boiling Foundry and Brass Forest quests on YouTube, so you may need to search for those to get through the most difficult parts.
+
 ### Followers
 
 There is nothing in Wheels of Lull that outright blocks you from bringing followers, if you're inclined to run a squad. However, some parts of its quest line make having multiple followers actively problematic. These include:
 
 * The "Sky Spy" quest, which specifically requires stealth, and also includes a scripted bit where you're captured. If you have multiple followers with you, the capture makes much less sense. Not to mention it'll likely ruin your chances of stealth.
 * The quest "The Boiling Foundry" will send you into a dungeon that's essentially a giant platformer level. If you have too many followers with you, you will find it a lot more difficult to make it through this area.
+* There are some initially unkillable monsters during the quest "The Brass Forest". The mod's recommendation is for you to sneak past them until you have the means to kill them properly. If you have a follower squad, your chances of doing this are significantly reduced.
+* There are two different fights during the quest "The Bottom of the World" where you'll need to do a bunch of bash power attacks on minibosses. If you have multiple followers with you, they will very likely get in your way during the fight and put themselves at risk of taking your bash strikes.
+
+Long story short, you may want to pare down your follower squad before you run this mod.
 
 ### Recommended gear
 
@@ -100,6 +117,8 @@ You are absolutely going to want a reliable means of fire resistance. Preferably
 If you have high skill in Alteration, then there are two spells that could also help. The Adept-level spell Fire Shell will kick your Fire Resistance up by 50%. The Master-level spell Flame Shield will kick it up by 75%. Both spells last only for 120 seconds, however. And since they're higher-level spells, you'd need enough skill in Alteration to cast them, and enough Magicka to keep them going.
 
 High Sneak will be useful for the "Sky Spy" quest. Even better, a high enough Illusion skill so that you can cast Invisibility and/or Muffle.
+
+There are multiple fights where you'll need to do some bash power attacks with a specific shield you'll find. So if you're not accustomed to fighting with sword + a one-handed melee weapon, you might want to practice that a bit before heading into this mod's quest line. You may or may not wish to spend some perk points on the lower-level perks on the Block skill tree. In particular, Defensive Maneuvers may be a good perk to unlock.
 
 ## Potential issues to be on the lookout for
 

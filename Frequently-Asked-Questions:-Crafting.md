@@ -66,7 +66,7 @@ This information can be considered spoilers. But for players who'd like the help
 | Ravage Stamina | Calm | Bone Meal, Jazbay Grapes, Scathecraw, Silverside Perch, Skeever Tail | 
 | Ravage Stamina | Command | Bee, Berit's Ashes, Deathbell, Scathecraw, Spawn Ash, Thistle Branch |
 | **Resist Magic** | Fortify Armor Rating | TBD |
-| Slow | Burden | Large Antlers, River Betty, Salt, Trama Root |
+| Slow | Burden | Bloodgrass, Large Antlers, River Betty, Salt, Trama Root |
 | Slow | Fortify Speed | TBD |
 | **Weakness to Magic** | Reflect Damage | Creep Cluster, Dwarven Oil, Jazbay Grapes, Rock Warbler Egg, Salt Pile, Taproot |
 | **Weakness to Poison** | Fortify Speed | Bleeding Crown, Deathbell, Pine Thrush Egg |

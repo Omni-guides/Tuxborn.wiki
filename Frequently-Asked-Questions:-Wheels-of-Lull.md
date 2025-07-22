@@ -77,6 +77,8 @@ There is an entire set of Chronographer gear available, and other unique pieces 
 
 The main ones that are plot-relevant are the Magnusian Visor and the Lullian Shield.
 
+The Lullian Shield is required to make the Lullian Harqebus, and it will be destroyed in the process. So you should be sure to make a replica of the shield in your LOTD museum _before_ you make that weapon. The replica recipe is available only while the original is in your inventory.
+
 ## "Can I craft the armor and weapons available in Wheels of Lull?"
 
 No, but you can temper the items you're interested in using, vs. just displaying in the LOTD museum. To do this, you will need to read the Clockwork Smithing book that's on the table in the middle of the Lull-Mor smithery. This will unlock the relevant perk to allow you to temper the items.

@@ -64,7 +64,13 @@ Two important notes related to the Lullian Harqebus:
 
 There is an entire set of Chronographer gear available, and other unique pieces as well. Almost all of these are displayable in the museum.
 
-The main one that is plot-relevant is the Magnusian Visor.
+The main ones that are plot-relevant are the Magnusian Visor and the Lullian Shield.
+
+## "Can I craft the armor and weapons available in Wheels of Lull?"
+
+No, but you can temper the items you're interested in using, vs. just displaying in the LOTD museum. To do this, you will need to read the Clockwork Smithing book that's on the table in the middle of the Lull-Mor smithery. This will unlock the relevant perk to allow you to temper the items.
+
+Also, to actually temper the items, you will need [Technomantic Ingots](https://trainwiz.fandom.com/wiki/Technomantic_Ingot).
 
 ## "What are some recommendations for running Wheels of Lull?"
 
@@ -143,3 +149,9 @@ There is a piece of gear called a Microclock in Wheels of Lull, which essentiall
 If you're still running an 0.5.2 install of Tuxborn, _and_ you're playing a female Dragonborn, you may run into an issue where equipping the Microclock makes your hands disappear. This has been fixed in the mod since Tuxborn's 0.5.2 release, so this in theory _should not_ show up in Tuxborn's current build, as we did update what version of Wheels of Lull we're running.
 
 As of the Wheels of Lull version included in 0.5.2, the Microclock was in theory able to be worn alongside other gloves. As of the version included in Tuxborn's current build, however, this is not the case. You will not be able to wear other gloves/gauntlets/bracers if you wish to wear the Microclock, so keep that in mind as you decide how much of the Wheels of Lull gear you want to actually use.
+
+## Credits
+
+Many thanks to the following players on the #txbn-general Discord channel for contributing info to this page:
+
+* Kok0, for info on what the Clockwork Smithing book in the Lull-Mor smithery is for

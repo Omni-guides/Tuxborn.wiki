@@ -35,7 +35,7 @@ Several clockwork-themed melee weapons, and several clockwork-themed projectile 
 
 The most notable melee weapon is a Clockwork Sword. If you run a particular side quest to acquire dyes for its standard form, you can create alternate colored versions of this weapon, as well. All of the color variants are displayable in the museum, so if you're aiming to try to get as many displays in your museum as possible, then you'll want to run the side quest to get the dyes, [Dye Trader](https://tes-mods.fandom.com/wiki/Dye_Trader). Pro tip: you will need human hearts for this.
 
-The projectile weapons are rifles, _not_ crossbows, as you might normally expect in a Skyrim context. These come in six different varieties. Avarri in Lull-Mor sells the standard harqebus, and as you progress through the Wheels of Lull quest line, you'll get access to info on the various materials needed to make all the variants. Once you know what materials are required, you can bring those materials to Avarri to make the other types of harqebus. Some of them, such as the Targetian Harqebus, are potential loot as you run the quest line as well.
+The projectile weapons are rifles, _not_ crossbows, even though they're tagged as crossbows in your inventory. These come in six different varieties. Avarri in Lull-Mor sells the standard harqebus, and as you progress through the Wheels of Lull quest line, you'll get access to info on the various materials needed to make all the variants. Once you know what materials are required, you can bring those materials to Avarri to make the other types of harqebus. Some of them, such as the Targetian Harqebus, are potential loot as you run the quest line as well.
 
 The harqebus variants include:
 
@@ -47,24 +47,29 @@ The harqebus variants include:
     * Craftable by Avarri if you bring him the right materials
     * Can be found as loot in certain parts of the quest line
     * Potentially pickpocketable off of Lull-Mor guards, if you have the Perfect Touch perk in Security
-    * Required to make some of the other forms of harqebus, so you'll need a total of four of them to fill all harqebus displays
+    * Required to make some of the other forms of harqebus, so you'll need a total of four of them to fill all harqebus displays, or five if you want one to use yourself
 * [Bombastic Harqebus](https://legacy-of-the-dragonborn.fandom.com/wiki/Bombastic_Harquebus)
     * Craftable by Avarri if you bring him the right materials
 * [Lullian Harqebus](https://legacy-of-the-dragonborn.fandom.com/wiki/Lullian_Harquebus)
-    * Craftable by Avarri if you bring him the right materials, and in this case, mind the advice given on the linked LOTD page to go about acquiring this one
+    * Craftable by Avarri if you bring him the right materials, including the Lullian Shield
 * [Rotational Harqebus](https://legacy-of-the-dragonborn.fandom.com/wiki/Rotational_Harquebus)
     * Craftable by Avarri if you bring him the right materials
 
 All of the harqebuses use Clockwork Shots as ammo. You can buy this ammo from Avarri, loot it off of dead Chronographer Guards, or, if you run the "Riddling Rails" side quest, you can acquire a mold to make more ammo yourself using the Clockwork Shot Mold.
 
-Important note related to the Targetian Harqebus:
+### More on the Lullian Harqebus
 
-You will need a total of four of these in order to have one for display, and to make the Combative, Bombastic, and Lullian Harqebuses. Five if you actually want one to use for yourself. This item doesn't have a replica recipe in LOTD, so if you want a fifth one, you'll need to have Avarri make it for you if you don't manage to find a total of five as loot.
+This one is the only harqebus that has a replica recipe in LOTD, and it's one of the ones that's only available when you have the original item in your inventory. You will definitely want to make a replica, if either of these two scenarios applies to you:
 
-Two important notes related to the Lullian Harqebus:
+1. You want to keep and use the harqebus for yourself
+2. You want to get Numinar's Dwemeri Cutting Sphere, and you don't want to or can't pickpocket it off of him
 
-1. In order to get Avarri to craft that item for you, you will need to finish the entire main quest of the mod. You will also need to give him the Lullian Shield as one of the required materials to make the weapon. The shield has a replica recipe at the museum, but it's one of those recipes that triggers only when you have the original in your inventory. So be sure to make the shield's replica _before_ you have Avarri make you the Lullian Harqebus.
-2. Also, the Lullian Harqebus is the only one that has a replica recipe of its own. This is likely because there is also a displayable weapon called a Dwemeri Cutting Sphere, which is wielded by Numinar, one of the primary NPCs in the mod. The only ways to get the sphere are to either trade the Lullian Harqebus to him, or pickpocket it off of him. So if you want to avoid pickpocketing, you'll need to trade the Lullian Harqebus once you craft it. Be sure to make a replica of it at the museum _before_ you do this. The replica recipe will be available only if you have the original in your inventory.
+### More on the Dwemeri Cutting Sphere
+
+This item is only available from Numinar, one of the primary NPCs in the mod. And you have only two ways of getting it from him:
+
+1. Trade the Lullian Harqebus to him for it (in which case, you should make a replica before you talk to Numinar, so you can still display the replica)
+2. Pickpocket it off of him, which will require you to have a Security skill of 100 and the Perfect Touch perk
 
 ## "What kinds of armor are available in Wheels of Lull?"
 

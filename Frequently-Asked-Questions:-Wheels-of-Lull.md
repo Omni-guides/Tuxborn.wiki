@@ -55,6 +55,11 @@ The harqebus variants include:
 * [Rotational Harqebus](https://legacy-of-the-dragonborn.fandom.com/wiki/Rotational_Harquebus)
     * Craftable by Avarri if you bring him the right materials
 
+Two important notes related to the Lullian Harqebus:
+
+1. In order to get Avarri to craft that item for you, you will need to finish the entire main quest of the mod. You will also need to give him the Lullian Shield as one of the required materials to make the weapon. The shield has a replica recipe at the museum, but it's one of those recipes that triggers only when you have the original in your inventory. So be sure to make the shield's replica _before_ you have Avarri make you the Lullian Harqebus.
+2. Also, the Lullian Harqebus is the only one that has a replica recipe of its own. This is likely because there is also a displayable weapon called a Dwemeri Cutting Sphere, which is wielded by Numinar, one of the primary NPCs in the mod. The only ways to get the sphere are to either trade the Lullian Harqebus to him, or pickpocket it off of him. So if you want to avoid pickpocketing, you'll need to trade the Lullian Harqebus once you craft it. Be sure to make a replica of it at the museum _before_ you do this. The replica recipe will be available only if you have the original in your inventory.
+
 ## "What kinds of armor are available in Wheels of Lull?"
 
 There is an entire set of Chronographer gear available, and other unique pieces as well. Almost all of these are displayable in the museum.

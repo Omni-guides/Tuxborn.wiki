@@ -62,7 +62,7 @@ All of the harqebuses use Clockwork Shots as ammo. You can buy this ammo from Av
 This one is the only harqebus that has a replica recipe in LOTD, and it's one of the ones that's only available when you have the original item in your inventory. You will definitely want to make a replica, if either of these two scenarios applies to you:
 
 1. You want to keep and use the harqebus for yourself
-2. You want to get Numinar's Dwemeri Cutting Sphere, and you don't want to or can't pickpocket it off of him
+2. You want to get Numinar's Dwemeri Cutting Sphere, and you don't want to or can't pickpocket it off of him, which leaves trading him the harqebus for the sphere as your only option
 
 ### More on the Dwemeri Cutting Sphere
 

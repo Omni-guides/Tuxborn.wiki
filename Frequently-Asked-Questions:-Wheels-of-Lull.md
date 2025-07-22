@@ -55,6 +55,10 @@ The harqebus variants include:
 * [Rotational Harqebus](https://legacy-of-the-dragonborn.fandom.com/wiki/Rotational_Harquebus)
     * Craftable by Avarri if you bring him the right materials
 
+Important note related to the Targetian Harqebus:
+
+You will need a total of four of these in order to have one for display, and to make the Combative, Bombastic, and Lullian Harqebuses. Five if you actually want one to use for yourself. This item doesn't have a replica recipe in LOTD, so if you want a fifth one, you'll need to have Avarri make it for you if you don't manage to find a total of five as loot.
+
 Two important notes related to the Lullian Harqebus:
 
 1. In order to get Avarri to craft that item for you, you will need to finish the entire main quest of the mod. You will also need to give him the Lullian Shield as one of the required materials to make the weapon. The shield has a replica recipe at the museum, but it's one of those recipes that triggers only when you have the original in your inventory. So be sure to make the shield's replica _before_ you have Avarri make you the Lullian Harqebus.

@@ -55,6 +55,8 @@ The harqebus variants include:
 * [Rotational Harqebus](https://legacy-of-the-dragonborn.fandom.com/wiki/Rotational_Harquebus)
     * Craftable by Avarri if you bring him the right materials
 
+All of the harqebuses use Clockwork Shots as ammo. You can buy this ammo from Avarri, loot it off of dead Chronographer Guards, or, if you run the "Riddling Rails" side quest, you can acquire a mold to make more ammo yourself using the Clockwork Shot Mold.
+
 Important note related to the Targetian Harqebus:
 
 You will need a total of four of these in order to have one for display, and to make the Combative, Bombastic, and Lullian Harqebuses. Five if you actually want one to use for yourself. This item doesn't have a replica recipe in LOTD, so if you want a fifth one, you'll need to have Avarri make it for you if you don't manage to find a total of five as loot.

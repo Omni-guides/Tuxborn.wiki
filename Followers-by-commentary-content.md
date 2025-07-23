@@ -1,0 +1,21 @@
+If you're interested in running followers that have commentary on specific content in the Tuxborn load order, vanilla or modded, this is the reference source for who all has commentary on what.
+
+## Vanilla content
+
+| Content | Followers that can comment on it | Type of commentary |
+| --- | --- | --- |
+| College of Winterhold | Lucien | Very reactive, lots to say about the college in general, and also your becoming Arch-Mage |
+| The Forsworn Conspiracy/No One Escapes Cidhna Mine | Lydia | Has different reactions to this plot depending on how you choose to play it |
+| Main quest | Auri | Not as much commentary as others, but will react to your fighting Mirmulnir at the watchtower, and also has opinions about the Greybeards |
+|            | Gore |
+|            | Lucien |
+|            | Lydia | Will have reactions to all checkpoints of the main quest, as this version of Lydia is scripted to respond to all of them, and your interactions with her will progress as a result |
+|            | Xelzaz | Highly reactive to main quest, and very interested in your progression as Dragonborn |
+
+## Mod content
+
+| Content | Followers that can comment on it | Type of commentary |
+| --- | --- | --- |
+| Legacy of the Dragonborn | Lydia | Reacts to your museum progress, also has commentary about Auryen |
+|                          | Remiel | Highly reactive, will interact with and has commentary about Explorers Society NPCs, will want to join the Explorers Society herself, and has commentary about the Safehouse | 
+| Wyrmstooth | Lydia | Reacts to Wyrmstooth quest events, and also has general commentary about the island |

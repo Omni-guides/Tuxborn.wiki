@@ -119,7 +119,8 @@ These followers have commentary on things not specifically related to quests, mo
 |         | Gore | Gore frequently talks about bandits as prey. |
 |         | Lucien | Lucien reflects a lot about the life of bandits, while in a bandit lair or after fighting bandits with you. |
 |         | Lydia | Lydia has very strong opinions on bandits, and will urge you to leave none of them alive. |
-| Cities | Gore | Gore has commentary about all cities in Skyrim. |
+| Cities | Aviendha | As soon as you recruit her, Aviendha is a fan of Whiterun and will have random positive commentary about the city. She'll also interact a lot with Ysolda and Adrianne. |
+| | Gore | Gore has commentary about all cities in Skyrim. |
 |                     | Lucien | Lucien also has commentary about all cities in Skyrim. |
 | Chopping firewood | Auri | Auri has some tart words for you if she sees you chopping firewood in front of her. |
 | Combat | Auri | If you're fighting a hostile Bosmer, Auri may taunt them by calling them a salad-eater. |

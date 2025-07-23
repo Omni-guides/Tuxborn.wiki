@@ -118,7 +118,6 @@ These followers have commentary on things not specifically related to quests, mo
 | Combat | Auri | If you're fighting a hostile Bosmer, Auri may taunt them by calling them a salad-eater. |
 |        | Gore | Gore has a variety of combat taunts he'll hurl at enemies. |
 |        | Lucien | Lucien doesn't taunt per se, but he'll often ask enemies if they've considered _not_ murdering him. He will also make awkward jokes about "see here" when fighting Falmer. |
-|        | Lydia | Lydia has several combat taunts for dragons, including warning that they'll be extremely surprised by _you_. |
 |        | Remiel | Remiel will call enemies milk-drinker, but, y'know, kinda cutely. |
 | Crafting | Gore | Gore will comment if you're working at an Alchemy or Enchanting station. |
 |          | Lucien | Lucien will also comment if you're working at an Alchemy or Enchanting station. |
@@ -126,10 +125,11 @@ These followers have commentary on things not specifically related to quests, mo
 | Daedric Princes | Gore | Gore is very clearly wigged out by Molag Bal. See above re: The House of Horrors. |
 |                 | Lydia | Lydia will react _very_ badly if she thinks you're following any of the more malevolent Daedra, up to the point of bailing on you as your follower, or even outright attacking you. |
 |                 | Xelzaz | Xel is not generally a fan of the Daedric Princes, and is known to snark heavily on both Meridia and Nocturnal. |
+| Dragons | Lucien | Lucien has specific reactions to his first few dragon fights with you. |
+| | Lydia | Lydia has several combat taunts for dragons, including warning that they'll be extremely surprised by _you_. |
 | Dwemer ruins | Lucien | Lucien has a lot of happy commentary about Dwemer ruins, since that's one of his scholarly interests. |
 |              | Remiel | Remiel likewise has a lot of commentary about Dwemer ruins, especially given that taking her to some is part of her personal set of quests. |
 | The Greybeards | Auri | If she's with you when you visit High Hrothgar, Auri may demand to know where the female Greybeards are, or wonder if the Greybeards can teach _her_ a Shout or two. |
-| Killing dragons | Lucien | Lucien has specific reactions to his first few dragon fights with you. |
 | Magic | Remiel | Remiel has commentary on what schools of magic she's good at. |
 | Mills | Auri | As a devout follower of the Green Pact, Auri is _really_ not a fan of being anywhere near a mill. |
 | Politics | Gore | Gore has remarks about Imperial and Thalmor politics if you're anywhere in Haafingar. He's also highly contemptuous of Ulfric Stormcloak, and of Siddgeir in Falkreath. |

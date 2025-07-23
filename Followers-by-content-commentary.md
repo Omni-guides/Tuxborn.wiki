@@ -61,3 +61,18 @@ Followers in this list have commentary specific to various mods.
 |                          | Remiel | Highly reactive, will interact with and has commentary about Explorers Society NPCs, will want to join the Explorers Society herself, and has commentary about the Safehouse. | 
 | Wyrmstooth | Lydia | Reacts to Wyrmstooth quest events, and also has general commentary about the island. |
 </details>
+
+## Miscellaneous
+
+These followers have commentary on things not specifically related to quests or faction content.
+
+<details>
+<summary>Guide to followers that comment on miscellaneous topics...</summary>
+
+| Content | Followers that can comment on it | Type of commentary |
+| --- | --- | --- |
+| Crafting | Gore | |
+|          | Lucien | |
+| Your current condition | Gore | Gore will react in combat if he sees your health is low. |
+|                        | Katana | Katana will have commentary if she sees you being overloaded, or if your health is low. |
+| Your current skill levels | Lydia | Lydia has extensive reactions to your skill levels in just about everything, and her commentary will change as you progress in those skills. |

@@ -47,6 +47,7 @@ These followers have known commentary to content specific to the Anniversary Edi
 | --- | --- | --- |
 | The Dwarven Horse | Lucien | Lucien is _very_ reactive to this, as he's absolutely delighted about discovering the Dwarven Horse. Recommended quest to run if you're a Lucien fan! |
 | Forgotten Seasons | Lucien | Lucien is very reactive to this quest, and has running commentary all throughout it. |
+| The Rising Dead | Lucien | Lucien will react to the initial courier letter you get that launches this quest, as well as to when you arrive at the ritual site. |
 | Tundra Homestead | Lucien | Lucien thinks Tundra Homestead is very charming! |
 </details>
 

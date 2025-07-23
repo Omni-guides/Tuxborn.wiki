@@ -1,8 +1,8 @@
 If you're interested in running followers that have commentary on specific content in the Tuxborn load order, vanilla or modded, this is the reference source for who all has commentary on what.
 
-## Vanilla content
+## Original Skyrim content
 
-Here's the breakdown on which followers can respond to vanilla content, including original base game, DLCs, and Anniversary Edition.
+Here's the breakdown on which followers can respond to content in the original Skyrim base game, including main quest, faction quests, and vanilla side quests.
 
 <details>
 <summary>Guide to followers that comment on vanilla Skyrim content...</summary>
@@ -18,6 +18,16 @@ Here's the breakdown on which followers can respond to vanilla content, includin
 |            | Lydia | Will have reactions to all checkpoints of the main quest, as this version of Lydia is scripted to respond to all of them, and your interactions with her will progress as a result |
 |            | Xelzaz | Highly reactive to main quest, and very interested in your progression as Dragonborn |
 </details>
+
+## Skyrim DLCs
+
+These followers are known to have commentary related to Dawnguard and Dragonborn.
+
+| Content | Followers that can comment on it | Type of commentary |
+| --- | --- | --- |
+| Dawnguard |     |     |
+| Dragonborn |    |     |
+
 
 ## Mod content
 

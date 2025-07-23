@@ -146,6 +146,10 @@ There are multiple fights where you'll need to do some bash power attacks with a
 
 ## Potential issues to be on the lookout for
 
+## Very easy to take a bad step in the Librarium
+
+Be careful when you enter the Librarium in Lull-Mor. 
+
 ### Shades of Mortality vs. the Sehtic Security Pack
 
 The Sehtic Security Pack intercepts the Skyrim death mechanic, since its purpose is to teleport you back to the beginning of an area, rather than having you outright die and revert to your last save file. Since we are _also_ running Shades of Mortality, these two things may collide depending on how exactly you trigger a death in the mod. This could in turn cause you problems if you fall somewhere that doesn't give you an easy way back to where you need to be.

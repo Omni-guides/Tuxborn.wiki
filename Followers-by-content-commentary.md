@@ -40,6 +40,7 @@ These followers have known commentary to content specific to the Anniversary Edi
 
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |
+| Beyond Skyrim: Bruma | Lucien | Lucien has a lot of general commentary about Bruma, not surprisingly, since he's Imperial. Recommended follower to bring, if you want to run Bruma. |
 | Legacy of the Dragonborn | Lydia | Reacts to your museum progress, also has commentary about Auryen |
 |                          | Remiel | Highly reactive, will interact with and has commentary about Explorers Society NPCs, will want to join the Explorers Society herself, and has commentary about the Safehouse | 
 | Wyrmstooth | Lydia | Reacts to Wyrmstooth quest events, and also has general commentary about the island |

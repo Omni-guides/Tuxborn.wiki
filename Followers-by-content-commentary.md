@@ -1,5 +1,7 @@
 If you're interested in running followers that have commentary on specific content in the Tuxborn load order, vanilla or modded, this is the reference source for who all has commentary on what. Use this as a resource to help you decide what followers you're interested in!
 
+For a general overview of all followers, consult the [[Followers available in Tuxborn]] page.
+
 ## Original Skyrim content
 
 Here's the breakdown on which followers can respond to content in the original Skyrim base game, including main quest, faction quests, and vanilla side quests.

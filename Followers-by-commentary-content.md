@@ -2,6 +2,11 @@ If you're interested in running followers that have commentary on specific conte
 
 ## Vanilla content
 
+<details>
+<summary>Guide to followers that comment on vanilla Skyrim content...</summary>
+
+<p>Here's the breakdown on which followers can respond to vanilla content, including original base game, DLCs, and Anniversary Edition.</p>
+
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |
 | College of Winterhold | Lucien | Very reactive, lots to say about the college in general, and also your becoming Arch-Mage |
@@ -12,6 +17,7 @@ If you're interested in running followers that have commentary on specific conte
 |            | Lucien |
 |            | Lydia | Will have reactions to all checkpoints of the main quest, as this version of Lydia is scripted to respond to all of them, and your interactions with her will progress as a result |
 |            | Xelzaz | Highly reactive to main quest, and very interested in your progression as Dragonborn |
+</details>
 
 ## Mod content
 

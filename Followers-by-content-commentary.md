@@ -112,6 +112,9 @@ These followers have commentary on things not specifically related to quests, mo
 | Killing dragons | Lucien | Lucien has specific reactions to his first few dragon fights with you. |
 | Magic | Remiel | Remiel has commentary on what schools of magic she's good at. |
 | Mills | Auri | As a devout follower of the Green Pact, Auri is _really_ not a fan of being anywhere near a mill. |
+| Politics | Gore | Gore has remarks about Imperial and Thalmor politics if you're anywhere in Haafingar. He's also highly contemptuous of Ulfric Stormcloak. |
+|          | Lydia | Lydia has supportive commentary about General Tullius, and some side-eying of Elisif. |
+|          | Remiel | Remiel also side-eyes Elisif, and wonders if she's a puppet ruler. |
 | Shops | Auri | If she's with you as you enter a shop, Auri will sometimes stage-whisper for you to distract the clerk while she steals some goods. |
 |           | Gore | Gore is generally contemptuous of merchants, so you may not want him with you while you're shopping. One possible exception to this is Belethor, since he seems to be aware and amused that Belethor is a sleaze. |
 |           | Remiel | If you're running Remiel _and_ Gore, they have a scene that can trigger in a shop that underscores that wow, yeah, Gore is really not a fan of merchants. |

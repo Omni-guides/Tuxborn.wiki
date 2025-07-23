@@ -83,6 +83,7 @@ These followers have commentary on your houses. This gets its own category just 
 <summary>Guide to followers that comment on houses...</summary>
 
 | Content | Followers that can comment on it | Type of commentary |
+| --- | --- | --- |
 | All houses | Lucien | Lucien has a set of remarks he'll fire off in any of your houses, aside from the ones that are house-specific. |
 |            | Remiel | Remiel has a few remarks she'll make about any of your houses, generally along the lines of it being pleasant to return to your own space after adventuring. |
 | Proudspire Manor | Lucien | Lucien is _very_ happy to volunteer to manage Proudspire Manor for you, if you'll buy it. |

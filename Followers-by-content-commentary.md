@@ -79,6 +79,7 @@ These followers have commentary on things not specifically related to quests, mo
 |                     | Lucien | Lucien also has commentary about all cities in Skyrim. |
 | Crafting | Gore | |
 |          | Lucien | |
+| The Greybeards | Auri | If she's with you when you visit High Hrothgar, Auri may demand to know where the female Greybeards are, or wonder if the Greybeards can teach _her_ a Shout or two. |
 | Killing dragons | Lucien | Lucien has specific reactions to his first few dragon fights with you. |
 | Weather | Auri | Auri reacts happily when it rains, but is not happy when it's cold/snowing. |
 |         | Lucien | Lucien will urge you to pick up the pace when it's raining. |

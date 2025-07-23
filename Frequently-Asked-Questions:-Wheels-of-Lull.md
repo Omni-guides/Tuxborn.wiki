@@ -70,7 +70,7 @@ Note also that this one is the only one you don't actually need ammo for, becaus
 
 This item is only available from Numinar, one of the primary NPCs in the mod. And you have only two ways of getting it from him:
 
-1. Trade the Lullian Harqebus to him for it (in which case, you should make a replica before you talk to Numinar, so you can still display the replica)
+1. Trade the Lullian Harquebus to him for it (in which case, you should make a replica before you talk to Numinar, so you can still display the replica)
 2. Pickpocket it off of him, which will require you to have a Security skill of 100 and the Perfect Touch perk
 
 ## "What kinds of armor are available in Wheels of Lull?"
@@ -79,7 +79,7 @@ There is an entire set of Chronographer gear available, and other unique pieces 
 
 The main ones that are plot-relevant are the Magnusian Visor and the Lullian Shield.
 
-The Lullian Shield is required to make the Lullian Harqebus, and it will be destroyed in the process. So you should be sure to make a replica of the shield in your LOTD museum _before_ you make that weapon. The replica recipe is available only while the original is in your inventory.
+The Lullian Shield is required to make the Lullian Harquebus, and it will be destroyed in the process. So you should be sure to make a replica of the shield in your LOTD museum _before_ you make that weapon. The replica recipe is available only while the original is in your inventory.
 
 ## "Can I craft the armor and weapons available in Wheels of Lull?"
 
@@ -111,7 +111,7 @@ There is nothing in Wheels of Lull that outright blocks you from bringing follow
 * There are some initially unkillable monsters during the quest "The Brass Forest". The mod's recommendation is for you to sneak past them until you have the means to kill them properly. If you have a follower squad, your chances of doing this are significantly reduced.
 * There are two different fights during the quest "The Bottom of the World" where you'll need to do a bunch of bash power attacks on minibosses. If you have multiple followers with you, they will very likely get in your way during the fight and put themselves at risk of taking your bash strikes.
 
-Long story short, you may want to pare down your follower squad before you run this mod.
+Long story short, you may want to dismiss or at the very least pare down your follower squad before you run this mod.
 
 ### Recommended gear
 

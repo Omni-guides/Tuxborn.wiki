@@ -146,9 +146,11 @@ There are multiple fights where you'll need to do some bash power attacks with a
 
 ## Potential issues to be on the lookout for
 
-## Very easy to take a bad step in the Librarium
+## Very easy to take a bad step in Lull-Mor
 
-Be careful when you enter the Librarium in Lull-Mor. 
+Even if you're doing side quests in Wheels of Lull or just exploring Lull-Mor in general, be mindful of where you step. The design of Lull-Mor makes it _very_ easy for you to accidentally fall and do damage to yourself, or even die, if you're not looking where you're going. This is _especially_ a problem inside the Librarium, since that place is designed in such a way that you have to cross a small, narrow walkway over a large space below you in order to get to the NPC that hangs out in there, Medeliu Hammar. Medeliu has a side quest that will result in you acquiring four displayable museum items, and depending on how you play out a different side quest, you may have to visit him for that, too. So assuming that you do want to take the time to run the side quests in this mod, you'll need to talk to Medeliu at least once.
+
+Because of this, consider having Avarri make you the Sehtic Security Pack as soon as possible as insurance against this problem. And as noted above, make sure you have a reliable light source so you're sure of where you're stepping.
 
 ### Shades of Mortality vs. the Sehtic Security Pack
 

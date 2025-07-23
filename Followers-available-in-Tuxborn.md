@@ -54,8 +54,12 @@ So be mindful of this, and dismiss followers as necessary when you want to run s
 <summary>Running list of where to look for certain followers...</summary>
 <p>Next, if you're in a hurry and you just want to know where you can find followers fast, here's a rough list of good places to look. In all cases, the followers will be either in these locations, or within easy range of them.</p>
 
-* Brittleshin Pass:
-    - Zora Fair-Child
+| Hold | Location | Followers in the Area |
+| --- | --- |
+| Falkreath | At her pod northwest-ish of Falkreath | Auri |
+| | Peak's Shade Tower | Gore |
+| Whiterun | Brittleshin Pass | Zora Fair-Child |
+
 * Falkreath:
     - Auri (at her pod northwest-ish of Falkreath)
     - Gore (at Peak's Shade Tower)

@@ -71,8 +71,11 @@ These followers have commentary on things not specifically related to quests or 
 
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |
+| Absorbing dragon souls | Inigo | Inigo has, shall we say, some _very_ strong opinions on your absorbing dragon souls. |
+|                        | Lucien | Lucien's reactions to your taking souls aren't as extensive as Inigo's, but he does have some entertaining lines about it, reflecting his scholarly bent. |
 | Crafting | Gore | |
 |          | Lucien | |
+| Killing dragons | Lucien | Lucien has specific reactions to his first few dragon fights with you. |
 | Your current condition | Gore | Gore will react in combat if he sees your health is low. |
 |                        | Katana | Katana will have commentary if she sees you being overloaded, or if your health is low. |
 | Your current skill levels | Lydia | Lydia has extensive reactions to your skill levels in just about everything, and her commentary will change as you progress in those skills. |

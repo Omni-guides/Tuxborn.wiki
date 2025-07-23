@@ -64,7 +64,7 @@ Followers in this list have commentary specific to various mods.
 
 ## Miscellaneous
 
-These followers have commentary on things not specifically related to quests or faction content.
+These followers have commentary on things not specifically related to quests, mod, or faction content.
 
 <details>
 <summary>Guide to followers that comment on miscellaneous topics...</summary>
@@ -73,9 +73,13 @@ These followers have commentary on things not specifically related to quests or 
 | --- | --- | --- |
 | Absorbing dragon souls | Inigo | Inigo has, shall we say, some _very_ strong opinions on your absorbing dragon souls. |
 |                        | Lucien | Lucien's reactions to your taking souls aren't as extensive as Inigo's, but he does have some entertaining lines about it, reflecting his scholarly bent. |
+| Cities | Gore | Gore has commentary about all cities in Skyrim. |
+|                     | Lucien | Lucien also has commentary about all cities in Skyrim. |
 | Crafting | Gore | |
 |          | Lucien | |
 | Killing dragons | Lucien | Lucien has specific reactions to his first few dragon fights with you. |
+| Weather | Auri | Auri reacts happily when it rains, but is not happy when it's cold/snowing. |
+|         | Lucien | Lucien will urge you to pick up the pace when it's raining. |
 | Your current condition | Gore | Gore will react in combat if he sees your health is low. |
 |                        | Katana | Katana will have commentary if she sees you being overloaded, or if your health is low. |
 | Your current skill levels | Lydia | Lydia has extensive reactions to your skill levels in just about everything, and her commentary will change as you progress in those skills. |

@@ -17,12 +17,15 @@ Here's the breakdown on which followers can respond to content in the original S
 |                      | Lydia | Unless you disable the option that controls her faction reactions in her MCM, Lydia will likewise react very badly if you join the Brotherhood. |
 | The Forsworn Conspiracy/No One Escapes Cidhna Mine | Lydia | Has different reactions to this plot depending on how you choose to play it. Her opinions either way are quite strong, so choose wisely! |
 | In My Time of Need | Lydia | Lydia has differing reactions to this quest, depending on how you play it. |
+| Laid to Rest | Lydia | As soon as you enter Morthal for the first time, Lydia will comment about whether you and she should investigate the burned down house situation. (Which raises the question of how, exactly, she knew about it before you got there.) |
 | Main quest | Auri | Not as much commentary as others, but will react to your fighting Mirmulnir at the watchtower, and also has opinions about the Greybeards. |
 |            | Gore |
 |            | Katana | Does not call you Dragonborn at any point, but she does react to main quest events, and remarks upon your impact and your power. |
 |            | Lucien | Highly reactive to main quest events, including your becoming thane in Whiterun, as well as your first few dragon fights with him as your follower. He also has very strong reactions once you get to the point of meeting Paarthurnax, and acquiring the Elder Scroll. |
 |            | Lydia | Will have critical reactions to all checkpoints of the main quest, as this version of Lydia is scripted to respond to all of them, and your interactions with her will progress as a result. |
 |            | Xelzaz | Highly reactive to main quest, and very interested in your progression as Dragonborn. |
+| The Blessings of Nature | Lucien | Lucien will have different reactions to the ending of this quest, depending on how you choose to play it. |
+|                         | Lydia | Lydia will likewise have different reactions to this quest's end, depending on how you play it. |
 | The House of Horrors | Gore | Gore will actively freak out at you about Molag Bal, if he's with you when you run this quest. |
 |                      | Lydia | Depending on how you choose to play this quest, you may provoke an extremely strong reaction out of Lydia, up to and including her outright attacking you if she thinks you've decided to serve Molag Bal. |
 </details>
@@ -112,7 +115,7 @@ These followers have commentary on things not specifically related to quests, mo
 | Killing dragons | Lucien | Lucien has specific reactions to his first few dragon fights with you. |
 | Magic | Remiel | Remiel has commentary on what schools of magic she's good at. |
 | Mills | Auri | As a devout follower of the Green Pact, Auri is _really_ not a fan of being anywhere near a mill. |
-| Politics | Gore | Gore has remarks about Imperial and Thalmor politics if you're anywhere in Haafingar. He's also highly contemptuous of Ulfric Stormcloak. |
+| Politics | Gore | Gore has remarks about Imperial and Thalmor politics if you're anywhere in Haafingar. He's also highly contemptuous of Ulfric Stormcloak, and of Siddgeir in Falkreath. |
 |          | Lydia | Lydia has critical commentary about court politics in Whiterun when you first meet her, about the war, and about how the Jarls are honoring merchants rather than the men and women fighting for Skyrim. She has supportive commentary about General Tullius, and some side-eying of Elisif. She's not necessarily directly hostile to Ulfric Stormcloak, but she worries about how the people of Eastmarch are managing under his rule. |
 |          | Remiel | Remiel also side-eyes Elisif, and wonders if she's a puppet ruler. |
 | Shops | Auri | If she's with you as you enter a shop, Auri will sometimes stage-whisper for you to distract the clerk while she steals some goods. |

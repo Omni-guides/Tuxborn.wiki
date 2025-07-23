@@ -1,4 +1,4 @@
-If you're interested in running followers that have commentary on specific content in the Tuxborn load order, vanilla or modded, this is the reference source for who all has commentary on what.
+If you're interested in running followers that have commentary on specific content in the Tuxborn load order, vanilla or modded, this is the reference source for who all has commentary on what. Use this as a resource to help you decide what followers you're interested in!
 
 ## Original Skyrim content
 
@@ -48,7 +48,7 @@ These followers have known commentary to content specific to the Anniversary Edi
 | The Dwarven Horse | Lucien | Lucien is _very_ reactive to this, as he's absolutely delighted about discovering the Dwarven Horse. Recommended quest to run if you're a Lucien fan! |
 | Forgotten Seasons | Lucien | Lucien is very reactive to this quest, and has running commentary all throughout it. |
 | The Rising Dead | Lucien | Lucien will react to the initial courier letter you get that launches this quest, as well as to when you arrive at the ritual site. |
-| Tundra Homestead | Lucien | Lucien thinks Tundra Homestead is very charming! |
+| Tundra Homestead | Lucien | Lucien thinks Tundra Homestead is very charming. |
 </details>
 
 ## Mod content
@@ -79,6 +79,7 @@ These followers have commentary on things not specifically related to quests, mo
 |                        | Lucien | Lucien's reactions to your taking souls aren't as extensive as Inigo's, but he does have some entertaining lines about it, reflecting his scholarly bent. |
 | Backstory | Gore | Gore has a lot of random comments about his backstory with the Ravens. |
 |           | Remiel | Remiel talks about a lot of her childhood and adolescence. |
+|           | Xelzaz | Xel will tell you some things about his background in House Telvanni. |
 | Bandits | Auri | Auri has a couple of remarks about bandits that reflect the Bosmer practice of eating their enemies.
 |         | Gore | Gore frequently talks about bandits as prey. |
 |         | Lucien | Lucien reflects a lot about the life of bandits, while in a bandit lair or after fighting bandits with you. |
@@ -89,6 +90,9 @@ These followers have commentary on things not specifically related to quests, mo
 | Crafting | Gore | Gore will comment if you're working at an Alchemy or Enchanting station. |
 |          | Lucien | Lucien will also comment if you're working at an Alchemy or Enchanting station. |
 |          | Katana | Katana will react to your working at a forge. |
+| Daedric Princes | Gore | Gore is very clearly wigged out by Molag Bal. See above re: The House of Horrors. |
+|                 | Lydia | Lydia will react _very_ badly if she thinks you're following any of the more malevolent Daedra, up to the point of bailing on you as your follower, or even outright attacking you. |
+|                 | Xelzaz | Xel is not generally a fan of the Daedric Princes, and is known to snark heavily on both Meridia and Nocturnal. |
 | Dwemer ruins | Lucien | Lucien has a lot of happy commentary about Dwemer ruins, since that's one of his scholarly interests. |
 |              | Remiel | Remiel likewise has a lot of commentary about Dwemer ruins, especially given that taking her to some is part of her personal set of quests. |
 | The Greybeards | Auri | If she's with you when you visit High Hrothgar, Auri may demand to know where the female Greybeards are, or wonder if the Greybeards can teach _her_ a Shout or two. |
@@ -100,6 +104,7 @@ These followers have commentary on things not specifically related to quests, mo
 |           | Remiel | If you're running Remiel _and_ Gore, they have a scene that can trigger in a shop that underscores that wow, yeah, Gore is really not a fan of merchants. |
 | Sneaking | Gore | Gore may complain that crouching hurts his back. He may also urge you to get some drinking money, as he's working up a thirst! |
 |       | Lucien | Lucien has a few amusing different lines reacting to sneaking with you. |
+| Slavery | Xelzaz | Xel has some things to say about slavery, how House Telvanni has handled the transition away from slavery in Morrowind, and the status of what few slaves remain there. |
 | Thievery | Remiel | Remiel will sometimes wonder about why beggars just don't take what they need. |
 | Weather | Auri | Auri reacts happily when it rains, but is not happy when it's cold/snowing. |
 |         | Lucien | Lucien will urge you to pick up the pace when it's raining. |

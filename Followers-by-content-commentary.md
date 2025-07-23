@@ -29,7 +29,7 @@ These followers are known to have commentary related to Dawnguard, Dragonborn, a
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |
 | Dawnguard |     |     |
-| Dragonborn |    |     |
+| Dragonborn | Gore   | Gore will react to your initially being attacked by Miraak's cultists, and will want to know if you and he are going to Solstheim once this happens. |
 | Hearthfire | Lucien | Lucien has commentary on your houses in general, but this includes the three Hearthfire houses. |
 |            | Lydia | Unlike vanilla Lydia, modded Lydia explicitly will not agree to be steward of any of the Hearthfire houses, and she'll give you her reasons why not if you ask her if she wants to do this. |
 </details>
@@ -43,8 +43,9 @@ These followers have known commentary to content specific to the Anniversary Edi
 
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |
-| Forgotten Seasons | Lucien | Lucien is very reactive to this quest, and has running commentary all throughout it. |
 | The Dwarven Horse | Lucien | Lucien is _very_ reactive to this, as he's absolutely delighted about discovering the Dwarven Horse. Recommended quest to run if you're a Lucien fan! |
+| Forgotten Seasons | Lucien | Lucien is very reactive to this quest, and has running commentary all throughout it. |
+| Tundra Homestead | Lucien | Lucien thinks Tundra Homestead is very charming! |
 </details>
 
 ## Mod content
@@ -94,3 +95,4 @@ These followers have commentary on things not specifically related to quests, mo
 | Your current condition | Gore | Gore will react in combat if he sees your health is low. |
 |                        | Katana | Katana will have commentary if she sees you being overloaded, or if your health is low. |
 | Your current skill levels | Lydia | Lydia has extensive reactions to your skill levels in just about everything, and her commentary will change as you progress in those skills. |
+| Your houses | Lucien | Lucien has a general set of lines he'll fire off in _all_ of your houses, in addition to ones for specific houses in the Anniversary Edition (see above). |

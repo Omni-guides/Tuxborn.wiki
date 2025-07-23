@@ -38,12 +38,21 @@ These followers are known to have commentary related to Dawnguard, Dragonborn, a
 
 These followers have known commentary to content specific to the Anniversary Edition. 
 
+<details>
+<summary>Guide to followers that comment on Anniversary Edition content...</summary>
+
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |
 | Forgotten Seasons | Lucien | Lucien is very reactive to this quest, and has running commentary all throughout it. |
 | The Dwarven Horse | Lucien | Lucien is _very_ reactive to this, as he's absolutely delighted about discovering the Dwarven Horse. Recommended quest to run if you're a Lucien fan! |
+</details>
 
 ## Mod content
+
+Followers in this list have commentary specific to various mods.
+
+<details>
+<summary>Guide to followers that comment on assorted mods in the Tuxborn load order...</summary>
 
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |
@@ -51,3 +60,4 @@ These followers have known commentary to content specific to the Anniversary Edi
 | Legacy of the Dragonborn | Lydia | Reacts to your museum progress, also has commentary about Auryen. |
 |                          | Remiel | Highly reactive, will interact with and has commentary about Explorers Society NPCs, will want to join the Explorers Society herself, and has commentary about the Safehouse. | 
 | Wyrmstooth | Lydia | Reacts to Wyrmstooth quest events, and also has general commentary about the island. |
+</details>

@@ -147,3 +147,9 @@ These followers have commentary on things not specifically related to quests, mo
 | Your current condition | Gore | Gore will react in combat if he sees your health is low. |
 |                        | Katana | Katana will have commentary if she sees you being overloaded, or if your health is low. |
 | Your current skill levels | Lydia | Lydia has extensive reactions to your skill levels in just about everything, and her commentary will change as you progress in those skills. |
+
+## Credits
+
+Many thanks to the following players from the #txbn-general who contributed to this page:
+
+* Kok0, whose detailed checklist spreadsheet for Tuxborn provided several items for the tables on this page

@@ -66,7 +66,7 @@ Followers in this list have commentary specific to various mods.
 | --- | --- | --- |
 | Beyond Skyrim: Bruma | Lucien | Lucien has a lot of general commentary about Bruma, not surprisingly, since he's Imperial. Recommended follower to bring, if you want to run Bruma. |
 | Legacy of the Dragonborn | Lydia | Reacts to your museum progress, and also has commentary about Auryen. |
-|                          | Remiel | Highly reactive, will interact with and has commentary about Explorers Society NPCs, will want to join the Explorers Society herself, and has commentary about the Safehouse. | 
+|                          | Remiel | Highly reactive, will interact with and has commentary about Explorers Society NPCs, will want to join the Explorers Society herself, and has commentary about Auryen, LOTD quests, and the Safehouse. Definitely best follower to run in an LOTD playthrough. | 
 | Vigilant | Gore | Gore is set up to react to Vigilant, but if you bring him into that mod, he will not be unscathed. Plan accordingly. |
 | Wyrmstooth | Lydia | Reacts to Wyrmstooth quest events, and also has general commentary about the island. |
 </details>
@@ -92,6 +92,11 @@ These followers have commentary on things not specifically related to quests, mo
 | Cities | Gore | Gore has commentary about all cities in Skyrim. |
 |                     | Lucien | Lucien also has commentary about all cities in Skyrim. |
 | Chopping firewood | Auri | Auri has some tart words for you if she sees you chopping firewood in front of her. |
+| Combat | Auri | If you're fighting a hostile Bosmer, Auri may taunt them by calling them a salad-eater. |
+|        | Gore | Gore has a variety of combat taunts he'll hurl at enemies. |
+|        | Lucien | Lucien doesn't taunt per se, but he'll often ask enemies if they've considered _not_ murdering him. He will also make awkward jokes about "see here" when fighting Falmer. |
+|        | Lydia | Lydia has several combat taunts for dragons, including warning that they'll be extremely surprised by _you_. |
+|        | Remiel | Remiel will call enemies milk-drinker, but, y'know, kinda cutely. |
 | Crafting | Gore | Gore will comment if you're working at an Alchemy or Enchanting station. |
 |          | Lucien | Lucien will also comment if you're working at an Alchemy or Enchanting station. |
 |          | Katana | Katana will react to your working at a forge. |

@@ -10,6 +10,8 @@ Here's the breakdown on which followers can respond to content in the original S
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |
 | College of Winterhold | Lucien | Very reactive, lots to say about the college in general, and also your becoming Arch-Mage. |
+| The Dark Brotherhood | Gore | Gore is known to rage-quit being your follower if you join the Dark Brotherhood. |
+|                      | Lydia | Unless you disable the option that controls her faction reactions in her MCM, Lydia will likewise react very badly if you join the Brotherhood. |
 | The Forsworn Conspiracy/No One Escapes Cidhna Mine | Lydia | Has different reactions to this plot depending on how you choose to play it. Her opinions either way are quite strong, so choose wisely! |
 | In My Time of Need | Lydia | Lydia has differing reactions to this quest, depending on how you play it. |
 | Main quest | Auri | Not as much commentary as others, but will react to your fighting Mirmulnir at the watchtower, and also has opinions about the Greybeards. |

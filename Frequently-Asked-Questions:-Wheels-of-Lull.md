@@ -35,34 +35,36 @@ Several clockwork-themed melee weapons, and several clockwork-themed projectile 
 
 The most notable melee weapon is a Clockwork Sword. If you run a particular side quest to acquire dyes for its standard form, you can create alternate colored versions of this weapon, as well. All of the color variants are displayable in the museum, so if you're aiming to try to get as many displays in your museum as possible, then you'll want to run the side quest to get the dyes, [Dye Trader](https://tes-mods.fandom.com/wiki/Dye_Trader). Pro tip: you will need human hearts for this.
 
-The projectile weapons are rifles, _not_ crossbows, even though they're tagged as crossbows in your inventory. These come in six different varieties. Avarri in Lull-Mor sells the standard harqebus, and as you progress through the Wheels of Lull quest line, you'll get access to info on the various materials needed to make all the variants. Once you know what materials are required, you can bring those materials to Avarri to make the other types of harqebus. Some of them, such as the Targetian Harqebus, are potential loot as you run the quest line as well.
+The projectile weapons are rifles, _not_ crossbows, even though they're tagged as crossbows in your inventory. These come in six different varieties. Avarri in Lull-Mor sells the standard harquebus, and as you progress through the Wheels of Lull quest line, you'll get access to info on the various materials needed to make all the variants. Once you know what materials are required, you can bring those materials to Avarri to make the other types of harquebus. Some of them, such as the Targetian Harquebus, are potential loot as you run the quest line as well.
 
-The harqebus variants include:
+The harquebus variants include:
 
-* [Standard Harqebus](https://legacy-of-the-dragonborn.fandom.com/wiki/Standard_Harquebus)
+* [Standard Harquebus](https://legacy-of-the-dragonborn.fandom.com/wiki/Standard_Harquebus)
     * Sold by Avarri
-* [Combative Harqebus](https://legacy-of-the-dragonborn.fandom.com/wiki/Combatative_Harquebus)
+* [Combative Harquebus](https://legacy-of-the-dragonborn.fandom.com/wiki/Combatative_Harquebus)
     * Craftable by Avarri if you bring him the right materials
-* [Targetian Harqebus](https://legacy-of-the-dragonborn.fandom.com/wiki/Targetian_Harquebus)
+* [Targetian Harquebus](https://legacy-of-the-dragonborn.fandom.com/wiki/Targetian_Harquebus)
     * Craftable by Avarri if you bring him the right materials
     * Can be found as loot in certain parts of the quest line
     * Potentially pickpocketable off of Lull-Mor guards, if you have the Perfect Touch perk in Security
-    * Required to make some of the other forms of harqebus, so you'll need a total of four of them to fill all harqebus displays, or five if you want one to use yourself
-* [Bombastic Harqebus](https://legacy-of-the-dragonborn.fandom.com/wiki/Bombastic_Harquebus)
+    * Required to make some of the other forms of harquebus, so you'll need a total of four of them to fill all harqebus displays, or five if you want one to use yourself
+* [Bombastic Harquebus](https://legacy-of-the-dragonborn.fandom.com/wiki/Bombastic_Harquebus)
     * Craftable by Avarri if you bring him the right materials
-* [Lullian Harqebus](https://legacy-of-the-dragonborn.fandom.com/wiki/Lullian_Harquebus)
+* [Lullian Harquebus](https://legacy-of-the-dragonborn.fandom.com/wiki/Lullian_Harquebus)
     * Craftable by Avarri if you bring him the right materials, including the Lullian Shield
-* [Rotational Harqebus](https://legacy-of-the-dragonborn.fandom.com/wiki/Rotational_Harquebus)
+* [Rotational Harquebus](https://legacy-of-the-dragonborn.fandom.com/wiki/Rotational_Harquebus)
     * Craftable by Avarri if you bring him the right materials
 
-All of the harqebuses use Clockwork Shots as ammo. You can buy this ammo from Avarri, loot it off of dead Chronographer Guards, or, if you run the "Riddling Rails" side quest, you can acquire a mold to make more ammo yourself using the Clockwork Shot Mold.
+Most of the harquebuses use Clockwork Shots as ammo. You can buy this ammo from Avarri, loot it off of dead Chronographer Guards, or, if you run the "Riddling Rails" side quest, you can acquire a mold to make more ammo yourself using the Clockwork Shot Mold. The mold will make you three Clockwork Shots for every gold ingot you have in your inventory, so to take advantage of this, stock up on gold ingots.
 
-### More on the Lullian Harqebus
+### More on the Lullian Harquebus
 
-This one is the only harqebus that has a replica recipe in LOTD, and it's one of the ones that's only available when you have the original item in your inventory. You will definitely want to make a replica, if either of these two scenarios applies to you:
+This one is the only harquebus that has a replica recipe in LOTD, and it's one of the ones that's only available when you have the original item in your inventory. You will definitely want to make a replica, if either of these two scenarios applies to you:
 
-1. You want to keep and use the harqebus for yourself
-2. You want to get Numinar's Dwemeri Cutting Sphere, and you don't want to or can't pickpocket it off of him, which leaves trading him the harqebus for the sphere as your only option
+1. You want to keep and use the harquebus for yourself
+2. You want to get Numinar's Dwemeri Cutting Sphere, and you don't want to or can't pickpocket it off of him, which leaves trading him the harquebus for the sphere as your only option
+
+Note also that this one is the only one you don't actually need ammo for, because the Lullian Harquebus generates its own ammo. So if you're going to use any of them in regular play at all, this one might be the best candidate. But be sure to familiarize yourself with the others as well, just to see if any of them do things that sound more fun and/or useful to you.
 
 ### More on the Dwemeri Cutting Sphere
 

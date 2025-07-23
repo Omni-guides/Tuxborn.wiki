@@ -84,6 +84,9 @@ These followers have commentary on things not specifically related to quests, mo
 | The Greybeards | Auri | If she's with you when you visit High Hrothgar, Auri may demand to know where the female Greybeards are, or wonder if the Greybeards can teach _her_ a Shout or two. |
 | Killing dragons | Lucien | Lucien has specific reactions to his first few dragon fights with you. |
 | Mills | Auri | As a devout follower of the Green Pact, Auri is _really_ not a fan of being anywhere near a mill. |
+| Shops | Auri | If she's with you as you enter a shop, Auri will sometimes stage-whisper for you to distract the clerk while she steals some goods. |
+|           | Gore | Gore is generally contemptuous of merchants, so you may not want him with you while you're shopping. |
+|           | Remiel | If you're running Remiel _and_ Gore, they have a scene that can trigger in a shop that underscores that wow, yeah, Gore is really not a fan of merchants. |
 | Sneaking | Gore | Gore may complain that crouching hurts his back. He may also urge you to get some drinking money, as he's working up a thirst! |
 |       | Lucien | Lucien has a few amusing different lines reacting to sneaking with you. |
 | Weather | Auri | Auri reacts happily when it rains, but is not happy when it's cold/snowing. |

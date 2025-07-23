@@ -88,6 +88,7 @@ These followers have commentary on your houses. This gets its own category just 
 | Proudspire Manor | Lucien | Lucien is _very_ happy to volunteer to manage Proudspire Manor for you, if you'll buy it. |
 | The Safehouse | Remiel | Remiel has specific commentary about the Safehouse, especially once you invite her to live there. |
 | Tundra Homestead | Lucien | Lucien thinks Tundra Homestead is very charming. |
+</details>
 
 ## Miscellaneous
 

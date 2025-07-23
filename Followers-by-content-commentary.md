@@ -30,6 +30,8 @@ Here's the breakdown on which followers can respond to content in the original S
 |                         | Lydia | Lydia will likewise have different reactions to this quest's end, depending on how you play it. |
 | The House of Horrors | Gore | Gore will actively freak out at you about Molag Bal, if he's with you when you run this quest. |
 |                      | Lydia | Depending on how you choose to play this quest, you may provoke an extremely strong reaction out of Lydia, up to and including her outright attacking you if she thinks you've decided to serve Molag Bal. |
+| Thieves Guild | Lydia | Unless you turn off the option in her MCM that allows her to react to your joining factions, Lydia will not be happy if you join the Thieves Guild. |
+| | Xelzaz | Xel is not actively hostile to you joining the Thieves Guild, but he'll have snarky commentary about your relationship to Nocturnal once you become a Nightingale. |
 </details>
 
 ## Skyrim DLCs
@@ -41,7 +43,7 @@ These followers are known to have commentary related to Dawnguard, Dragonborn, a
 
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |
-| Dawnguard |     |     |
+| Dawnguard | Xelzaz | Xelzaz is known to be hostile to your joining the Volkihar vampires, if you play Dawnguard on the vampires' side. |
 | Dragonborn | Gore | Gore will react to your initially being attacked by Miraak's cultists, and will want to know if you and he are going to Solstheim once this happens. |
 |            | Lucien | In general Lucien does not have much general Dragonborn/Solstheim commentary. He does have a couple of general remarks that appear to be in response to Solstheim content, but nothing specific to the Dragonborn quest. Most of Lucien's Solstheim-related commentary is centered around his personal quest, which will eventually take you to a location on that island. |
 | | Xelzaz | As he is a member of House Telvanni, Xelzaz will interact quite a bit with Neloth in Tel Mithryn. |

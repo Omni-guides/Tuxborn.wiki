@@ -11,6 +11,7 @@ Here's the breakdown on which followers can respond to content in the original S
 | --- | --- | --- |
 | College of Winterhold | Lucien | Very reactive, lots to say about the college in general, and also your becoming Arch-Mage. |
 | The Forsworn Conspiracy/No One Escapes Cidhna Mine | Lydia | Has different reactions to this plot depending on how you choose to play it. Her opinions either way are quite strong, so choose wisely! |
+| In My Time of Need | Lydia | Lydia has differing reactions to this quest, depending on how you play it. |
 | Main quest | Auri | Not as much commentary as others, but will react to your fighting Mirmulnir at the watchtower, and also has opinions about the Greybeards. |
 |            | Gore |
 |            | Katana | Does not call you Dragonborn at any point, but she does react to main quest events, and remarks upon your impact and your power. |
@@ -29,7 +30,8 @@ These followers are known to have commentary related to Dawnguard, Dragonborn, a
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |
 | Dawnguard |     |     |
-| Dragonborn | Gore   | Gore will react to your initially being attacked by Miraak's cultists, and will want to know if you and he are going to Solstheim once this happens. |
+| Dragonborn | Gore | Gore will react to your initially being attacked by Miraak's cultists, and will want to know if you and he are going to Solstheim once this happens. |
+|            | Lucien | In general Lucien does not have much general Dragonborn/Solstheim commentary. He does have a couple of general remarks that appear to be in response to Solstheim content, but nothing specific to the Dragonborn quest. Most of Lucien's Solstheim-related commentary is centered around his personal quest, which will eventually take you to a location on that island. |
 | Hearthfire | Lucien | Lucien has commentary on your houses in general, but this includes the three Hearthfire houses. |
 |            | Lydia | Unlike vanilla Lydia, modded Lydia explicitly will not agree to be steward of any of the Hearthfire houses, and she'll give you her reasons why not if you ask her if she wants to do this. |
 </details>
@@ -58,7 +60,7 @@ Followers in this list have commentary specific to various mods.
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |
 | Beyond Skyrim: Bruma | Lucien | Lucien has a lot of general commentary about Bruma, not surprisingly, since he's Imperial. Recommended follower to bring, if you want to run Bruma. |
-| Legacy of the Dragonborn | Lydia | Reacts to your museum progress, also has commentary about Auryen. |
+| Legacy of the Dragonborn | Lydia | Reacts to your museum progress, and also has commentary about Auryen. |
 |                          | Remiel | Highly reactive, will interact with and has commentary about Explorers Society NPCs, will want to join the Explorers Society herself, and has commentary about the Safehouse. | 
 | Wyrmstooth | Lydia | Reacts to Wyrmstooth quest events, and also has general commentary about the island. |
 </details>

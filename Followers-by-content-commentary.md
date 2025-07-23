@@ -21,12 +21,17 @@ Here's the breakdown on which followers can respond to content in the original S
 
 ## Skyrim DLCs
 
-These followers are known to have commentary related to Dawnguard and Dragonborn.
+These followers are known to have commentary related to Dawnguard, Dragonborn, and Hearthfire.
 
+<details>
+<summary>Guide to followers that comment on Dawnguard and 
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |
 | Dawnguard |     |     |
 | Dragonborn |    |     |
+| Hearthfire | Lucien | Lucien has commentary on your houses in general, but this includes the three Hearthfire houses. |
+|            | Lydia | Unlike vanilla Lydia, modded Lydia explicitly will not agree to be steward of any of the Hearthfire houses, and she'll give you her reasons why not if you ask her if she wants to do this. |
+</details>
 
 ## Anniversary Edition content
 

@@ -15,7 +15,6 @@
 
 * [[Additional player resources]]
 * [[Armor and weapons available in Tuxborn]]
-* [[Followers available in Tuxborn]]
 * [[How to start various quests in Tuxborn]]
 * [[Locations and quests to avoid as a low-level character]]
 * [[Mod player homes available in Tuxborn]]
@@ -24,6 +23,10 @@
 * [[Survival mode]]
 * [[Vanilla player homes available in Tuxborn]]
 * [[What to do first in Tuxborn]]
+
+## Followers
+* [[Followers available in Tuxborn]]
+* [[Followers by content commentary]]
 
 ## Frequently asked questions
 

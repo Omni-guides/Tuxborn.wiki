@@ -2,10 +2,10 @@ If you're interested in running followers that have commentary on specific conte
 
 ## Vanilla content
 
+Here's the breakdown on which followers can respond to vanilla content, including original base game, DLCs, and Anniversary Edition.
+
 <details>
 <summary>Guide to followers that comment on vanilla Skyrim content...</summary>
-
-<p>Here's the breakdown on which followers can respond to vanilla content, including original base game, DLCs, and Anniversary Edition.</p>
 
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |

@@ -77,10 +77,13 @@ These followers have commentary on things not specifically related to quests, mo
 |         | Lydia | Lydia has very strong opinions on bandits, and will urge you to leave none of them alive. |
 | Cities | Gore | Gore has commentary about all cities in Skyrim. |
 |                     | Lucien | Lucien also has commentary about all cities in Skyrim. |
-| Crafting | Gore | |
-|          | Lucien | |
+| Chopping firewood | Auri | Auri has some tart words for you if she sees you chopping firewood in front of her. |
+| Crafting | Gore | Gore will comment if you're working at an Alchemy or Enchanting station. |
+|          | Lucien | Lucien will also comment if you're working at an Alchemy or Enchanting station. |
+|          | Katana | Katana will react to your working at a forge. |
 | The Greybeards | Auri | If she's with you when you visit High Hrothgar, Auri may demand to know where the female Greybeards are, or wonder if the Greybeards can teach _her_ a Shout or two. |
 | Killing dragons | Lucien | Lucien has specific reactions to his first few dragon fights with you. |
+| Mills | Auri | As a devout follower of the Green Pact, Auri is _really_ not a fan of being anywhere near a mill. |
 | Sneaking | Gore | Gore may complain that crouching hurts his back. He may also urge you to get some drinking money, as he's working up a thirst! |
 |       | Lucien | Lucien has a few amusing different lines reacting to sneaking with you. |
 | Weather | Auri | Auri reacts happily when it rains, but is not happy when it's cold/snowing. |

@@ -77,7 +77,9 @@ These followers have commentary on things not specifically related to quests, mo
 | --- | --- | --- |
 | Absorbing dragon souls | Inigo | Inigo has, shall we say, some _very_ strong opinions on your absorbing dragon souls. |
 |                        | Lucien | Lucien's reactions to your taking souls aren't as extensive as Inigo's, but he does have some entertaining lines about it, reflecting his scholarly bent. |
-| Bandits | Lucien | Lucien reflects a lot about the life of bandits, while in a bandit lair or after fighting bandits with you. |
+| Bandits | Auri | Auri has a couple of remarks about bandits that reflect the Bosmer practice of eating their enemies!
+|         | Gore | Gore frequently talks about bandits as prey. |
+|         | Lucien | Lucien reflects a lot about the life of bandits, while in a bandit lair or after fighting bandits with you. |
 |         | Lydia | Lydia has very strong opinions on bandits, and will urge you to leave none of them alive. |
 | Cities | Gore | Gore has commentary about all cities in Skyrim. |
 |                     | Lucien | Lucien also has commentary about all cities in Skyrim. |

@@ -8,6 +8,7 @@ If you're interested in running followers that have commentary on specific conte
 | The Forsworn Conspiracy/No One Escapes Cidhna Mine | Lydia | Has different reactions to this plot depending on how you choose to play it |
 | Main quest | Auri | Not as much commentary as others, but will react to your fighting Mirmulnir at the watchtower, and also has opinions about the Greybeards |
 |            | Gore |
+|            | Katana | Does not call you Dragonborn at any point, but she does react to main quest events, and remarks upon your impact and your power |
 |            | Lucien |
 |            | Lydia | Will have reactions to all checkpoints of the main quest, as this version of Lydia is scripted to respond to all of them, and your interactions with her will progress as a result |
 |            | Xelzaz | Highly reactive to main quest, and very interested in your progression as Dragonborn |

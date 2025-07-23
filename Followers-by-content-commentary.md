@@ -117,6 +117,7 @@ These followers have commentary on things not specifically related to quests, mo
 |           | Xelzaz | Xel will tell you some things about his background in House Telvanni. |
 | Bandits | Auri | Auri has a couple of remarks about bandits that reflect the Bosmer practice of eating their enemies.
 |         | Gore | Gore frequently talks about bandits as prey. |
+|         | Gorr | Gorr will frequently talk about killing bandits being one of his favorite pastimes. |
 |         | Lucien | Lucien reflects a lot about the life of bandits, while in a bandit lair or after fighting bandits with you. |
 |         | Lydia | Lydia has very strong opinions on bandits, and will urge you to leave none of them alive. |
 | Cities | Aviendha | As soon as you recruit her, Aviendha is a fan of Whiterun and will have random positive commentary about the city. She'll also interact a lot with Ysolda and Adrianne. |
@@ -137,6 +138,8 @@ These followers have commentary on things not specifically related to quests, mo
 | | Lydia | Lydia has several combat taunts for dragons, including warning that they'll be extremely surprised by _you_. |
 | Dwemer ruins | Lucien | Lucien has a lot of happy commentary about Dwemer ruins, since that's one of his scholarly interests. |
 |              | Remiel | Remiel likewise has a lot of commentary about Dwemer ruins, especially given that taking her to some is part of her personal set of quests. |
+| Food | Gore | Gore has several comments about hunting, and about how horker meat is delicious. |
+| | Gorr | Food is Gorr's other favorite pastime, so he has a lot of commentary about what he likes to eat. He also has an amusing line about eating Alduin, once he knows you need to kill him. |
 | The Greybeards | Auri | If she's with you when you visit High Hrothgar, Auri may demand to know where the female Greybeards are, or wonder if the Greybeards can teach _her_ a Shout or two. |
 | Magic | Remiel | Remiel has commentary on what schools of magic she's good at. |
 | Mills | Auri | As a devout follower of the Green Pact, Auri is _really_ not a fan of being anywhere near a mill. |
@@ -146,6 +149,10 @@ These followers have commentary on things not specifically related to quests, mo
 | Shops | Auri | If she's with you as you enter a shop, Auri will sometimes stage-whisper for you to distract the clerk while she steals some goods. |
 |           | Gore | Gore is generally contemptuous of merchants, so you may not want him with you while you're shopping. One possible exception to this is Belethor, since he seems to be aware and amused that Belethor is a sleaze. |
 |           | Remiel | If you're running Remiel _and_ Gore, they have a scene that can trigger in a shop that underscores that wow, yeah, Gore is really not a fan of merchants. |
+|         | Inigo | If you're running him along with Lucien, they will riff quite a bit on "Ragnar the Red".
+| Singing | Auri | Auri has a song she'll periodically sing at random. |
+|         | Jesper | Jesper has a few different songs he'll sing bits of at random, including a riff on "Toss a Coin to Your Witcher."
+|         | Lucien | Lucien also has a few different songs he'll periodically sing bits of, including another riff on "Toss a Coin to Your Witcher". He will also riff a lot on "Ragnar the Red", _especially_ if you're also running Inigo. Sometimes though Lucien will just legit sing the first bits of "Ragnar the Red" or "The Dragonborn Comes". |
 | Sneaking | Gore | Gore may complain that crouching hurts his back. He may also urge you to get some drinking money, as he's working up a thirst! |
 |       | Lucien | Lucien has a few amusing different lines reacting to sneaking with you. |
 | Slavery | Xelzaz | Xel has some things to say about slavery, how House Telvanni has handled the transition away from slavery in Morrowind, and the status of what few slaves remain there. |

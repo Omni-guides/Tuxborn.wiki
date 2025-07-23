@@ -58,6 +58,7 @@ These followers have known commentary to content specific to the Anniversary Edi
 | --- | --- | --- |
 | The Dwarven Horse | Lucien | Lucien is _very_ reactive to this, as he's absolutely delighted about discovering the Dwarven Horse. Recommended quest to run if you're a Lucien fan! |
 | Forgotten Seasons | Lucien | Lucien is very reactive to this quest, and has running commentary all throughout it. |
+| Ghosts of the Tribunal | Xelzaz | We're running Ghosts of the Tribunal - Reduced Cut in our load order, so the entire plot has been removed, but we retain the rest of the content from this Creation. Xelzaz should have some commentary on that. |
 | The Rising Dead | Lucien | Lucien will react to the initial courier letter you get that launches this quest, as well as to when you arrive at the ritual site. |
 </details>
 
@@ -73,8 +74,14 @@ Followers in this list have commentary specific to various mods.
 | Beyond Skyrim: Bruma | Lucien | Lucien has a lot of general commentary about Bruma, not surprisingly, since he's Imperial. Recommended follower to bring, if you want to run Bruma. |
 | Legacy of the Dragonborn | Lydia | Reacts to your museum progress, and also has commentary about Auryen. |
 |                          | Remiel | Highly reactive, will interact with and has commentary about Explorers Society NPCs, will want to join the Explorers Society herself, and has commentary about Auryen, LOTD quests, and the Safehouse. Definitely best follower to run in an LOTD playthrough. | 
+| Moon and Star | Lucien | |
+| Moonpath to Elsweyr | Lucien | Lucien has good commentary on this mod, not surprisingly, given that his author also wrote the bugfix patch for Moonpath that we include in Tuxborn. | 
+| Saints and Seducers Extended Cut | Gore | |
+| Sirenroot | Xelzaz | Xelzaz does not interact with other NPCs in this mod, but he does offer you hints and waterbreathing potions. |
+| Unfaltered Virtue | Lydia | The author of the Lydia mod we're running also wrote Unfaltered Virtue, so Lydia has built-in commentary for this mod. |
 | Vigilant | Gore | Gore is set up to react to Vigilant, but if you bring him into that mod, he will not be unscathed. Plan accordingly. |
 | Wyrmstooth | Lydia | Reacts to Wyrmstooth quest events, and also has general commentary about the island. |
+| | Xelzaz | |
 </details>
 
 ## Houses

@@ -24,7 +24,8 @@ Here's the breakdown on which followers can respond to content in the original S
 These followers are known to have commentary related to Dawnguard, Dragonborn, and Hearthfire.
 
 <details>
-<summary>Guide to followers that comment on Dawnguard and 
+<summary>Guide to followers that comment on Skyrim DLCs...</summary>
+
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |
 | Dawnguard |     |     |

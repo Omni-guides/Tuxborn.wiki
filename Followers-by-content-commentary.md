@@ -42,8 +42,7 @@ These followers are known to have commentary related to Dawnguard, Dragonborn, a
 | Dawnguard |     |     |
 | Dragonborn | Gore | Gore will react to your initially being attacked by Miraak's cultists, and will want to know if you and he are going to Solstheim once this happens. |
 |            | Lucien | In general Lucien does not have much general Dragonborn/Solstheim commentary. He does have a couple of general remarks that appear to be in response to Solstheim content, but nothing specific to the Dragonborn quest. Most of Lucien's Solstheim-related commentary is centered around his personal quest, which will eventually take you to a location on that island. |
-| Hearthfire | Lucien | Lucien has commentary on your houses in general, but this includes the three Hearthfire houses. |
-|            | Lydia | Unlike vanilla Lydia, modded Lydia explicitly will not agree to be steward of any of the Hearthfire houses, and she'll give you her reasons why not if you ask her if she wants to do this. |
+| Hearthfire | Lydia | Unlike vanilla Lydia, modded Lydia explicitly will not agree to be steward of any of the Hearthfire houses, and she'll give you her reasons why not if you ask her if she wants to do this. |
 </details>
 
 ## Anniversary Edition content
@@ -58,7 +57,6 @@ These followers have known commentary to content specific to the Anniversary Edi
 | The Dwarven Horse | Lucien | Lucien is _very_ reactive to this, as he's absolutely delighted about discovering the Dwarven Horse. Recommended quest to run if you're a Lucien fan! |
 | Forgotten Seasons | Lucien | Lucien is very reactive to this quest, and has running commentary all throughout it. |
 | The Rising Dead | Lucien | Lucien will react to the initial courier letter you get that launches this quest, as well as to when you arrive at the ritual site. |
-| Tundra Homestead | Lucien | Lucien thinks Tundra Homestead is very charming. |
 </details>
 
 ## Mod content
@@ -76,6 +74,20 @@ Followers in this list have commentary specific to various mods.
 | Vigilant | Gore | Gore is set up to react to Vigilant, but if you bring him into that mod, he will not be unscathed. Plan accordingly. |
 | Wyrmstooth | Lydia | Reacts to Wyrmstooth quest events, and also has general commentary about the island. |
 </details>
+
+## Houses
+
+These followers have commentary on your houses. This gets its own category just because certain followers have commentary on specific houses!
+
+<details>
+<summary>Guide to followers that comment on houses...</summary>
+
+| Content | Followers that can comment on it | Type of commentary |
+| All houses | Lucien | Lucien has a set of remarks he'll fire off in any of your houses, aside from the ones that are house-specific. |
+|            | Remiel | Remiel has a few remarks she'll make about any of your houses, generally along the lines of it being pleasant to return to your own space after adventuring. |
+| Proudspire Manor | Lucien | Lucien is _very_ happy to volunteer to manage Proudspire Manor for you, if you'll buy it. |
+| The Safehouse | Remiel | Remiel has specific commentary about the Safehouse, especially once you invite her to live there. |
+| Tundra Homestead | Lucien | Lucien thinks Tundra Homestead is very charming. |
 
 ## Miscellaneous
 
@@ -130,4 +142,3 @@ These followers have commentary on things not specifically related to quests, mo
 | Your current condition | Gore | Gore will react in combat if he sees your health is low. |
 |                        | Katana | Katana will have commentary if she sees you being overloaded, or if your health is low. |
 | Your current skill levels | Lydia | Lydia has extensive reactions to your skill levels in just about everything, and her commentary will change as you progress in those skills. |
-| Your houses | Lucien | Lucien has a general set of lines he'll fire off in _all_ of your houses, in addition to ones for specific houses in the Anniversary Edition (see above). |

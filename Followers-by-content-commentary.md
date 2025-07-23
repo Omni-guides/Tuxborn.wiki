@@ -28,6 +28,13 @@ These followers are known to have commentary related to Dawnguard and Dragonborn
 | Dawnguard |     |     |
 | Dragonborn |    |     |
 
+## Anniversary Edition content
+
+These followers have known commentary to content specific to the Anniversary Edition. 
+
+| Content | Followers that can comment on it | Type of commentary |
+| Forgotten Seasons | Lucien | Lucien is very reactive to this quest, and has running commentary all throughout it. |
+| The Dwarven Horse | Lucien | Lucien is _very_ reactive to this, as he's absolutely delighted about discovering the Dwarven Horse. Recommended quest to run if you're a Lucien fan! |
 
 ## Mod content
 

@@ -154,6 +154,8 @@ Even if you're doing side quests in Wheels of Lull or just exploring Lull-Mor in
 
 Because of this, consider having Avarri make you the Sehtic Security Pack as soon as possible as insurance against this problem. And as noted above, make sure you have a reliable light source so you're sure of where you're stepping.
 
+This warning also ties in to what we've said above about paring down (or outright dismissing) your follower squad. Our load order includes a tendency to move you farther than you might expect whenever you go through an exit that makes you change zones, if you're running several followers. In Lull-Mor, this means you may have a risk of taking a bad step _even if you didn't actually step that way_, if your follower squad just happens to push you too far when you all come through a door and you spawn in the wrong place.
+
 ### Shades of Mortality vs. the Sehtic Security Pack
 
 The Sehtic Security Pack intercepts the Skyrim death mechanic, since its purpose is to teleport you back to the beginning of an area, rather than having you outright die and revert to your last save file. Since we are _also_ running Shades of Mortality, these two things may collide depending on how exactly you trigger a death in the mod. This could in turn cause you problems if you fall somewhere that doesn't give you an easy way back to where you need to be.

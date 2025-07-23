@@ -48,6 +48,10 @@ So be mindful of this, and dismiss followers as necessary when you want to run s
 * Vigilant: This mod is very much considered to be end-game content, and by its very nature, not really appropriate to run with followers. Of the custom followers in Tuxborn, only Gore is known to be set up to interact with this mod, so you can consider bringing him if you want. Just be prepared for intense storytelling as a result.
 </details>
 
+## Followers by content commentary
+
+Consult the [[Followers by content commentary]] page for an overview of how various custom followers are known to respond to content in the Tuxborn load order.
+
 ## Followers by location
 
 <details>

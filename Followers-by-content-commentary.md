@@ -86,6 +86,7 @@ These followers have commentary on your houses. This gets its own category just 
 | --- | --- | --- |
 | All houses | Lucien | Lucien has a set of remarks he'll fire off in any of your houses, aside from the ones that are house-specific. |
 |            | Remiel | Remiel has a few remarks she'll make about any of your houses, generally along the lines of it being pleasant to return to your own space after adventuring. |
+| Hearthfire houses | Auri | If you marry Auri, be wary of asking her to settle in any of the Hearthfire houses with you. She'll take very badly to that, as they're made out of wood. |
 | Proudspire Manor | Lucien | Lucien is _very_ happy to volunteer to manage Proudspire Manor for you, if you'll buy it. |
 | The Safehouse | Remiel | Remiel has specific commentary about the Safehouse, especially once you invite her to live there. |
 | Tundra Homestead | Lucien | Lucien thinks Tundra Homestead is very charming. |

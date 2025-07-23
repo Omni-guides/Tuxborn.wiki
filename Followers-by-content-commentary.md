@@ -15,7 +15,9 @@ Here's the breakdown on which followers can respond to content in the original S
 | College of Winterhold | Lucien | Very reactive, lots to say about the college in general, and also your becoming Arch-Mage. |
 | The Dark Brotherhood | Gore | Gore is known to rage-quit being your follower if you join the Dark Brotherhood. |
 |                      | Lydia | Unless you disable the option that controls her faction reactions in her MCM, Lydia will likewise react very badly if you join the Brotherhood. |
-| The Forsworn Conspiracy/No One Escapes Cidhna Mine | Lydia | Has different reactions to this plot depending on how you choose to play it. Her opinions either way are quite strong, so choose wisely! |
+| The Forsworn Conspiracy/No One Escapes Cidhna Mine | Gore | Gore will actually enter the mine with you in response to your being arrested, and will be stripped down to ragged trousers, to indicate he's now a prisoner too. |
+| | Lydia | Has different reactions to this plot depending on how you choose to play it. Her opinions either way are quite strong, so choose wisely! She will _not_ however enter the mine with you when you're arrested. |
+|                                                    | Remiel | Remiel _will_ enter the mine with you, and react to the situation. She will not deal well with being underground. |
 | In My Time of Need | Lydia | Lydia has differing reactions to this quest, depending on how you play it. |
 | Laid to Rest | Lydia | As soon as you enter Morthal for the first time, Lydia will comment about whether you and she should investigate the burned down house situation. (Which raises the question of how, exactly, she knew about it before you got there.) |
 | Main quest | Auri | Not as much commentary as others, but will react to your fighting Mirmulnir at the watchtower, and also has opinions about the Greybeards. |

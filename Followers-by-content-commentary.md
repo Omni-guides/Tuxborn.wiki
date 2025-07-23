@@ -9,14 +9,14 @@ Here's the breakdown on which followers can respond to content in the original S
 
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |
-| College of Winterhold | Lucien | Very reactive, lots to say about the college in general, and also your becoming Arch-Mage |
-| The Forsworn Conspiracy/No One Escapes Cidhna Mine | Lydia | Has different reactions to this plot depending on how you choose to play it |
-| Main quest | Auri | Not as much commentary as others, but will react to your fighting Mirmulnir at the watchtower, and also has opinions about the Greybeards |
+| College of Winterhold | Lucien | Very reactive, lots to say about the college in general, and also your becoming Arch-Mage. |
+| The Forsworn Conspiracy/No One Escapes Cidhna Mine | Lydia | Has different reactions to this plot depending on how you choose to play it. Her opinions either way are quite strong, so choose wisely! |
+| Main quest | Auri | Not as much commentary as others, but will react to your fighting Mirmulnir at the watchtower, and also has opinions about the Greybeards. |
 |            | Gore |
-|            | Katana | Does not call you Dragonborn at any point, but she does react to main quest events, and remarks upon your impact and your power |
-|            | Lucien |
-|            | Lydia | Will have reactions to all checkpoints of the main quest, as this version of Lydia is scripted to respond to all of them, and your interactions with her will progress as a result |
-|            | Xelzaz | Highly reactive to main quest, and very interested in your progression as Dragonborn |
+|            | Katana | Does not call you Dragonborn at any point, but she does react to main quest events, and remarks upon your impact and your power. |
+|            | Lucien | Highly reactive to main quest events, including your becoming thane in Whiterun, as well as your first few dragon fights with him as your follower. He also has very strong reactions once you get to the point of meeting Paarthurnax, and acquiring the Elder Scroll. |
+|            | Lydia | Will have critical reactions to all checkpoints of the main quest, as this version of Lydia is scripted to respond to all of them, and your interactions with her will progress as a result. |
+|            | Xelzaz | Highly reactive to main quest, and very interested in your progression as Dragonborn. |
 </details>
 
 ## Skyrim DLCs
@@ -42,6 +42,6 @@ These followers have known commentary to content specific to the Anniversary Edi
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |
 | Beyond Skyrim: Bruma | Lucien | Lucien has a lot of general commentary about Bruma, not surprisingly, since he's Imperial. Recommended follower to bring, if you want to run Bruma. |
-| Legacy of the Dragonborn | Lydia | Reacts to your museum progress, also has commentary about Auryen |
-|                          | Remiel | Highly reactive, will interact with and has commentary about Explorers Society NPCs, will want to join the Explorers Society herself, and has commentary about the Safehouse | 
-| Wyrmstooth | Lydia | Reacts to Wyrmstooth quest events, and also has general commentary about the island |
+| Legacy of the Dragonborn | Lydia | Reacts to your museum progress, also has commentary about Auryen. |
+|                          | Remiel | Highly reactive, will interact with and has commentary about Explorers Society NPCs, will want to join the Explorers Society herself, and has commentary about the Safehouse. | 
+| Wyrmstooth | Lydia | Reacts to Wyrmstooth quest events, and also has general commentary about the island. |

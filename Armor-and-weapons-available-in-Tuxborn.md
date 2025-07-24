@@ -87,8 +87,11 @@ Since we're running the Adamant mod which overhauls perks, here's a table of whi
 
 There are a number of options for crossbolt bolts, as follows:
 
-* Rare Curios crossbow bolts: Includes Bonemold, Corkbulb, Iron, Orcish, and Silver bolts. Details on the [Rare Curios Items](https://en.uesp.net/wiki/Skyrim:Rare_Curios_Items) page on the UESP.
-* Clockwork Shots: Requires running Wheels of Lull. Purchasable from Avarri, or craftable if you get the Clockwork Shot Mold. More info on the [[Frequently Asked Questions: Wheels of Lull]] page.
+* Steel and Dwarven bolts: Normal ones you should be able to make if you ask Sorine Jurard how to make a basic crossbow. You should then also be able to buy the bolts from Sorine, or at the Drunken Hunstman or Fletcher.
+* Exploding Steel and Dwarven bolts: Available once you run Sorine's quests. Craftable at Gunmar's forge in Fort Dawnguard, or at the Safehouse if you're running LOTD. Some will also be available when you run the "Night Hunter" quest.
+* Rare Curios crossbow bolts: Includes Bonemold, Corkbulb, Iron, Orcish, and Silver bolts. Some can be purchased, others can be crafted. Details on the [Rare Curios Items](https://en.uesp.net/wiki/Skyrim:Rare_Curios_Items) page on the UESP.
+* Clockwork Shots: Requires running Wheels of Lull. Purchasable from Avarri, or craftable if you get the Clockwork Shot Mold. These are primarily intended for the harquebuses in the mod, but will also work with crossbows. More info on the [[Frequently Asked Questions: Wheels of Lull]] page.
+* Ammo for Remiel's Crossbow: Requires running Remiel's side quest to make her crossbow. She'll give you a number of bolts to go with it, as well.
 
 ## Demon Slayer armor and weapons
 

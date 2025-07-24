@@ -85,7 +85,7 @@ The Lullian Shield is required to make the Lullian Harquebus, and it will be des
 
 No, but you can temper the items you're interested in using, vs. just displaying in the LOTD museum. To do this, you will need to read the Clockwork Smithing book that's on the table in the middle of the Lull-Mor smithery. This will unlock the relevant perk to allow you to temper the items.
 
-Also, to actually temper the items, you will need [Technomantic Ingots](https://trainwiz.fandom.com/wiki/Technomantic_Ingot). This provided link has info on where you can actually get those. You won't be able to make them, but there are some side locations you can visit to loot them out of chests.
+Also, to temper the items, you will need [Technomantic Ingots](https://trainwiz.fandom.com/wiki/Technomantic_Ingot). This provided link has info on where you can actually get those. You won't be able to make them, but there are some side locations you can visit to loot them out of chests.
 
 ## "What are some recommendations for running Wheels of Lull?"
 

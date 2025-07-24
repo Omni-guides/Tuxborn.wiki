@@ -50,12 +50,6 @@ When you first start your character and reach a forge, you may notice that "Demo
 
 All of this gear is part of the Demon Slayer gear mod. There is no quest that directs you to go find this gear if you want it. You will simply need to find the dungeon that contains the gear. Once you get there, though, there will be a decent little backstory and local quest to run.
 
-## The Wheels of Lull armor and weapons
-
-The Wheels of Lull is one of the two mods in the Tuxborn load order that allows the player to acquire firearms. In the case of The Wheels of Lull, this means six different varieties of harquebus (a type of rifle that was a precursor to the musket IRL). Additionally, The Wheels of Lull has a custom light armor set, and a few other unique armor items as well.
-
-See the [[Frequently Asked Questions: Wheels of Lull]] page for further details.
-
 It's a crunchy dungeon, with a lot of draugr mobs, so it may be challenging for low level characters. Prepare accordingly. Strong gear or a good follower squad are recommended.
 
 The dungeon is called Heroes Rest Crypt. It's down in the southeastern corner of the map, in the vicinity of Stendarr's Beacon and the entrance into Dayspring Canyon to get to Fort Dawnguard. So queuing that up as an objective to run in parallel with starting Dawnguard, or perhaps finding the follower Xelzaz, is possibly a good plan.
@@ -158,3 +152,9 @@ You can see what the gear looks like on [its page on Nexus](https://www.nexusmod
 The [Traveler's Armor gear](https://www.nexusmods.com/skyrimspecialedition/mods/93138) is a craftable set good to consider early in the game. Its main selling point is that it's visually upgradable, with additional refinements you can make to the pieces as you advance in your smithing. It is light armor, and slightly less powerful than the Seasoned Traveler gear. So you might want to consider stats vs. appearance on these two sets, to determine which better suits your playstyle and tastes.
 
 You can see what the gear looks like in its various stages on the Nexus link provided. To make an initial set of it, as well as do some early upgrades, you'll want to stock up on Tundra Cotton.
+
+## The Wheels of Lull armor and weapons
+
+The Wheels of Lull is one of the two mods in the Tuxborn load order that allows the player to acquire firearms. In the case of The Wheels of Lull, this means six different varieties of harquebus (a type of rifle that was a precursor to the musket IRL). Additionally, The Wheels of Lull has a custom light armor set, and a few other unique armor items as well.
+
+See the [[Frequently Asked Questions: Wheels of Lull]] page for further details.

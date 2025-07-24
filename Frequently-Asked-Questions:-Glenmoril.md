@@ -6,9 +6,9 @@ Glenmoril will auto-launch once you reach level 30, and you go to the main gate 
 
 Glenmoril was originally written in Japanese, and it's not actually completed yet. So what English voicing is available is AI-generated, yes, using the xVASynth tool.
 
-The same team that's done English voicing acting for Vigilant and Unslaad has said they'll also do Glenmoril once it's actually finished.
+The same team that's done English voicing acting for Vigilant and Unslaad has said they'll also do Glenmoril once it's finished.
 
-## "Hang on, Glenmoril is not actually finished?"
+## "Hang on, Glenmoril isn't finished?"
 
 Correct. Act 4 is not done yet. If you don't like the idea of playing an unfinished mod, you may want to sit this one out.
 

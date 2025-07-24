@@ -275,7 +275,7 @@ Jesper does come with a spell you can use to summon him, although he is not carr
 <summary>Overview of Katana...</summary>
 <p>Katana is technically a package deal--because if you recruit her, her initial quest will eventually lead you to picking up Megara and Shale as additional followers. But at least right out of the gate, <i>particularly</i> if you start your playthrough in Solitude (for example, if you do the Relic Hunter start), she's a very strong early game follower to pick up.</p>
 
-Note that Katana is armed with a rifle. This is not exactly lore-friendly from a vanilla perspective, but as Tuxborn's load order also includes guns available via Glenmoril or Wheels of Lull, consider Tuxborn an AU where guns exist, but are very rare. With that in mind, Katana's rifle is _not_ acquirable by the player, or craftable.
+Note that Katana is armed with a rifle. Her rifle is _not_ acquirable by the player, or craftable. See the [[Armor and weapons available in Tuxborn]] page for info on what guns _are_ available in Tuxborn.
 
 When she enters combat, she will frequently teleport to the nearest opponent to deliver a sneak attack. While this is not an ability available in regular Skyrim, ESO Nightblade players should find this very familiar.
 

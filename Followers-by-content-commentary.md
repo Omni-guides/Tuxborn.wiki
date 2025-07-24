@@ -45,7 +45,8 @@ These followers are known to have commentary related to Dawnguard, Dragonborn, a
 
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |
-| Dawnguard | Lydia | Lydia is _very_ much in favor of fighting vampires with the Dawnguard. |
+| Dawnguard | Lydia | Lydia is _very_ much in favor of fighting vampires with the Dawnguard. She also has conversations with Serana, so be sure and take the time to let those conversations play out so you can hear them. |
+| | Remiel | Remiel reacts when you release Serana from her obelisk. |
 | | Xelzaz | Xelzaz is known to be hostile to your joining the Volkihar vampires, if you play Dawnguard on the vampires' side. |
 | Dragonborn | Gore | Gore will react to your initially being attacked by Miraak's cultists, and will want to know if you and he are going to Solstheim once this happens. |
 |            | Lucien | In general Lucien does not have much general Dragonborn/Solstheim commentary. He does have a couple of general remarks that appear to be in response to Solstheim content, but nothing specific to the Dragonborn quest. Most of Lucien's Solstheim-related commentary is centered around his personal quest, which will eventually take you to a location on that island. |

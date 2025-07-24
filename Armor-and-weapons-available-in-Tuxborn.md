@@ -87,10 +87,8 @@ Since we're running the Adamant mod which overhauls perks, here's a table of whi
 
 There are a number of options for crossbolt bolts, as follows:
 
-| Bolt type | Relevant Creation or mod | Where acquired | Required mats to craft |
-| --- | --- | --- | --- |
-| Corkbulb | Rare Curios | Purchasable from Khajiit caravans or craftable | Firewood, corkbulb root |
-| Clockwork Shot | Wheels of Lull | Purchasable from smith or craftable | Clockwork Shot Mold, gold ingots |
+* Rare Curios crossbow bolts: Includes Bonemold, Corkbulb, Iron, Orcish, and Silver bolts. Details on the [Rare Curios Items](https://en.uesp.net/wiki/Skyrim:Rare_Curios_Items) page on the UESP.
+* Clockwork Shots: Requires running Wheels of Lull. Purchasable from Avarri, or craftable if you get the Clockwork Shot Mold. More info on the [[Frequently Asked Questions: Wheels of Lull]] page.
 
 ## Demon Slayer armor and weapons
 

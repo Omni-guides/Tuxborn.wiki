@@ -72,8 +72,8 @@ Since we're running the Adamant mod which overhauls perks, here's a table of whi
 | --- | --- | --- | --- | 
 | Steel | Basic Smithing | Ask Sorine Jurard in Dawnguard how to make a crossbow | Any |
 | Dwarven | Journeyman Smithing | Sorine's Ancient Technology side quests | Gunmar's forge or Safehouse forge |
-| Elven | Rare Smithing | Night Hunter | Gunmar's forge or Safehouse forge |
-| Ebony | Advanced Smithing | Night Hunter | Gunmar's forge or Safehouse forge |
+| Elven | Rare Smithing | Night Hunter | Any |
+| Ebony | Advanced Smithing | Night Hunter | Any |
 | Daedric | Mythic Smithing | Craftable at a forge | Any |
 | Dragonbone | Mythic Smithing | Craftable at a forge | Any |
 | Glass | Exotic Smithing | Craftable at a forge | Any |

@@ -24,7 +24,7 @@ Two: Brandt and Ozwald. However, they are temporary followers, and are only pres
 
 ## "If there are guns in Glenmoril, how can I get them?"
 
-They are sold by a vendor who spawns at the Roadside Ruins as soon as you hit level 30. If you're not familiar with the location, it is a short distance roughly northwest of Falkreath, and north-ish of the Dark Brotherhood Sanctuary. It's along the same road that runs past the Sanctuary. Keep following that road a short ways north and you should find it to the west of the road.
+They are sold by a vendor who spawns at the [Roadside Ruins](https://en.uesp.net/wiki/Skyrim:Roadside_Ruins) as soon as you hit level 30. If you're not familiar with the location, it is a short distance roughly northwest of Falkreath, and north-ish of the Dark Brotherhood Sanctuary. It's along the same road that runs past the Sanctuary. Keep following that road a short ways north and you should find it to the west of the road.
 
 This same vendor sells a lot of the other gear from the mod as well, and, will be there even if you haven't officially started running the mod yet.
 

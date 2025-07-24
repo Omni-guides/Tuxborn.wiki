@@ -12,6 +12,7 @@ This page covers modded armor and weapons available in Tuxborn.
 * Project AHO armor and weapons
 * Seasoned Traveller armor
 * Traveler's Outfit armor
+* The Wheels of Lull armor and weapons
 
 ## Anniversary Edition alternative armor sets
 
@@ -48,6 +49,12 @@ More info on this can be found on the [[Frequently Asked Questions: Carved Brink
 When you first start your character and reach a forge, you may notice that "Demon Slayer" items show up as things you are not able to make. You may also see the Last Whisper arrows referenced, or the Silver Fang sword.
 
 All of this gear is part of the Demon Slayer gear mod. There is no quest that directs you to go find this gear if you want it. You will simply need to find the dungeon that contains the gear. Once you get there, though, there will be a decent little backstory and local quest to run.
+
+## The Wheels of Lull armor and weapons
+
+The Wheels of Lull is one of the two mods in the Tuxborn load order that allows the player to acquire firearms. In the case of The Wheels of Lull, this means six different varieties of harquebus (a type of rifle that was a precursor to the musket IRL). Additionally, The Wheels of Lull has a custom light armor set, and a few other unique armor items as well.
+
+See the [[Frequently Asked Questions: Wheels of Lull]] page for further details.
 
 It's a crunchy dungeon, with a lot of draugr mobs, so it may be challenging for low level characters. Prepare accordingly. Strong gear or a good follower squad are recommended.
 

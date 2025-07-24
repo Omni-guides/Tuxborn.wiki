@@ -54,13 +54,34 @@ There are different types of crossbow available in Tuxborn's load order:
 * Eight additional types (with normal and enhanced versions) available via the AE "Expanded Crossbow Pack" Creation
 * A custom crossbow available from Remiel if you run her as a follower
 
-We are running a mod called [Thwack - Crossbow Collection Reworked](https://www.nexusmods.com/skyrimspecialedition/mods/42653), which does a bit of an overhaul on the Elite Crossbows creation and makes the "Night Hunter" quest tie in to Sorine's side quests in Dawnguard. It makes Sorine's last quest send you to Ironback Hideout, and there, you'll then be able to launch Night Hunter. So doing this quest sequence will get you the ability to make Steel, Dwarven, Ebony, and Elven crossbows.
+We are running a mod called [Thwack - Crossbow Collection Reworked](https://www.nexusmods.com/skyrimspecialedition/mods/42653), which does a bit of an overhaul on the Elite Crossbows creation and makes the "Night Hunter" quest tie in to Sorine's side quests in Dawnguard. It makes Sorine's last quest send you to Ironback Hideout, and there, you'll then be able to launch "Night Hunter". Look for Kragash's Letter there to kick off that quest.
+
+So doing this quest sequence will get you the ability to make Steel, Dwarven, Ebony, and Elven crossbows. You will still need all the relevant Smithing perks to do so.
 
 For the crossbow types added by the Expanded Crossbow Pack Creation, you should be able to make any of those at a forge, though you will need to have the relevant perks on your Smithing skill tree. You should also be able to buy those crossbow types from Fletcher in Solitude. If you buy any of the normal variants of those crossbows, or make one at a forge, you should also be able to use that bow to craft an enhanced one.
 
 You will need to run the quest "A New Source of Stalhrim" on Solstheim if you want to be able to make stalhrim crossbows.
 
 Lastly, if you want Remiel to make her crossbow for you, you'll need to run her side quest to do that. It's launched off a dialogue option with Remiel, so be sure and take any interesting dialogue options you have with her. More details on this are on the [Remiel FAQ](https://docs.google.com/document/d/1JUNNalaj6alRwRiY9shqu8AE-NBmNLIR/edit?tab=t.0#heading=h.p0n7xkrlutjs) that Remiel's creator has available as a Google Doc. Remiel's crossbow is a particularly effective one, so if you're a crossbow fan, and you want to run Remiel, getting her to make that weapon for you is definitely useful.
+
+### Perks required to make the various crossbow types
+
+Since we're running the Adamant mod which overhauls perks, here's a table of which perks you should have active to make the various crossbow types:
+
+| Crossbow type | Required perk | Required quest |
+| --- | --- | --- |
+| Steel | Basic Smithing | Ask Sorine Jurard in Dawnguard how to make a crossbow |
+| Dwarven | Journeyman Smithing | Sorine's Ancient Technology side quests |
+| Elven | Rare Smithing | Night Hunter |
+| Ebony | Advanced Smithing | Night Hunter |
+| Daedric | Mythic Smithing | Craftable at a forge |
+| Dragonbone | Mythic Smithing | Craftable at a forge |
+| Glass | Exotic Smithing | Craftable at a forge |
+| Imperial | Basic Smithing | Craftable at a forge |
+| Nordic | Intermediate Smithing | Craftable at a forge |
+| Orcish | Intermediate Smithing | Craftable at a forge |
+| Silver | Journeyman Smithing (?) | Craftable at a forge |
+| Stalhrim | Advanced Smithing | A New Source of Stalhrim |
 
 ## Demon Slayer armor and weapons
 

@@ -68,20 +68,20 @@ Lastly, if you want Remiel to make her crossbow for you, you'll need to run her 
 
 Since we're running the Adamant mod which overhauls perks, here's a table of which perks you should have active to make the various crossbow types:
 
-| Crossbow type | Required perk | Required quest |
-| --- | --- | --- |
-| Steel | Basic Smithing | Ask Sorine Jurard in Dawnguard how to make a crossbow |
-| Dwarven | Journeyman Smithing | Sorine's Ancient Technology side quests |
-| Elven | Rare Smithing | Night Hunter |
-| Ebony | Advanced Smithing | Night Hunter |
-| Daedric | Mythic Smithing | Craftable at a forge |
-| Dragonbone | Mythic Smithing | Craftable at a forge |
-| Glass | Exotic Smithing | Craftable at a forge |
-| Imperial | Basic Smithing | Craftable at a forge |
-| Nordic | Intermediate Smithing | Craftable at a forge |
-| Orcish | Intermediate Smithing | Craftable at a forge |
-| Silver | Journeyman Smithing (?) | Craftable at a forge |
-| Stalhrim | Advanced Smithing | A New Source of Stalhrim |
+| Crossbow type | Required perk | Required quest | Required forge |
+| --- | --- | --- | --- | 
+| Steel | Basic Smithing | Ask Sorine Jurard in Dawnguard how to make a crossbow | Any |
+| Dwarven | Journeyman Smithing | Sorine's Ancient Technology side quests | Gunmar's forge or Safehouse forge |
+| Elven | Rare Smithing | Night Hunter | Gunmar's forge or Safehouse forge |
+| Ebony | Advanced Smithing | Night Hunter | Gunmar's forge or Safehouse forge |
+| Daedric | Mythic Smithing | Craftable at a forge | Any |
+| Dragonbone | Mythic Smithing | Craftable at a forge | Any |
+| Glass | Exotic Smithing | Craftable at a forge | Any |
+| Imperial | Basic Smithing | Craftable at a forge | Any |
+| Nordic | Intermediate Smithing | Craftable at a forge | Any |
+| Orcish | Intermediate Smithing | Craftable at a forge | Any |
+| Silver | Journeyman Smithing (?) | Craftable at a forge | Any |
+| Stalhrim | Advanced Smithing | A New Source of Stalhrim | Any |
 
 ## Demon Slayer armor and weapons
 

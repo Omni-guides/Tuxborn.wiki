@@ -10,7 +10,7 @@ The same team that's done English voicing acting for Vigilant and Unslaad has sa
 
 ## "Hang on, Glenmoril isn't finished?"
 
-Correct. Act 4 is not done yet. If you don't like the idea of playing an unfinished mod, you may want to sit this one out.
+Correct. Act 4 is not done yet. If you don't like the idea of playing an unfinished mod (or a mod that uses AI for its voices), you may want to sit this one out.
 
 ## "Why do children in Glenmoril, like Lalanoah, look so different from other Skyrim children?"
 

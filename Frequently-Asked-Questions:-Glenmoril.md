@@ -18,6 +18,10 @@ This is by design, it's part of the original mod and how Vicn envisioned them.
 
 We are running Foamimi's mod to overhaul NPC appearances in Glenmoril, but her additional patch to cover the children doesn't apply for our load order, as we aren't running RS Children.
 
+## "Does Glenmoril have any custom followers?"
+
+Two: Brandt and Ozwald. However, they are temporary followers, and are only present during certain scenes. Their dialogue is not as extensive as fully custom followers such as Gore or Auri, but they do have reactions to locations specific to the mod.
+
 ## "If there are guns in Glenmoril, how can I get them?"
 
 They are sold by a vendor who spawns at the Roadside Ruins as soon as you hit level 30. This same vendor sells a lot of the other gear from the mod as well, and, will be there even if you haven't officially started running the mod yet.
@@ -39,4 +43,4 @@ Yes. The same vendor that sells the guns sells a bunch of other items as well, a
 Many thanks to the following users on #txbn-general who contributed information for this page:
 
 * Kok0, who confirmed info about the Roadside Ruins
-* Foamimi, who contributed info about her patch for NPC appearances in this mod
+* Foamimi, who contributed info about her patch for NPC appearances in this mod, and about followers

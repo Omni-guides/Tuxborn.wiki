@@ -3,6 +3,7 @@ This page covers modded armor and weapons available in Tuxborn.
 * Anniversary Edition alternative armor sets
 * Anniversary Edition weapons
 * Carved Brink armor and weapons
+* Crossbows
 * Demon Slayer armor and weapons
 * Elmlock armor and blade
 * Immersive Armors sets
@@ -43,6 +44,21 @@ Several named weapons available in the AE as part of the Ghosts of Tribunal plot
 ## Carved Brink armor and weapons
 
 More info on this can be found on the [[Frequently Asked Questions: Carved Brink]] page.
+
+## Crossbows
+
+There are different types of crossbow available in Tuxborn's load order:
+
+* The Steel and Dwarven ones available via Sorine Jurard's side quests in Dawnguard 
+* Ebony and Elven ones available via the Anniversary Edition quest "Night Hunter", from the "Elite Crossbows" Creation
+* Eight additional types (with normal and enhanced versions) available via the AE "Expanded Crossbow Pack" Creation
+* A custom crossbow available from Remiel if you run her as a follower
+
+We are running a mod called [Thwack - Crossbow Collection Reworked](https://www.nexusmods.com/skyrimspecialedition/mods/42653), which does a bit of an overhaul on the Elite Crossbows creation and makes the "Night Hunter" quest tie in to Sorine's side quests in Dawnguard. It makes Sorine's last quest send you to Ironback Hideout, and there, you'll then be able to launch Night Hunter. So doing this quest sequence will get you the ability to make Steel, Dwarven, Ebony, and Elven crossbows.
+
+For the crossbow types added by the Expanded Crossbow Pack Creation, you should be able to make any of those at a forge, though you will need to have the relevant perks on your Smithing skill tree. You should also be able to buy those crossbow types from Fletcher in Solitude. If you buy any of the normal variants of those crossbows, or make one at a forge, you should also be able to use that bow to craft an enhanced one.
+
+Lastly, if you want Remiel to make her crossbow for you, you'll need to run her side quest to do that. It's launched off a dialogue option with Remiel, so be sure and take any interesting dialogue options you have with her. More details on this are on the [Remiel FAQ](https://docs.google.com/document/d/1JUNNalaj6alRwRiY9shqu8AE-NBmNLIR/edit?tab=t.0#heading=h.p0n7xkrlutjs) that Remiel's creator has available as a Google Doc.
 
 ## Demon Slayer armor and weapons
 

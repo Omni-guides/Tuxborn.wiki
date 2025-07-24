@@ -47,14 +47,14 @@ More info on this can be found on the [[Frequently Asked Questions: Carved Brink
 
 ## Crossbows
 
-There are different types of crossbow available in Tuxborn's load order:
+There are different types of crossbow available in Tuxborn's load order. Most of these are content available as part of the AE, but we're covering them on this page anyway as they are impacted by the Thwack mod we're running.
 
 * The Steel and Dwarven ones available via Sorine Jurard's side quests in Dawnguard 
 * Ebony and Elven ones available via the Anniversary Edition quest "Night Hunter", from the "Elite Crossbows" Creation
 * Eight additional types (with normal and enhanced versions) available via the AE "Expanded Crossbow Pack" Creation
 * A custom crossbow available from Remiel if you run her as a follower
 
-We are running a mod called [Thwack - Crossbow Collection Reworked](https://www.nexusmods.com/skyrimspecialedition/mods/42653), which does a bit of an overhaul on the Elite Crossbows creation and makes the "Night Hunter" quest tie in to Sorine's side quests in Dawnguard. It makes Sorine's last quest send you to Ironback Hideout, and there, you'll then be able to launch "Night Hunter". Look for Kragash's Letter there to kick off that quest.
+We are running a mod called [Thwack - Crossbow Collection Reworked](https://www.nexusmods.com/skyrimspecialedition/mods/42653), which overhauls the Elite Crossbows creation and makes the "Night Hunter" quest tie in to Sorine's side quests in Dawnguard. It makes Sorine's last quest send you to Ironback Hideout, and there, you'll then be able to launch "Night Hunter". Look for Kragash's Letter there to kick off that quest.
 
 So doing this quest sequence will get you the ability to make Steel, Dwarven, Ebony, and Elven crossbows. You will still need all the relevant Smithing perks to do so.
 

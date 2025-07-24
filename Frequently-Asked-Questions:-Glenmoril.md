@@ -22,6 +22,16 @@ We are running Foamimi's mod to overhaul NPC appearances in Glenmoril, but her a
 
 They are sold by a vendor who spawns at the Roadside Ruins as soon as you hit level 30. This same vendor sells a lot of the other gear from the mod as well, and, will be there even if you haven't officially started running the mod yet.
 
+## "If I skip running the mod, can I still get items from it?"
+
+Yes. The same vendor that sells the guns sells a bunch of other items as well, as follows:
+
+<details>
+<summary>List of items known to be sold by this vendor...</summary>
+* All guns in the mod
+* Glasses
+</summary>
+
 ## Credits
 
 Many thanks to the following users on #txbn-general who contributed information for this page:

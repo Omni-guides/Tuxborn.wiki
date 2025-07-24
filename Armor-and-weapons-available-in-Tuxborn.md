@@ -83,6 +83,15 @@ Since we're running the Adamant mod which overhauls perks, here's a table of whi
 | Silver | Journeyman Smithing (?) | Craftable at a forge | Any |
 | Stalhrim | Advanced Smithing | A New Source of Stalhrim | Any |
 
+### Crossbow ammo
+
+There are a number of options for crossbolt bolts, as follows:
+
+| Bolt type | Relevant Creation or mod | Where acquired | Required mats to craft |
+| --- | --- | --- | --- |
+| Corkbulb | Rare Curios | Purchasable from Khajiit caravans or craftable | Firewood, corkbulb root |
+| Clockwork Shot | Wheels of Lull | Purchasable from smith or craftable | Clockwork Shot Mold, gold ingots |
+
 ## Demon Slayer armor and weapons
 
 When you first start your character and reach a forge, you may notice that "Demon Slayer" items show up as things you are not able to make. You may also see the Last Whisper arrows referenced, or the Silver Fang sword.

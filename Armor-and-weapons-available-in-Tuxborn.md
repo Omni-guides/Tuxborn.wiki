@@ -58,7 +58,7 @@ We are running a mod called [Thwack - Crossbow Collection Reworked](https://www.
 
 For the crossbow types added by the Expanded Crossbow Pack Creation, you should be able to make any of those at a forge, though you will need to have the relevant perks on your Smithing skill tree. You should also be able to buy those crossbow types from Fletcher in Solitude. If you buy any of the normal variants of those crossbows, or make one at a forge, you should also be able to use that bow to craft an enhanced one.
 
-Lastly, if you want Remiel to make her crossbow for you, you'll need to run her side quest to do that. It's launched off a dialogue option with Remiel, so be sure and take any interesting dialogue options you have with her. More details on this are on the [Remiel FAQ](https://docs.google.com/document/d/1JUNNalaj6alRwRiY9shqu8AE-NBmNLIR/edit?tab=t.0#heading=h.p0n7xkrlutjs) that Remiel's creator has available as a Google Doc.
+Lastly, if you want Remiel to make her crossbow for you, you'll need to run her side quest to do that. It's launched off a dialogue option with Remiel, so be sure and take any interesting dialogue options you have with her. More details on this are on the [Remiel FAQ](https://docs.google.com/document/d/1JUNNalaj6alRwRiY9shqu8AE-NBmNLIR/edit?tab=t.0#heading=h.p0n7xkrlutjs) that Remiel's creator has available as a Google Doc. Remiel's crossbow is a particularly effective one, so if you're a crossbow fan, and you want to run Remiel, getting her to make that weapon for you is definitely useful.
 
 ## Demon Slayer armor and weapons
 

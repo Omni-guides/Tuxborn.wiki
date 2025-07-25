@@ -47,6 +47,10 @@ Consult the following LOTD wiki pages for further details on artifacts to look f
 * [Valerica's Elder Scroll](https://legacy-of-the-dragonborn.fandom.com/wiki/Elder_Scroll_(Blood))
 * [Vampire Gauntlets](https://legacy-of-the-dragonborn.fandom.com/wiki/Vampire_Gauntlets) (LOTD doesn't officially support this one, but we are running the patch that allows for it)
 * [Vampire Royal Armor](https://legacy-of-the-dragonborn.fandom.com/wiki/Vampire_Royal_Armor) (see previous note re: we're running the patch for this)
+* [Auriel's Bow](https://legacy-of-the-dragonborn.fandom.com/wiki/Auriel's_Bow)
+* [Auriel's Shield](https://legacy-of-the-dragonborn.fandom.com/wiki/Auriel's_Shield)
+* The [Ruby](https://legacy-of-the-dragonborn.fandom.com/wiki/Ruby_Paragon), [Sapphire](https://legacy-of-the-dragonborn.fandom.com/wiki/Sapphire_Paragon), [Amethyst](https://legacy-of-the-dragonborn.fandom.com/wiki/Amethyst_Paragon), [Emerald](https://legacy-of-the-dragonborn.fandom.com/wiki/Emerald_Paragon), and [Diamond](https://legacy-of-the-dragonborn.fandom.com/wiki/Diamond_Paragon) paragons from the Forgotten Vale
+* [Initiate's Ewer](https://legacy-of-the-dragonborn.fandom.com/wiki/Initiate%27s_Ewer)
 
 ## "What recommendations are there in Tuxborn for running Dawnguard?"
 

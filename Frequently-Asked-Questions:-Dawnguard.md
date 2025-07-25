@@ -51,6 +51,8 @@ Note the links provided above for items displayable in the museum. If you're pla
 
 Also, loot _all_ dead vampires after you run Kindred Judgment, to get the jewelry items.
 
+Even if you don't normally run the Dawnguard side quests offered by Sorine, Gunmar, and Florentius, these _will_ get you additional items to display. So consider doing those side quests, if you want the displayable items.
+
 ### Followers
 
 In vanilla Skyrim, once you reach the point of the Dawnguard plot where you need to go with Serana to Castle Volkihar to look for her mother, Serana will object to your having any other followers with her.

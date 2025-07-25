@@ -26,6 +26,20 @@ The custom maps we're running include one for the Soul Cairn, so hopefully you'l
 
 If you pick up the quest to bring Jiub the pages of his book, you should get quest markers for any of the ones you haven't collected yet.
 
+## "Does Dawnguard have displayable relics for the LOTD museum?"
+
+Yes. All the standard Dawnguard weapons and armor should be displayable in the museum.
+
+Also, certain items you'd only normally be able to get if you run Dawnguard on the side of the vampires can even be acquired if you play on the side of the Dawnguard, since LOTD adds ways to do this.
+
+<details>
+<summary>List of known displayable Dawnguard artifacts...</summary>
+</details>
+
+<details>
+<summary>List of known displayable vampire artifacts...</summary>
+</details>
+
 ## "What recommendations are there in Tuxborn for running Dawnguard?"
 
 ### Followers

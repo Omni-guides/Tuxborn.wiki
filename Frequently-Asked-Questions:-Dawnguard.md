@@ -66,9 +66,11 @@ While this may make running that part of the Dawnguard plot easier, especially o
 
 So depending on your personal preferences for narrative cohesion, you may or may not want to dismiss any followers anyway, before you take Serana to go find her mother.
 
-Note also that if you're running a large follower squad, this raises the chances that one or more of them may wind up getting into a fight with Serana. Serana is very prone to hitting other followers with her magical attacks, so if she gets into a spat with one or more of your followers, you may need to throw high-level calming spells around, or the `StopCombatAlarmOnActor` command in the console.
+If you're running a large follower squad, this raises the chances that one or more of them may wind up getting into a fight with Serana. Serana is very prone to hitting other followers with her magical attacks, so if she gets into a spat with one or more of your followers, you may need to throw high-level calming spells around, or the `StopCombatAlarmOnActor` command in the console.
 
-## "Are there any potential issues to watch out for while running Dawnguard?"
+And lastly, some custom followers may have unpredictable behavior when you need to enter Castle Volkihar. They may or may not follow you in, depending on whether they've been set up to respect standard game behavior re: which locations won't let you bring in followers, and whether they have code to let them catch up with you if you get ahead of them. So don't be surprised if your custom follower seems to get lost as long as you're taking Serana home at the start of the plot, or later when you take her to find her mother.
+
+## "Are there any potential breaking issues to watch out for while running Dawnguard?"
 
 ### Taking the Dev Aveza to Fort Dawnguard
 

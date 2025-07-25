@@ -40,6 +40,7 @@ Yes. _Many_. You will encounter displayable artifacts in just about all stages o
 * [Ring of the Beast](https://legacy-of-the-dragonborn.fandom.com/wiki/Ring_of_the_Beast)
 * [Harkon's Sword](https://legacy-of-the-dragonborn.fandom.com/wiki/Harkon's_Sword)
 * [Dawnguard Rune Axe](https://legacy-of-the-dragonborn.fandom.com/wiki/Dawnguard_Rune_Axe)
+* [Dawnguard Rune Hammer](https://en.uesp.net/wiki/Skyrim:Dawnguard_Rune_Hammer)
 * [Staff of Ruunvald](https://legacy-of-the-dragonborn.fandom.com/wiki/Staff_of_Ruunvald)
 * [Serana's Elder Scroll](https://legacy-of-the-dragonborn.fandom.com/wiki/Elder_Scroll_(Sun))
 * [Valerica's Elder Scroll](https://legacy-of-the-dragonborn.fandom.com/wiki/Elder_Scroll_(Blood))

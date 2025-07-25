@@ -5,9 +5,18 @@ The overall plot is still fundamentally the same. However, there are still some 
 ### Serana
 
 We are running [Anima Nera](https://www.nexusmods.com/skyrimspecialedition/mods/57698), a visual overhaul for Serana, by the same modder who did the visual overhaul we're using for Lydia. 
+
+You will also see Serana casting some of the custom spells included in our load order, such as Cold Flames or Shadow Atronach. So she'll have a wider variety of spells she can use in combat. Of course, she will still reanimate dead corpses all over the place!
+
 ### Overhauled NPC appearances
 
 Tuxborn in general overhauls NPC appearances all over the place, so just about every Dawnguard NPC will have a slightly different appearance than they do in vanilla.
+
+### Adjusted Ancient Technology side quests from Sorine Jurard
+
+Running all six of Sorine Jurard's side quests to learn how to make crossbows and exploding crossbow bolts is still required if you want to be able to do that. However, the sixth and final quest now ties into the "Night Hunter" quest in the AE, where you can acquire Elven and Ebony crossbows. So there's a better connection in our load order for the various crossbow types.
+
+See the Crossbows section of the [[Armor and weapons available in Tuxborn]] page for more details.
 
 ### Additional content in the Soul Cairn
 

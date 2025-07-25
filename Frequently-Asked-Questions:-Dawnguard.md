@@ -45,6 +45,8 @@ Consult the following LOTD wiki pages for further details on artifacts to look f
 * [Staff of Ruunvald](https://legacy-of-the-dragonborn.fandom.com/wiki/Staff_of_Ruunvald)
 * [Serana's Elder Scroll](https://legacy-of-the-dragonborn.fandom.com/wiki/Elder_Scroll_(Sun))
 * [Valerica's Elder Scroll](https://legacy-of-the-dragonborn.fandom.com/wiki/Elder_Scroll_(Blood))
+* [Vampire Gauntlets](https://legacy-of-the-dragonborn.fandom.com/wiki/Vampire_Gauntlets) (LOTD doesn't officially support this one, but we are running the patch that allows for it)
+* [Vampire Royal Armor](https://legacy-of-the-dragonborn.fandom.com/wiki/Vampire_Royal_Armor) (see previous note re: we're running the patch for this)
 
 ## "What recommendations are there in Tuxborn for running Dawnguard?"
 

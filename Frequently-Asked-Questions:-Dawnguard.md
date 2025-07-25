@@ -40,6 +40,8 @@ Consult the following LOTD wiki pages for further details on artifacts to look f
 * [Amulet of Bats](https://legacy-of-the-dragonborn.fandom.com/wiki/Amulet_of_Bats)
 * [Ring of the Erudite](https://legacy-of-the-dragonborn.fandom.com/wiki/Ring_of_the_Erudite)
 * [Ring of the Beast](https://legacy-of-the-dragonborn.fandom.com/wiki/Ring_of_the_Beast)
+* [Harkon's Sword](https://legacy-of-the-dragonborn.fandom.com/wiki/Harkon's_Sword)
+* [Dawnguard Rune Axe](https://legacy-of-the-dragonborn.fandom.com/wiki/Dawnguard_Rune_Axe)
 
 ## "What recommendations are there in Tuxborn for running Dawnguard?"
 

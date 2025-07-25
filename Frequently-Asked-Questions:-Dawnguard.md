@@ -39,7 +39,7 @@ Yes. _Many_. You will encounter displayable artifacts in just about all stages o
 * [Dawnguard Rune Hammer](https://en.uesp.net/wiki/Skyrim:Dawnguard_Rune_Hammer)
 * [Staff of Ruunvald](https://legacy-of-the-dragonborn.fandom.com/wiki/Staff_of_Ruunvald)
 
-## Vampire items
+### Vampire items
 
 * [Vampire items](https://legacy-of-the-dragonborn.fandom.com/wiki/Hall_of_Secrets_(SSE)#Vampire_display) for the quest [Ancient Power](https://en.uesp.net/wiki/Skyrim:Ancient_Power). This is normally only a quest you run on the vampire side, but [LOTD adds a version](https://legacy-of-the-dragonborn.fandom.com/wiki/Ancient_Power) you can run on the Dawnguard side as well
 * [Amulet of the Gargoyle](https://legacy-of-the-dragonborn.fandom.com/wiki/Amulet_of_the_Gargoyle)
@@ -56,6 +56,11 @@ Yes. _Many_. You will encounter displayable artifacts in just about all stages o
 * [Locket of Saint Jiub](https://legacy-of-the-dragonborn.fandom.com/wiki/Locket_of_Saint_Jiub)
 * [Arvak's Skull](https://legacy-of-the-dragonborn.fandom.com/wiki/Arvak's_Skull)
 * [Reaper's Bane](https://legacy-of-the-dragonborn.fandom.com/wiki/Reaper's_Bane)
+
+### Ancestor Glade items
+
+* [Magebane](https://legacy-of-the-dragonborn.fandom.com/wiki/Magebane), if you didn't receive it as a reward for running Moon and Star
+* [Angelfish](https://legacy-of-the-dragonborn.fandom.com/wiki/Angelfish), [Pygmy Sunfish](https://legacy-of-the-dragonborn.fandom.com/wiki/Pygmy_Sunfish), and [Spadefish](https://legacy-of-the-dragonborn.fandom.com/wiki/Spadefish) can all be found in this location, if you haven't already caught these fish to display in the museum, or turned them in for the Fishing content in the AE
 
 ### Forgotten Vale items
 

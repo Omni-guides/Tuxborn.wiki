@@ -49,6 +49,7 @@ Yes. _Many_. You will encounter displayable artifacts in just about all stages o
 * [Initiate's Ewer](https://legacy-of-the-dragonborn.fandom.com/wiki/Initiate%27s_Ewer)
 * [Draw Knife](https://legacy-of-the-dragonborn.fandom.com/wiki/Draw_Knife)
 * Armor worn by Arch-Curate Vyrthur, see below for further notes on this
+* All four Unknown Volumes you can acquire in the Forgotten Vale and take to Urag to be translated, including [The Betrayed](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Betrayed), [Touching the Sky](https://legacy-of-the-dragonborn.fandom.com/wiki/Touching_the_Sky), [The Journal of Mirtil Angoth](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Journal_of_Mirtil_Angoth), and [The Diary of Faire Angwen](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Diary_of_Faire_Agarwen)
 
 ## "What recommendations are there in Tuxborn for running Dawnguard?"
 

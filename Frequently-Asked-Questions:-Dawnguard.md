@@ -61,7 +61,7 @@ Yes. _Many_. You will encounter displayable artifacts in just about all stages o
 ### Ancestor Glade items
 
 * [Magebane](https://legacy-of-the-dragonborn.fandom.com/wiki/Magebane), if you didn't receive it as a reward for running Moon and Star
-* [Angelfish](https://legacy-of-the-dragonborn.fandom.com/wiki/Angelfish), [Pygmy Sunfish](https://legacy-of-the-dragonborn.fandom.com/wiki/Pygmy_Sunfish), and [Spadefish](https://legacy-of-the-dragonborn.fandom.com/wiki/Spadefish) can all be found in this location, if you haven't already caught these fish to display in the museum, or turned them in for the Fishing content in the AE
+* [Angelfish](https://legacy-of-the-dragonborn.fandom.com/wiki/Angelfish), [Pygmy Sunfish](https://legacy-of-the-dragonborn.fandom.com/wiki/Pygmy_Sunfish), and [Spadefish](https://legacy-of-the-dragonborn.fandom.com/wiki/Spadefish) can all be found in this location, if you haven't already caught these fish to display in the museum, or turned them in for the Fishing content in the AE. They should be swimming around in the various pools and can be caught by hand, no fishing required
 * [Draw Knife](https://legacy-of-the-dragonborn.fandom.com/wiki/Draw_Knife)
 
 ### Forgotten Vale items

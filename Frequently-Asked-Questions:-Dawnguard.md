@@ -37,6 +37,7 @@ Yes. _Many_. You will encounter displayable artifacts in just about all stages o
 * [Standard Dawnguard armor and weapons](https://legacy-of-the-dragonborn.fandom.com/wiki/Armory_(SSE)#Dawnguard)
 * [Dawnguard Rune Axe](https://legacy-of-the-dragonborn.fandom.com/wiki/Dawnguard_Rune_Axe)
 * [Dawnguard Rune Hammer](https://en.uesp.net/wiki/Skyrim:Dawnguard_Rune_Hammer)
+* [Dawnguard Rune Shield](https://legacy-of-the-dragonborn.fandom.com/wiki/Dawnguard_Rune_Shield)
 * [Staff of Ruunvald](https://legacy-of-the-dragonborn.fandom.com/wiki/Staff_of_Ruunvald)
 
 ### Vampire items

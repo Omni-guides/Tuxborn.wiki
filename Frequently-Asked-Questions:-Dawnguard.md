@@ -61,6 +61,7 @@ Yes. _Many_. You will encounter displayable artifacts in just about all stages o
 
 * [Magebane](https://legacy-of-the-dragonborn.fandom.com/wiki/Magebane), if you didn't receive it as a reward for running Moon and Star
 * [Angelfish](https://legacy-of-the-dragonborn.fandom.com/wiki/Angelfish), [Pygmy Sunfish](https://legacy-of-the-dragonborn.fandom.com/wiki/Pygmy_Sunfish), and [Spadefish](https://legacy-of-the-dragonborn.fandom.com/wiki/Spadefish) can all be found in this location, if you haven't already caught these fish to display in the museum, or turned them in for the Fishing content in the AE
+* [Draw Knife](https://legacy-of-the-dragonborn.fandom.com/wiki/Draw_Knife)
 
 ### Forgotten Vale items
 
@@ -70,13 +71,12 @@ Yes. _Many_. You will encounter displayable artifacts in just about all stages o
 * Armor worn by Arch-Curate Vyrthur, see below for further notes on this
 * All four Unknown Volumes you can acquire in the Forgotten Vale and take to Urag to be translated, including [The Betrayed](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Betrayed), [Touching the Sky](https://legacy-of-the-dragonborn.fandom.com/wiki/Touching_the_Sky), [The Journal of Mirtil Angoth](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Journal_of_Mirtil_Angoth), and [The Diary of Faire Angwen](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Diary_of_Faire_Agarwen)
 * [Scales of Voslaarum](https://legacy-of-the-dragonborn.fandom.com/wiki/Scales_of_Voslaarum) and [Scales of Naaslaarum](https://legacy-of-the-dragonborn.fandom.com/wiki/Scales_of_Naaslaarum), which are used to make exhibits for those two dragons in the Gallery of Natural Science
+* [Initiate's Ewer](https://legacy-of-the-dragonborn.fandom.com/wiki/Initiate%27s_Ewer)
 
 ### Other items
 
 * [Serana's Elder Scroll](https://legacy-of-the-dragonborn.fandom.com/wiki/Elder_Scroll_(Sun))
 * [Valerica's Elder Scroll](https://legacy-of-the-dragonborn.fandom.com/wiki/Elder_Scroll_(Blood))
-* [Initiate's Ewer](https://legacy-of-the-dragonborn.fandom.com/wiki/Initiate%27s_Ewer)
-* [Draw Knife](https://legacy-of-the-dragonborn.fandom.com/wiki/Draw_Knife)
 
 ## "What recommendations are there in Tuxborn for running Dawnguard?"
 

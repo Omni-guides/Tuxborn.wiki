@@ -28,11 +28,7 @@ If you pick up the quest to bring Jiub the pages of his book, you should get que
 
 ## "Does Dawnguard have displayable relics for the LOTD museum?"
 
-Yes. All the standard Dawnguard weapons and armor should be displayable in the museum.
-
-Also, certain items you'd only normally be able to get if you run Dawnguard on the side of the vampires can even be acquired if you play on the side of the Dawnguard, since LOTD adds ways to do this.
-
-Consult the following LOTD wiki pages for further details on artifacts to look for and where they are displayed in the museum:
+Yes. _Many_. You will encounter displayable artifacts in just about all stages of Dawnguard's quest, no matter which side you're playing on. Consult the following LOTD wiki pages for further details on artifacts to look for and where they are displayed in the museum:
 
 * [Standard Dawnguard armor and weapons](https://legacy-of-the-dragonborn.fandom.com/wiki/Armory_(SSE)#Dawnguard)
 * [Vampire items](https://legacy-of-the-dragonborn.fandom.com/wiki/Hall_of_Secrets_(SSE)#Vampire_display) for the quest [Ancient Power](https://en.uesp.net/wiki/Skyrim:Ancient_Power). This is normally only a quest you run on the vampire side, but [LOTD adds a version](https://legacy-of-the-dragonborn.fandom.com/wiki/Ancient_Power) you can run on the Dawnguard side as well
@@ -51,6 +47,8 @@ Consult the following LOTD wiki pages for further details on artifacts to look f
 * [Auriel's Shield](https://legacy-of-the-dragonborn.fandom.com/wiki/Auriel's_Shield)
 * The [Ruby](https://legacy-of-the-dragonborn.fandom.com/wiki/Ruby_Paragon), [Sapphire](https://legacy-of-the-dragonborn.fandom.com/wiki/Sapphire_Paragon), [Amethyst](https://legacy-of-the-dragonborn.fandom.com/wiki/Amethyst_Paragon), [Emerald](https://legacy-of-the-dragonborn.fandom.com/wiki/Emerald_Paragon), and [Diamond](https://legacy-of-the-dragonborn.fandom.com/wiki/Diamond_Paragon) paragons from the Forgotten Vale
 * [Initiate's Ewer](https://legacy-of-the-dragonborn.fandom.com/wiki/Initiate%27s_Ewer)
+* [Draw Knife](https://legacy-of-the-dragonborn.fandom.com/wiki/Draw_Knife)
+* Armor worn by Arch-Curate Vyrthur, see below for further notes on this
 
 ## "What recommendations are there in Tuxborn for running Dawnguard?"
 
@@ -63,6 +61,8 @@ Also, loot _all_ dead vampires after you run Kindred Judgment, to get the jewelr
 Even if you don't normally run the Dawnguard side quests offered by Sorine, Gunmar, and Florentius, these _will_ get you additional items to display. So consider doing those side quests, if you want the displayable items.
 
 You will have multiple opportunities to get a standard steel crossbow as you play through Dawnguard: getting one from Isran or Durak, asking Sorine how to make them, or looting one as you run Ruunvald to rescue Florentius. You will also learn how to make the enhanced version of those when you talk to Sorine. However, only the standard version is displayable.
+
+After you kill Arch-Curate Vyrthur, the ancient Falmer armor he's wearing should include a crown, for a total of four pieces. LOTD's wiki refers to these pieces as Ancient Falmer Boots, Crown, Cuirass, and Gauntlets. However, since our load order includes Carved Brink, these items have been renamed. All of them should still be displayable in the museum, if you have not already run Carved Brink.
 
 ### Followers
 

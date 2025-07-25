@@ -62,7 +62,7 @@ In vanilla Skyrim, once you reach the point of the Dawnguard plot where you need
 
 In Tuxborn, however, this will apply if and only if you're running vanilla followers, or Interesting NPC followers that run the vanilla code. She will _not_ object to your having any of the custom followers. Including Lydia, since Lydia is a modded follower in our load order.
 
-While this may make running that part of the Dawnguard plot easier, especially once you get into the Soul Cairn, it will cause a plot hole. Normally _you_ can't enter the Soul Cairn unless Serana either makes you a vampire, or partially soultraps you. If you have custom followers with you at this point, though, they will be able to enter the Soul Cairn without any problems.
+While this may make running that part of the Dawnguard plot easier, especially once you get into the Soul Cairn, it will cause a plot hole. Normally _you_ can't enter the Soul Cairn unless Serana either makes you a vampire, or partially soultraps you. If you have custom followers with you at this point, though, _they_ will be able to enter the Soul Cairn without any problems.
 
 So depending on your personal preferences for narrative cohesion, you may or may not want to dismiss any followers anyway, before you take Serana to go find her mother.
 

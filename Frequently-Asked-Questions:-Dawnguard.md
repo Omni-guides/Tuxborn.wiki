@@ -64,7 +64,7 @@ Yes. _Many_. You will encounter displayable artifacts in just about all stages o
 
 Note the links provided above for items displayable in the museum. If you're playing on the side of the Dawnguard in particular, be prepared to run the LOTD-provided Dawnguard version to get the artifacts from that.
 
-Also, loot _all_ dead vampires after you run Kindred Judgment, to get the jewelry items.
+Also, loot _all_ dead vampires after you run Kindred Judgment for the Dawnguard side, to get the jewelry items.
 
 Even if you don't normally run the Dawnguard side quests offered by Sorine, Gunmar, and Florentius, these _will_ get you additional items to display. So consider doing those side quests, if you want the displayable items.
 

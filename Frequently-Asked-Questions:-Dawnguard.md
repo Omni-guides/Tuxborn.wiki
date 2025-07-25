@@ -50,6 +50,7 @@ Yes. _Many_. You will encounter displayable artifacts in just about all stages o
 * [Draw Knife](https://legacy-of-the-dragonborn.fandom.com/wiki/Draw_Knife)
 * Armor worn by Arch-Curate Vyrthur, see below for further notes on this
 * All four Unknown Volumes you can acquire in the Forgotten Vale and take to Urag to be translated, including [The Betrayed](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Betrayed), [Touching the Sky](https://legacy-of-the-dragonborn.fandom.com/wiki/Touching_the_Sky), [The Journal of Mirtil Angoth](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Journal_of_Mirtil_Angoth), and [The Diary of Faire Angwen](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Diary_of_Faire_Agarwen)
+* [Scales of Voslaarum](https://legacy-of-the-dragonborn.fandom.com/wiki/Scales_of_Voslaarum) and [Scales of Naaslaarum](https://legacy-of-the-dragonborn.fandom.com/wiki/Scales_of_Naaslaarum), which are used to make exhibits for those two dragons in the Gallery of Natural Science
 
 ## "What recommendations are there in Tuxborn for running Dawnguard?"
 
@@ -64,6 +65,10 @@ Even if you don't normally run the Dawnguard side quests offered by Sorine, Gunm
 You will have multiple opportunities to get a standard steel crossbow as you play through Dawnguard: getting one from Isran or Durak, asking Sorine how to make them, or looting one as you run Ruunvald to rescue Florentius. You will also learn how to make the enhanced version of those when you talk to Sorine. However, only the standard version is displayable.
 
 After you kill Arch-Curate Vyrthur, the ancient Falmer armor he's wearing should include a crown, for a total of four pieces. LOTD's wiki refers to these pieces as Ancient Falmer Boots, Crown, Cuirass, and Gauntlets. However, since our load order includes Carved Brink, these items have been renamed. All of them should still be displayable in the museum, if you have not already run Carved Brink.
+
+### Excavation sites in the Forgotten Vale
+
+The Forgotten Vale is a splendid place to find Falmer excavation sites for Legacy of the Dragonborn. There are bunches of them all over the Vale, so be on the lookout for them. In particular, several of them can be found circling the lake where you must fight [Voslaarum](https://en.uesp.net/wiki/Skyrim:Voslaarum) and [Naaslaarum](https://en.uesp.net/wiki/Skyrim:Naaslaarum). 
 
 ### Followers
 

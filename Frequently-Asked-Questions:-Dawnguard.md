@@ -22,7 +22,7 @@ While this may make running that part of the Dawnguard plot easier, especially o
 
 So depending on your personal preferences for narrative cohesion, you may or may not want to dismiss any followers anyway, before you take Serana to go find her mother.
 
-Note also that if you're running a large follower squad, this raises the chances that one or more of them may wind up getting into a fight with Serana. Serana is very prone to hitting other followers with her magical attacks, 
+Note also that if you're running a large follower squad, this raises the chances that one or more of them may wind up getting into a fight with Serana. Serana is very prone to hitting other followers with her magical attacks, so if she gets into a spat with one or more of your followers, you may need to throw high-level calming spells around, or the `StopCombatAlarmOnActor` command in the console.
 
 ## "Are there any potential issues to watch out for while running Dawnguard?"
 

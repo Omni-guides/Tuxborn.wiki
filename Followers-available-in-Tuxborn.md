@@ -166,6 +166,10 @@ She can be romanced, although her functionality for doing so is less complex tha
 If you want to give her a try, you will need to look for her just to the west of the bridge that leads into Riverwood, on the north bank of the river. She should spawn coming through a portal from her world. Note that finding Aviendha will _also_ trigger the Wheel of Time mod's overall questline, so be prepared to deal with that as well.
 </details>
 
+## Glenmoril followers
+
+Information on the temporary followers available in Glenmoril can be found on the [[Frequently Asked Questions: Glenmoril]] page.
+
 ## Gore
 
 <details>

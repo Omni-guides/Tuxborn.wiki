@@ -36,6 +36,10 @@ Consult the following LOTD wiki pages for further details on artifacts to look f
 
 * [Standard Dawnguard armor and weapons](https://legacy-of-the-dragonborn.fandom.com/wiki/Armory_(SSE)#Dawnguard)
 * [Vampire items](https://legacy-of-the-dragonborn.fandom.com/wiki/Hall_of_Secrets_(SSE)#Vampire_display) for the quest [Ancient Power](https://en.uesp.net/wiki/Skyrim:Ancient_Power). This is normally only a quest you run on the vampire side, but LOTD adds a version you can run on the Dawnguard side as well
+* [Amulet of the Gargoyle](https://legacy-of-the-dragonborn.fandom.com/wiki/Amulet_of_the_Gargoyle)
+* [Amulet of Bats](https://legacy-of-the-dragonborn.fandom.com/wiki/Amulet_of_Bats)
+* [Ring of the Erudite](https://legacy-of-the-dragonborn.fandom.com/wiki/Ring_of_the_Erudite)
+* [Ring of the Beast](https://legacy-of-the-dragonborn.fandom.com/wiki/Ring_of_the_Beast)
 
 ## "What recommendations are there in Tuxborn for running Dawnguard?"
 

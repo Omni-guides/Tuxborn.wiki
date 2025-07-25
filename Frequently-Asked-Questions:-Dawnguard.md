@@ -1,0 +1,37 @@
+## "What changes does Tuxborn make to Dawnguard?"
+
+The overall plot is still fundamentally the same. However, there are still some notable changes.
+
+### Overhauled NPC appearances
+
+Tuxborn in general overhauls NPC appearances all over the place, so just about every Dawnguard NPC will have a slightly different appearance than they do in vanilla.
+
+### Additional content in the Soul Cairn
+
+We're running a mod that does pretty much what it says on the tin: [More to do in the Soul Cairn](https://www.nexusmods.com/skyrimspecialedition/mods/115962). 
+
+## "What recommendations are there in Tuxborn for running Dawnguard?"
+
+### Followers
+
+In vanilla Skyrim, once you reach the point of the Dawnguard plot where you need to go with Serana to Castle Volkihar to look for her mother, Serana will object to your having any other followers with her.
+
+In Tuxborn, however, this will apply if and only if you're running vanilla followers, or Interesting NPC followers that run the vanilla code. She will _not_ object to your having any of the custom followers. Including Lydia, since Lydia is a modded follower in our load order.
+
+While this may make running that part of the Dawnguard plot easier, especially once you get into the Soul Cairn, this does of course cause a plot hole. Normally _you_ can't enter the Soul Cairn unless Serana either makes you a vampire, or partially soultraps you. If you have custom followers with you at this point, though, they will be able to enter the Soul Cairn without any problems.
+
+So depending on your personal preferences for narrative cohesion, you may or may not want to dismiss any followers anyway, before you take Serana to go find her mother.
+
+Note also that if you're running a large follower squad, this raises the chances that one or more of them may wind up getting into a fight with Serana. Serana is very prone to hitting other followers with her magical attacks, 
+
+## "Are there any potential issues to watch out for while running Dawnguard?"
+
+### Taking the Dev Aveza to Fort Dawnguard
+
+Due to the map mods we're running in the Tuxborn load order, Dayspring Canyon now has its own custom map, and a fast travel marker similar to the ones for Wyrmstooth, Midwood Isle, Solstheim, etc. If you try to fast travel into Dayspring Canyon, it will land you at the entrance of the canyon, rather than directly at Fort Dawnguard.
+
+And trying to take the Dev Aveza into the canyon is problematic. It won't drop its ladder low enough that you can get back to it from the ground. Also, it does not even render properly inside Dayspring Canyon, so you can't fast travel right back onto it as you normally can anywhere else in the main worldspace.
+
+Because of this, we advise that if you want to travel to Fort Dawnguard via the Dev Aveza, park it somewhere _near_ Dayspring Canyon. Any nearby discovered fast travel marker should do, such as Stendarr's Beacon, Heroes Rest Crypt, etc. At the very least, you can take the airship to Riften and go overland from there.
+
+This issue is so far confirmed to reproduce in the following Tuxborn versions: 0.5.2.

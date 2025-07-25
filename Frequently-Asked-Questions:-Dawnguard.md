@@ -34,7 +34,7 @@ Also, certain items you'd only normally be able to get if you run Dawnguard on t
 
 <details>
 <summary>List of known displayable Dawnguard artifacts...</summary>
-<p>Light armor</p>
+<h3>Light armor</h3>
 
 * [Dawnguard Helmet](https://legacy-of-the-dragonborn.fandom.com/wiki/Dawnguard_Helmet)
 

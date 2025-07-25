@@ -42,6 +42,7 @@ Consult the following LOTD wiki pages for further details on artifacts to look f
 * [Ring of the Beast](https://legacy-of-the-dragonborn.fandom.com/wiki/Ring_of_the_Beast)
 * [Harkon's Sword](https://legacy-of-the-dragonborn.fandom.com/wiki/Harkon's_Sword)
 * [Dawnguard Rune Axe](https://legacy-of-the-dragonborn.fandom.com/wiki/Dawnguard_Rune_Axe)
+* [Staff of Ruunvald](https://legacy-of-the-dragonborn.fandom.com/wiki/Staff_of_Ruunvald)
 
 ## "What recommendations are there in Tuxborn for running Dawnguard?"
 

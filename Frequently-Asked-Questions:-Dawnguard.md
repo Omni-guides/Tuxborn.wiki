@@ -32,17 +32,10 @@ Yes. All the standard Dawnguard weapons and armor should be displayable in the m
 
 Also, certain items you'd only normally be able to get if you run Dawnguard on the side of the vampires can even be acquired if you play on the side of the Dawnguard, since LOTD adds ways to do this.
 
-<details>
-<summary>List of known displayable Dawnguard artifacts...</summary>
-<h3>Light armor</h3>
+Consult the following LOTD wiki pages for further details on artifacts to look for and where they are displayed in the museum:
 
-* [Dawnguard Helmet](https://legacy-of-the-dragonborn.fandom.com/wiki/Dawnguard_Helmet)
-
-</details>
-
-<details>
-<summary>List of known displayable vampire artifacts...</summary>
-</details>
+* [Standard Dawnguard armor and weapons](https://legacy-of-the-dragonborn.fandom.com/wiki/Armory_(SSE)#Dawnguard)
+* [Vampire items](https://legacy-of-the-dragonborn.fandom.com/wiki/Hall_of_Secrets_(SSE)#Vampire_display) for the quest [Ancient Power](https://en.uesp.net/wiki/Skyrim:Ancient_Power). This is normally only a quest you run on the vampire side, but LOTD adds a version you can run on the Dawnguard side as well
 
 ## "What recommendations are there in Tuxborn for running Dawnguard?"
 

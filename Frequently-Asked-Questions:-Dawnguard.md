@@ -22,7 +22,9 @@ See the Crossbows section of the [[Armor and weapons available in Tuxborn]] page
 
 We're running a mod that does pretty much what it says on the tin: [More to do in the Soul Cairn](https://www.nexusmods.com/skyrimspecialedition/mods/115962). This content involves three additional NPCs who you can help in the Soul Cairn while you're there.
 
-Also, the custom maps we're running include one for the Soul Cairn, so hopefully you'll find it easier to navigate than in vanilla Skyrim.
+The custom maps we're running include one for the Soul Cairn, so hopefully you'll find it easier to navigate than in vanilla Skyrim.
+
+If you pick up the quest to bring Jiub the pages of his book, you should get quest markers for any of the ones you haven't collected yet.
 
 ## "What recommendations are there in Tuxborn for running Dawnguard?"
 

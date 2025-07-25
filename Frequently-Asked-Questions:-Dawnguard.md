@@ -26,6 +26,8 @@ The custom maps we're running include one for the Soul Cairn, so hopefully you'l
 
 If you pick up the quest to bring Jiub the pages of his book, you should get quest markers for any of the ones you haven't collected yet.
 
+And last but not least, our load order includes the mod [Belethor's Sister](https://www.nexusmods.com/skyrimspecialedition/mods/92381), which will eventually lead you to the Soul Cairn. Because of this, we strongly recommend having that plot moved far enough along that you're ready to rescue Belethor's sister when you get there.
+
 ## "Does Dawnguard have displayable relics for the LOTD museum?"
 
 Yes. _Many_. You will encounter displayable artifacts in just about all stages of Dawnguard's quest, no matter which side you're playing on. Consult the following LOTD wiki pages for further details on artifacts to look for and where they are displayed in the museum:

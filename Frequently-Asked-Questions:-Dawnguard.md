@@ -2,6 +2,9 @@
 
 The overall plot is still fundamentally the same. However, there are still some notable changes.
 
+### Serana
+
+We are running [Anima Nera](https://www.nexusmods.com/skyrimspecialedition/mods/57698), a visual overhaul for Serana, by the same modder who did the visual overhaul we're using for Lydia. 
 ### Overhauled NPC appearances
 
 Tuxborn in general overhauls NPC appearances all over the place, so just about every Dawnguard NPC will have a slightly different appearance than they do in vanilla.

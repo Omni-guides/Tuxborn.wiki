@@ -32,32 +32,46 @@ And last but not least, our load order includes the mod [Belethor's Sister](http
 
 Yes. _Many_. You will encounter displayable artifacts in just about all stages of Dawnguard's quest, no matter which side you're playing on. Consult the following LOTD wiki pages for further details on artifacts to look for and where they are displayed in the museum:
 
+### General armor and weapons
+
 * [Standard Dawnguard armor and weapons](https://legacy-of-the-dragonborn.fandom.com/wiki/Armory_(SSE)#Dawnguard)
+* [Dawnguard Rune Axe](https://legacy-of-the-dragonborn.fandom.com/wiki/Dawnguard_Rune_Axe)
+* [Dawnguard Rune Hammer](https://en.uesp.net/wiki/Skyrim:Dawnguard_Rune_Hammer)
+* [Staff of Ruunvald](https://legacy-of-the-dragonborn.fandom.com/wiki/Staff_of_Ruunvald)
+
+## Vampire items
+
 * [Vampire items](https://legacy-of-the-dragonborn.fandom.com/wiki/Hall_of_Secrets_(SSE)#Vampire_display) for the quest [Ancient Power](https://en.uesp.net/wiki/Skyrim:Ancient_Power). This is normally only a quest you run on the vampire side, but [LOTD adds a version](https://legacy-of-the-dragonborn.fandom.com/wiki/Ancient_Power) you can run on the Dawnguard side as well
 * [Amulet of the Gargoyle](https://legacy-of-the-dragonborn.fandom.com/wiki/Amulet_of_the_Gargoyle)
 * [Amulet of Bats](https://legacy-of-the-dragonborn.fandom.com/wiki/Amulet_of_Bats)
 * [Ring of the Erudite](https://legacy-of-the-dragonborn.fandom.com/wiki/Ring_of_the_Erudite)
 * [Ring of the Beast](https://legacy-of-the-dragonborn.fandom.com/wiki/Ring_of_the_Beast)
 * [Harkon's Sword](https://legacy-of-the-dragonborn.fandom.com/wiki/Harkon's_Sword)
-* [Dawnguard Rune Axe](https://legacy-of-the-dragonborn.fandom.com/wiki/Dawnguard_Rune_Axe)
-* [Dawnguard Rune Hammer](https://en.uesp.net/wiki/Skyrim:Dawnguard_Rune_Hammer)
-* [Staff of Ruunvald](https://legacy-of-the-dragonborn.fandom.com/wiki/Staff_of_Ruunvald)
-* [Serana's Elder Scroll](https://legacy-of-the-dragonborn.fandom.com/wiki/Elder_Scroll_(Sun))
-* [Valerica's Elder Scroll](https://legacy-of-the-dragonborn.fandom.com/wiki/Elder_Scroll_(Blood))
 * [Vampire Gauntlets](https://legacy-of-the-dragonborn.fandom.com/wiki/Vampire_Gauntlets) (LOTD doesn't officially support this one, but we are running the patch that allows for it)
 * [Vampire Royal Armor](https://legacy-of-the-dragonborn.fandom.com/wiki/Vampire_Royal_Armor) (see previous note re: we're running the patch for this)
-* [Auriel's Bow](https://legacy-of-the-dragonborn.fandom.com/wiki/Auriel's_Bow)
-* [Auriel's Shield](https://legacy-of-the-dragonborn.fandom.com/wiki/Auriel's_Shield)
-* The [Ruby](https://legacy-of-the-dragonborn.fandom.com/wiki/Ruby_Paragon), [Sapphire](https://legacy-of-the-dragonborn.fandom.com/wiki/Sapphire_Paragon), [Amethyst](https://legacy-of-the-dragonborn.fandom.com/wiki/Amethyst_Paragon), [Emerald](https://legacy-of-the-dragonborn.fandom.com/wiki/Emerald_Paragon), and [Diamond](https://legacy-of-the-dragonborn.fandom.com/wiki/Diamond_Paragon) paragons from the Forgotten Vale
-* [Initiate's Ewer](https://legacy-of-the-dragonborn.fandom.com/wiki/Initiate%27s_Ewer)
-* [Draw Knife](https://legacy-of-the-dragonborn.fandom.com/wiki/Draw_Knife)
-* Armor worn by Arch-Curate Vyrthur, see below for further notes on this
-* All four Unknown Volumes you can acquire in the Forgotten Vale and take to Urag to be translated, including [The Betrayed](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Betrayed), [Touching the Sky](https://legacy-of-the-dragonborn.fandom.com/wiki/Touching_the_Sky), [The Journal of Mirtil Angoth](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Journal_of_Mirtil_Angoth), and [The Diary of Faire Angwen](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Diary_of_Faire_Agarwen)
-* [Scales of Voslaarum](https://legacy-of-the-dragonborn.fandom.com/wiki/Scales_of_Voslaarum) and [Scales of Naaslaarum](https://legacy-of-the-dragonborn.fandom.com/wiki/Scales_of_Naaslaarum), which are used to make exhibits for those two dragons in the Gallery of Natural Science
+
+### Soul Cairn items
+
 * [Saint Jiub's Opus](https://legacy-of-the-dragonborn.fandom.com/wiki/Saint_Jiub%27s_Opus)
 * [Locket of Saint Jiub](https://legacy-of-the-dragonborn.fandom.com/wiki/Locket_of_Saint_Jiub)
 * [Arvak's Skull](https://legacy-of-the-dragonborn.fandom.com/wiki/Arvak's_Skull)
 * [Reaper's Bane](https://legacy-of-the-dragonborn.fandom.com/wiki/Reaper's_Bane)
+
+### Forgotten Vale items
+
+* [Auriel's Bow](https://legacy-of-the-dragonborn.fandom.com/wiki/Auriel's_Bow)
+* [Auriel's Shield](https://legacy-of-the-dragonborn.fandom.com/wiki/Auriel's_Shield)
+* The [Ruby](https://legacy-of-the-dragonborn.fandom.com/wiki/Ruby_Paragon), [Sapphire](https://legacy-of-the-dragonborn.fandom.com/wiki/Sapphire_Paragon), [Amethyst](https://legacy-of-the-dragonborn.fandom.com/wiki/Amethyst_Paragon), [Emerald](https://legacy-of-the-dragonborn.fandom.com/wiki/Emerald_Paragon), and [Diamond](https://legacy-of-the-dragonborn.fandom.com/wiki/Diamond_Paragon) paragons from the Forgotten Vale
+* Armor worn by Arch-Curate Vyrthur, see below for further notes on this
+* All four Unknown Volumes you can acquire in the Forgotten Vale and take to Urag to be translated, including [The Betrayed](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Betrayed), [Touching the Sky](https://legacy-of-the-dragonborn.fandom.com/wiki/Touching_the_Sky), [The Journal of Mirtil Angoth](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Journal_of_Mirtil_Angoth), and [The Diary of Faire Angwen](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Diary_of_Faire_Agarwen)
+* [Scales of Voslaarum](https://legacy-of-the-dragonborn.fandom.com/wiki/Scales_of_Voslaarum) and [Scales of Naaslaarum](https://legacy-of-the-dragonborn.fandom.com/wiki/Scales_of_Naaslaarum), which are used to make exhibits for those two dragons in the Gallery of Natural Science
+
+### Other items
+
+* [Serana's Elder Scroll](https://legacy-of-the-dragonborn.fandom.com/wiki/Elder_Scroll_(Sun))
+* [Valerica's Elder Scroll](https://legacy-of-the-dragonborn.fandom.com/wiki/Elder_Scroll_(Blood))
+* [Initiate's Ewer](https://legacy-of-the-dragonborn.fandom.com/wiki/Initiate%27s_Ewer)
+* [Draw Knife](https://legacy-of-the-dragonborn.fandom.com/wiki/Draw_Knife)
 
 ## "What recommendations are there in Tuxborn for running Dawnguard?"
 

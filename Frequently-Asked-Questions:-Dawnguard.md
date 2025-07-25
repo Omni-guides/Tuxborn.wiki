@@ -35,13 +35,19 @@ Also, certain items you'd only normally be able to get if you run Dawnguard on t
 Consult the following LOTD wiki pages for further details on artifacts to look for and where they are displayed in the museum:
 
 * [Standard Dawnguard armor and weapons](https://legacy-of-the-dragonborn.fandom.com/wiki/Armory_(SSE)#Dawnguard)
-* [Vampire items](https://legacy-of-the-dragonborn.fandom.com/wiki/Hall_of_Secrets_(SSE)#Vampire_display) for the quest [Ancient Power](https://en.uesp.net/wiki/Skyrim:Ancient_Power). This is normally only a quest you run on the vampire side, but LOTD adds a version you can run on the Dawnguard side as well
+* [Vampire items](https://legacy-of-the-dragonborn.fandom.com/wiki/Hall_of_Secrets_(SSE)#Vampire_display) for the quest [Ancient Power](https://en.uesp.net/wiki/Skyrim:Ancient_Power). This is normally only a quest you run on the vampire side, but [LOTD adds a version](https://legacy-of-the-dragonborn.fandom.com/wiki/Ancient_Power) you can run on the Dawnguard side as well
 * [Amulet of the Gargoyle](https://legacy-of-the-dragonborn.fandom.com/wiki/Amulet_of_the_Gargoyle)
 * [Amulet of Bats](https://legacy-of-the-dragonborn.fandom.com/wiki/Amulet_of_Bats)
 * [Ring of the Erudite](https://legacy-of-the-dragonborn.fandom.com/wiki/Ring_of_the_Erudite)
 * [Ring of the Beast](https://legacy-of-the-dragonborn.fandom.com/wiki/Ring_of_the_Beast)
 
 ## "What recommendations are there in Tuxborn for running Dawnguard?"
+
+### Displayable artifacts for LOTD
+
+Note the links provided above for items displayable in the museum. If you're playing on the side of the Dawnguard in particular, be prepared to run the LOTD-provided Dawnguard version to get the artifacts from that.
+
+Also, loot _all_ dead vampires after you run Kindred Judgment, to get the jewelry items.
 
 ### Followers
 

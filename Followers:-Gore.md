@@ -16,7 +16,7 @@ He's definitely best used as a heavy armor/two-handed weapons tank, although he'
 
 ## Level of commentary to you
 
-He's one of the most talkative followers in Tuxborn's available set, with a whole lot of random poetic commentary he'll make about Skyrim's environment in particular. While this does a great job at showing that Gore is surprisingly poetic-minded for a dude whose name is "Gore", he doesn't seem to have a way to adjust how often he makes random commentary. So be prepared for him to talk a lot if you run him.
+He's one of the most talkative followers in Tuxborn's available set, with a whole lot of lyrical commentary about Skyrim's environment in particular. While this does a great job at showing that Gore is surprisingly poetic-minded for a dude whose name is "Gore", he doesn't seem to have a way to adjust how often he makes random commentary. So be prepared for him to talk a lot if you run him.
 
 He'll react to your working at crafting stations, such as the alchemy and enchanting tables.
 
@@ -84,3 +84,9 @@ As of yet it is not confirmed if it will reproduce under these circumstances:
 </details>
 
 Gore is usually set Essential, so most players probably won't run into this bug unless you trigger the above circumstances. So for example, it's probably not likely that he'd die just as a result of friendly fire from you in combat, or from any other follower you're running.
+
+## Credits
+
+Thanks to the following players on #txbn-general for assistance on this page:
+
+* Foamimi, for info on the Gorpse curse

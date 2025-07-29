@@ -1,26 +1,40 @@
-So far amongst the Tuxborn playerbase, Gore ranks very highly in popularity. He has rich characterization, a detailed backstory with several connecting quests to run, and high responsiveness both to general game events and to other followers. He's one of the most talkative followers in Tuxborn's available set, with a whole lot of random poetic commentary he'll make about Skyrim's environment in particular. While this does a great job at showing that Gore is surprisingly poetic-minded for a dude whose name is "Gore", he doesn't seem to have a way to adjust how often he makes random commentary. So be prepared for him to talk a lot if you run him.</p>
+So far amongst the Tuxborn playerbase, Gore ranks very highly in popularity. He has rich characterization, a detailed backstory with several connecting quests to run, and high responsiveness both to general game events and to other followers.
 
-Gore responds to main quest events as well as side quests. If he is following you when you run Cidhna Mine, he _will_ port in there with you, and additionally behave as if he's been thrown into the mine alongside you. So for RP purposes, that's neat.
+### Where and when to recruit him
 
-He's also on record as having _very_ strong reactions to the House of Horrors plot in Markarth, and he will rage-quit following you if you join the Dark Brotherhood.
+Recruiting Gore requires you to go to Peak's Shade Tower, where you'll need to run a short quest to save him from some Thalmor. Choose your dialogue options at this point with care, as it _is_ possible to kill Gore as part of this encounter! (Although, for some players, this may actually be a feature, not a bug. 🤣)
 
-And he is our only known custom follower compatible with running Vigilant. If you choose to run that mod, plan your timing of when to run it cautiously, not only in general (because Vigilant is best run as end-game content), but also specifically if you have Gore as a follower. I won't go into it more here to avoid spoilers; suffice to say that Vigilant has the potential to wreck Gore considerably.
+If you intend to run Gore _at all_, picking him up early in your playthrough is recommended. The reason for this is, if you pick him up several stages into the main quest, you will get his reaction lines to _those_ events first, rather than the initial lines you should get from him when you first encounter him. So it's best to get him early on, before his code gets confused as to which lines to give you first.
+
+## Level of commentary to you
+
+He's one of the most talkative followers in Tuxborn's available set, with a whole lot of random poetic commentary he'll make about Skyrim's environment in particular. While this does a great job at showing that Gore is surprisingly poetic-minded for a dude whose name is "Gore", he doesn't seem to have a way to adjust how often he makes random commentary. So be prepared for him to talk a lot if you run him.
+
+He'll react to your working at crafting stations, such as the alchemy and enchanting tables.
+
+He'll also react to your status in combat, and will yell for you to stand back and drink a healing potion if he sees your health get too low, and let him wallop on your enemies instead.
+
+## Level of commentary about main quest, side quests, and mods
+
+Gore responds to main quest events, and will even periodically show up at certain checkpoints in the main quest, even if he's not actively following you at the time. This is by design, as per his creator.
+
+He's also responsive to side quests. If he is following you when you run Cidhna Mine, he _will_ port in there with you, and additionally behave as if he's been thrown into the mine alongside you.
+
+He'll react to your entering cities and faction locales such as the College of Winterhold and the Bards College.
+
+He has _very_ strong reactions to the House of Horrors plot in Markarth, and he will rage-quit following you if you join the Dark Brotherhood.
+
+And he is one of two of our custom followers compatible with running Vigilant. If you choose to run that mod, plan your timing of when to run it cautiously, not only in general (because Vigilant is best run as end-game content), but also specifically if you have Gore as a follower.
+
+## Level of commentary with other followers
 
 He has splendid commentary with Auri and Remiel. With Remiel in particular, he even has a running subplot involving Remiel teaching him to read, which is fun to watch play out.
 
 He's definitely best used as a heavy armor/two-handed weapons tank, although he'll use a bow if you give him one.
 
-Recruiting Gore requires you to go to Peak's Shade Tower, where you'll need to run a short quest to save him from some Thalmor. Choose your dialogue options at this point with care, as it _is_ possible to kill Gore as part of this encounter! (Although, for some players, this may actually be a feature, not a bug. 🤣)
-
 Gore has a dialogue option you can take regarding getting separated, which will set up a Summon Gore power for you.
 
-He's on record as having a habit of showing up for major main quest plot points unannounced, even if you don't have him actively following you at the time! This is by design, as per his creator.
-
 ## Some important notes
-
-### When to recruit him
-
-If you intend to run Gore _at all_, picking him up early in your playthrough is recommended. The reason for this is, if you pick him up several stages into the main quest, you will get his reaction lines to _those_ events first, rather than the initial lines you should get from him when you first encounter him. So it's best to get him early on, before his code gets confused as to which lines to give you first.
 
 ### Known character flaws
 

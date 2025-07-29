@@ -56,11 +56,14 @@ As of yet it is not confirmed if it will reproduce under these circumstances:
 * Killing him while he's in the bear trap on your initial encounter
 * Killing him with the Ebony Blade
 * Killing him via friendly fire in combat
-* Killing him during a certain specific mod (see following)
+* Killing him during a certain specific mod, as well as his own personal quest (see following)
 
 <details>
 <summary>Spoiler on what mod Gore can die in...</summary>
 <ul>
-<li>here are known points at which Gore can die while you play through Vigilant
+<li>There are known points at which Gore can die while you play through Vigilant
+<li>There is also a point in Gore's personal quest line where you might have to fight him to the death depending on what choices you make
 </ul>
 </details>
+
+Gore is set Essential 

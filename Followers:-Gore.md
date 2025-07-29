@@ -6,6 +6,14 @@ Recruiting Gore requires you to go to Peak's Shade Tower, where you'll need to r
 
 If you intend to run Gore _at all_, picking him up early in your playthrough is recommended. The reason for this is, if you pick him up several stages into the main quest, you will get his reaction lines to _those_ events first, rather than the initial lines you should get from him when you first encounter him. So it's best to get him early on, before his code gets confused as to which lines to give you first.
 
+## How to summon him
+
+Gore has a dialogue option you can take regarding getting separated, which will set up a Summon Gore power for you.
+
+## Best follower use
+
+He's definitely best used as a heavy armor/two-handed weapons tank, although he'll use a bow if you give him one.
+
 ## Level of commentary to you
 
 He's one of the most talkative followers in Tuxborn's available set, with a whole lot of random poetic commentary he'll make about Skyrim's environment in particular. While this does a great job at showing that Gore is surprisingly poetic-minded for a dude whose name is "Gore", he doesn't seem to have a way to adjust how often he makes random commentary. So be prepared for him to talk a lot if you run him.
@@ -29,10 +37,6 @@ And he is one of two of our custom followers compatible with running Vigilant. I
 ## Level of commentary with other followers
 
 He has splendid commentary with Auri and Remiel. With Remiel in particular, he even has a running subplot involving Remiel teaching him to read, which is fun to watch play out.
-
-He's definitely best used as a heavy armor/two-handed weapons tank, although he'll use a bow if you give him one.
-
-Gore has a dialogue option you can take regarding getting separated, which will set up a Summon Gore power for you.
 
 ## Some important notes
 

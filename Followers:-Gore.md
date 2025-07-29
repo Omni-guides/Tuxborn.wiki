@@ -60,8 +60,7 @@ As of yet it is not confirmed if it will reproduce under these circumstances:
 
 <details>
 <summary>Spoiler on what mod Gore can die in...</summary>
-* There are known points at which Gore can die while you play through Vigilant
+<ul>
+<li>here are known points at which Gore can die while you play through Vigilant
+</ul>
 </details>
-
-
-Gore is 

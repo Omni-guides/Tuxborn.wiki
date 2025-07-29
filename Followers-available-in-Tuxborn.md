@@ -427,6 +427,6 @@ Last but not least, if you're playing a character that's actively hostile to nec
 
 Many thanks to the following players on #txbn-general on the Discord for:
 
-* Arlemy, for commentary about Xelzaz, Gore, and Daumbra
-* LilBeee, for the tip about where to find Jesper's spellbook in the Bannered Mare, and additional Gore, Melana, and Xelzaz commentary
+* Arlemy, for commentary about Xelzaz and Daumbra
+* LilBeee, for the tip about where to find Jesper's spellbook in the Bannered Mare, and additional Melana and Xelzaz commentary
 

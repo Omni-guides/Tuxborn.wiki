@@ -1,6 +1,6 @@
 So far amongst the Tuxborn playerbase, Gore ranks very highly in popularity. He has rich characterization, a detailed backstory with several connecting quests to run, and high responsiveness both to general game events and to other followers.
 
-### Where and when to recruit him
+## Where and when to recruit him
 
 Recruiting Gore requires you to go to Peak's Shade Tower, where you'll need to run a short quest to save him from some Thalmor. Choose your dialogue options at this point with care, as it _is_ possible to kill Gore as part of this encounter! (Although, for some players, this may actually be a feature, not a bug. 🤣)
 

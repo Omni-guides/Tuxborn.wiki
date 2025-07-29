@@ -1,0 +1,67 @@
+So far amongst the Tuxborn playerbase, Gore ranks very highly in popularity. He has rich characterization, a detailed backstory with several connecting quests to run, and high responsiveness both to general game events and to other followers. He's one of the most talkative followers in Tuxborn's available set, with a whole lot of random poetic commentary he'll make about Skyrim's environment in particular. While this does a great job at showing that Gore is surprisingly poetic-minded for a dude whose name is "Gore", he doesn't seem to have a way to adjust how often he makes random commentary. So be prepared for him to talk a lot if you run him.</p>
+
+Gore responds to main quest events as well as side quests. If he is following you when you run Cidhna Mine, he _will_ port in there with you, and additionally behave as if he's been thrown into the mine alongside you. So for RP purposes, that's neat.
+
+He's also on record as having _very_ strong reactions to the House of Horrors plot in Markarth, and he will rage-quit following you if you join the Dark Brotherhood.
+
+And he is our only known custom follower compatible with running Vigilant. If you choose to run that mod, plan your timing of when to run it cautiously, not only in general (because Vigilant is best run as end-game content), but also specifically if you have Gore as a follower. I won't go into it more here to avoid spoilers; suffice to say that Vigilant has the potential to wreck Gore considerably.
+
+He has splendid commentary with Auri and Remiel. With Remiel in particular, he even has a running subplot involving Remiel teaching him to read, which is fun to watch play out.
+
+He's definitely best used as a heavy armor/two-handed weapons tank, although he'll use a bow if you give him one.
+
+Recruiting Gore requires you to go to Peak's Shade Tower, where you'll need to run a short quest to save him from some Thalmor. Choose your dialogue options at this point with care, as it _is_ possible to kill Gore as part of this encounter! (Although, for some players, this may actually be a feature, not a bug. 🤣)
+
+Gore has a dialogue option you can take regarding getting separated, which will set up a Summon Gore power for you.
+
+He's on record as having a habit of showing up for major main quest plot points unannounced, even if you don't have him actively following you at the time! This is by design, as per his creator.
+
+## Some important notes
+
+### When to recruit him
+
+If you intend to run Gore _at all_, picking him up early in your playthrough is recommended. The reason for this is, if you pick him up several stages into the main quest, you will get his reaction lines to _those_ events first, rather than the initial lines you should get from him when you first encounter him. So it's best to get him early on, before his code gets confused as to which lines to give you first.
+
+### Known character flaws
+
+While Gore is a very well-developed character, he also has certain known character flaws which may or may not be dealbreakers for you if you choose to run him.
+
+<details>
+<summary>Known problematic Gore behavior...</summary>
+<ol>
+<li>He has misogynist commentary about the women in Solitude.
+<li>If you are running him with Remiel, there is a scene between the two of them that can trigger if they both follow you into a shop. It involves Remiel trying to buy corundum ore, and blanking on what it's actually called. Gore tries to help her out, but his idea of "help" involves being abusive to whatever shopkeeper is involved. So if this bothers you, and you want to run him and Remiel anyway, just make sure not to take them both into any shop.
+<li>He's also insulting to Angeline in the alchemy shop in Solitude. He's snide about the shop name.
+<li>He has a habit of calling each and every opponent he faces in combat "freaks", whether they are bandits, draugr, necromancers, creatures, Daedra, or whatever.
+</ol>
+</details>
+
+It is worth noting, however, that even his more problematic behaviors do seem to be intentional on the part of his creator.
+
+As per a blurb from his page on Nexus:
+
+> "This mod touches on some personal subjects that may upset you. His personal quests are optional, and you can avoid any of this by not pursuing them. I am not a writer, I was blessed with the gift of drawing on my own experiences to shape his story, meaning it was a bit easier for me to make him believable. That being said, I am not Gore. Gore is not me. He is not a self-insert, but rather a vessel meant to convey a message that victims should not be expected to be perfect people. I drew inspiration from my experience as a veteran, a CSA survivor, and other shitty experiences that shaped my life, but I also drew from Eden's experiences as well as others. Despite the heavy themes, this is a story of healing, kinship, and blood. the metaphorical kind, specifically. Chosen family, and its validity. This mod was for trans people first and foremost. It's for people whose family has let them down. It's a story about finding that acceptance and love with your chosen kin, and it's a story about finding happiness."
+
+### "Gorpse" curse
+
+There is a known bug with Gore that happens only under certain circumstances in which he's killed while following you--and his corpse will spawn somewhere near you every time you change cells, after.
+
+This is known to reproduce under the following circumstances:
+
+* Eating him as part of running Namira's questline, "The Taste of Death"
+* Battling him to the death as part of Boethiah's questline, "Boethiah's Calling"
+
+As of yet it is not confirmed if it will reproduce under these circumstances:
+
+* Killing him while he's in the bear trap on your initial encounter
+* Killing him with the Ebony Blade
+* Killing him via friendly fire in combat
+* Killing him during a certain specific mod (see following)
+
+<details>
+<summary>Spoiler on what mod Gore can die in...</summary>
+* There are known points at which Gore can die while you play through Vigilant
+</details>
+
+
+Gore is 

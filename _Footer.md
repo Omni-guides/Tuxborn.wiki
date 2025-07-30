@@ -10,7 +10,7 @@
 
 ***
 
-**Followers:** [[Followers available in Tuxborn]] | [[Followers by content commentary]]
+**Followers:** [[Followers available in Tuxborn]] | [[Followers by content commentary]] | [[Followers: Gore]]
 
 ***
 

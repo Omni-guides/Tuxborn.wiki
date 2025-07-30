@@ -89,4 +89,6 @@ Gore is usually set Essential, so most players probably won't run into this bug 
 
 Thanks to the following players on #txbn-general for assistance on this page:
 
+* Arlemy
+* LilBeee
 * Foamimi, for info on the Gorpse curse

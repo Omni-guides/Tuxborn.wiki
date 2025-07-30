@@ -22,7 +22,7 @@ He'll react to your working at crafting stations, such as the alchemy and enchan
 
 He'll also react to your status in combat, and will yell for you to stand back and drink a healing potion if he sees your health get too low, and let him wallop on your enemies instead.
 
-## Level of commentary about main quest, side quests, and mods
+## Level of commentary about main quest, side quests, factions, and mods
 
 Gore responds to main quest events, and will even periodically show up at certain checkpoints in the main quest, even if he's not actively following you at the time. This is by design, as per his creator.
 

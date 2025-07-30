@@ -45,7 +45,7 @@ These followers are known to have commentary related to Dawnguard, Dragonborn, a
 
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |
-| Dawnguard | Lydia | Lydia is _very_ much in favor of fighting vampires with the Dawnguard. She also is not very pleased about Serana, but is not actively hostile to her. And she has conversations with Serana, so be sure and take the time to let those conversations play out so you can hear them. |
+| Dawnguard | Lydia | Lydia is _very_ much in favor of fighting vampires with the Dawnguard. She also is not very pleased about Serana at first, but is not actively hostile to her, and warms up to her after you escape the Soul Cairn. And she has one initial direct conversation with Serana, so be sure and take the time to let that conversation play out so you can hear it. |
 | | Remiel | Remiel reacts when you release Serana from her obelisk, and continues to make commentary as you proceed through the plotline. |
 | | Xelzaz | Xelzaz is known to be hostile to your joining the Volkihar vampires, if you play Dawnguard on the vampires' side. |
 | Dragonborn | Gore | Gore will react to your initially being attacked by Miraak's cultists, and will want to know if you and he are going to Solstheim once this happens. |

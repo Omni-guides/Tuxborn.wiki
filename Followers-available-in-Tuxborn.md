@@ -147,6 +147,8 @@ To recruit her, you need to find her in her pod (a Bosmer-style house, grown fro
 She has a summon spell you can use to bring her back to you if you get separated from her.
 
 She can be romanced! Although be advised, it is not the wisest choice in the world to ask her to live in a house made of wood. ;D
+
+Auri is one of two followers in our load order set up to have commentary about Vigilant. (The other being Gore.)
 </details>
 
 ## Aviendha

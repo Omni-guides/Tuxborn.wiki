@@ -32,7 +32,7 @@ He'll react to your entering cities and faction locales such as the College of W
 
 He has _very_ strong reactions to the House of Horrors plot in Markarth, and he will rage-quit following you if you join the Dark Brotherhood.
 
-And he is one of two of our custom followers compatible with running Vigilant. If you choose to run that mod, plan your timing of when to run it cautiously, not only in general (because Vigilant is best run as end-game content), but also specifically if you have Gore as a follower.
+And he is one of two of our custom followers compatible with running Vigilant. (The other being Auri.) If you choose to run that mod, plan your timing of when to run it cautiously, not only in general (because Vigilant is best run as end-game content), but also specifically if you have Gore as a follower.
 
 ## Level of commentary with other followers
 
@@ -84,6 +84,8 @@ As of yet it is not confirmed if it will reproduce under these circumstances:
 </details>
 
 Gore is usually set Essential, so most players probably won't run into this bug unless you trigger the above circumstances. So for example, it's probably not likely that he'd die just as a result of friendly fire from you in combat, or from any other follower you're running.
+
+Regardless of how you might see it, if you _do_ trigger this bug, this isn't a Tuxborn-specific thing.
 
 ## Credits
 

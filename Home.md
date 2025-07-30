@@ -54,7 +54,7 @@ These pages cover some topicrs of interest for once your playthrough has started
 
 * [[Followers available in Tuxborn]]
 * [[Followers by content commentary]]
-* [[Follower: Gore]]
+* [[Followers: Gore]]
 
 ## Frequently asked questions
 

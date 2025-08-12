@@ -146,7 +146,7 @@ If you have high skill in Alteration, then there are two spells that could also 
 
 High Sneak will be useful for the "Sky Spy" quest. Even better, a high enough Illusion skill so that you can cast Invisibility and/or Muffle.
 
-There are multiple fights where you'll need to do some bash power attacks with a specific shield you'll find. So if you're not accustomed to fighting with sword + a one-handed melee weapon, you might want to practice that a bit before heading into this mod's quest line. You may or may not wish to spend some perk points on the lower-level perks on the Block skill tree. In particular, Defensive Maneuvers may be a good perk to unlock.
+There are multiple fights where you'll need to do some bash power attacks with a specific shield you'll find. So if you're not accustomed to fighting with shield + a one-handed melee weapon, you might want to practice that a bit before heading into this mod's quest line. You may or may not wish to spend some perk points on the lower-level perks on the Block skill tree. In particular, Defensive Maneuvers may be a good perk to unlock.
 
 ## Potential issues to be on the lookout for
 

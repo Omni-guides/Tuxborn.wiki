@@ -71,6 +71,11 @@ Vanilla vendors should be able to sell you not only the known vanilla spells, bu
     * Wuunferth the Unliving at the Palace of the Kings in Windhelm
     * Wylandriah at Mistveil Keep in Riften
 
+Additional notes:
+1. General good merchants will often have very low-level spells for sale as well, but this is mostly useful only in the early stages of a playthrough. It's worth checking the general good merchants, though, if you're in search of something basic like Candlelight or Oakflesh.
+2. The court mages and the College of Winterhold trainers have a wider variety of spells available thanks to Apocalypse and Mysticism. But the court mages have a less comprehensive assortment than the College of Winterhold trainers do. So for best variety, go buy spells from the College trainers.
+3. College of Winterhold trainers will have _leveled_ lists, so you will only see them sell higher tier spells once you have leveled up the relevant school of magic enough to use the spells in question. So if you really want a higher level spell earlier, you may need to take alternate steps to get access to that spell, such as running Project AHO so that you can get access to the Typewriter.   
+
 ### Vendors added by the individual Dareni spell mods
 
 * Sells the Abyss spells:

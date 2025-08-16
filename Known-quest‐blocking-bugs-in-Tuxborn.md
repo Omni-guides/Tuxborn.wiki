@@ -60,6 +60,16 @@ If this issue triggers for you, you should be able to get past it with this cons
 
 `setstage ccBGSSSE058_MiscQuest 40`
 
+### Kragrash's Letter does not spawn at Ironback Hideout for the Night Hunter quest
+
+The Elite Crossbows Creation has a quest called Night Hunter, which lets you find a cache of fancy crossbows and crossbow bolts at Ironback Hideout. In our load order, the mod called Thwack hooks the Night Hunter quest in with Sorine Jurard's side quests in Dawnguard, making it so that her last quest in her chain sends you to the hideout. And by extension, making it so that the cache of crossbows becomes your final reward for getting schematics for her.
+
+However, you may run into an issue with Kragrash's Letter not spawning correctly at Ironback Hideout. If this happens, use the following console command to unblock the quest and proceed to the point of being able to find Kragrash's body:
+
+`setstage ccBGSSSE043_VampireHunterQuest 20`
+
+So far this is confirmed to reproduce only in 0.5.2, so this is not a high priority issue. But if any player confirms a repro of this in Tuxborn 1.1.2, please report it and we'll update this wiki entry appropriately.
+
 ## Legacy of the Dragonborn
 
 ### Cannot talk to the Khajiit in Falkreath to launch Moonpath to Elsweyr

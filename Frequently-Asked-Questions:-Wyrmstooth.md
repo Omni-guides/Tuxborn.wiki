@@ -67,7 +67,7 @@ No. Wyrmstone is a holdover from earlier versions of the mod, when it was a cust
 
 The mod creator, however, has not yet removed the two random pieces of wyrmstone lying around in Wyrmstooth Barrow.
 
-## "What things should I look out for when running Wyrmstooth in Tuxborn?"
+## "What problems should I look out for when running Wyrmstooth in Tuxborn?"
 
 Earlier builds of Tuxborn have had an issue with the fast travel map marker to return to Skyrim not being immediately visible. It is supposed to be available along the western side of the Wyrmstooth map.
 

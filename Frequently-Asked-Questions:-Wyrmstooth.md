@@ -17,7 +17,7 @@ When you speak to Lurius, be sure to play through all of his dialogue options, e
 
 ## "What level is recommended to begin Wyrmstooth?"
 
-The hard requirement is 10 to start, but trying to start it that early may be pushing it. Unless you explicitly tell the mercenaries to stand down (which is a thing you can do), they will be your combat support throughout the mod's main quest. So that'll take some of the heat off of you, if you're still fairly low-leveled.
+The hard requirement is 10 to start, but trying to start it that early may be pushing it. Unless you explicitly tell the mercenaries to stand down (which is a thing you can do), they will be your combat support throughout the mod's main quest. So that'll take some of the heat off of you, if you're still fairly low-leveled. But even so, you may find yourself hard-pressed to keep up in combat on Wyrmstooth under level 20.
 
 Level 25+ might be a better target to shoot for.
 
@@ -25,7 +25,7 @@ Level 25+ might be a better target to shoot for.
 
 If you're already inclined to run a squad anyway, be aware that since you'll have the four mercenaries as well, that may make your squad too large to be practical. So you'll need to make a judgment call as to how many of your own followers to bring, and whether you want to focus on having your own followers vs. using the provided mercenaries.
 
-If you haven't played Wyrmstooth before, we recommend running it with the mercenaries just to introduce yourself to the characters, and no more than one or two other followers from the mainland.
+If you haven't played Wyrmstooth before, we recommend running it with the mercenaries just to introduce yourself to the characters, and no more than one or two other followers from the mainland. Try not to have too big a follower squad, otherwise you may find you'll just follow your herd of followers and not get to do much direct combat yourself.
 
 Lydia and Xelzaz are both on record as having Wyrmstooth-specific commentary, so they would be excellent choices for followers to bring with you from the mainland.
 

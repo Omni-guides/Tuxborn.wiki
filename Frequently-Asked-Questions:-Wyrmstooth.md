@@ -43,5 +43,34 @@ The list of these items can be found on the LOTD wiki page for the [Wyrmstooth r
 
 ## "Does Wyrmstooth have any player homes?"
 
-Yes. Fort Valus is the primary one.
+Yes. Fort Valus is the primary one. It is available via a simple side quest on Wyrmstooth, but it is also _hugely_ expensive. 30,000 gold to initially buy it, then you need to pay more to get all its upgrades. That said, its upgrade are _very_ thorough. It's a large space and you'll get a couple of onsite merchants, a blacksmith and a gardener/alchemist, as well as several guards. If you have the money to spare for this, it's another possible contender for an alternative to the Safehouse. 
 
+It's also a possible good place to headquarter followers, if you have a large number of them, and they have AI that allows you to assign them to custom homes.
+
+Once you have the Dev Aveza from Legacy of the Dragonborn, you will be able to take the airship straight there as well.
+
+Aside from Fort Valus, there is also an abandoned Dark Brotherhood Sanctuary on the island which you could claim as a _free_ player home, but the Wyrmstooth guide warns that you aren't the only one who may have eyes on the place.
+
+## "What other custom content is available in Wyrmstooth?"
+
+The mod offers several new spells, which you should be able to find as loot in various places. And there is a new Shout as well, the Word Walls for which you should be able to find while doing side quests all over the island.
+
+Wyrmstooth is one of two mods that offers a custom Cure Disease spell, so that one in particular is of interest, since it will serve to cure the debuff from Shades of Mortality.
+
+## "What side quests are available in Wyrmstooth?"
+
+Like Solstheim in the Dragonborn DLC, Wyrmstooth has a main quest line, but it also has several side quests, as noted above. Thoroughly explore the island, and you'll be able to find these quests. We recommend you consider doing this after you finish Wyrmstooth's main quest, though, for RP purposes.
+
+## "I found something called wyrmstone while running Wyrmstooth. Can I do anything with this?"
+
+No. Wyrmstone is a holdover from earlier versions of the mod, when it was a custom ore you could find on the island and use to make custom gear. The mine that used to contain wyrmstone has since been changed to contain orichalcum.
+
+The mod creator, however, has not yet removed the two random pieces of wyrmstone lying around in Wyrmstooth Barrow.
+
+## "Where can I find out more about Wyrmstooth?"
+
+There is not an official wiki for it, but the TES Mods wiki has a [page for it](https://tes-mods.fandom.com/wiki/Wyrmstooth) that gives an overview of the quests and locations on the island.
+
+The mod creator also wrote up a PDF that's a full guide to the mod. [A shorter version of this](https://www.nexusmods.com/skyrimspecialedition/articles/2999), which includes a walkthrough of the main quest, is available on the Articles tab of the mod's page on Nexus.
+
+[The full official guide PDF](https://drive.google.com/file/d/18nDoQaEcOK715jETPnD6JwN_5_7gIlfz/view) is available via Google Drive.

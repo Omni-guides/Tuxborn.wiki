@@ -221,7 +221,12 @@ See the [[Frequently Asked Questions: Wheels of Lull]] page for more info on thi
 
 ## Wyrmstooth
 
-When you reach level 10, you'll be met by a messenger who wants you to come to the Bannered Mare in Whiterun and speak to Lurius Liore. Go do that, and he'll get you started on the main Wyrmstooth quest line.
+You must fulfill two requirements for Wyrmstooth's main quest to launch:
+
+* You must be level 10
+* You must also finish The Way of the Voice
+
+Once both of these requirements are met, you'll be met by a messenger who wants you to come to the Bannered Mare in Whiterun and speak to Lurius Liore. Go do that, and he'll get you started on the main Wyrmstooth quest line.
 
 ## Credits
 

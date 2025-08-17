@@ -103,9 +103,7 @@ The remote location is problematic RP-wise, but it also includes a fancy Dwemer 
 
 ### Fort Valus
 
-Fort Valus is available via a simple side quest on Wyrmstooth, but it is also _hugely_ expensive. 30,000 gold to initially buy it, then you need to pay more to get all its upgrades. That said, its upgrade are _very_ thorough. It's a large space and you'll get a couple of onsite merchants, a blacksmith and a gardener/alchemist, as well as several guards. If you have the money to spare for this, it's another possible contender for an alternative to the Safehouse. 
-
-It's also a possible good place to headquarter followers, if you have a large number of them, and they have AI that allows you to assign them to custom homes.
+More on Fort Valus, the primary player home available in the Wyrmstooth mod, can be found on the [[Frequently Asked Questions: Wyrmstooth]] page.
 
 ### Freywyn Hall
 

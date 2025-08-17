@@ -93,3 +93,5 @@ There is not an official wiki for it, but the TES Mods wiki has a [page for it](
 The mod creator also wrote up a PDF that's a full guide to the mod. [A shorter version of this](https://www.nexusmods.com/skyrimspecialedition/articles/2999), which includes a walkthrough of the main quest, is available on the Articles tab of the mod's page on Nexus.
 
 [The full official guide PDF](https://drive.google.com/file/d/18nDoQaEcOK715jETPnD6JwN_5_7gIlfz/view) is available via Google Drive. Note that this guide is not 100 percent current; it lacks at least one known side quest present in the mod's most recent build. But the guide is still _mostly_ current, and its walkthrough of the main quest is still the most definitive guide to follow if you need help with it.
+
+Note also that the TES Mods wiki page for Wyrmstooth contradicts the official guide PDF in a couple of places, such as with the name of the intro quest. In any such conflicts, consider the official guide PDF the definitive word.

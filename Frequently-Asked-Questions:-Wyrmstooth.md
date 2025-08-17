@@ -40,3 +40,8 @@ There is also an animal follower available if you run the relevant side quest.
 This mod doesn't have much in the way of full sets of armor or unique weapons you'll want to use. There _are_ several unique weapons and shields you'll want to look for just because they are displayable in the Legacy of the Dragonborn museum, but these will mostly be useful as display items.
 
 The list of these items can be found on the LOTD wiki page for the [Wyrmstooth room in the Hall of Oddities](https://legacy-of-the-dragonborn.fandom.com/wiki/Wyrmstooth_Room_(Hall_of_Oddities)).
+
+## "Does Wyrmstooth have any player homes?"
+
+Yes. Fort Valus is the primary one.
+

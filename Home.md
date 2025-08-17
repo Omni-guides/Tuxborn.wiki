@@ -73,6 +73,7 @@ What it says on the tin. These links all complement the previous section, but wi
 * [[Frequently Asked Questions: Taking screenshots and Photo Mode]]
 * [[Frequently Asked Questions: Tools of Kagrenac]]
 * [[Frequently Asked Questions: Wheels of Lull]]
+* [[Frequently Asked Questions: Wyrmstooth]]
 
 ## Additional links
 

@@ -71,7 +71,7 @@ The mod creator, however, has not yet removed the two random pieces of wyrmstone
 
 Earlier builds of Tuxborn have had an issue with the fast travel map marker to return to Skyrim not being immediately visible. It is supposed to be available along the western side of the Wyrmstooth map.
 
-If you don't see this marker, it will block you from fast traveling back to the Skyrim mainland. And if you come in on the Dev Aveza, it will likewise block the Dev Aveza from returning, as you need fast travel markers for the airship to work.
+If you see this issue occur in Tuxborn's current build, it will block you from fast traveling back to the Skyrim mainland. And if you come in on the Dev Aveza, it will likewise block the Dev Aveza from returning, as you need fast travel markers for the airship to work.
 
 There are two ways you can deal with this:
 

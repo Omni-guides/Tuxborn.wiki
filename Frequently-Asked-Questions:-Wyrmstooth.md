@@ -71,7 +71,7 @@ The mod creator has said on Nexus that if he's able to implement custom weapons 
 
 The mod creator, however, has not yet removed the two random pieces of wyrmstone lying around in Wyrmstooth Barrow.
 
-## "What problems should I look out for when running Wyrmstooth in Tuxborn?"
+## "Why can't I fast travel back to Skyrim from Wyrmstooth?"
 
 Earlier builds of Tuxborn have had an issue with the fast travel map marker to return to Skyrim not being immediately visible. It is supposed to be available along the western side of the Wyrmstooth map.
 

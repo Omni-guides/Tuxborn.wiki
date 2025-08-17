@@ -88,7 +88,7 @@ Followers in this list have commentary specific to various mods.
 | Unfaltered Virtue | Lydia | The author of the Lydia mod we're running also wrote Unfaltered Virtue, so Lydia has built-in commentary for this mod. |
 | Vigilant | Gore | Gore is set up to react to Vigilant, but if you bring him into that mod, he will not be unscathed. Plan accordingly. |
 | Wyrmstooth | Lydia | Reacts to Wyrmstooth quest events, and also has general commentary about the island. |
-| | Xelzaz | |
+| | Xelzaz | Starts delivering commentary about Wyrmstooth as soon as you meet Lurius Liore in the Bannered Mare in Whiterun. |
 </details>
 
 ## Houses

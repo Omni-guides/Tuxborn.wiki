@@ -65,6 +65,10 @@ Like Solstheim in the Dragonborn DLC, Wyrmstooth has a main quest line, but it a
 
 No. Wyrmstone is a holdover from earlier versions of the mod, when it was a custom ore you could find on the island and use to make custom gear. The mine that used to contain wyrmstone has since been changed to contain orichalcum.
 
+Brimstone was another custom ore previously available, but that too has been removed.
+
+The mod creator has said on Nexus that if he's able to implement custom weapons and armor using these two materials, he'll reintroduce them to the mod. For now, though, wyrmstone is not useful. So you can ignore the two pieces in Wyrmstooth Barrow, or, if you just want them as mementos for visiting the island, grab them for that.
+
 The mod creator, however, has not yet removed the two random pieces of wyrmstone lying around in Wyrmstooth Barrow.
 
 ## "What problems should I look out for when running Wyrmstooth in Tuxborn?"

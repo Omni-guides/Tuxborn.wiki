@@ -78,7 +78,9 @@ There are two ways you can deal with this:
 1. Return to the Imperial dock which is your first landing point on the island. There, you should be able to find the Red Wave waiting, and you can take the ship back to Solitude.
 2. You can use the console command `tcl` to temporarily turn off collision, and go out across the water from Wyrmstooth's western shore to find that fast travel marker and mark it as discovered. It _is_ there, it's just not discovered, and therefore not visible on your map. So if you go to the specific spot where the fast travel marker is present, you can discover it and solve this problem. Then return to the island's shore and turn collision back on by a second use of the `tcl` command.
 
-If you are unable for whatever reason to use your console (e.g., you're a Steam Deck player and you don't have an external keyboard available for your Deck), then just be mindful that you won't be able to take the Dev Aveza to Wyrmstooth, and you'll have to travel to and from the island via the Red Wave.
+If you are unable for whatever reason to use your console (e.g., you're a Steam Deck player and you don't have an external keyboard available for your Deck), then just be mindful that you have to travel to and from the island via the Red Wave.
+
+You can still come in on the Dev Aveza, but if you have to return via the Red Wave, you'll need to go to the Safehouse and use the ship in a bottle on the mantelpiece over the fireplace to bring the airship back to its dock at the museum. Or, if you acquire Picky's Beacon and Resonator, you can use those to call the airship back to you once you're back in Skyrim.
 
 ## "Where can I find out more about Wyrmstooth?"
 

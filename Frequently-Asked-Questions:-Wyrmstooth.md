@@ -25,9 +25,9 @@ Level 25+ might be a better target to shoot for.
 
 If you're already inclined to run a squad anyway, be aware that since you'll have the four mercenaries as well, that may make your squad too large to be practical. So you'll need to make a judgment call as to how many of your own followers to bring, and whether you want to focus on having your own followers vs. using the provided mercenaries.
 
-If you haven't played Wyrmstooth before, we recommend running it with the mercenaries just to introduce yourself to the characters, and no more than one or two other followers from the mainland. Try not to have too big a follower squad, otherwise you may find you'll just follow your herd of followers and not get to do much direct combat yourself.
+If you haven't played Wyrmstooth before, we recommend running it with the mercenaries just to introduce yourself to the characters, and no more than one or two other followers from the mainland. Try not to have too big a follower squad, otherwise you may find you'll just follow your followers and not get to do much direct combat yourself. Also, you'll run the risk of followers provoking each other, and maybe even killing each other, in the event of friendly fire. As per the Wyrmstooth official guide PDF, the mercenaries are set Essential. But any other followers you bring in _might not be_, so plan wisely.
 
-Lydia and Xelzaz are both on record as having Wyrmstooth-specific commentary, so they would be excellent choices for followers to bring with you from the mainland.
+Lydia and Xelzaz both have Wyrmstooth-specific commentary, so they would be excellent choices for followers to bring with you from the mainland. But if you bring Lydia in, because of the aforementioned friendly fire issue, it might be a good idea to use her MCM option to set her Essential. The mercenaries _do_ include a Destruction mage!
 
 ## "What followers are available in Wyrmstooth?"
 

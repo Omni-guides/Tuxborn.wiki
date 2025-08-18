@@ -17,6 +17,7 @@
 * [[Armor and weapons available in Tuxborn]]
 * [[How to start various quests in Tuxborn]]
 * [[Locations and quests to avoid as a low-level character]]
+* [[Means of teleportation in Tuxborn]]
 * [[Mod player homes available in Tuxborn]]
 * [[Spells available in Tuxborn]]
 * [[Starting recommendations for character generation]]

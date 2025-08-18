@@ -47,6 +47,8 @@ Yes. Fort Valus is the primary one. It is available via a simple side quest on W
 
 It's also a possible good place to headquarter followers, if you have a large number of them, and they have AI that allows you to assign them to custom homes.
 
+To acquire Fort Valus and its upgrade, speak to Lurius Liore once you and the mercenary team arrive in Stonehollow. Lurius should have dialogue options available that will let you buy the fort, and then buy its upgrades.
+
 Aside from Fort Valus, there is also an abandoned Dark Brotherhood Sanctuary on the island which you could claim as a _free_ player home, but the Wyrmstooth guide warns that you aren't the only one who may have eyes on the place.
 
 ## "What other custom content is available in Wyrmstooth?"

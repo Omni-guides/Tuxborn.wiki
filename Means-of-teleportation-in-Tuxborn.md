@@ -1,23 +1,5 @@
 This page covers an assortment of ways provided by the Tuxborn load order that you can use to teleport yourself. These may be of interest for players who want to run a no-fast-travel playthrough (with or without Survival Mode), who need a fast retreat out of unwinnable combat, or who get stuck in a location with no other means of getting back out.
 
-## Legacy of the Dragonborn options
-
-### Delrune's Dwemer Compass
-
-[Delrune's Dwemer Compass](https://legacy-of-the-dragonborn.fandom.com/wiki/Delrune's_Dwemer_Compass) is a thing you can craft once you've met its requirements.
-
-Note that one of the items you'll need to make the thing is only available once you make it into Blackreach, so this is a thing you'll probably only be able to make once you're in the middle stretches of your game.
-
-The Compass will allow you to set up to three known locations, and port to them as long as you're already outside.
-
-### The Tonal Staff of Karagas
-
-[The Tonal Staff of Karagas](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Tonal_Staff_of_Karagas) is a reward object you'll get once you finish the excavation of Rkund in LOTD. It's the means to acquire a teleport spell that can send you back to Karagas' Tower if you need to get there for whatever reason.
-
-### Safehouse Teleporter
-
-If you buy the appropriate receipt from Bits and Pieces in Solitude, you can set up one of the rooms in the Safehouse as a [teleportation chamber](https://legacy-of-the-dragonborn.fandom.com/wiki/Safehouse_Teleporter) that will give you pads that'll send you off to any of the nine major locations in Skyrim.
-
 ## Spells
 
 ### Apocalypse spells
@@ -38,7 +20,25 @@ These two spells are Expert-level Conjuration spells that work in tandem with ea
 
 This is an Expert-level Conjuration spell which will send you back to the College of Winterhold.
 
-## Teleportation to and from player homes
+## Legacy of the Dragonborn options
+
+### Delrune's Dwemer Compass
+
+[Delrune's Dwemer Compass](https://legacy-of-the-dragonborn.fandom.com/wiki/Delrune's_Dwemer_Compass) is a thing you can craft once you've met its requirements.
+
+Note that one of the items you'll need to make the thing is only available once you make it into Blackreach, so this is a thing you'll probably only be able to make once you're in the middle stretches of your game.
+
+The Compass will allow you to set up to three known locations, and port to them as long as you're already outside.
+
+### The Tonal Staff of Karagas
+
+[The Tonal Staff of Karagas](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Tonal_Staff_of_Karagas) is a reward object you'll get once you finish the excavation of Rkund in LOTD. It's the means to acquire a teleport spell that can send you back to Karagas' Tower if you need to get there for whatever reason.
+
+### Safehouse Teleporter
+
+If you buy the appropriate receipt from Bits and Pieces in Solitude, you can set up one of the rooms in the Safehouse as a [teleportation chamber](https://legacy-of-the-dragonborn.fandom.com/wiki/Safehouse_Teleporter) that will give you pads that'll send you off to any of the nine major locations in Skyrim.
+
+## Options from other mods
 
 ### Clockwork
 

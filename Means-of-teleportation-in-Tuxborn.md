@@ -16,6 +16,24 @@ The Compass will allow you to set up to three known locations, and port to them 
 
 ## Spells
 
+### Apocalypse spells
+
+#### Milestones
+
+Milestones is a Master-level Alteration spell available via Mysticism. It allows you to set up to five teleportation anchors and transport freely between them.
+
+Note that this spell is limited to only five anchors, so if you decide to use it, choose where to put your anchors wisely.
+
+### Mysticism spells
+
+#### Mark and Recall
+
+These two spells are Expert-level Conjuration spells that work in tandem with each other, similar to how Mark and Recall worked in Morrowind. Use the Mark spell to mark a location, and the Recall spell to return to that location later.
+
+#### Shalidor's Beacon
+
+This is an Expert-level Conjuration spell which will send you back to the College of Winterhold.
+
 ## Credits
 
 Thanks to the following #txbn-general regulars for help on this page:

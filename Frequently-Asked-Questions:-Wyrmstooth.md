@@ -77,7 +77,7 @@ Earlier builds of Tuxborn have had an issue with the fast travel map marker to r
 
 If you see this issue occur in Tuxborn's current build, it will block you from fast traveling back to the Skyrim mainland. And if you come in on the Dev Aveza, it will likewise block the Dev Aveza from returning, as you need fast travel markers for the airship to work.
 
-There are a few ways you can deal with this:
+There are several ways you can deal with this:
 
 1. Return to the Imperial dock which is your first landing point on the island. There, you should be able to find the Red Wave waiting, and you can take the ship back to Solitude.
 2. You can use the console command `tcl` to temporarily turn off collision, and go out across the water from Wyrmstooth's western shore to find that fast travel marker and mark it as discovered. It _is_ there, it's just not discovered, and therefore not visible on your map. So if you go to the specific spot where the fast travel marker is present, you can discover it and solve this problem. Then return to the island's shore and turn collision back on by a second use of the `tcl` command.
@@ -87,9 +87,11 @@ There are a few ways you can deal with this:
 4. If you've run Clockwork to completion, then you should have a recall spell that'll let you return to Clockwork Castle. From there, you can use the transport machine to return to any of Skyrim's main cities.
 5. The Master-tier Alteration spell "Milestones" will let you set up teleportation locations and move freely between them.
 
-If you are unable for whatever reason to use your console (e.g., you're a Steam Deck player and you don't have an external keyboard available for your Deck), then just be mindful that you have to travel to and from the island via the Red Wave.
+### Additional notes about console and Dev Aveza
 
-You can still come in on the Dev Aveza, but if you have to return via the Red Wave, you'll need to go to the Safehouse and use the ship in a bottle on the mantelpiece over the fireplace to bring the airship back to its dock at the museum. Or, if you acquire Picky's Beacon and Resonator, you can use those to call the airship back to you once you're back in Skyrim.
+If you are unable for whatever reason to use your console (e.g., you're a Steam Deck player and you don't have an external keyboard available for your Deck), then just be mindful that you have to travel to and from the island via the Red Wave. Or, use options 3, 4, or 5 on the above list.
+
+You can still come in on the Dev Aveza, but if you have to leave the island via any other means, you'll need to go to the Safehouse and use the ship in a bottle on the mantelpiece over the fireplace to bring the airship back to its dock at the museum. Or, if you acquire Picky's Beacon and Resonator, you can use those to call the airship back to you once you're back in Skyrim.
 
 ## "Where can I find out more about Wyrmstooth?"
 

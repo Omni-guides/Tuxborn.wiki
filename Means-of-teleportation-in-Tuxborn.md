@@ -40,13 +40,27 @@ If you buy the appropriate receipt from Bits and Pieces in Solitude, you can set
 
 ## Options from other mods
 
+Teleporting options via other mods are generally only useful in regards to getting into or out of their player homes. However, if the player home in question has any means to let you get back to Skyrim vs. the last specific location you were in, you could still use any of these means to escape a bad combat situation, or a situation where you're stuck without any other means of travel.
+
 ### Clockwork
 
 Once you finish Clockwork, you will be given a Recall spell that will send you back to that particular player home. And to return to Skyrim from there, you'll have a teleportation machine that can send you back to any of Skyrim's nine holds.
 
+### Identity Crisis
+
+This mod's player house has portals that go from it back to Skyrim, and a custom one to set to the location of your choosing.
+
+### Krovaxis
+
+This mod's player house does have a means of porting into and out of it, but it appears to be limited to the Halls of the Dead in Solitude and Riften.
+
 ### The Midden - Expanded
 
 This mod provides an Arcane Recall spell that will let you return to its player home, the Arcane Grotto. It also has a teleportation station for getting back out again, but this only sends you back to the surface near the College, and cannot send you to any other specific location. Also, that teleporter will only work if you have Drelas' Key in your inventory.
+
+### Tsatampra Xiros 
+
+This mod has a spell that will let you port to the Annals and back.
 
 ### Wheels of Lull
 

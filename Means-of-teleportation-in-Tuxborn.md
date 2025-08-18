@@ -1,4 +1,4 @@
-This page covers an assortment of ways provided by the Tuxborn load order that you can use to teleport yourself.
+This page covers an assortment of ways provided by the Tuxborn load order that you can use to teleport yourself. These may be of interest for players who want to run a no-fast-travel playthrough (with or without Survival Mode), who need a fast retreat out of unwinnable combat, or who get stuck in a location with no other means of getting back out.
 
 ## Legacy of the Dragonborn options
 

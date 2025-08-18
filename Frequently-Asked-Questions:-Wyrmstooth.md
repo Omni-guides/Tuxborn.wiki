@@ -86,7 +86,7 @@ Also, we cover several means you can use to teleport yourself, a few spells as w
 
 ### Additional notes about console and Dev Aveza
 
-If you are unable for whatever reason to use your console (e.g., you're a Steam Deck player and you don't have an external keyboard available for your Deck), then just be mindful that you have to travel to and from the island via the Red Wave. Or, use options 3, 4, or 5 on the above list.
+If you are unable for whatever reason to use your console (e.g., you're a Steam Deck player and you don't have an external keyboard available for your Deck), then just be mindful that you have to travel to and from the island via the Red Wave. Or, use any of the options on the [[Means of teleportation in Tuxborn]] page.
 
 You can still come in on the Dev Aveza, but if you have to leave the island via any other means, you'll need to go to the Safehouse and use the ship in a bottle on the mantelpiece over the fireplace to bring the airship back to its dock at the museum. Or, if you acquire Picky's Beacon and Resonator, you can use those to call the airship back to you once you're back in Skyrim.
 

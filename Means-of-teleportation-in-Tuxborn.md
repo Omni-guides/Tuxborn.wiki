@@ -1,6 +1,6 @@
 This page covers an assortment of ways provided by the Tuxborn load order that you can use to teleport yourself.
 
-## Devices
+## Legacy of the Dragonborn options
 
 ### Delrune's Dwemer Compass
 
@@ -13,6 +13,10 @@ The Compass will allow you to set up to three known locations, and port to them 
 ### The Tonal Staff of Karagas
 
 [The Tonal Staff of Karagas](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Tonal_Staff_of_Karagas) is a reward object you'll get once you finish the excavation of Rkund in LOTD. It's the means to acquire a teleport spell that can send you back to Karagas' Tower if you need to get there for whatever reason.
+
+### Safehouse Teleporter
+
+If you buy the appropriate receipt from Bits and Pieces in Solitude, you can set up one of the rooms in the Safehouse as a [teleportation chamber](https://legacy-of-the-dragonborn.fandom.com/wiki/Safehouse_Teleporter) that will give you pads that'll send you off to any of the nine major locations in Skyrim.
 
 ## Spells
 

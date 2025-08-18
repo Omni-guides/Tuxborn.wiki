@@ -46,7 +46,7 @@ Once you finish Clockwork, you will be given a Recall spell that will send you b
 
 ### The Midden - Expanded
 
-This mod provides an Arcane Recall spell that will let you return to its player home, the Arcane Grotto. It also has a teleportation station for getting back out again, but this only sends you back to the surface near the College, and cannot send you to any other specific location.
+This mod provides an Arcane Recall spell that will let you return to its player home, the Arcane Grotto. It also has a teleportation station for getting back out again, but this only sends you back to the surface near the College, and cannot send you to any other specific location. Also, that teleporter will only work if you have Drelas' Key in your inventory.
 
 ### Wheels of Lull
 

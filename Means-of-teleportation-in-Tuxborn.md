@@ -11,7 +11,7 @@ This page covers an assortment of ways provided by the Tuxborn load order that y
 
 #### Milestones
 
-Milestones is a Master-level Alteration spell available via Mysticism. It allows you to set up to five teleportation anchors and transport freely between them.
+Milestones is a Master-level Alteration spell. It allows you to set up to five teleportation anchors and transport freely between them.
 
 Note that this spell is limited to only five anchors, so if you decide to use it, choose where to put your anchors wisely.
 

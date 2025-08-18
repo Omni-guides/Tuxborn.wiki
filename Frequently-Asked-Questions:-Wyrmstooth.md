@@ -82,8 +82,8 @@ There are several ways you can deal with this:
 1. Return to the Imperial dock which is your first landing point on the island. There, you should be able to find the Red Wave waiting, and you can take the ship back to Solitude.
 2. You can use the console command `tcl` to temporarily turn off collision, and go out across the water from Wyrmstooth's western shore to find that fast travel marker and mark it as discovered. It _is_ there, it's just not discovered, and therefore not visible on your map. So if you go to the specific spot where the fast travel marker is present, you can discover it and solve this problem. Then return to the island's shore and turn collision back on by a second use of the `tcl` command.
 3. Legacy of the Dragonborn provides two means of porting to various places, and either of those can be used to port off of Wyrmstooth on demand:
-* Delrune's Dwemer Compass
-* The Tonal Staff of Karagas
+    * Delrune's Dwemer Compass
+    * The Tonal Staff of Karagas
 4. If you've run Clockwork to completion, then you should have a recall spell that'll let you return to Clockwork Castle. From there, you can use the transport machine to return to any of Skyrim's main cities.
 5. The Master-tier Alteration spell "Milestones" will let you set up teleportation locations and move freely between them.
 

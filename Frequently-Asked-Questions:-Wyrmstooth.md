@@ -67,7 +67,7 @@ No. Wyrmstone is a holdover from earlier versions of the mod, when it was a cust
 
 Brimstone was another custom ore previously available, but that too has been removed.
 
-The mod creator has said on Nexus that if he's able to implement custom weapons and armor using these two materials, he'll reintroduce them to the mod. For now, though, wyrmstone is not useful. So you can ignore the two pieces in Wyrmstooth Barrow, or, if you just want them as mementos for visiting the island, grab them for that.
+The mod creator has said on Nexus that if he's able to implement custom weapons and armor using these two materials, he'll reintroduce them to the mod. For now, though, wyrmstone is not useful, even though a couple of pieces of it are still lying around Wyrmstooth Barrow. So you can ignore those two pieces, or, if you just want them as mementos for visiting the island, grab them for that.
 
 The mod creator, however, has not yet removed the two random pieces of wyrmstone lying around in Wyrmstooth Barrow.
 

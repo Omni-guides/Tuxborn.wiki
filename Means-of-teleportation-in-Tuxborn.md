@@ -38,6 +38,16 @@ These two spells are Expert-level Conjuration spells that work in tandem with ea
 
 This is an Expert-level Conjuration spell which will send you back to the College of Winterhold.
 
+## Teleportation to and from player homes
+
+### Clockwork
+
+Once you finish Clockwork, you will be given a Recall spell that will send you back to that particular player home. And to return to Skyrim from there, you'll have a teleportation machine that can send you back to any of Skyrim's nine holds.
+
+### Wheels of Lull
+
+The side quest "Water Under the Bridge" in Wheels of Lull, if you play it in favor of Subori, will give a Lull-Mor Teleporter object which will let you teleport immediately to the main square of Lull-Mor, even if you're inside. 
+
 ## Credits
 
 Thanks to the following #txbn-general regulars for help on this page:

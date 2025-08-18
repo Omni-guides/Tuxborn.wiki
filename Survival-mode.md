@@ -45,8 +45,7 @@ But fortunately, our load order does include some additional options to travel a
     * Ships at the Solitude Docks (Wyrmstooth, Midwood Isle)
     * Wagons you can take to get to your target location (Moonpath to Elsweyr, Beyond Reach)
     * Portal (such as with Gray Cowl of Nocturnal)
-    * Transport machine to go back and forth between Clockwork Castle and major Skyrim locations, once you finish the Clockwork mod
-* There are a number of [[Means of teleportation in Tuxborn]], including devices and spells, several of which are tied to various player homes
+* There are a number of [[Means of teleportation in Tuxborn]], including devices and spells, several of which are tied to various player homes, such as Clockwork Castle
 
 ## Camping in Survival Mode
 

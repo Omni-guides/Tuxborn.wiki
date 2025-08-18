@@ -71,8 +71,6 @@ Brimstone was another custom ore previously available, but that too has been rem
 
 The mod creator has said on Nexus that if he's able to implement custom weapons and armor using these two materials, he'll reintroduce them to the mod. For now, though, wyrmstone is not useful, even though a couple of pieces of it are still lying around Wyrmstooth Barrow. So you can ignore those two pieces, or, if you just want them as mementos for visiting the island, grab them for that.
 
-The mod creator, however, has not yet removed the two random pieces of wyrmstone lying around in Wyrmstooth Barrow.
-
 ## "Why can't I fast travel back to Skyrim from Wyrmstooth?"
 
 Earlier builds of Tuxborn have had an issue with the fast travel map marker to return to Skyrim not being immediately visible. It is supposed to be available along the western side of the Wyrmstooth map.

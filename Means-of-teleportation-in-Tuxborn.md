@@ -4,7 +4,7 @@ This page covers an assortment of ways provided by the Tuxborn load order that y
 
 ### Delrune's Dwemer Compass
 
-[Delrune's Dwemer Compass](https://legacy-of-the-dragonborn.fandom.com/wiki/Delrune's_Dwemer_Compass) is available via Legacy of the Dragonborn, and it's a thing you can craft once you've met its requirements.
+[Delrune's Dwemer Compass](https://legacy-of-the-dragonborn.fandom.com/wiki/Delrune's_Dwemer_Compass) is a thing you can craft once you've met its requirements.
 
 Note that one of the items you'll need to make the thing is only available once you make it into Blackreach, so this is a thing you'll probably only be able to make once you're in the middle stretches of your game.
 

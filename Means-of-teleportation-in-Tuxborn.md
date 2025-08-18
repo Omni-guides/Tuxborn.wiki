@@ -44,6 +44,10 @@ If you buy the appropriate receipt from Bits and Pieces in Solitude, you can set
 
 Once you finish Clockwork, you will be given a Recall spell that will send you back to that particular player home. And to return to Skyrim from there, you'll have a teleportation machine that can send you back to any of Skyrim's nine holds.
 
+### The Midden - Expanded
+
+This mod provides an Arcane Recall spell that will let you return to its player home, the Arcane Grotto. It also has a teleportation station for getting back out again, but this only sends you back to the surface near the College, and cannot send you to any other specific location.
+
 ### Wheels of Lull
 
 The side quest "Water Under the Bridge" in Wheels of Lull, if you play it in favor of Subori, will give a Lull-Mor Teleporter object which will let you teleport immediately to the main square of Lull-Mor, even if you're inside. 

@@ -43,6 +43,7 @@ These pages cover some topicrs of interest for once your playthrough has started
 * [[Armor and weapons available in Tuxborn]]
 * [[How to start various quests in Tuxborn]]
 * [[Locations and quests to avoid as a low level character]]
+* [[Means of teleportation available in Tuxborn]]
 * [[Mod player homes available in Tuxborn]]
 * [[Spells available in Tuxborn]]
 * [[Starting recommendations for character generation]]

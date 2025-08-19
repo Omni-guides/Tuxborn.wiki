@@ -24,7 +24,7 @@ We're running a mod that does pretty much what it says on the tin: [More to do i
 
 The custom maps we're running include one for the Soul Cairn, so hopefully you'll find it easier to navigate than in vanilla Skyrim.
 
-If you pick up the quest to bring Jiub the pages of his book, you should get quest markers for any of the ones you haven't collected yet.
+If you pick up the quest to bring Jiub the pages of his book, you should get quest markers for any of the ones you haven't collected yet. Similarly, you should get a quest marker to find Arvak's skull, when you first talk to the soul of his owner.
 
 Our load order includes the mod [Belethor's Sister](https://www.nexusmods.com/skyrimspecialedition/mods/92381), which will eventually lead you to the Soul Cairn. Because of this, we strongly recommend having that plot moved far enough along that you're ready to rescue Belethor's sister when you get there.
 

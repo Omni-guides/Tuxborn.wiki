@@ -26,7 +26,9 @@ The custom maps we're running include one for the Soul Cairn, so hopefully you'l
 
 If you pick up the quest to bring Jiub the pages of his book, you should get quest markers for any of the ones you haven't collected yet.
 
-And last but not least, our load order includes the mod [Belethor's Sister](https://www.nexusmods.com/skyrimspecialedition/mods/92381), which will eventually lead you to the Soul Cairn. Because of this, we strongly recommend having that plot moved far enough along that you're ready to rescue Belethor's sister when you get there.
+Our load order includes the mod [Belethor's Sister](https://www.nexusmods.com/skyrimspecialedition/mods/92381), which will eventually lead you to the Soul Cairn. Because of this, we strongly recommend having that plot moved far enough along that you're ready to rescue Belethor's sister when you get there.
+
+And last but not least, our load order includes the [G.R.I.M.](https://www.nexusmods.com/skyrimspecialedition/mods/41816) mod, which overhauls the fight with the Reaper, to make it more interesting. _And_ repeatable, with escalating loot the more times you try it.
 
 ### Additional content in the Forgotten Vale
 

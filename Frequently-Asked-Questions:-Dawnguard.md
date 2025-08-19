@@ -115,7 +115,7 @@ So depending on your personal preferences for narrative cohesion, you may or may
 
 If you're running a large follower squad, this raises the chances that one or more of them may wind up getting into a fight with Serana. Serana is very prone to hitting other followers with her magical attacks, so if she gets into a spat with one or more of your followers, you may need to throw high-level calming spells around, or the `StopCombatAlarmOnActor` command in the console.
 
-If you're running Lydia, she will have some Dawnguard-specific commentary you'll want to listen for. Also, due to Serana's propensity for getting aggro with followers if they hit her during combat, you should strongly consider turning on Lydia's Essential setting via her MCM.
+If you're running Lydia, she will have some Dawnguard-specific commentary you'll want to listen for. Also, due to Serana's propensity for getting aggro with followers as noted above, you should strongly consider turning on Lydia's Essential setting via her MCM.
 
 Remiel is an excellent follower to bring into Dawnguard as well, as she has a _lot_ of Dawnguard-specific running commentary.
 

@@ -28,6 +28,14 @@ If you pick up the quest to bring Jiub the pages of his book, you should get que
 
 And last but not least, our load order includes the mod [Belethor's Sister](https://www.nexusmods.com/skyrimspecialedition/mods/92381), which will eventually lead you to the Soul Cairn. Because of this, we strongly recommend having that plot moved far enough along that you're ready to rescue Belethor's sister when you get there.
 
+### Additional content in the Forgotten Vale
+
+We are running the [Undead Snow Elves](https://www.nexusmods.com/skyrimspecialedition/mods/87023) mod which adds, well, undead Snow Elves to the Forgotten Vale. This mod includes replacing the Falmer that carries Auriel's Shield with a unique undead Snow Elf boss, so be on the lookout for that.
+
+Like the Soul Cairn, the Forgotten Vale should have better navigation available, and map markers.
+
+For Legacy of the Dragonborn purposes, the Forgotten Vale is a splendid place to find Falmer excavation sites. There are bunches of them all over the Vale. In particular, several of them can be found circling the lake where you must fight [Voslaarum](https://en.uesp.net/wiki/Skyrim:Voslaarum) and [Naaslaarum](https://en.uesp.net/wiki/Skyrim:Naaslaarum). 
+
 ## "Does Dawnguard have displayable relics for the LOTD museum?"
 
 Yes. _Many_. You will encounter displayable artifacts in just about all stages of Dawnguard's quest, no matter which side you're playing on. Consult the following LOTD wiki pages for further details on artifacts to look for and where they are displayed in the museum:
@@ -83,9 +91,7 @@ Yes. _Many_. You will encounter displayable artifacts in just about all stages o
 
 ### Displayable artifacts for LOTD
 
-Note the links provided above for items displayable in the museum. If you're playing on the side of the Dawnguard in particular, be prepared to run the LOTD-provided Dawnguard version to get the artifacts from that.
-
-Also, loot _all_ dead vampires after you run Kindred Judgment for the Dawnguard side, to get the jewelry items.
+Note the links provided above for items displayable in the museum. Also, loot _all_ dead vampires after you run Kindred Judgment for the Dawnguard side, to get the jewelry items.
 
 Even if you don't normally run the Dawnguard side quests offered by Sorine, Gunmar, and Florentius, these _will_ get you additional items to display. So consider doing those side quests, if you want the displayable items.
 
@@ -93,9 +99,9 @@ You will have multiple opportunities to get a standard steel crossbow as you pla
 
 After you kill Arch-Curate Vyrthur, the ancient Falmer armor he's wearing should include a crown, for a total of four pieces. LOTD's wiki refers to these pieces as Ancient Falmer Boots, Crown, Cuirass, and Gauntlets. However, since our load order includes Carved Brink, these items have been renamed. All of them should still be displayable in the museum, if you have not already run Carved Brink.
 
-### Excavation sites in the Forgotten Vale
+### Delrune's Dwemer Compass shortcut to return to the Glacial Crevice
 
-The Forgotten Vale is a splendid place to find Falmer excavation sites for Legacy of the Dragonborn. There are bunches of them all over the Vale, so be on the lookout for them. In particular, several of them can be found circling the lake where you must fight [Voslaarum](https://en.uesp.net/wiki/Skyrim:Voslaarum) and [Naaslaarum](https://en.uesp.net/wiki/Skyrim:Naaslaarum). 
+If you've crafted Delrune's Dwemer Compass before coming to the Forgotten Vale, it would be worth your while to use it to mark the entrance to the Glacial Crevice for return later. This will be useful once you run the third and final excavation quest in Legacy of the Dragonborn, which will need you to return to an extra area inside that part of the Forgotten Vale.
 
 ### Followers
 

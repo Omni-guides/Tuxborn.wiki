@@ -126,7 +126,21 @@ So the Dev Aveza might serve as a complement to an on-ground home base, if a hou
 
 The airship can go anywhere on the map you've already discovered, and for which there is a fast travel marker. This includes alternate worldspaces, such as Wyrmstooth, Solstheim, and Midwood. For Solstheim in particular, if you can arrange to go there prior to launching Dragonborn, do so! Because then, you'll be able to use the Dev Aveza to return to Solstheim later, and that will give you a very handy way to store loot and craft supplies until you run the plot to get Severin Manor.
 
-**A very important word of warning: The Dev Aveza requires fast travel to be active in order to work. If you are playing Survival Mode, be sure to leave fast travel active even though you can turn it off in the INI file for Starfrost. If you turn off fast travel, the airship will not function. This is not an issue Tuxborn can fix; it's based in a conflict between how LOTD handles the airship, and how Starfrost handles turning off fast travel.**
+#### ‼️ Cautionary notes about the Dev Aveza ‼️
+
+There are two important things you'll want to keep in mind about the airship.
+
+One: The Dev Aveza requires fast travel to be active in order to work. If you are playing Survival Mode, be sure to leave fast travel active even though you can turn it off in the INI file for Starfrost. More info about this is available on the [[Survival mode]] page.
+
+And two: while the Dev Aveza can take you anywhere you have a discovered fast travel marker for, in actual practice, you may find some locations problematic. The airship will frequently situate itself in such a way as to make its boarding ladder hard to find, or in some cases, outright unreachable. If this happens to you, you may find yourself having to fast travel straight back onto the airship.
+
+Some known areas where this kind of issue shows up include but are not limited to:
+
+* Lakeview Manor, where the boarding ladder comes down in the middle of the tree right next to the front door
+* Meridia's Sanctum and Fort Justice, locations added by the Meridia's Order mod
+* Dayspring Canyon, where the airship's rendering is actively broken when you come into that worldspace
+
+This kind of issue seems more common for locations that have been changed by other mods, which LOTD may not have accounted for when setting up how the airship renders when you arrive somewhere. So you may need to do some strategic planning as to where you travel via the airship. 
 
 #### Requirements for getting the Dev Aveza
 

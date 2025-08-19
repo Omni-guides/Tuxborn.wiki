@@ -91,7 +91,7 @@ Yes. _Many_. You will encounter displayable artifacts in just about all stages o
 
 ### Displayable artifacts for LOTD
 
-Note the links provided above for items displayable in the museum. If you're running on the side of the Dawnguard, run the LOTD-provided quest to get the various ancient vampire parts. Also, loot _all_ dead vampires after you run Kindred Judgment for the Dawnguard side, to get the jewelry items.
+Note the links provided above for items displayable in the museum. If you're running on the side of the Dawnguard, run the LOTD-provided version of the [Ancient Power](https://legacy-of-the-dragonborn.fandom.com/wiki/Ancient_Power) quest to get the various ancient vampire parts. Also, loot _all_ dead vampires after you run Kindred Judgment for the Dawnguard side, to get the jewelry items.
 
 Even if you don't normally run the Dawnguard side quests offered by Sorine, Gunmar, and Florentius, these _will_ get you additional items to display. So consider doing those side quests, if you want the displayable items.
 
@@ -114,6 +114,10 @@ While this may make running that part of the Dawnguard plot easier, especially o
 So depending on your personal preferences for narrative cohesion, you may or may not want to dismiss any followers anyway, before you take Serana to go find her mother.
 
 If you're running a large follower squad, this raises the chances that one or more of them may wind up getting into a fight with Serana. Serana is very prone to hitting other followers with her magical attacks, so if she gets into a spat with one or more of your followers, you may need to throw high-level calming spells around, or the `StopCombatAlarmOnActor` command in the console.
+
+If you're running Lydia, she will have some Dawnguard-specific commentary you'll want to listen for. Also, due to Serana's propensity for getting aggro with followers if they hit her during combat, you should strongly consider turning on Lydia's Essential setting via her MCM.
+
+Remiel is an excellent follower to bring into Dawnguard as well, as she has a _lot_ of Dawnguard-specific running commentary.
 
 And lastly, some custom followers may have unpredictable behavior when you need to enter Castle Volkihar. They may or may not follow you in, depending on whether they've been set up to respect standard game behavior re: which locations won't let you bring in followers, and whether they have code to let them catch up with you if you get ahead of them. So don't be surprised if your custom follower seems to get lost as long as you're taking Serana home at the start of the plot, or later when you take her to find her mother.
 

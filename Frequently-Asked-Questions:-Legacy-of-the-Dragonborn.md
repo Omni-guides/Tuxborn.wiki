@@ -139,6 +139,7 @@ Some known areas where this kind of issue shows up include but are not limited t
 * Lakeview Manor, where the boarding ladder comes down in the middle of the tree right next to the front door
 * Meridia's Sanctum and Fort Justice, locations added by the Meridia's Order mod
 * Dayspring Canyon, where the airship's rendering is actively broken when you come into that worldspace
+* The access point down into Lull-Mor, at the very southern edge of the map
 
 This kind of issue seems more common for locations that have been changed by other mods, which LOTD may not have accounted for when setting up how the airship renders when you arrive somewhere. So you may need to do some strategic planning as to where you travel via the airship. 
 

@@ -39,6 +39,7 @@ The nerf from Shades of Mortality is _not_ permanent, but it won't go away on it
     * Asking a Vigilant of Stendarr to cure you
     * Cure Disease potions, whether they are ones you buy, or ones you craft
     * The Cure Disease spells you can acquire if you run either Project AHO or Wyrmstooth
+    * The [Dwemer Automated Apothecary](https://legacy-of-the-dragonborn.fandom.com/wiki/Dwemer_Automated_Apothecary), craftable as part of running Legacy of the Dragonborn
 * All potions of "Well-Being" provided in the game via Dragonborn
 * The three highest-tier healing potions available via vanilla content:
     * Potion of Vigorous Healing

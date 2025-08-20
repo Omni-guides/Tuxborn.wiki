@@ -78,11 +78,16 @@ Yes. _Many_. You will encounter displayable artifacts in just about all stages o
 
 * [Auriel's Bow](https://legacy-of-the-dragonborn.fandom.com/wiki/Auriel's_Bow)
 * [Auriel's Shield](https://legacy-of-the-dragonborn.fandom.com/wiki/Auriel's_Shield)
-* The [Ruby](https://legacy-of-the-dragonborn.fandom.com/wiki/Ruby_Paragon), [Sapphire](https://legacy-of-the-dragonborn.fandom.com/wiki/Sapphire_Paragon), [Amethyst](https://legacy-of-the-dragonborn.fandom.com/wiki/Amethyst_Paragon), [Emerald](https://legacy-of-the-dragonborn.fandom.com/wiki/Emerald_Paragon), and [Diamond](https://legacy-of-the-dragonborn.fandom.com/wiki/Diamond_Paragon) paragons from the Forgotten Vale
 * Armor worn by Arch-Curate Vyrthur, see below for further notes on this
 * All four Unknown Volumes you can acquire in the Forgotten Vale and take to Urag to be translated, including [The Betrayed](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Betrayed), [Touching the Sky](https://legacy-of-the-dragonborn.fandom.com/wiki/Touching_the_Sky), [The Journal of Mirtil Angoth](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Journal_of_Mirtil_Angoth), and [The Diary of Faire Angwen](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Diary_of_Faire_Agarwen)
 * [Scales of Voslaarum](https://legacy-of-the-dragonborn.fandom.com/wiki/Scales_of_Voslaarum) and [Scales of Naaslaarum](https://legacy-of-the-dragonborn.fandom.com/wiki/Scales_of_Naaslaarum), which are used to make exhibits for those two dragons in the Gallery of Natural Science
 * [Initiate's Ewer](https://legacy-of-the-dragonborn.fandom.com/wiki/Initiate%27s_Ewer)
+
+#### ‼️ Note about the Paragons ‼️
+
+The [Ruby](https://legacy-of-the-dragonborn.fandom.com/wiki/Ruby_Paragon), [Sapphire](https://legacy-of-the-dragonborn.fandom.com/wiki/Sapphire_Paragon), [Amethyst](https://legacy-of-the-dragonborn.fandom.com/wiki/Amethyst_Paragon), [Emerald](https://legacy-of-the-dragonborn.fandom.com/wiki/Emerald_Paragon), and [Diamond](https://legacy-of-the-dragonborn.fandom.com/wiki/Diamond_Paragon) paragons from the Forgotten Vale are _not_ marked as displayable items, even though there is a spot for them in the museum. They will _not_ count towards your number of displays.
+
+If you want to display them anyway, you will need to manually place them in the [designated spot for them](https://legacy-of-the-dragonborn.fandom.com/wiki/Hall_of_Lost_Empires_(SSE)#Lost_Vale_Relics), in the Hall of Lost Empires.
 
 ### Other items
 
@@ -134,3 +139,9 @@ And trying to take the Dev Aveza into the canyon is problematic. It won't drop i
 Because of this, we advise that if you want to travel to Fort Dawnguard via the Dev Aveza, park it somewhere _near_ Dayspring Canyon. Any nearby discovered fast travel marker should do, such as Stendarr's Beacon, Heroes Rest Crypt, etc. At the very least, you can take the airship to Riften and go overland from there.
 
 This issue is so far confirmed to reproduce in the following Tuxborn versions: 0.5.2.
+
+### Taking the Dev Aveza to the Forgotten Vale
+
+By contrast to Dayspring Canyon, you _can_ take the Dev Aveza into the Forgotten Vale, once you've found the first wayshrine, since that serves as a fast travel marker.
+
+However, note that the map we have for the Vale will _not_ show the airship, so you can't fast travel directly back to it. You _can_ fast travel back to the first wayshrine, though. And the airship's boarding ladder comes down right next to the wayshrine.

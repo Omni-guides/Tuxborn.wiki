@@ -57,7 +57,7 @@ The harquebus variants include:
 * [Rotational Harquebus](https://legacy-of-the-dragonborn.fandom.com/wiki/Rotational_Harquebus)
     * Craftable by Avarri if you bring him the right materials
 
-Most of the harquebuses use Clockwork Shots as ammo. You can buy this ammo from Avarri, loot it off of dead Chronographer Guards, or, if you run the "Riddling Rails" side quest, you can acquire the Clockwork Shot Mold to make more ammo y ourself. The mold will make you three Clockwork Shots for every gold ingot you have in your inventory, so to take advantage of this, stock up on gold ingots.
+Most of the harquebuses use Clockwork Shots as ammo. You can buy this ammo from Avarri, loot it off of dead Chronographer Guards, or, if you run the "Riddling Rails" side quest, you can acquire the Clockwork Shot Mold to make more ammo yourself. The mold will make three Clockwork Shots for every gold ingot you have in your inventory, so to take advantage of this, stock up on gold ingots.
 
 #### ‼️ Important note about asking Avarri to craft the harquebuses for you ‼️
 

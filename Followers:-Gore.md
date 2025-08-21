@@ -38,7 +38,7 @@ He'll react to your entering cities and faction locales such as the College of W
 
 He has _very_ strong reactions to the House of Horrors plot in Markarth, and he will rage-quit following you if you join the Dark Brotherhood.
 
-And he is one of two of our custom followers compatible with running Vigilant. (The other being Auri.) If you choose to run that mod, plan your timing of when to run it cautiously, not only in general (because Vigilant is best run as end-game content), but also specifically if you have Gore as a follower.
+And he is one of two of our custom followers compatible with running Vigilant. (The other being Auri.) If you choose to run that mod, plan your timing of when to run it cautiously, not only in general (because Vigilant is best run as end-game content), but also specifically if you have Gore as a follower. Vigilant is known to cause Gore significant trauma, so be mindful of this if you take him into that mod!
 
 ## Level of commentary with other followers
 

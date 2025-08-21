@@ -32,20 +32,22 @@
 
 ## Frequently asked questions
 <details>
-<summary>...</summary>
-* [[Frequently Asked Questions: Carved Brink]]
-* [[Frequently Asked Questions: Character respec]]
-* [[Frequently Asked Questions: Content and quests]]
-* [[Frequently Asked Questions: Crafting]]
-* [[Frequently Asked Questions: Dawnguard]]
-* [[Frequently Asked Questions: General game functionality]]
-* [[Frequently Asked Questions: Glenmoril]]
-* [[Frequently Asked Questions: Horses and other mounts]]
-* [[Frequently Asked Questions: Legacy of the Dragonborn]]
-* [[Frequently Asked Questions: Main quest]]
-* [[Frequently Asked Questions: Shades of Mortality]]
-* [[Frequently Asked Questions: Taking screenshots and Photo Mode]]
-* [[Frequently Asked Questions: Tools of Kagrenac]]
-* [[Frequently Asked Questions: Wheels of Lull]]
-* [[Frequently Asked Questions: Wyrmstooth]]
+<summary>Expand for list of FAQs...</summary>
+<ul>
+<li>[[Frequently Asked Questions: Carved Brink]]
+<li>[[Frequently Asked Questions: Character respec]]
+<li>[[Frequently Asked Questions: Content and quests]]
+<li>[[Frequently Asked Questions: Crafting]]
+<li>[[Frequently Asked Questions: Dawnguard]]
+<li>[[Frequently Asked Questions: General game functionality]]
+<li>[[Frequently Asked Questions: Glenmoril]]
+<li>[[Frequently Asked Questions: Horses and other mounts]]
+<li>[[Frequently Asked Questions: Legacy of the Dragonborn]]
+<li>[[Frequently Asked Questions: Main quest]]
+<li>[[Frequently Asked Questions: Shades of Mortality]]
+<li>[[Frequently Asked Questions: Taking screenshots and Photo Mode]]
+<li>[[Frequently Asked Questions: Tools of Kagrenac]]
+<li>[[Frequently Asked Questions: Wheels of Lull]]
+<li>[[Frequently Asked Questions: Wyrmstooth]]
+</ul>
 </details>

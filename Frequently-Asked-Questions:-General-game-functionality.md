@@ -197,6 +197,17 @@ Also note if you play on a handheld, or if you play on PC with a controller, you
 * Having a Bluetooth keyboard handy to connect with your device, via USB or Bluetooth
 * Mapping the spacebar to an available button or radial menu
 
+## "My health regen has stopped working! What's wrong?"
+
+A couple of players have reported issues with their health regeneration working for no apparent reason (not in Survival Mode, not impacted by any diseases, etc.). We are aware of the issue, but a fix is not anticipated until Tuxborn's next version.
+
+Until we have a new Tuxborn version, some workarounds you can use if this happens to you are:
+
+* Get the spell Ocato's Recital, and include a health regen boosting spell in the three spells it can launch for you at the start of combat
+* If your Enchanting is suitably high, put a Fortify Health Regeneration enchantment onto any wearable item (jewelry, or any other item that can take such an enchantment, such as a cloak)
+* You can get a Homecooked Meal from your spouse if you have one, but you can _also_ get one from Millie, the cook at the LOTD museum. This will buff all three attribute regenerations by 25 points for 600 seconds when consumed
+* Pay a bit more attention to cooking in general, and try to make yourself foods that will buff your Health regen when critical to do so. This will require you to buy recipes from vendors when you see them for sale
+
 ## Credits
 
 Thanks to the following users on #txbn-general for content on this page:
@@ -205,3 +216,4 @@ Thanks to the following users on #txbn-general for content on this page:
 * Moofen for giving us the heads up about the Reddit link with the SSEDisplayTweaks.ini fix for FrameGen
 * skype, LandD, and jbuggydroid for helping with FrameGen testing
 * Gully, for the question about subtitles behavior
+* KoldPT, for alerting me to the issue about health regen sometimes stopping for no apparent reason

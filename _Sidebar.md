@@ -31,7 +31,8 @@
 * [[Followers: Gore]]
 
 ## Frequently asked questions
-
+<details>
+<summary>...</summary>
 * [[Frequently Asked Questions: Carved Brink]]
 * [[Frequently Asked Questions: Character respec]]
 * [[Frequently Asked Questions: Content and quests]]
@@ -47,3 +48,4 @@
 * [[Frequently Asked Questions: Tools of Kagrenac]]
 * [[Frequently Asked Questions: Wheels of Lull]]
 * [[Frequently Asked Questions: Wyrmstooth]]
+</details>

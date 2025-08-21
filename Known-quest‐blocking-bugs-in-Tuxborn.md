@@ -70,6 +70,16 @@ However, you may run into an issue with Kragrash's Letter not spawning correctly
 
 So far this is confirmed to reproduce only in 0.5.2, so this is not a high priority issue. But if any player confirms a repro of this in Tuxborn 1.1.2, please report it and we'll update this wiki entry appropriately.
 
+### Gunmar's radiant quest for killing a master vampire breaks if it sends you to Movarth's Lair
+
+If you get Gunmar's radiant quest [Cleansing Light](https://en.uesp.net/wiki/Skyrim:Cleansing_Light) for killing a master vampire in Dawnguard, and it sends you to Movarth's Lair, there is a known bug as per the UESP with the quest being blocked from finishing. Movarth's Lair does not have a proper boss set, so it's impossible to clear it. The USSEP tried to fix it, but the attempted fix didn't work and was reverted, as per the UESP [Movarth's Lair](https://en.uesp.net/wiki/Skyrim:Movarth%27s_Lair) page.
+
+So if you get this quest, best recommendation is to try to run Laid to Rest, the Morthal quest to clear that lair, to have in-character grounds to have cleared the place. Killing Movarth will _not_ count for Gunmar's quest because Movarth isn't tagged as a boss, but RP-wise, that'll do.
+
+You can then get the objective to return to Gunmar by entering the following in your console:
+
+`setstage DLC1RH02 100`
+
 ## Legacy of the Dragonborn
 
 ### Cannot talk to the Khajiit in Falkreath to launch Moonpath to Elsweyr

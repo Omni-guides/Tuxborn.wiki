@@ -68,7 +68,7 @@ This information can be considered spoilers. But for players who'd like the help
 | Ravage Stamina | Command | Bee, Berit's Ashes, Deathbell, Scathecraw, Spawn Ash, Thistle Branch |
 | **Resist Magic** | Fortify Armor Rating | TBD |
 | Slow | Burden | Bloodgrass, Large Antlers, River Betty, Salt, Trama Root |
-| Slow | Fortify Speed | TBD |
+| Slow | Fortify Speed | Abecean Longfin, Deathbell, Giant Lichen |
 | **Weakness to Magic** | Reflect Damage | Creep Cluster, Dwarven Oil, Jazbay Grapes, Rock Warbler Egg, Salt Pile, Taproot |
 | **Weakness to Poison** | Fortify Speed | Bleeding Crown, Deathbell, Pine Thrush Egg |
 | **Weakness to Poison** | Fortify Unarmed | TBD |

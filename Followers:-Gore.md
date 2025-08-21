@@ -2,9 +2,15 @@ So far amongst the Tuxborn playerbase, Gore ranks very highly in popularity. He 
 
 ## Where and when to recruit him
 
-Recruiting Gore requires you to go to Peak's Shade Tower, where you'll need to run a short quest to save him from some Thalmor. Choose your dialogue options at this point with care, as it _is_ possible to kill Gore as part of this encounter! (Although, for some players, this may actually be a feature, not a bug. 🤣)
+Recruiting Gore requires you ask the Falkreath innkeeper about a rumor about a disturbance in the area. Then you'll need to go to Peak's Shade Tower, where you'll need to run a short quest to save him from some Thalmor.
 
 If you intend to run Gore _at all_, picking him up early in your playthrough is recommended. The reason for this is, if you pick him up several stages into the main quest, you will get his reaction lines to _those_ events first, rather than the initial lines you should get from him when you first encounter him. So it's best to get him early on, before his code gets confused as to which lines to give you first.
+
+### If you don't actually want to run Gore...
+
+... then you should avoid taking the relevant dialogue option with the Falkreath innkeeper. As long as you don't take that dialogue option, this should keep Gore from spawning.
+
+Alternately, it is in fact possible to kill him on your very first encounter with him, while he's still in the bear trap! (For some players, this may be a feature, not a bug. 🤣)
 
 ## How to summon him
 
@@ -54,7 +60,7 @@ While Gore is a very well-developed character, he also has certain known charact
 </ol>
 </details>
 
-It is worth noting, however, that even his more problematic behaviors do seem to be intentional on the part of his creator.
+It is worth noting, however, that even his more problematic behaviors are intentional on the part of his creator.
 
 As per a blurb from his page on Nexus:
 

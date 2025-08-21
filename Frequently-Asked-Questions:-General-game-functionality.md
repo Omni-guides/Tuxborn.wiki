@@ -204,7 +204,7 @@ A couple of players have reported issues with their health regeneration working 
 Until we have a new Tuxborn version, some workarounds you can use if this happens to you are:
 
 * Get the spell Ocato's Recital, and include a health regen boosting spell in the three spells it can launch for you at the start of combat
-* If your Enchanting is suitably high, put a Fortify Health Regeneration enchantment onto any wearable item (jewelry, or any other item that can take such an enchantment, such as a cloak)
+* If your Enchanting is suitably high, put a Fortify Health Regeneration enchantment onto any wearable item that can take that enchantment, such as jewelry or a cloak
 * You can get a Homecooked Meal from your spouse if you have one, but you can _also_ get one from Millie, the cook at the LOTD museum. This will buff all three attribute regenerations by 25 points for 600 seconds when consumed
 * Pay a bit more attention to cooking in general, and try to make yourself foods that will buff your Health regen when critical to do so. This will require you to buy recipes from vendors when you see them for sale
 

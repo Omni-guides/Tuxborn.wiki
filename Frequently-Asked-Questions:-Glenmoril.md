@@ -26,7 +26,11 @@ Two: Brandt and Ozwald. However, they are temporary followers, and are only pres
 
 They are sold by a vendor who spawns at the [Roadside Ruins](https://en.uesp.net/wiki/Skyrim:Roadside_Ruins) as soon as you hit level 30. If you're not familiar with the location, it is a short distance roughly northwest of Falkreath, and north-ish of the Dark Brotherhood Sanctuary. It's along the same road that runs past the Sanctuary. Keep following that road a short ways north and you should find it to the west of the road.
 
+The vendor sits in the center of the ruins, along with his dog.
+
 This same vendor sells a lot of the other gear from the mod as well, and, will be there even if you haven't officially started running the mod yet.
+
+There are quite a few gun types available, both one-handed and two-handed forms. Ammo for these weapons can be crafted at any forge.
 
 ## "If I skip running the mod, can I still get items from it?"
 

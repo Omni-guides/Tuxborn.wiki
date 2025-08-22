@@ -24,6 +24,10 @@ Several of the items in the [Tools of the Trade](https://legacy-of-the-dragonbor
 
 Dumzbthar is a Dwemer ruin added by Lucien's mod, and you will visit that as part of the latter stages of his personal questline.
 
+### Morrowind Creatures
+
+As you would expect from the name, the [Morrowind Creatures](https://www.nexusmods.com/skyrimspecialedition/mods/50435) mod adds creatures to the game that originated in Morrowind. The most significant one of these that you'll see on Solstheim in particular is a rideable guar in Raven Rock.
+
 ### Project AHO
 
 One of the landing pads for the AHO is located at Nchardak.

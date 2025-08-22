@@ -80,6 +80,18 @@ You can then get the objective to return to Gunmar by entering the following in 
 
 `setstage DLC1RH02 100`
 
+### Target animal doesn't spawn for Companions Animal Extermination quest
+
+Adding to the set of Companions radiant quests known to be potentially janky, the ["B" variant of the quest Animal Extermination](https://en.uesp.net/wiki/Skyrim:Animal_Extermination_(B)) can sometimes fail if the location you're sent to is one you've already cleared. In that scenario, the animal you're supposed to kill doesn't re-spawn, so you have nothing there to kill, and therefore you're blocked from finishing the quest.
+
+In Tuxborn's load order, this quest can also potentially ask you to clear out a den of werewolves. If the location you're sent to normally has some other kind of animal (such as [Clearspring Cave](https://en.uesp.net/wiki/Skyrim:Clearspring_Cave), which by default is supposed to have a troll), then a similar problem could occur.
+
+If you see either scenario occur for this quest, try the UESP's recommended console fix:
+
+`setstage cr02 20`
+
+This should mark the location as cleared for you, and let you return to Jorrvaskr to turn in the quest.
+
 ## Legacy of the Dragonborn
 
 ### Cannot talk to the Khajiit in Falkreath to launch Moonpath to Elsweyr

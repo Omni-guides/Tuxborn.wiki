@@ -2,9 +2,9 @@ This page covers questions pertinent to upgrading Tuxborn from any older version
 
 ## "I have an older build of Tuxborn. Should I upgrade?"
 
-It depends on what version of Tuxborn you have, and what platform you're playing on, and whether you have a playthrough in progress you care about keeping.
+In general, yes, it's a good idea to upgrade to the latest build available if you don't have a playthrough in progress that you care about keeping. If you _do_ have a playthrough in progress that you care about keeping, use this page for reference about what issues you should expect if you want to finish up a playthrough in progress on any older build.
 
-### Short form answer
+### Quick reference
 
 | What version of Tuxborn do you have? | Then you should... |
 | --- | --- |
@@ -13,7 +13,7 @@ It depends on what version of Tuxborn you have, and what platform you're playing
 | 1.1 | Upgrade to 1.1.2 if you don't have any playthrough in progress you care about keeping |
 | 1.1.1 | Upgrade if you want to be on latest, but not critical if you don't |
 
-### Longer form ansewr: if you're on 0.5.2
+### Longer form info: if you're on 0.5.2
 
 Pros of upgrading:
 - If you're a Steam Deck player, you'll be able to take advantage of performance improvements in the Legacy of the Dragonborn museum

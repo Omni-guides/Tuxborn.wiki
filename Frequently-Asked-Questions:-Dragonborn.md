@@ -24,9 +24,13 @@ We are running the [Ghosts of the Tribunal - Reduced Cut](https://www.nexusmods.
 
 This mods allows for higher-level draugr to be carrying Ancient Nord Stalhrim weapons. Which means that even before you make it to Solstheim, you have a chance of getting weapons you can then smelt down into a stock of stalhrim. If it's important to you to be able to make stalhrim gear once you learn how, be on the lookout for these weapons as a source of stalhrim.
 
+### Cannibal Draugr on Solstheim
+
+Pretty much [what it says on the tin](https://www.nexusmods.com/skyrimspecialedition/mods/21238)!
+
 ### Elmlock Armor and Blade
 
-Related to previous, since the Elmlock armor set can be smelted down into stalhrim due to how that mod constructs the armor (see the [[Armor and weapons available in Tuxborn]] page for details), this is also a sneaky backdoor way to build up a stock of stalhrim if you have enough ebony to burn to make multiple sets of that armor.
+Related to Ancient Nord Stalhrim, since the Elmlock armor set can be smelted down into stalhrim due to how that mod constructs the armor (see the [[Armor and weapons available in Tuxborn]] page for details), this is also a sneaky backdoor way to build up a stock of stalhrim if you have enough ebony to burn to make multiple sets of that armor.
 
 ### Legacy of the Dragonborn
 

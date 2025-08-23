@@ -18,7 +18,7 @@ The quest to get the Stalhrim Fur armor, Ancient Ice, is impacted by the mod [On
 
 We are running the [Ghosts of the Tribunal - Reduced Cut](https://www.nexusmods.com/skyrimspecialedition/mods/67019) mod, which completely eliminates the Ghosts of the Tribunal questline while at the same time keeping its items. So expect to not have that quest available to you. You'll have other means of getting its important items, such as Hopesfire and Trueflame, and other gear provided by that Creation.
 
-## "What Dragonborn/Solstheim-specific are made by mods?"
+## "What other mods make changes relevant to Dragonborn and/or Solstheim?"
 
 ### Ancient Nord Stalhrim
 

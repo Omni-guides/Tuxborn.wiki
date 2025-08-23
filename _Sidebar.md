@@ -37,6 +37,7 @@
 * [[Frequently Asked Questions: Content and quests]]
 * [[Frequently Asked Questions: Crafting]]
 * [[Frequently Asked Questions: Dawnguard]]
+* [[Frequently Asked Questions: Dragonborn]]
 * [[Frequently Asked Questions: General game functionality]]
 * [[Frequently Asked Questions: Glenmoril]]
 * [[Frequently Asked Questions: Horses and other mounts]]

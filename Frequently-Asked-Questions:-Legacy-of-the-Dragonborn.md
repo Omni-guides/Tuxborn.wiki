@@ -1,9 +1,3 @@
-## ‼️ IMPORTANT WARNING FOR ALL PLAYERS WHO WANT TO RUN LEGACY OF THE DRAGONBORN ON TUXBORN 1.0 OR 1.0.1 ‼️
-
-The load order for versions 1.0 or 1.0.1 of Tuxborn include a mod called Legacy of the Dragonborn Achievements, which was identified as the cause of a problem we were having with LOTD players seeing their saves take longer and longer to load, based on how many displays they added to their museums. Further information on what to do about this can be found on [the FAQ for general game functionality](https://github.com/Omni-guides/Tuxborn/wiki/Frequently-Asked-Questions%3A-General-game-functionality#my-save-load-times-are-getting-longer-whats-going-on).
-
-This mod has been removed from the 1.1 load order, but if you intend to maintain a playthrough on either 1.0 or 1.0.1, it is HIGHLY RECOMMENDED that you deactivate the mod in question in your MO2.
-
 ## "I've never run Legacy of the Dragonborn before. What's this mod about?"
 
 Legacy of the Dragonborn adds a museum to Solitude, and has the following notable features:

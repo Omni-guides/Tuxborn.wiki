@@ -49,3 +49,7 @@ As you would expect from the name, the [Morrowind Creatures](https://www.nexusmo
 ### Project AHO
 
 One of the landing pads for the AHO is located at Nchardak.
+
+### Spaghetti's Solstheim
+
+This is the main mod we're using to do an overhaul of all settlements on Solstheim.

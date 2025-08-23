@@ -2,7 +2,7 @@
 
 ***
 
-**Help and Modding:** [[Known quest‐blocking bugs in Tuxborn]] | [[Modding Tuxborn and You]] | [[Making your own NPC Merge]] | [[Replacing CS with ENB]]
+**Help and Modding:** [[Known quest‐blocking bugs in Tuxborn]] | [[Modding Tuxborn and You]] | [[Making your own NPC Merge]] | [[Replacing CS with ENB]] | [[Upgrading Tuxborn]]
 
 ***
 

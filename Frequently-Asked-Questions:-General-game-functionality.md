@@ -36,16 +36,6 @@ This issue is most likely to reproduce for PC players who are playing with a con
 
 Since this is reported on the mod's own bugs page, it's not a Tuxborn-specific issue. Until the mod delivers a fix, we recommend that all Tuxborn players who play on PC with a controller, or who play on handhelds with a keyboard available for use when needed, avoid using the J key to launch the journal. Use your available controller buttons instead.
 
-## "My save load times are getting longer! What's going on?"
-
-We have a known issue with save load times getting progressively longer, between when you hit Continue on the main menu, and when your save finally loads in. This issue has reproduced on all supported platforms and profiles. But it is limited only to players running Legacy of the Dragonborn, and who specifically have started adding displays to their museums. Players who haven't launched Legacy, or who have launched Legacy but not yet added displays to the museum, should not see this issue.
-
-The cause of this is a mod called Legacy of the Dragonborn Achievements. We confirmed that removal of this mod from the load order eliminates the problem, and also, importantly, that removal of it from the load order should not impact your save. 
-
-Therefore, if you see this issue happening in your playthrough, the solution is to disable the mod in your MO2 prior to clicking the Run button to launch the game. You should find it in the Achievements category of the mod list. Simply uncheck the checkbox next to it, to disable it. Then load your game as normal.
-
-**!!! This mod has been removed from version 1.1 of Tuxborn, so only players with active playthroughs on 1.0 or 1.0.1 need to worry about this. However, all players who intend to maintain playthroughs on those versions, even though 1.1 is now available, should disable Legacy of the Dragonborn Achievements in MO2 if you haven't already! !!!**
-
 ## "My game keeps crashing every time I use the console on the Steam Deck! What can I do about this?"
 
 Unfortunately, this is a known issue with Skyrim in general on the Deck, and is not specific to Tuxborn. This is a thing that Bethesda will have to fix, there is very little Tuxborn can do about this.

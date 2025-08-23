@@ -66,6 +66,7 @@ What it says on the tin. These links all complement the previous section, but wi
 * [[Frequently Asked Questions: Content and quests]]
 * [[Frequently Asked Questions: Crafting]]
 * [[Frequently Asked Questions: Dawnguard]]
+* [[Frequently Asked Questions: Dragonborn]]
 * [[Frequently Asked Questions: General game functionality]]
 * [[Frequently Asked Questions: Glenmoril]]
 * [[Frequently Asked Questions: Horses and other mounts]]

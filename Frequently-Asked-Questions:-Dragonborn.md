@@ -22,7 +22,11 @@ We are running the [Ghosts of the Tribunal - Reduced Cut](https://www.nexusmods.
 
 ### Ancient Nord Stalhrim
 
-This mods allows for higher-level draugr to be carrying Ancient Nord Stalhrim weapons. Which means that even before you make it to Solstheim, you have a chance of getting weapons you can then smelt down into a stock of stalhrim. If it's important to you to be able to make stalhrim gear once you learn how, be on the lookout for these weapons as a source of stalhrim.
+This mod allows for higher-level draugr to be carrying Ancient Nord Stalhrim weapons. Which means that even before you make it to Solstheim, you have a chance of getting weapons you can then smelt down into a stock of stalhrim. If it's important to you to be able to make stalhrim gear once you learn how, be on the lookout for these weapons as a source of stalhrim.
+
+### Bloodskal Blade - Tweaks and Enhancements
+
+The [Bloodskal Blade](https://www.nexusmods.com/skyrimspecialedition/mods/55988) mod we're running is an overhaul for that specific weapon. So you may want to give it a second look once you run the relevant Raven Rock quest.
 
 ### Cannibal Draugr on Solstheim
 

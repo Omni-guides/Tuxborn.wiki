@@ -9,11 +9,11 @@ In general, yes, it's a good idea to upgrade to the latest build available if yo
 | What version of Tuxborn do you have? | Then you should... |
 | --- | --- |
 | 0.5.2 | Definitely upgrade, for improved stability and performance, especially in LOTD for Steam Decks |
-| 1.0 | Upgrade, to avoid crashing issues with Dragon War |
+| 1.0 | Upgrade, to avoid crashing issues with Dragon War and with Legacy of the Dragonborn Achievements |
 | 1.1 | Upgrade to 1.1.2 if you don't have any playthrough in progress you care about keeping |
 | 1.1.1 | Upgrade if you want to be on latest, but not critical if you don't |
 
-### Longer form info: if you're on 0.5.2
+## Info for 0.5.2
 
 Pros of upgrading:
 - If you're a Steam Deck player, you'll be able to take advantage of performance improvements in the Legacy of the Dragonborn museum
@@ -32,15 +32,21 @@ We recommend staying on 0.5.2 if and _only_ if:
 
 Otherwise, we strongly recommend upgrading. Consider the listed pros and cons when making your call on this!
 
-### If you're on 1.0 or 1.0.1
+## If you're on 1.0 or 1.0.1
 
-Updating is less critical if you're on 1.0 or 1.0.1.
+There were two significant issues to be aware of for this set of builds, which were:
 
-The main consideration for players on those versions is, are you experiencing issues with Dragon War crashing on you. If you are, you should go ahead and update to 1.1.1.
+* Dragon War caused crashes, and was removed in 1.1
+* The Legacy of the Dragonborn Achievements mod caused issues on all supported platforms and profiles, by making load times for previous saves progressively longer
 
-If you choose to stay on this build, though, and if you want to play Legacy of the Dragonborn on it, you should disable the Legacy of the Dragonborn Achievements mod. Scroll down this page to [here](https://github.com/Omni-guides/Tuxborn/wiki/Frequently-Asked-Questions:-General-game-functionality#my-save-load-times-are-getting-longer-whats-going-on) for further information on why you should do this, and how.
+If and _only_ if:
+* You have a playthrough in progress you care about keeping
+* You are not experiencing the Dragon War crashes
+* You've installed the 1.0.1 hotfix _or_ manually disabled the Legacy of the Dragonborn Achievements mod
 
-### If you're on 1.1
+... then it's okay to keep your 1.0 playthrough in progress. Otherwise we recommend you upgrade.
+
+## If you're on 1.1
 
 If you installed 1.1 but have not gotten the 1.1.1 hotfix, or the 1.1.2 release that came after, it's not necessarily critical for you to upgrade. The .1 and .2 changes were minor.
 

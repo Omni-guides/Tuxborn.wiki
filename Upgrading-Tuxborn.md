@@ -2,7 +2,7 @@ This page covers questions pertinent to upgrading Tuxborn from any older version
 
 ## "I have an older build of Tuxborn. Should I upgrade?"
 
-In general, yes, it's a good idea to upgrade to the latest build available if you don't have a playthrough in progress that you care about keeping. If you _do_ have a playthrough in progress that you care about keeping, use this page for reference about what issues you should expect if you want to finish up a playthrough in progress on any older build.
+In general, yes, it's a good idea to upgrade to the latest build available if you don't have a playthrough in progress that you care about keeping. If you _do_ have a playthrough in progress, use this page for reference about what issues you should expect if you want to finish up that playthrough.
 
 ### Quick reference
 
@@ -10,7 +10,7 @@ In general, yes, it's a good idea to upgrade to the latest build available if yo
 | --- | --- |
 | 0.5.2 | Definitely upgrade, for improved stability and performance, especially in LOTD for Steam Decks |
 | 1.0 | Upgrade, to avoid crashing issues with Dragon War and with Legacy of the Dragonborn Achievements |
-| 1.1 | Upgrade to 1.1.2 if you don't have any playthrough in progress you care about keeping |
+| 1.1 | Upgrade to 1.1.2 so you'll have the hotfix for Shades of Mortality |
 | 1.1.1 | Upgrade if you want to be on latest, but not critical if you don't |
 
 ## Info for 0.5.2
@@ -32,7 +32,7 @@ We recommend staying on 0.5.2 if and _only_ if:
 
 Otherwise, we strongly recommend upgrading. Consider the listed pros and cons when making your call on this!
 
-## If you're on 1.0 or 1.0.1
+## Info for 1.0 or 1.0.1
 
 There were two significant issues to be aware of for this set of builds, which were:
 
@@ -46,10 +46,8 @@ If and _only_ if:
 
 ... then it's okay to keep your 1.0 playthrough in progress. Otherwise we recommend you upgrade.
 
-## If you're on 1.1
+## Info for 1.1 and 1.1.1
 
-If you installed 1.1 but have not gotten the 1.1.1 hotfix, or the 1.1.2 release that came after, it's not necessarily critical for you to upgrade. The .1 and .2 changes were minor.
+If you installed 1.1 but have not gotten the 1.1.1 hotfix or the 1.1.2 release, you should go ahead and upgrade. The 1.1.1 hotfix fixed an issue with Shades of Mortality not working correctly in 1.1.
 
-You can take manual steps to fix the issue addressed by the 1.1.1 fix if you don't want to bother to re-run Wabbajack. More info on this can be found over on [the Shades of Mortality page](https://github.com/Omni-guides/Tuxborn/wiki/Frequently-Asked-Questions%3A-Shades-of-Mortality#-current-known-issue-for-shades-of-mortality-in-version-11-of-tuxborn-fixed-in-version-111-).
-
-But if you don't have a playthrough active in 1.1 that you care about keeping, no reason not to upgrade to 1.1.2 to start fresh.
+If you're on 1.1.1, it is not super critical for you to upgrade to 1.1.2, as the fixes in that were minor. But if you don't have a playthrough in progress, no reason not to upgrade.

@@ -1,0 +1,40 @@
+This page covers questions pertinent to upgrading Tuxborn from any older version.
+
+## "I have an older build of Tuxborn. Should I upgrade?"
+
+It depends on what version of Tuxborn you have, and what platform you're playing on, and whether you have a playthrough in progress you care about keeping.
+
+### If you're on 0.5.2
+
+Pros of upgrading:
+- If you're a Steam Deck player, you'll be able to take advantage of performance improvements in the Legacy of the Dragonborn museum
+- You will be able to move onto a version of Tuxborn under active support
+
+Cons of upgrading:
+- If you like some of the mods that were only in Tuxborn's 0.5.2 build, such as Nether's Follower Framework or Wintersun, you will lose those in later builds
+- You will have to give up any playthroughs you still have in progress on 0.5.2, since upgrading will not be save safe (unless you have enough drive space available to do a separate Tuxborn install)
+
+We recommend staying on 0.5.2 if and _only_ if:
+- You don't have enough storage space to allow for a second, more recent install of Tuxborn
+- You have an active playthrough in progress you're still enjoying playing
+- You are playing on something besides a Steam Deck and not impacted by the Legacy of the Dragonborn performance issues in that build
+- Or, you _are_ playing on a Steam Deck and are prepared to deal with the performance issues
+- You're prepared to handle 0.5.2 no longer being supported, and to try to fix any problems with it on your own
+
+Otherwise, we strongly recommend upgrading. Consider the listed pros and cons when making your call on this!
+
+### If you're on 1.0 or 1.0.1
+
+Updating is less critical if you're on 1.0 or 1.0.1.
+
+The main consideration for players on those versions is, are you experiencing issues with Dragon War crashing on you. If you are, you should go ahead and update to 1.1.1.
+
+If you choose to stay on this build, though, and if you want to play Legacy of the Dragonborn on it, you should disable the Legacy of the Dragonborn Achievements mod. Scroll down this page to [here](https://github.com/Omni-guides/Tuxborn/wiki/Frequently-Asked-Questions:-General-game-functionality#my-save-load-times-are-getting-longer-whats-going-on) for further information on why you should do this, and how.
+
+### If you're on 1.1
+
+If you installed 1.1 but have not gotten the 1.1.1 hotfix, or the 1.1.2 release that came after, it's not necessarily critical for you to upgrade. The .1 and .2 changes were minor.
+
+You can take manual steps to fix the issue addressed by the 1.1.1 fix if you don't want to bother to re-run Wabbajack. More info on this can be found over on [the Shades of Mortality page](https://github.com/Omni-guides/Tuxborn/wiki/Frequently-Asked-Questions%3A-Shades-of-Mortality#-current-known-issue-for-shades-of-mortality-in-version-11-of-tuxborn-fixed-in-version-111-).
+
+But if you don't have a playthrough active in 1.1 that you care about keeping, no reason not to upgrade to 1.1.2 to start fresh.

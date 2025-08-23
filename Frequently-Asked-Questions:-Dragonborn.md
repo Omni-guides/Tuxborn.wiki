@@ -18,11 +18,21 @@ The quest to get the Stalhrim Fur armor, Ancient Ice, is impacted by the mod [On
 
 We are running the [Ghosts of the Tribunal - Reduced Cut](https://www.nexusmods.com/skyrimspecialedition/mods/67019) mod, which completely eliminates the Ghosts of the Tribunal questline while at the same time keeping its items. So expect to not have that quest available to you. You'll have other means of getting its important items, such as Hopesfire and Trueflame, and other gear provided by that Creation.
 
-## "What changes to Solstheim are made by mods?"
+## "What Dragonborn/Solstheim-specific are made by mods?"
+
+### Ancient Nord Stalhrim
+
+This mods allows for higher-level draugr to be carrying Ancient Nord Stalhrim weapons. Which means that even before you make it to Solstheim, you have a chance of getting weapons you can then smelt down into a stock of stalhrim. If it's important to you to be able to make stalhrim gear once you learn how, be on the lookout for these weapons as a source of stalhrim.
+
+### Elmlock Armor and Blade
+
+Related to previous, since the Elmlock armor set can be smelted down into stalhrim due to how that mod constructs the armor (see the [[Armor and weapons available in Tuxborn]] page for details), this is also a sneaky backdoor way to build up a stock of stalhrim if you have enough ebony to burn to make multiple sets of that armor.
 
 ### Legacy of the Dragonborn
 
 Several of the items in the [Tools of the Trade](https://legacy-of-the-dragonborn.fandom.com/wiki/Tools_of_the_Trade) quest are found on Solstheim. Most notable among these are Picky's Beacon and Picky's Resonator, which give you the ability to summon the Dev Aveza to a new position if you wish to do so. So if this sounds fun to you, you may want to prioritize going to Solstheim earlier in your playthrough, so you can get those items.
+
+You should be able to take the Dev Aveza to Solstheim, and then use it while you're there. However, you'll need to go to Solstheim first via the boat at Windhelm's docks first, just so that you can discover Raven Rock and have that available for the airship reach it. If you want use of the airship on Solstheim, you should make your initial visit to Raven Rock brief. Then return to Skyrim, pick up the airship, and come back at your leisure.
 
 ### Lucien
 

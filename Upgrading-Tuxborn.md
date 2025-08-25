@@ -1,17 +1,21 @@
 This page covers questions pertinent to upgrading Tuxborn from any older version.
 
+## "What is the current released version of Tuxborn?"
+
+Tuxborn's current release is 1.1.2.
+
 ## "I have an older build of Tuxborn. Should I upgrade?"
 
 In general, yes, it's a good idea to upgrade to the latest build available if you don't have a playthrough in progress that you care about keeping. If you _do_ have a playthrough in progress, use this page for reference about what issues you should expect if you want to finish up that playthrough.
 
 ### Quick reference
 
-| What version of Tuxborn do you have? | Then you should... |
-| --- | --- |
-| 0.5.2 | Definitely upgrade, for improved stability and performance, especially in LOTD for Steam Decks |
-| 1.0 | Upgrade, to avoid crashing issues with Dragon War and with Legacy of the Dragonborn Achievements |
-| 1.1 | Upgrade to 1.1.2 so you'll have the hotfix for Shades of Mortality |
-| 1.1.1 | Upgrade if you want to be on latest, but not critical if you don't |
+| What version of Tuxborn do you have? | Then you should... | Save safe for latest build? |
+| --- | --- | --- |
+| 0.5.2 | Definitely upgrade, for improved stability and performance, especially in LOTD for Steam Decks | No |
+| 1.0 | Upgrade, to avoid crashing issues with Dragon War and with Legacy of the Dragonborn Achievements | No |
+| 1.1 | Upgrade to 1.1.2 so you'll have the hotfix for Shades of Mortality | Yes |
+| 1.1.1 | Upgrade if you want to be on latest, but not critical if you don't | Yes |
 
 ## Info for 0.5.2
 

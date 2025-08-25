@@ -65,7 +65,7 @@ These followers have known commentary to content specific to the Anniversary Edi
 | --- | --- | --- |
 | The Dwarven Horse | Lucien | Lucien is _very_ reactive to this, as he's absolutely delighted about discovering the Dwarven Horse. Recommended quest to run if you're a Lucien fan! |
 | Forgotten Seasons | Lucien | Lucien is very reactive to this quest, and has running commentary all throughout it. |
-| Ghosts of the Tribunal | Xelzaz | We're running Ghosts of the Tribunal - Reduced Cut in our load order, so the entire plot has been removed, but we retain the rest of the content from this Creation. Xelzaz should have some commentary on that. |
+| Ghosts of the Tribunal | Xelzaz | Xelzaz should have some commentary on the plot from Ghosts of the Tribunal. |
 | The Rising Dead | Lucien | Lucien will react to the initial courier letter you get that launches this quest, as well as to when you arrive at the ritual site. |
 </details>
 

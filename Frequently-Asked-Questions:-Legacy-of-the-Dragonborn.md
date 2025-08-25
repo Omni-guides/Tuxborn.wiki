@@ -81,6 +81,23 @@ Note that none of the options for this path will give you immediate access to th
 Choose whichever route appeals to you.
 </details>
 
+## "How can I tell if an item is displayable in the Legacy of the Dragonborn museum?"
+
+The best way to do that is to look for the three symbols provided by the [Curator's Companion](https://www.nexusmods.com/skyrimspecialedition/mods/38529) mod. That mod integrates with moreHUD, so that you can easily see if an item is displayable in any of the following scenarios:
+
+* The item is in your inventory
+* You're viewing items in a chest, a dead body you're looting, or any other type of container
+* You're viewing the inventory of a shopkeeper or any other type of merchant, such as a Khajiit trader
+* The item is in the area around you, and you look at it without picking it up
+
+As described on the Curator's Companion page linked here, there are three main types of symbols to look for. All of them have a dragon head symbol that represents the museum, and the variants of the symbol are:
+
+* Blue plus sign: this means the item is new to you and you have not displayed it yet (if it's a unique item), or any other items of that type (if it's not a unique item)
+* Yellow dot: this means the item is one you've seen before, but is still not displayed yet
+* Green checkmark: this means the item is displayed in the museum, or an item of the same type already is
+
+One caveat for this is that the Curator's Companion mod is known to be a little flaky when tracking items that have known variants, such as the backpacks from the Anniversary Edition. See below for more info on this.
+  
 ## "What player homes are available in Legacy of the Dragonborn?"
 
 Legacy of the Dragonborn has several options available as player homes: two actual homes, one airship, three outposts, and one very fancy tent that can serve as a miniature player home when you're traveling.

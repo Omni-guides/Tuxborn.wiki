@@ -36,6 +36,8 @@ We recommend staying on 0.5.2 if and _only_ if:
 
 Otherwise, we strongly recommend upgrading. Consider the listed pros and cons when making your call on this!
 
+Upgrading to latest from 0.5.2 is definitely not save safe.
+
 ## Info for 1.0 or 1.0.1
 
 There were two significant issues to be aware of for this set of builds, which were:
@@ -50,8 +52,12 @@ If and _only_ if:
 
 ... then it's okay to keep your 1.0 playthrough in progress. Otherwise we recommend you upgrade.
 
+Upgrading from 1.0.x to latest is not save safe.
+
 ## Info for 1.1 and 1.1.1
 
 If you installed 1.1 but have not gotten the 1.1.1 hotfix or the 1.1.2 release, you should go ahead and upgrade. The 1.1.1 hotfix fixed an issue with Shades of Mortality not working correctly in 1.1.
 
 If you're on 1.1.1, it is not super critical for you to upgrade to 1.1.2, as the fixes in that were minor. But if you don't have a playthrough in progress, no reason not to upgrade.
+
+Upgrading from 1.1 or 1.1.1 to latest should be save safe.

@@ -54,8 +54,8 @@ This information can be considered spoilers. But for players who'd like the help
 | Damage Magicka Regen | Damage Weapon | Blue Butterfly Wing, Chicken's Egg, Chokeberry, Hanging Moss |
 | **Damage Stamina** | Become Ethereal | Bone Meal, Giant's Toe, Rock Warbler Egg |
 | Damage Stamina Regen | Fortify Unarmed | Creep Cluster, Daedra Heart, Frost Mirriam, Juniper Berries |
-| Damage Stamina Regen | Fortify Shouts | Giant's Toe, Histcarp, Silverside Perch, Skeever Tail |
-| Fortify Enchanting | Fortify Sneak Attacks | Blue Butterfly Wing, Chaurus Hunter Antennae, Hagraven Claw, Snowberries, Spawn Ash, Spriggan Sap |
+| Damage Stamina Regen | Fortify Shouts | Giant's Toe, Histcarp, Large Antlers Silverside Perch, Skeever Tail |
+| Fortify Enchanting[1] | Fortify Sneak Attacks | Blue Butterfly Wing, Chaurus Hunter Antennae, Hagraven Claw, Snowberries, Spawn Ash, Spriggan Sap |
 | Fortify Heavy Armor | Muffle | Ice Wraith Teeth, Redwort Flower, Sabre Cat Tooth, Thistle Branch, White Cap |
 | Fortify Heavy Armor | Fortify Shouts | Goldfish |
 | Fortify Light Armor | Fortify Power Attacks | Ash Hopper Jelly, Beehive Husk, Hawk Feathers, Honeycomb, Luna Moth Wing, Skeever Tail |
@@ -72,3 +72,6 @@ This information can be considered spoilers. But for players who'd like the help
 | **Weakness to Magic** | Reflect Damage | Creep Cluster, Dwarven Oil, Jazbay Grapes, Rock Warbler Egg, Salt Pile, Taproot |
 | **Weakness to Poison** | Fortify Speed | Bleeding Crown, Deathbell, Pine Thrush Egg |
 | **Weakness to Poison** | Fortify Unarmed | TBD |
+
+### Footnotes
+1. Blue Butterfly Wing + Chaurus Hunter Antennae creates a Potion of Fortify Conjuration, or in this case Fortify Conjuration Power.

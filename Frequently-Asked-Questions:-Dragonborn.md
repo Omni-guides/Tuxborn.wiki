@@ -16,7 +16,9 @@ The quest to get the Stalhrim Fur armor, Ancient Ice, is impacted by the mod [On
 
 ### Ghosts of the Tribunal
 
-We are running the [Ghosts of the Tribunal - Reduced Cut](https://www.nexusmods.com/skyrimspecialedition/mods/67019) mod, which completely eliminates the Ghosts of the Tribunal questline while at the same time keeping its items. So expect to not have that quest available to you. You'll have other means of getting its important items, such as Hopesfire and Trueflame, and other gear provided by that Creation.
+We are running the [Ghosts of the Tribunal - Reduced Cut](https://www.nexusmods.com/skyrimspecialedition/mods/67019) mod, but we're running the version of it that retains the quest. Items provided by that Creation have been distributed by the mod out across the game, though, where appropriate. You'll see citizens and guards in Raven Rock wearing some of the Ghosts of the Tribunal items.
+
+We're also running a patch for synergy between Ghosts of the Tribunal and Moon and Star. So when running the quest for the latter, you'll see characters in that mod wearing stuff from Ghosts of the Tribunal.
 
 ## "What other mods make changes relevant to Dragonborn and/or Solstheim?"
 

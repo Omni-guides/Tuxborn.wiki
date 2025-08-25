@@ -39,7 +39,7 @@ Like Legacy of the Dragonborn, the Anniversary Edition made a strong effort to b
 
 For example, the AE quest to get the Bow of Shadows will actually give you a weapon called the Bow of Obfuscation instead, since LOTD has its own requirements for getting the Bow of Shadows, and LOTD's requirements take precedence in our patches.
 
-Several named weapons available in the AE as part of the Ghosts of Tribunal plot, such as Hopesfire and Trueflame, will still be available in our load order even though we're running a mod that deactivates that plot, [Ghosts of the Tribunal - Reduced Cut](https://www.nexusmods.com/skyrimspecialedition/mods/67019). That patch turns off the plot, but it keeps the items available. Still, it's possible that its expectations for how you get those items may collide with LOTD's expectations. We'll document specific pointers for weapons of interest here, as we review them.
+Several named weapons available in the AE as part of the Ghosts of Tribunal plot, such as Hopesfire and Trueflame, will still be available in our load order even though we're running [Ghosts of the Tribunal - Reduced Cut](https://www.nexusmods.com/skyrimspecialedition/mods/67019). We're running the version of the mod that allows for keeping the quest. Still, it's possible that its expectations for how you get those items may collide with LOTD's expectations. We'll document specific pointers for weapons of interest here, as we review them.
 
 ## Carved Brink armor and weapons
 

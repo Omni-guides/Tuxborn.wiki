@@ -410,6 +410,15 @@ When you get 5 Archaeology points, you will gain a new perk point to spend on an
 * The booklets on the table in the main room of the Explorers Society guildhall
 * The Custom Skills icon on the main UI, which appears to the right of the Skills icon
 
+## "Is there a list of craftable items that are displayable in Legacy of the Dragonborn?"
+
+Not really, because a full list would be too large to compile properly. But here are some guidelines:
+
+* Any vanilla armor and weapons that you can make at a forge should be displayable in the Armory, which has displays arranged by gear type, such as Steel, Glass, Ebony, etc.
+* Armor sets available via the Alternative Armors Creations in the Anniversary Edition should be craftable to get non-enchanted versions, and in several cases, crafting them will be the only way you can get displayable versions since a bunch of the quests for those armors will give you enchanted versions and you can't display those (example: Spell Knight Armor)
+
+A fast way to figure out what craftable gear is displayable is to scroll through the menu at a forge. Check all the categories you're able to make things in, and you should see which items are displayable via the symbols provided by the LOTD Curator's Companion mod. (See above for further details on that.)
+
 ## Credits
 
 Many thanks to the following players on #txbn-general for contributions to this page:

@@ -90,7 +90,7 @@ The best way to do that is to look for the three symbols provided by the [Curato
 * You're viewing the inventory of a shopkeeper or any other type of merchant, such as a Khajiit trader
 * The item is in the area around you, and you look at it without picking it up
 
-As described on the Curator's Companion page linked here, there are three main types of symbols to look for. All of them have a dragon head symbol that represents the museum, and the variants of the symbol are:
+As described on the Curator's Companion page linked here, there are three main types of symbols to look for. Click over to the mod page to see what the symbols look like. All of them have a dragon head symbol that represents the museum, and the variants of the symbol are:
 
 * Blue plus sign: this means the item is new to you and you have not displayed it yet (if it's a unique item), or any other items of that type (if it's not a unique item)
 * Yellow dot: this means the item is one you've seen before, but is still not displayed yet

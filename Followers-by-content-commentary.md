@@ -169,6 +169,7 @@ These followers have commentary on things not specifically related to quests, mo
 |         | Lucien | Lucien will urge you to pick up the pace when it's raining. |
 | Your current condition | Gore | Gore will react in combat if he sees your health is low. |
 |                        | Katana | Katana will have commentary if she sees you being overloaded, or if your health is low. |
+| Your current gear | Auri | If you're wearing heavy armor, Auri will ask you if you _have_ to alert every bandit in the vicinity. |
 | Your current skill levels | Lydia | Lydia has extensive reactions to your skill levels in just about everything, and her commentary will change as you progress in those skills. |
 
 ## Credits

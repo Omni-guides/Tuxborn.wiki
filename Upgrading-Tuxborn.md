@@ -14,7 +14,7 @@ In general, yes, it's a good idea to upgrade to the latest build available if yo
 | --- | --- | --- |
 | 0.5.2 | Definitely upgrade, for improved stability and performance, especially in LOTD for Steam Decks | No |
 | 1.0 | Upgrade, to avoid crashing issues with Dragon War and with Legacy of the Dragonborn Achievements | No |
-| 1.1 | Upgrade to 1.1.2 so you'll have the hotfix for Shades of Mortality | Yes |
+| 1.1 | Upgrade to latest so you'll have the hotfix for Shades of Mortality | Yes |
 | 1.1.1 | Upgrade if you want to be on latest, but not critical if you don't | Yes |
 | 1.1.2 | Upgrade if you want to be on latest, but not critical if you don't | Yes |
 

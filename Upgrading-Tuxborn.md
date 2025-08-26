@@ -2,7 +2,7 @@ This page covers questions pertinent to upgrading Tuxborn from any older version
 
 ## "What is the current released version of Tuxborn?"
 
-Tuxborn's current release is 1.1.2.
+Tuxborn's current release is 1.1.3.
 
 ## "I have an older build of Tuxborn. Should I upgrade?"
 
@@ -56,10 +56,10 @@ If and _only_ if:
 
 Upgrading from 1.0.x to latest is not save safe.
 
-## Info for 1.1 and 1.1.1
+## Info for 1.1, 1.1.1, and 1.1.2
 
 If you installed 1.1 but have not gotten the 1.1.1 hotfix or the 1.1.2 release, you should go ahead and upgrade. The 1.1.1 hotfix fixed an issue with Shades of Mortality not working correctly in 1.1.
 
-If you're on 1.1.1, it is not super critical for you to upgrade to 1.1.2, as the fixes in that were minor. But if you don't have a playthrough in progress, no reason not to upgrade.
+If you're on 1.1.1, it is not super critical for you to upgrade to 1.1.2 or 1.1.3, as the fixes in both of those releases were minor. But if you don't have a playthrough in progress, no reason not to upgrade.
 
-Upgrading from 1.1 or 1.1.1 to latest should be save safe.
+Upgrading from 1.1, 1.1.1, or 1.1.2 to latest should be save safe.

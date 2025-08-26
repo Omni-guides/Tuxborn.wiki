@@ -157,8 +157,8 @@ These followers have commentary on things not specifically related to quests, mo
 | Shops | Auri | If she's with you as you enter a shop, Auri will sometimes stage-whisper for you to distract the clerk while she steals some goods. |
 |           | Gore | Gore is generally contemptuous of merchants, so you may not want him with you while you're shopping. One possible exception to this is Belethor, since he seems to be aware and amused that Belethor is a sleaze. |
 |           | Remiel | If you're running Remiel _and_ Gore, they have a scene that can trigger in a shop that underscores that wow, yeah, Gore is really not a fan of merchants. |
-|         | Inigo | If you're running him along with Lucien, they will riff quite a bit on "Ragnar the Red".
 | Singing | Auri | Auri has a song she'll periodically sing at random. |
+|         | Inigo | If you're running him along with Lucien, they will riff quite a bit on "Ragnar the Red".
 |         | Jesper | Jesper has a few different songs he'll sing bits of at random, including a riff on "Toss a Coin to Your Witcher."
 |         | Lucien | Lucien also has a few different songs he'll periodically sing bits of, including another riff on "Toss a Coin to Your Witcher". He will also riff a lot on "Ragnar the Red", _especially_ if you're also running Inigo. Sometimes though Lucien will just legit sing the first bits of "Ragnar the Red" or "The Dragonborn Comes". |
 | Sneaking | Gore | Gore may complain that crouching hurts his back. He may also urge you to get some drinking money, as he's working up a thirst! |

@@ -41,7 +41,9 @@ Yes. The same vendor that sells the guns sells a bunch of other items as well, a
 <ul>
 <li>All guns in the mod
 <li>Glasses
+<li>A wide variety of clothing items
 </ul>
+
 </summary>
 
 ## Credits

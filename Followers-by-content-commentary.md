@@ -32,7 +32,7 @@ Here's the breakdown on which followers can respond to content in the original S
 |                         | Lydia | Lydia will likewise have different reactions to this quest's end, depending on how you play it. |
 | The House of Horrors | Gore | Gore will actively freak out at you about Molag Bal, if he's with you when you run this quest. |
 |                      | Lydia | Depending on how you choose to play this quest, you may provoke an extremely strong reaction out of Lydia, up to and including her outright attacking you if she thinks you've decided to serve Molag Bal. |
-| Thieves Guild | Auri | Auri is not terribly impressed with the opening tasks of the Thieves Guild, but perks up when you launch the plot to raid Goldenglow Estates. |
+| Thieves Guild | Auri | Auri is not terribly impressed with the opening tasks of the Thieves Guild, but perks up when you launch the plot to raid Goldenglow Estates. And she has a nice little dialogue option available just after you intimidate the shopkeepers. |
 | | Lydia | Unless you turn off the option in her MCM that allows her to react to your joining factions, Lydia will not be happy if you join the Thieves Guild. |
 | | Xelzaz | Xel is not actively hostile to you joining the Thieves Guild, but he is not terribly impressed by the initial Thieves Guild tasks, or the state of the Guild. He'll have snarky commentary about your relationship to Nocturnal once you become a Nightingale. |
 </details>

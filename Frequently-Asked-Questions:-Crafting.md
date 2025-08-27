@@ -60,7 +60,7 @@ This information can be considered spoilers. But for players who'd like the help
 | Fortify Heavy Armor | Fortify Shouts | Goldfish |
 | Fortify Light Armor | Fortify Power Attacks | Ash Hopper Jelly, Beehive Husk, Hawk Feathers, Honeycomb, Luna Moth Wing, Skeever Tail |
 | Fortify Light Armor | Fortify Shouts | Silverside Perch, Skeever Tail |
-| Fortify Smithing | Fortify Armor Rating | Blisterwort, Glowing Mushroom |
+| Fortify Smithing | Fortify Armor Rating | Blisterwort, Glowing Mushroom, Zahilisk Tooth[2] |
 | Ravage Health | Calm | Cyrodilic Spadetail, Eye of Sabre Cat, Jazbay Grapes, Scathecraw, Silverside Perch, Skeever Tail |
 | Ravage Health | Fortify Unarmed | Gold Kanet |
 | Ravage Magicka | Silence | Frost Mirriam, Orange Dartwing, Lavender, Scathecraw, Spawn Ash, White Cap |
@@ -75,3 +75,4 @@ This information can be considered spoilers. But for players who'd like the help
 
 ### Footnotes
 1. Blue Butterfly Wing + Chaurus Hunter Antennae creates a Potion of Fortify Conjuration, or in this case Fortify Conjuration Power.
+2. Zahilisk Tooth is an ingredient available via Moonpath to Elsweyr.

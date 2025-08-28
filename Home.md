@@ -71,13 +71,19 @@ What it says on the tin. These links all complement the previous section, but wi
 * [[Frequently Asked Questions: General game functionality]]
 * [[Frequently Asked Questions: Glenmoril]]
 * [[Frequently Asked Questions: Horses and other mounts]]
-* [[Frequently Asked Questions: Legacy of the Dragonborn]]
 * [[Frequently Asked Questions: Main quest]]
 * [[Frequently Asked Questions: Shades of Mortality]]
 * [[Frequently Asked Questions: Taking screenshots and Photo Mode]]
 * [[Frequently Asked Questions: Tools of Kagrenac]]
 * [[Frequently Asked Questions: Wheels of Lull]]
 * [[Frequently Asked Questions: Wyrmstooth]]
+
+## Legacy of the Dragonborn
+
+As a core feature of our modpack, Legacy of the Dragonborn has several pages specific to it, as follows:
+
+* [[Frequently Asked Questions: Legacy of the Dragonborn]]
+* [[Player homes in Legacy of the Dragonborn]]
 
 ## Additional links
 

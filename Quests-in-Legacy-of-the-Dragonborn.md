@@ -33,7 +33,7 @@ Choose whichever route appeals to you.
 
 Auryen will be an initial driver of milestones you'll want to hit while running LOTD. A good table of milestones to shoot for, and how Auryen will respond to them, can be found on [his character page on the LOTD wiki](https://legacy-of-the-dragonborn.fandom.com/wiki/Auryen_Morellus).
 
-Overall, there are two major areas of quest content for LOTD:
+Overall, there are three major areas of quest content for LOTD:
 
 1. The Shattered Legacy quest line
 2. The three major expeditions you run with your Explorers Society
@@ -134,6 +134,18 @@ This is a bit of a PITA if you prefer to delay running main quest stuff in your 
 * At 400 displays, Shadows of One's Past will launch.
 
 You will know this quest has launched if you enter the museum and find everything wrecked. Look for Auryen to be in a bad state in the Hall of Heroes office, or Avram in the front hall.
+</details>
+
+## "How do I launch Much Ado About Snow Elves?"
+
+<details>
+<summary><i>Overview of how to start Much Ado About Snow Elves...</i></summary>
+<br>
+<p>This is a major quest you'll want to run in between the second and third excavations.</p>
+
+Once you finish running The Lost Expedition, a few days later in-game, you should get a note from Calcelmo via courier. Read that note to launch the quest.
+
+If you happen to run The Lost Expedition fairly early in your game (for example, if you're going to run Remiel and you pick her up early), we recommend holding off on this quest until after you've run the first excavation, the one at Windcaller Pass.
 </details>
 
 ## "How do I launch Shattered Legacy?"

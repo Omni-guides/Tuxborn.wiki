@@ -99,6 +99,7 @@ Choose whichever route appeals to you.
 
 <details>
 <summary>How to tell if an item is displayable...</summary>
+<br>
 The best way to do that is to look for the three symbols provided by the [Curator's Companion](https://www.nexusmods.com/skyrimspecialedition/mods/38529) mod. That mod integrates with moreHUD, so that you can easily see if an item is displayable in any of the following scenarios:
 
 * The item is in your inventory

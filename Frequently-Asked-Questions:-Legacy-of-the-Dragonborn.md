@@ -164,7 +164,7 @@ The LOTD wiki seems to indicate that the Dev Aveza is the same airship you recei
 
 #### How to dock the Dev Aveza
 
-If you use the Dev Aveza to return to Solitude and just travel to the markers for Solitude or the Dragonborn Gallery on your airship map, this will not actually make the airship dock itself behind your guildhall. If you want to do this, there are two different known ways to do so:
+If you use the Dev Aveza to return to Solitude and just travel to the markers for Solitude or the Dragonborn Gallery on your airship map, this will not make the airship dock itself behind your guildhall. There are three different known ways to put your airship back at the dock for it:
 
 1. There should be a fast travel marker specifically for the Explorers Society guildhouse dock. This may be hard to spot on your map, if it overlaps with the marker for the Dragonborn Gallery. You may need to zoom your map in closer to spot it, or, carefully arrange where your pointer is to make the proper marker appear. Using that specific marker should dock the airship at the guildhall.
 2. On board the airship, go belowdecks, to the console that shows the maps, in the bow of the ship. Look immediately to the left of the maps, and there should be an activator there to tell the ship to return to the museum and dock.

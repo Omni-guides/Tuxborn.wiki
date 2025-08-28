@@ -54,7 +54,17 @@ Lastly, there are some optional minor quests you can run, although these are def
 See below for more on these, and also, the [[Player homes in Legacy of the Dragonborn]] page for more information about the outposts in particular.
 </details>
 
-## "How do I launch the Tools of the Trade quest?"
+## "How do I start the Explorers Society guild?"
+
+<details>
+<summary><i>How to found your Explorers Society...</i></summary>
+<br>
+<p>When you hit 150 displays in your museum, this should activate a new dialogue option with Auryen. The dialogue option you'll want to look for is "Anything new happening?"</p>
+
+Auryen will then pitch his idea for starting a guild with you. You'll get an objective to build a guildhouse, which you should do first. Once you finish that and show it to Auryen, he will then describe a proposed charter, and give you a list of contacts to find to recruit to the guild. You'll get additional objectives to go find those contacts.
+</details>
+
+## "How do I launch Tools of the Trade?"
 
 <details>
 <summary><i>Overview of Tools of the Trade...</i></summary>
@@ -66,12 +76,12 @@ However, since Tools of the Trade basically is a scavenger hunt, players not alr
 The requirements to launch this quest are:
 
 1. Launch Legacy of the Dragonborn and sign on with Auryen as his relic hunter
-2. Build the Explorer's Society guildhall, which you can do by talking to Auryen once you have 150 displays in your museum
+2. Build the Explorer's Society guildhall, which you can do by talking to Auryen once you have 150 displays in your museum (see above)
 3. Recruit at minimum Professor Marassi for your guild
 4. Look for Kamahl's Map to spawn on the upper floor of the guildhall
 5. Use the map to start the quest
 
-LOTD's wiki says that you need to recruit all five members of the guild, but in actual practice, all five of them do not appear to actually be required. The map should spawn even if you've only recruited Professor Marassi. (It may also spawn if you recruit any other member, but if you recruit anyone else and the map doesn't show up yet, go find Professor Marassi next.)
+LOTD's wiki says that you need to recruit all five members of the guild, but in practice, all five of them do not appear to actually be required. The map should spawn even if you've only recruited Professor Marassi. (It may also spawn if you recruit any other member, but if you recruit anyone else and the map doesn't show up yet, go find Professor Marassi next.)
 
 The map will give you quest markers for all 16 tools covered by the quest, and a few of them in particular are highly recommended:
 
@@ -80,16 +90,6 @@ The map will give you quest markers for all 16 tools covered by the quest, and a
 * Picky's Beacon and Picky's Resonator - these two items will allow you to actually remote control the Dev Aveza and bring it to you, but you have to go to Solstheim to get both of them
 
 More info on the various items can be found on [LOTD's wiki page for the quest](https://legacy-of-the-dragonborn.fandom.com/wiki/Tools_of_the_Trade) if you don't mind the spoilers for the object locations.
-</details>
-
-## "How do I start the Explorers Society guild?"
-
-<details>
-<summary><i>How to found your Explorers Society...</i></summary>
-<br>
-<p>When you hit 150 displays in your museum, this should activate a new dialogue option with Auryen. The dialogue option you'll want to look for is "Anything new happening?"</p>
-
-Auryen will then pitch his idea for starting a guild with you. You'll get an objective to build a guildhouse, which you should do first. Once you finish that and show it to Auryen, he will then describe a proposed charter, and give you a list of contacts to find to recruit to the guild. You'll get additional objectives to go find those contacts.
 </details>
 
 ## "How do I run Moonpath to Elsweyr?"

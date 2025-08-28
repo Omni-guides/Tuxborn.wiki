@@ -29,7 +29,7 @@ Choose whichever route appeals to you.
 <details>
 <summary><i>How to launch LOTD's overall plotline...</i></summary>
 <br>
-A general rule of thumb for Legacy of the Dragonborn is, worry less about making its quests launch, and more about playing every other aspect of the game. All the rest of the content you'll play in Tuxborn will be the primary means of acquiring things to put on display in your museum. And while LOTD does have its own quests, those quests will organically launch based on how many displays you have filled.
+<p>A general rule of thumb for Legacy of the Dragonborn is, worry less about making its quests launch, and more about playing every other aspect of the game. All the rest of the content you'll play in Tuxborn will be the primary means of acquiring things to put on display in your museum. And while LOTD does have its own quests, those quests will organically launch based on how many displays you have filled.</p>
 
 Auryen will be an initial driver of milestones you'll want to hit while running LOTD. A good table of milestones to shoot for, and how Auryen will respond to them, can be found on [his character page on the LOTD wiki](https://legacy-of-the-dragonborn.fandom.com/wiki/Auryen_Morellus).
 
@@ -87,8 +87,8 @@ More info on the various items can be found on [LOTD's wiki page for the quest](
 <details>
 <summary><i>How to found your Explorers Society...</i></summary>
 <br>
-When you hit 150 displays in your museum, this should activate a new dialogue option with Auryen. The dialogue option you'll want to look for is "Anything new happening?"
-<br>
+<p>When you hit 150 displays in your museum, this should activate a new dialogue option with Auryen. The dialogue option you'll want to look for is "Anything new happening?"</p>
+
 Auryen will then pitch his idea for starting a guild with you. You'll get an objective to build a guildhouse, which you should do first. Once you finish that and show it to Auryen, he will then describe a proposed charter, and give you a list of contacts to find to recruit to the guild. You'll get additional objectives to go find those contacts.
 </details>
 
@@ -97,7 +97,7 @@ Auryen will then pitch his idea for starting a guild with you. You'll get an obj
 <details>
 <summary><i>How to run Moonpath to Elsweyr via LOTD...</i></summary>
 <br>
-While Moonpath to Elsweyr is a separate mod in our load order, the patches we have installed for it mean it can't really be launched independently. So beginning the LOTD questline and making a bit of progress into it is a hard requirement for running Moonpath.
+<p>While Moonpath to Elsweyr is a separate mod in our load order, the patches we have installed for it mean it can't really be launched independently. So beginning the LOTD questline and making a bit of progress into it is a hard requirement for running Moonpath.</p>
 
 Additional requirements include:
 
@@ -117,7 +117,7 @@ This is a bit of a PITA if you prefer to delay running main quest stuff in your 
 <details>
 <summary><i>Overview of how to launch Shattered Legacy...</i></summary>
 <br>
-This one auto-launches once you have fulfilled the following requirements:
+<p>This one auto-launches once you have fulfilled the following requirements:</p>
 
 * At least 550 displays in your museum
 * Auryen has given you the Sword of Ancient Tongues

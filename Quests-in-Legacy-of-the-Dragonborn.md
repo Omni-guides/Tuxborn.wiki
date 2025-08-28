@@ -37,6 +37,7 @@ Overall, there are two major areas of quest content for LOTD:
 
 1. The Shattered Legacy quest line
 2. The three major expeditions you run with your Explorers Society
+3. Much Ado About Snow Elves, which ties into the three major expeditions
 
 And there are some side quests you will run as well, including:
 
@@ -44,6 +45,7 @@ And there are some side quests you will run as well, including:
 2. Night at the Museum
 3. Shadows of One's Past
 4. Moonpath to Elsweyr
+5. Path to the Heavens
 
 Lastly, there are some optional minor quests you can run, although these are definitely optional:
 
@@ -157,4 +159,32 @@ The quest will start once you encounter the NPC Byron.
 
 The Visage of the Dragonborn gear alone is worth doing this entire quest for, so put some thought into when you want to aim to do this quest in your playthrough. Because even if you don't use the gear as your final armor, it will significantly boost your ability to achieve the final armor you actually want.
 </details>
+
+## "How do I launch the Explorers Society expeditions?"
+
+<details>
+<summary><i>How to launch the Explorers Society expedition quests...</i><summary>
+<br>
+<p>There are three major expeditions you can run with your Explorers Society, as follows.</p>
+
+### The Excavation of Windcaller Pass
+
+[The Excavation of Windcaller Pass](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Excavation_of_Windcaller_Pass_(SSE)) has these requirements:
+
+* You must have completed Dragon Rising in the main Skyrim quest
+* You must have 400 displays in the museum
+* You must have completed Shadows of One's Past, and have fully staffed your guild (see above for both of these)
+
+When you meet the requirements, Professor Marassi should have a relevant dialogue option for you to take. So be sure to talk to him once you've met the listed requirements.
+
+### The Excavation of the Ruins of Rkund
+
+The second excavation quest, [The Excavation of the Ruins of Rkund](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Excavation_of_the_Ruins_of_Rkund_(SSE)), should be available 10 in-game days after you complete Windcaller Pass.
+
+### Trial of Trinimac
+
+The final excavation takes place in the [Trial of Trinimac](https://legacy-of-the-dragonborn.fandom.com/wiki/Trial_of_Trinimac) quest. Requirements to launch this are as follows:
+
+* Completing Much Ado About Snow Elves, and its followup quest, The Visage
+* Completing The Excavation of the Ruins of Rkund
 

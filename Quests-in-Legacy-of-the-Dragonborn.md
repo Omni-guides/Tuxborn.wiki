@@ -49,8 +49,9 @@ Lastly, there are some optional minor quests you can run, although these are def
 
 1. Auryen's fetch quests for random relics, once you become the Relic Hunter
 2. Research projects you can launch via the research station in the library
+3. Building the Explorers Society research outposts
 
-See below for more on these.
+See below for more on these, and also, the [[Player homes in Legacy of the Dragonborn]] page for more information about the outposts in particular.
 </details>
 
 ## "How do I launch the Tools of the Trade quest?"
@@ -81,7 +82,17 @@ The map will give you quest markers for all 16 tools covered by the quest, and a
 More info on the various items can be found on [LOTD's wiki page for the quest](https://legacy-of-the-dragonborn.fandom.com/wiki/Tools_of_the_Trade) if you don't mind the spoilers for the object locations.
 </details>
 
-## "How do I run Moonpath to Elsweyr in Legacy of the Dragonborn?"
+## "How do I start the Explorers Society guild?"
+
+<details>
+<summary><i>How to found your Explorers Society...</i></summary>
+<br>
+When you hit 150 displays in your museum, this should activate a new dialogue option with Auryen. The dialogue option you'll want to look for is "Anything new happening?"
+
+Auryen will then pitch his idea for starting a guild with you. You'll get an objective to build a guildhouse, which you should do first. Once you finish that and show it to Auryen, he will then describe a proposed charter, and give you a list of contacts to find to recruit to the guild. You'll get additional objectives to go find those contacts.
+</details>
+
+## "How do I run Moonpath to Elsweyr?"
 
 <details>
 <summary><i>How to run Moonpath to Elsweyr via LOTD...</i></summary>
@@ -101,7 +112,7 @@ The third requirement is from the unofficial patch we're using for Moonpath, wri
 This is a bit of a PITA if you prefer to delay running main quest stuff in your playthrough. But if you want the airship provided by Legacy of the Dragonborn, yeah, you'll have to at least do The Way of the Voice. There's no other way to get the Dev Aveza!
 </details>
 
-## "How do I launch the Shattered Legacy quest?"
+## "How do I launch Shattered Legacy?"
 
 <details>
 <summary><i>Overview of how to launch Shattered Legacy...</i></summary>

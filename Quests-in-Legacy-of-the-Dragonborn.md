@@ -112,6 +112,19 @@ The third requirement is from the unofficial patch we're using for Moonpath, wri
 This is a bit of a PITA if you prefer to delay running main quest stuff in your playthrough. But if you want the airship provided by Legacy of the Dragonborn, yeah, you'll have to at least do The Way of the Voice. There's no other way to get the Dev Aveza!
 </details>
 
+## "How do I launch Night at the Museum?"
+
+<details>
+<summary><i>How to launch the Night at the Museum quest...</i></summary>
+<br>
+<p>This is one of the milestone quests you'll hit as you continue to fill your museum. There are two things to look out for:</p>
+
+* You need 200 displays for Avram Shazir, the new head of the museum guards, to show up at your museum. Talk to him for some relevant initial dialogue.
+* You need 300 displays for Night at the Museum to launch.
+
+Night at the Museum will auto-launch if you meet the requirements. You'll know it's activated if you come to your museum and are greeted by a priest of Arkay when you try to enter.
+</details>
+
 ## "How do I launch Shattered Legacy?"
 
 <details>

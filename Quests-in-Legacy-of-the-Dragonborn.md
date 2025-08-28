@@ -88,7 +88,7 @@ More info on the various items can be found on [LOTD's wiki page for the quest](
 <summary><i>How to found your Explorers Society...</i></summary>
 <br>
 When you hit 150 displays in your museum, this should activate a new dialogue option with Auryen. The dialogue option you'll want to look for is "Anything new happening?"
-
+<br>
 Auryen will then pitch his idea for starting a guild with you. You'll get an objective to build a guildhouse, which you should do first. Once you finish that and show it to Auryen, he will then describe a proposed charter, and give you a list of contacts to find to recruit to the guild. You'll get additional objectives to go find those contacts.
 </details>
 

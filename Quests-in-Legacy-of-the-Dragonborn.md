@@ -24,6 +24,35 @@ Note that none of the options for this path will give you immediate access to th
 Choose whichever route appeals to you.
 </details>
 
+## "How do I launch LOTD quests once I am the museum's relic hunter?"
+
+<details>
+<summary><i>How to launch LOTD's overall plotline...</i></summary>
+<br>
+A general rule of thumb for Legacy of the Dragonborn is, worry less about making its quests launch, and more about playing every other aspect of the game. All the rest of the content you'll play in Tuxborn will be the primary means of acquiring things to put on display in your museum. And while LOTD does have its own quests, those quests will organically launch based on how many displays you have filled.
+
+Auryen will be an initial driver of milestones you'll want to hit while running LOTD. A good table of milestones to shoot for, and how Auryen will respond to them, can be found on [his character page on the LOTD wiki](https://legacy-of-the-dragonborn.fandom.com/wiki/Auryen_Morellus).
+
+Overall, there are two major areas of quest content for LOTD:
+
+1. The Shattered Legacy quest line
+2. The three major expeditions you run with your Explorers Society
+
+And there are some side quests you will run as well, including:
+
+1. Tools of the Trade, which gives you a map that will let you do a scavenger hunt to find several very useful tools
+2. Night at the Museum
+3. Shadows of One's Past
+4. Moonpath to Elsweyr
+
+Lastly, there are some optional minor quests you can run, although these are definitely optional:
+
+1. Auryen's fetch quests for random relics, once you become the Relic Hunter
+2. Research projects you can launch via the research station in the library
+
+See below for more on these.
+</details>
+
 ## "How do I launch the Tools of the Trade quest?"
 
 <details>

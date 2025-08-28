@@ -98,7 +98,7 @@ Choose whichever route appeals to you.
 ### "How can I tell if an item is displayable in the Legacy of the Dragonborn museum?"
 
 <details>
-<summary>How to tell if an item is displayable...</summary>
+<summary><i>How to tell if an item is displayable...</i></summary>
 <br>
 The best way to do that is to look for the three symbols provided by the [Curator's Companion](https://www.nexusmods.com/skyrimspecialedition/mods/38529) mod. That mod integrates with moreHUD, so that you can easily see if an item is displayable in any of the following scenarios:
 
@@ -134,18 +134,18 @@ See [the page for the Safehouse](https://legacy-of-the-dragonborn.fandom.com/wik
 
 How you get the Safehouse will depend on how you choose to start your playthrough.
 
-#### Getting the Safehouse via Relic Hunter Alternate Start
+##### Getting the Safehouse via Relic Hunter Alternate Start
 
 If you want the Safehouse right out of the gate, then you should choose the Relic Hunter Alternate Start when you make your character. To do this, choose the option on the Mara statue that has you coming to Skyrim on a ship, and choose Solitude as your destination. Once you arrive on the Solitude docks, you will get an additional prompt asking you if you're coming to Solitude as the museum's relic hunter. Tell it yes, then proceed to the Dragonborn Gallery to meet Auryen. At that point, he'll give you the key to the Safehouse.
 
-#### Getting the Safehouse via any other Alternate Start option
+##### Getting the Safehouse via any other Alternate Start option
 
 If you take any other path through Alternate Start to set up your character, but you still plan to play Legacy of the Dragonborn, Auryen will give you access to the Safehouse as soon as you have 50 displays in the museum. He will do this by sending you a courier with a letter and a key, who will find you in the first city you enter after hitting the 50 display mark. (Note: if you're in Solitude when you reach 50 displays, the courier may not show. If he doesn't, go to any other city instead.)
 
 So if you go this route, you may wish to purchase Breezehome first or the land to start building Lakeview, just so you can have a starter home while you work on the museum.
 </details>
 
-### The Dev Aveza
+#### The Dev Aveza
 
 <details>
 <summary>Overview of the Dev Aveza...</summary>
@@ -159,7 +159,7 @@ So the Dev Aveza might serve as a complement to an on-ground home base, if a hou
 
 The airship can go anywhere on the map you've already discovered, and for which there is a fast travel marker. This includes alternate worldspaces, such as Wyrmstooth, Solstheim, and Midwood. For Solstheim in particular, if you can arrange to go there prior to launching Dragonborn, do so! Because then, you'll be able to use the Dev Aveza to return to Solstheim later, and that will give you a very handy way to store loot and craft supplies until you run the plot to get Severin Manor.
 
-#### ‼️ Cautionary notes about the Dev Aveza ‼️
+##### ‼️ Cautionary notes about the Dev Aveza ‼️
 
 There are two important things you'll want to keep in mind about the airship.
 
@@ -176,7 +176,7 @@ Some known areas where this kind of issue shows up include but are not limited t
 
 This kind of issue seems more common for locations that have been changed by other mods, which LOTD may not have accounted for when setting up how the airship renders when you arrive somewhere. So you may need to do some strategic planning as to where you travel via the airship. 
 
-#### Requirements for getting the Dev Aveza
+##### Requirements for getting the Dev Aveza
 
 To get the Dev Aveza, you need to pick up a quest from Auryen to go get the Staff of Indarys. The NPC who has it is in the worldspace for Moonpath to Elsweyr, so you have to go run the entire Moonpath to Elsweyr plot. See further down the page for more on this.
 
@@ -184,7 +184,7 @@ Once you return from running Moonpath, then a few in-game days after, you will b
 
 The LOTD wiki seems to indicate that the Dev Aveza is the same airship you receive as part of the Moonpath to Elsweyr questline ([source](https://legacy-of-the-dragonborn.fandom.com/wiki/Tenmar_Forest_Hideout)), as far as its canon is concerned. However, if that's the case, there's a discrepancy of names for the ship between Moonpath and LOTD, so you may wish to just headcanon that your Khajiit contacts rename it for you when they deliver it to you in Solitude.
 
-#### How to dock the Dev Aveza
+##### How to dock the Dev Aveza
 
 If you use the Dev Aveza to return to Solitude and just travel to the markers for Solitude or the Dragonborn Gallery on your airship map, this will not make the airship dock itself behind your guildhall. There are three different known ways to put your airship back at the dock for it:
 
@@ -193,7 +193,7 @@ If you use the Dev Aveza to return to Solitude and just travel to the markers fo
 3. If you return to the museum and forgot you left the Dev Aveza someplace else, there is a means inside the Safehouse that will bring the airship home and dock it. Look on the hearth in the Safehouse's living room, immediately to the left of the plaque for Avram's sword. You should see a ship-in-a-bottle model, and if you roll your pointer over that, it'll give you an activator labeled "Reset Airship". Activating this will prompt you about whether you want to bring the airship back to dock at the Explorers Society Dock.
 </details>
 
-### Karagas' Tower
+#### Karagas' Tower
 
 <details>
 <summary>Overview of Karagas' Tower...</summary>
@@ -205,7 +205,7 @@ You need to run the entire Rkund excavation to get access to the tower. But once
 Note that the tower, unlike the Dev Aveza, does not hook into Safehouse storage. So if access to the storage is important to you, that may be a dealbreaker for using the tower as your home base all by itself. If that is not a dealbreaker for you, and if you also are a fan of Dwemer ruins and don't mind its location, you might consider it.
 </details>
 
-### The Explorer's Society outposts
+#### The Explorer's Society outposts
 
 <details>
 <summary>Overview of the Explorer's Society outposts...</summary>
@@ -221,7 +221,7 @@ Requirements to build these outposts are:
 * To build the outpost near Fort Amol, you should have a similar short delay since building the second outpost, and you must also complete the acquisition of the Gauldur Amulet.
 </details>
 
-### Rains' Shelter
+#### Rains' Shelter
 
 <details>
 <summary>Overview of Rains' Shelter...</summary>

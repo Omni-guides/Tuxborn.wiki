@@ -241,7 +241,7 @@ And while Path to the Heavens is optional, it _is_ recommended. Building this pl
 ### Late game
 
 11. Finish up anything still pending from Shattered Legacy. Recommend you do this _before_ you do the final excavation.
-12. Run Trial of Trinimac. This will be the last official LOTD content to run.
+12. Run Trial of Trinimac. This will be the last official LOTD content to run. Note: this is the point at which you'll find the cube for the planetarium which will let you get into your skill trees! So be sure to look out for that item while running this quest.
 </details>
 
 ## "What happens when I finish running LOTD content?"

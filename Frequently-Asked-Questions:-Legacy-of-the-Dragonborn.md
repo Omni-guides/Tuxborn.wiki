@@ -67,7 +67,9 @@ What you'd miss out on therefore would be LOTD-specific content, including but n
 * Additional conversation options with the modded Lydia, and Remiel
 </details>
 
-## "How do I start Legacy of the Dragonborn?"
+## Getting started in Legacy of the Dragonborn
+
+### "How do I start Legacy of the Dragonborn?"
 
 <details>
 <summary>Overview of how to start Legacy of the Dragonborn...</summary>

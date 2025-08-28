@@ -6,27 +6,29 @@ Legacy of the Dragonborn has several options available as player homes: two actu
 
 <details>
 <summary>Overview of the Safehouse...</summary>
+<br>
 <p>The Safehouse is by far the most important of the player homes available in LOTD. It's the player home space built into the Dragonborn Gallery, the main museum building added by the mod. It has a large variety of crafting stations, not only vanilla ones but additional custom ones as well. It has a very thorough storage system for many types of items, a storage system you can access from the Dev Aveza, from Rains' Shelter, from Explorer's Society outposts, and from the Stash Supplies spell. And it has a Sell Cart you can use to sell off excess loot that you don't want to have to personally haul to a merchant. It's also very customizable! In short, it's extremely worth getting.</p>
 
 See [the page for the Safehouse](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Safehouse_(SSE)) on the Legacy of the Dragonborn wiki for more information.
 
 How you get the Safehouse will depend on how you choose to start your playthrough.
 
-##### Getting the Safehouse via Relic Hunter Alternate Start
+### Getting the Safehouse via Relic Hunter Alternate Start
 
 If you want the Safehouse right out of the gate, then you should choose the Relic Hunter Alternate Start when you make your character. To do this, choose the option on the Mara statue that has you coming to Skyrim on a ship, and choose Solitude as your destination. Once you arrive on the Solitude docks, you will get an additional prompt asking you if you're coming to Solitude as the museum's relic hunter. Tell it yes, then proceed to the Dragonborn Gallery to meet Auryen. At that point, he'll give you the key to the Safehouse.
 
-##### Getting the Safehouse via any other Alternate Start option
+### Getting the Safehouse via any other Alternate Start option
 
 If you take any other path through Alternate Start to set up your character, but you still plan to play Legacy of the Dragonborn, Auryen will give you access to the Safehouse as soon as you have 50 displays in the museum. He will do this by sending you a courier with a letter and a key, who will find you in the first city you enter after hitting the 50 display mark. (Note: if you're in Solitude when you reach 50 displays, the courier may not show. If he doesn't, go to any other city instead.)
 
 So if you go this route, you may wish to purchase Breezehome first or the land to start building Lakeview, just so you can have a starter home while you work on the museum.
 </details>
 
-#### The Dev Aveza
+### The Dev Aveza
 
 <details>
 <summary>Overview of the Dev Aveza...</summary>
+<br>
 <p>This is the airship you acquire as part of the Legacy of the Dragonborn plotline, and it's likely to be where you spend a lot of your time as you travel the land throughout your playthrough. While it doesn't have all the same custom craft stations the Safehouse does, it does have its own versions of all the vanilla crafting stations.</p>
 
 There's only one safe storage chest, but given that the airship hooks into the Safehouse's on-site storage, this isn't really an issue.
@@ -37,7 +39,7 @@ So the Dev Aveza might serve as a complement to an on-ground home base, if a hou
 
 The airship can go anywhere on the map you've already discovered, and for which there is a fast travel marker. This includes alternate worldspaces, such as Wyrmstooth, Solstheim, and Midwood. For Solstheim in particular, if you can arrange to go there prior to launching Dragonborn, do so! Because then, you'll be able to use the Dev Aveza to return to Solstheim later, and that will give you a very handy way to store loot and craft supplies until you run the plot to get Severin Manor.
 
-##### ‼️ Cautionary notes about the Dev Aveza ‼️
+### ‼️ Cautionary notes about the Dev Aveza ‼️
 
 There are two important things you'll want to keep in mind about the airship.
 
@@ -54,7 +56,7 @@ Some known areas where this kind of issue shows up include but are not limited t
 
 This kind of issue seems more common for locations that have been changed by other mods, which LOTD may not have accounted for when setting up how the airship renders when you arrive somewhere. So you may need to do some strategic planning as to where you travel via the airship. 
 
-##### Requirements for getting the Dev Aveza
+### Requirements for getting the Dev Aveza
 
 To get the Dev Aveza, you need to pick up a quest from Auryen to go get the Staff of Indarys. The NPC who has it is in the worldspace for Moonpath to Elsweyr, so you have to go run the entire Moonpath to Elsweyr plot. See further down the page for more on this.
 
@@ -62,7 +64,7 @@ Once you return from running Moonpath, then a few in-game days after, you will b
 
 The LOTD wiki seems to indicate that the Dev Aveza is the same airship you receive as part of the Moonpath to Elsweyr questline ([source](https://legacy-of-the-dragonborn.fandom.com/wiki/Tenmar_Forest_Hideout)), as far as its canon is concerned. However, if that's the case, there's a discrepancy of names for the ship between Moonpath and LOTD, so you may wish to just headcanon that your Khajiit contacts rename it for you when they deliver it to you in Solitude.
 
-##### How to dock the Dev Aveza
+### How to dock the Dev Aveza
 
 If you use the Dev Aveza to return to Solitude and just travel to the markers for Solitude or the Dragonborn Gallery on your airship map, this will not make the airship dock itself behind your guildhall. There are three different known ways to put your airship back at the dock for it:
 
@@ -71,11 +73,11 @@ If you use the Dev Aveza to return to Solitude and just travel to the markers fo
 3. If you return to the museum and forgot you left the Dev Aveza someplace else, there is a means inside the Safehouse that will bring the airship home and dock it. Look on the hearth in the Safehouse's living room, immediately to the left of the plaque for Avram's sword. You should see a ship-in-a-bottle model, and if you roll your pointer over that, it'll give you an activator labeled "Reset Airship". Activating this will prompt you about whether you want to bring the airship back to dock at the Explorers Society Dock.
 </details>
 
-#### Karagas' Tower
+### Karagas' Tower
 
 <details>
 <summary>Overview of Karagas' Tower...</summary>
-
+<br>
 <a href="https://legacy-of-the-dragonborn.fandom.com/wiki/Ruins_of_Rkund_-_Karagas%27_Tower">Karagas' Tower</a> is a subset of the Ruins of Rkund. This is a vanilla location greatly expanded by Legacy of the Dragonborn, and one of the major LOTD questlines involves you doing an excavation there with your guild.
 
 You need to run the entire Rkund excavation to get access to the tower. But once you do, you can use it as a player home. You'll acquire a staff to use that will give you instant porting back to the tower if you wish, and you'll also be able to come back on the Dev Aveza.

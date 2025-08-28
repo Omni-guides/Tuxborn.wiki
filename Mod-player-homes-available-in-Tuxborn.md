@@ -28,7 +28,7 @@ Here are the player homes confirmed available in mods in the Tuxborn load order.
 
 Legacy of the Dragonborn has several options available as player homes: two actual homes, one airship, three outposts, and one very fancy tent that can serve as a miniature player home when you're traveling.
 
-Full information on these homes is on the [[Frequently Asked Questions: Legacy of the Dragonborn]] page.
+Full information on these homes is on the [[Player homes in Legacy of the Dragonborn]] page
 
 ## More on Project AHO homes
 

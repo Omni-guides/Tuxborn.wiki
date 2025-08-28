@@ -201,6 +201,20 @@ The final excavation takes place in the [Trial of Trinimac](https://legacy-of-th
 * Completing The Excavation of the Ruins of Rkund
 </details>
 
+## "How do I run Path to the Heavens?"
+
+<details>
+<summary><i>How to launch Path to the Heavens...</i></summary>
+<br>
+<p>This is a side quest you can run once you finish running the excavation at Rkund. Once you have Karagas' Tower opened up, exploring that location should eventually lead you to a Dwemer schematic. Nab this and then go show it to Madras to start this quest.</p>
+
+This quest will have multiple stages, through which Madras will ask you to gather a large quantity of Dwemer metal and scrap items, to use as part of building a planetarium inside the museum.
+
+Because of this quest, we definitely recommend you build up a stock of Dwemer metal, scrap or otherwise, any time you visit a Dwemer ruin. Do not underestimate how many Dwemer scrap items you'll need!
+
+And while Path to the Heavens is optional, it _is_ recommended. Building this planetarium will eventually unlock a way for you to get access to your skill trees to respec yourself if you want, very similar to how you can do so at the end of Dragonborn.
+</details>
+
 ## "Is there a recommended order to follow for LOTD quest content?"
 
 <details>

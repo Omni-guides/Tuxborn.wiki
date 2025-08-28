@@ -222,11 +222,12 @@ The final excavation takes place in the [Trial of Trinimac](https://legacy-of-th
 7. Once you hit 550 displays, Shattered Legacy should launch. This will be a multi-stage quest line, so you can weave this in between doing other content, too. Finish up as much of it as you can in your mid game, just because the eventual quest rewards are _very_ tasty and you'll want them before you really hit the end stages of your playthrough.
 8. Meanwhile, run the excavation at Rkund.
 9. Also run Much Ado About Snow Elves, and its followup quest, The Visage. Again, this will be a multi-stage effort.
+10. Run Path to the Heavens, which will be available once you excavate Rkund.
 
 ### Late game
 
-10. Finish up anything still pending from Shattered Legacy. Recommend you do this _before_ you do the final excavation.
-11. Run Trial of Trinimac. This will be the last official LOTD content to run.
+11. Finish up anything still pending from Shattered Legacy. Recommend you do this _before_ you do the final excavation.
+12. Run Trial of Trinimac. This will be the last official LOTD content to run.
 </details>
 
 ## "What happens when I finish running LOTD content?"

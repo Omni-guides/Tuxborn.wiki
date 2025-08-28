@@ -24,7 +24,7 @@ If you take any other path through Alternate Start to set up your character, but
 So if you go this route, you may wish to purchase Breezehome first or the land to start building Lakeview, just so you can have a starter home while you work on the museum.
 </details>
 
-### The Dev Aveza
+## The Dev Aveza
 
 <details>
 <summary>Overview of the Dev Aveza...</summary>
@@ -73,7 +73,7 @@ If you use the Dev Aveza to return to Solitude and just travel to the markers fo
 3. If you return to the museum and forgot you left the Dev Aveza someplace else, there is a means inside the Safehouse that will bring the airship home and dock it. Look on the hearth in the Safehouse's living room, immediately to the left of the plaque for Avram's sword. You should see a ship-in-a-bottle model, and if you roll your pointer over that, it'll give you an activator labeled "Reset Airship". Activating this will prompt you about whether you want to bring the airship back to dock at the Explorers Society Dock.
 </details>
 
-### Karagas' Tower
+## Karagas' Tower
 
 <details>
 <summary>Overview of Karagas' Tower...</summary>
@@ -85,10 +85,11 @@ You need to run the entire Rkund excavation to get access to the tower. But once
 Note that the tower, unlike the Dev Aveza, does not hook into Safehouse storage. So if access to the storage is important to you, that may be a dealbreaker for using the tower as your home base all by itself. If that is not a dealbreaker for you, and if you also are a fan of Dwemer ruins and don't mind its location, you might consider it.
 </details>
 
-#### The Explorer's Society outposts
+## The Explorer's Society outposts
 
 <details>
 <summary>Overview of the Explorer's Society outposts...</summary>
+<br>
 <p>Through the course of the LOTD plotline, if you trigger the correct circumstances, you can receive side quests to build outposts for your Explorer's Society. These are intended to serve as waystations where members of your guild can restock when they're in the field.</p>
 
 The three outposts are all structured the same way, and include a couple of beds as well as all critical crafting stations. Additionally, each one should come with a merchant NPC who will have access to the same inventory carried by Eriana in the main guildhouse. Since they are all very basic, you wouldn't want to use them as primary home bases. But they are excellent places to stop, sleep, and restock if you need to.
@@ -101,10 +102,11 @@ Requirements to build these outposts are:
 * To build the outpost near Fort Amol, you should have a similar short delay since building the second outpost, and you must also complete the acquisition of the Gauldur Amulet.
 </details>
 
-#### Rains' Shelter
+## Rains' Shelter
 
 <details>
 <summary>Overview of Rains' Shelter...</summary>
+<br>
 <p>This is a player home only in the very loosest sense of the term, because it's not actually a house, it's a tent. But it's a tent that comes very well equipped--and it does hook into Safehouse storage.</p>
 
 You can acquire this tent as part of running the Legacy of the Dragonborn quest Tools of the Trade. (See further down the page for more on this quest.) Acquiring the shelter ASAP is highly recommended, as the Tuxborn load order does not include a camping mod, and Rains' Shelter is definitely superior to the Camping functionality included in the AE. Since Rains' Shelter is its own tiny worldspace you port into when you use the Shelter from your inventory, you can use it anywhere. Including places you can't put AE campsites!

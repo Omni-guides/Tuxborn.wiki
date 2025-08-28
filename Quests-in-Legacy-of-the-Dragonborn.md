@@ -4,6 +4,7 @@ This page covers the topic of how to get started in various quests for Legacy of
 
 <details>
 <summary><i>Overview of how to start Legacy of the Dragonborn...</i></summary>
+<br>
 <p>You have a few options for this.</p>
 
 ### Relic Hunter start

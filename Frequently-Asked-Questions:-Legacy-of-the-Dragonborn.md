@@ -6,7 +6,7 @@ This page is the overview of everything you need to know about Legacy of the Dra
 
 <details>
 <summary>Overview of what LOTD is about...</summary>
-<p>&nbsp;</p>
+<br>
 Legacy of the Dragonborn adds a museum to Solitude, and has the following notable features:
 
 * A museum to Solitude that you can use to display your loot and artifacts acquired through the course of your playthrough, including places to display items from several of the other mods in our load order

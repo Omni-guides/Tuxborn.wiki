@@ -5,7 +5,7 @@ This page is the overview of everything you need to know about Legacy of the Dra
 ### "I've never run Legacy of the Dragonborn before. What's this mod about?"
 
 <details>
-<summary>Overview of what LOTD is about...</summary>
+<summary><i>Overview of what LOTD is about...</i></summary>
 <br>
 Legacy of the Dragonborn adds a museum to Solitude, and has the following notable features:
 

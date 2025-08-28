@@ -55,7 +55,7 @@ In the meantime, try one or more of these suggested workarounds if you start see
 ### "Do I have to run Legacy of the Dragonborn in Tuxborn? What will I miss if I don't?"
 
 <details>
-<summary>What you'd miss by not running LOTD...</summary>
+<summary><i>What you'd miss by not running LOTD...</i></summary>
 <br>
 LOTD is a core feature of our modpack, but it is not required. If you don't take direct steps to launch Legacy of the Dragonborn yourself (such as via the Relic Hunter Alternate Start), Auryen, the museum curator, will send you a letter inviting you to contact him if you sell any item displayable at the museum to any merchant. You are, however, free to ignore this if you don't want to play the mod.
 
@@ -75,7 +75,7 @@ What you'd miss out on therefore would be LOTD-specific content, including but n
 ### "How do I start Legacy of the Dragonborn?"
 
 <details>
-<summary>Overview of how to start Legacy of the Dragonborn...</summary>
+<summary><i>Overview of how to start Legacy of the Dragonborn...</i></summary>
 <p>You have a few options for this.</p>
 
 #### Relic Hunter start
@@ -116,11 +116,15 @@ As described on the Curator's Companion page linked here, there are three main t
 One caveat for this is that the Curator's Companion mod is known to be a little flaky when tracking items that have known variants, such as the backpacks from the Anniversary Edition. See below for more info on this.
 </details>
 
-## "What player homes are available in Legacy of the Dragonborn?"
+## Legacy of the Dragonborn content
 
+### "What player homes are available in Legacy of the Dragonborn?"
+
+<details>
+<summary><i>Overview of player homes available in LOTD...</i></summary>
 Legacy of the Dragonborn has several options available as player homes: two actual homes, one airship, three outposts, and one very fancy tent that can serve as a miniature player home when you're traveling.
 
-### The Safehouse
+#### The Safehouse
 
 <details>
 <summary>Overview of the Safehouse...</summary>
@@ -228,6 +232,7 @@ You can acquire this tent as part of running the Legacy of the Dragonborn quest 
 **Important note: Rains' Shelter exists in the world even prior to you signing on with the museum, so if you know where to look, it's possible to pick it up and use it even before you begin Legacy of the Dragonborn. However, for RP purposes, this is counter to the intention of the Tools of the Trade quest, a scavenger hunt to find various useful items that are all dedicated to contributors to Legacy of the Dragonborn. So players should decide for themselves if it's more important to get the shelter ASAP, or to preserve the RP of the scavenger hunt. With that in mind, we will not document its location here, in the name of preserving a bit of a sense of surprise and exploration, and to avoid spoilers. We will, however, note that if you don't know where to look, Kamahl's Map will give you quest markers.**
 
 **Also, similarly to turning on the Stash Supplies spell in the LOTD settings, Rains' Shelter gives you access to the Safehouse storage even if you don't have the Safehouse yet. Players should be cautious in taking advantage of this. Any weapons, armor, jewelry, or clothing you stash this way will not be available to you until you actually acquire the Safehouse. So if you have an item in any of these categories that you wish to sell, temper, or enchant so that you can use it, do not stash it until you do so.**
+</details>
 </details>
 
 ## "How do I run Moonpath to Elsweyr in Legacy of the Dragonborn?"

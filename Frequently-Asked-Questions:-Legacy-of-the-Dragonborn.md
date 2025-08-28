@@ -21,7 +21,8 @@ Legacy of the Dragonborn adds a museum to Solitude, and has the following notabl
 ### "I want to run Legacy of the Dragonborn, but I'm concerned about its performance. How does it perform in Tuxborn?"
 
 <details>
-<summary>What you need to know about LOTD performance, especially if you play on Steam Deck...</summary>
+<summary><i>What you need to know about LOTD performance, especially if you play on Steam Deck...</i></summary>
+<br>
 Legacy of the Dragonborn performance is a top goal of this modpack, and we have curated the load order with that goal explicitly in mind. It should perform well on all of our supported platforms, especially the Steam Deck. As part of our first formal release, we playtested LOTD up through 300 displays in the museum, and running the Night At the Museum quest. We're reasonably confident of its stability.
 
 So don't be afraid to give it a try! But also, if you do run into performance issues, please inform us, so that we can work to address them for a future release.
@@ -55,6 +56,7 @@ In the meantime, try one or more of these suggested workarounds if you start see
 
 <details>
 <summary>What you'd miss by not running LOTD...</summary>
+<br>
 LOTD is a core feature of our modpack, but it is not required. If you don't take direct steps to launch Legacy of the Dragonborn yourself (such as via the Relic Hunter Alternate Start), Auryen, the museum curator, will send you a letter inviting you to contact him if you sell any item displayable at the museum to any merchant. You are, however, free to ignore this if you don't want to play the mod.
 
 LOTD is almost entirely self-contained, plot-wise. So it won't impact any other mod content in the load order, or vanilla Skyrim content, if you don't play it.
@@ -76,12 +78,12 @@ What you'd miss out on therefore would be LOTD-specific content, including but n
 <summary>Overview of how to start Legacy of the Dragonborn...</summary>
 <p>You have a few options for this.</p>
 
-### Relic Hunter start
+#### Relic Hunter start
 If you want to do the Relic Hunter start, when you create your character, choose the option that has you arriving in Solitude by ship. Once you exit the starting cell and you arrive on the docks at Solitude, the very first thing you should see is a dialog box asking if you're arriving in Solitude as the relic hunter for the museum. Tell it yes. Then go to the museum, talk to Auryen, and get his initial tour. This will also get you instant access to the Safehouse, and a small quest from Auryen to get him three artifacts to get started. This small quest will give you an excuse to swing by Helgen and get the main quest underway, as well.
 
 Note: you are not actually expected to get the relic in Helgen! Because of course Helgen gets torched by Alduin as soon as you show up. This is just LOTD giving you an in-character excuse to go there and kick off the main quest.
 
-### Non-Relic Hunter start
+#### Non-Relic Hunter start
 If you do not want to run the Relic Hunter start, then any of these methods will work:
 
 * You should see notices from Auryen available in inns, typically at the counter where the innkeeper will be, labeled "Seeking treasure hunters". You can pick up one of these notices to get the pointer to go talk to Auryen.

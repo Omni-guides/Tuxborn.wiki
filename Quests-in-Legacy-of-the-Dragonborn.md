@@ -24,6 +24,34 @@ Note that none of the options for this path will give you immediate access to th
 Choose whichever route appeals to you.
 </details>
 
+## "How do I launch the Tools of the Trade quest?"
+
+<details>
+<summary><i>Overview of Tools of the Trade...</i></summary>
+<br>
+<p>This is a side quest in Legacy of the Dragonborn that can get you access to a whole bunch of tasty useful tools, which are all special Easter eggs that are tributes to various contributors to the mod. Note that the quest is not required to find the items; you do not need to launch it if you already know where to look for them.</p>
+
+However, since Tools of the Trade basically is a scavenger hunt, players not already familiar with it are encouraged to run it at least once to have the RP experience. I will not be calling out the specific locations to look here, to preserve a bit of surprise.
+
+The requirements to launch this quest are:
+
+1. Launch Legacy of the Dragonborn and sign on with Auryen as his relic hunter
+2. Build the Explorer's Society guildhall, which you can do by talking to Auryen once you have 150 displays in your museum
+3. Recruit at minimum Professor Marassi for your guild
+4. Look for Kamahl's Map to spawn on the upper floor of the guildhall
+5. Use the map to start the quest
+
+LOTD's wiki says that you need to recruit all five members of the guild, but in actual practice, all five of them do not appear to actually be required. The map should spawn even if you've only recruited Professor Marassi. (It may also spawn if you recruit any other member, but if you recruit anyone else and the map doesn't show up yet, go find Professor Marassi next.)
+
+The map will give you quest markers for all 16 tools covered by the quest, and a few of them in particular are highly recommended:
+
+* Rains' Shelter - portable mini-home you can use as a tent, and which also hooks into the Safehouse storage. See above for more on Rains' Shelter
+* Deano's Bag - green backpack which gives you +200 to carry weight, very useful if you're a loot goblin
+* Picky's Beacon and Picky's Resonator - these two items will allow you to actually remote control the Dev Aveza and bring it to you, but you have to go to Solstheim to get both of them
+
+More info on the various items can be found on [LOTD's wiki page for the quest](https://legacy-of-the-dragonborn.fandom.com/wiki/Tools_of_the_Trade) if you don't mind the spoilers for the object locations.
+</details>
+
 ## "How do I run Moonpath to Elsweyr in Legacy of the Dragonborn?"
 
 <details>
@@ -43,3 +71,28 @@ The third requirement is from the unofficial patch we're using for Moonpath, wri
 
 This is a bit of a PITA if you prefer to delay running main quest stuff in your playthrough. But if you want the airship provided by Legacy of the Dragonborn, yeah, you'll have to at least do The Way of the Voice. There's no other way to get the Dev Aveza!
 </details>
+
+## "How do I launch the Shattered Legacy quest?"
+
+<details>
+<summary><i>Overview of how to launch Shattered Legacy...</i></summary>
+<br>
+This one auto-launches once you have fulfilled the following requirements:
+
+* At least 550 displays in your museum
+* Auryen has given you the Sword of Ancient Tongues
+* You've finished The Way of the Voice
+* You've finished the LOTD quest Shadows of One's Past
+
+The quest will start once you encounter the NPC Byron.
+
+[Shattered Legacy](https://legacy-of-the-dragonborn.fandom.com/wiki/Shattered_Legacy_(SSE)) is a major part of LOTD's content, and should be a considered mid-to-late-game quest. It'll take you a while to work through all of the necessary parts of it before you finally finish it off, but doing it sooner rather than later is recommended. Shattered Legacy does have several significant quest rewards that you may well want for the latter stages of your playthrough. These include but are not limited to:
+
+* The full set of [Visage of the Dragonborn](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Visage_of_the_Dragonborn_(SSE)) gear
+* Access to the Dragonsoul Forge
+* Use of the Ayleid Waystone, which will be useful later to give you access to the Ayleid Crossroads
+* Access to Sancre Tor, which will in turn get you access to several significant relics, not only for the ones directly related to this plot, but also the Bow of Shadows
+
+The Visage of the Dragonborn gear alone is worth doing this entire quest for, so put some thought into when you want to aim to do this quest in your playthrough. Because even if you don't use the gear as your final armor, it will significantly boost your ability to achieve the final armor you actually want.
+</details>
+

@@ -38,7 +38,7 @@ These pages cover general help topics, for known issues in Tuxborn as well as qu
 
 ## Content and quests
 
-These pages cover some topicrs of interest for once your playthrough has started.
+These pages cover some topics of interest for once your playthrough has started.
 
 * [[Additional player resources]]
 * [[Armor and weapons available in Tuxborn]]

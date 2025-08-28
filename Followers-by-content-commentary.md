@@ -29,6 +29,7 @@ Here's the breakdown on which followers can respond to content in the original S
 |            | Lucien | Highly reactive to main quest events, including your becoming thane in Whiterun, as well as your first few dragon fights with him as your follower. He also has very strong reactions once you get to the point of meeting Paarthurnax, and acquiring the Elder Scroll. |
 |            | Lydia | Will have critical reactions to all checkpoints of the main quest, as this version of Lydia is scripted to respond to all of them, and your interactions with her will progress as a result. |
 |            | Xelzaz | Highly reactive to main quest, and very interested in your progression as Dragonborn. |
+| Meeko | Remiel | If you get Meeko, and Remiel is your follower, she will have several charming Meeko-specific lines. |
 | The Blessings of Nature | Lucien | Lucien will have different reactions to the ending of this quest, depending on how you choose to play it. |
 |                         | Lydia | Lydia will likewise have different reactions to this quest's end, depending on how you play it. |
 | The House of Horrors | Gore | Gore will actively freak out at you about Molag Bal, if he's with you when you run this quest. |

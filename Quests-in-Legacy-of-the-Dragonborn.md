@@ -187,4 +187,4 @@ The final excavation takes place in the [Trial of Trinimac](https://legacy-of-th
 
 * Completing Much Ado About Snow Elves, and its followup quest, The Visage
 * Completing The Excavation of the Ruins of Rkund
-
+</details>

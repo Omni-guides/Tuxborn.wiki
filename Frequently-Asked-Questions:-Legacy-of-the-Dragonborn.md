@@ -1,5 +1,11 @@
-## "I've never run Legacy of the Dragonborn before. What's this mod about?"
+This page is the overview of everything you need to know about Legacy of the Dragonborn. There's a _lot_ to know, so we put major topics under expandable sections!
 
+## General
+
+### "I've never run Legacy of the Dragonborn before. What's this mod about?"
+
+<details>
+<summary>Overview of what LOTD is about...>
 Legacy of the Dragonborn adds a museum to Solitude, and has the following notable features:
 
 * A museum to Solitude that you can use to display your loot and artifacts acquired through the course of your playthrough, including places to display items from several of the other mods in our load order
@@ -9,26 +15,25 @@ Legacy of the Dragonborn adds a museum to Solitude, and has the following notabl
 * Bundling with Moonpath to Elsweyr
 * An airship, the Dev Aveza, which you'll receive after running Moonpath to Elsweyr
 * A wide variety of artifacts brought in from previous Elder Scrolls games
+</details>
 
-## "I want to run Legacy of the Dragonborn, but I'm concerned about its performance. How does it perform in Tuxborn?"
+### "I want to run Legacy of the Dragonborn, but I'm concerned about its performance. How does it perform in Tuxborn?"
 
+<details>
+<summary>What you need to know about LOTD performance, especially if you play on Steam Deck...</summary>
 Legacy of the Dragonborn performance is a top goal of this modpack, and we have curated the load order with that goal explicitly in mind. It should perform well on all of our supported platforms, especially the Steam Deck. As part of our first formal release, we playtested LOTD up through 300 displays in the museum, and running the Night At the Museum quest. We're reasonably confident of its stability.
 
 So don't be afraid to give it a try! But also, if you do run into performance issues, please inform us, so that we can work to address them for a future release.
 
-### Which profile Steam Deck players should use to play LOTD
-
-For best Legacy of the Dragonborn performance, we recommend that Deck players choose the Tuxborn - Deck or TuxBFCO - Deck profiles.
+If you are a Steam Deck player, for best Legacy of the Dragonborn performance, we recommend that you choose the Tuxborn - Deck or TuxBFCO - Deck profiles.
 
 You can _try_ to use the Tuxborn - Handheld or TuxBFCO - Handheld profiles, but you would be at risk of replicating the earlier performance problems if you do so. If and _only_ if you're considering playing the same save on your computer _and_ your Steam Deck, then you could consider using the Handheld profile on your device, since it's compatible with the Desktop profiles and the Deck profiles are not.
 
 However, if you do that, we suggest that you restrict all action at the museum (and if you want to be extra cautious, action inside any building in Solitude) to your computer. Outside of Solitude, performance should be normal on the Deck.
 
-### Steps to take if you're seeing performance issues on the Deck in LOTD
+Once pass the 400-500 range for display count, you may see signs of some smaller performance issues inside the museum. We don't know yet if this is a matter of Tuxborn needing more work in this area, possible changes introduced by the latest SteamOS update, or maybe both. Players who see this consistently, please report this to the #txbn-support channel, so that Ouroboros and Omni can track the issue and start working out the scope of the problem. 
 
-Some players are starting to see signs of performance issues surfacing on the Deck, even with the Deck profiles, with a display count in the 400-500 range. We don't know yet if this is a matter of Tuxborn needing more work in this area, possible changes introduced by the latest SteamOS update, or maybe both. Players who see this consistently, do please report this to the #txbn-support channel, so that Ouroboros and Omni can track the issue and start working out the scope of the problem. 
-
-In the meantime, Deck players may also wish to try one or more of these suggested workarounds if you start seeing performance issues in your museum:
+In the meantime, try one or more of these suggested workarounds if you start seeing performance issues in your museum:
 
 1. Try to structure any given play session so that you do museum business first thing. The museum does seem to perform worse after you do a long session of adventuring.
 2. Similarly, consider cutting down the average length of your play session. If you've been playing for three hours or so, you might want to save and come back again later.
@@ -43,9 +48,12 @@ In the meantime, Deck players may also wish to try one or more of these suggeste
 5. If you start to see issues in the Safehouse in particular, consider avoiding loading up the Sell Cart with too much at once, as that's one of the big performance hits.
 6. Minimize the amount of food you store in the Safehouse, since the dining room and kitchen have dynamic displays that update depending on what food you have in storage.
 7. The smelter in the crafting room has a switch you can toggle on that shows an actual fire. Recommend leaving this off if your Safehouse starts being cranky. Ditto for the lights and fireplace.
+</details>
 
-## "Do I have to run Legacy of the Dragonborn in Tuxborn? What will I miss if I don't?"
+### "Do I have to run Legacy of the Dragonborn in Tuxborn? What will I miss if I don't?"
 
+<details>
+<summary>What you'd miss by not running LOTD...</summary>
 LOTD is a core feature of our modpack, but it is not required. If you don't take direct steps to launch Legacy of the Dragonborn yourself (such as via the Relic Hunter Alternate Start), Auryen, the museum curator, will send you a letter inviting you to contact him if you sell any item displayable at the museum to any merchant. You are, however, free to ignore this if you don't want to play the mod.
 
 LOTD is almost entirely self-contained, plot-wise. So it won't impact any other mod content in the load order, or vanilla Skyrim content, if you don't play it.
@@ -57,6 +65,7 @@ What you'd miss out on therefore would be LOTD-specific content, including but n
 * Access to the LOTD Achievements system, which is one of the few means in Tuxborn by which you can get additional perk and/or attribute points
 * Several unique items available only as LOTD Achievement rewards
 * Additional conversation options with the modded Lydia, and Remiel
+</details>
 
 ## "How do I start Legacy of the Dragonborn?"
 

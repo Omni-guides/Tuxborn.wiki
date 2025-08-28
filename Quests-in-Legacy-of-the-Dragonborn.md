@@ -163,7 +163,7 @@ The Visage of the Dragonborn gear alone is worth doing this entire quest for, so
 ## "How do I launch the Explorers Society expeditions?"
 
 <details>
-<summary><i>How to launch the Explorers Society expedition quests...</i><summary>
+<summary><i>How to launch the Explorers Society expedition quests...</i></summary>
 <br>
 <p>There are three major expeditions you can run with your Explorers Society, as follows.</p>
 

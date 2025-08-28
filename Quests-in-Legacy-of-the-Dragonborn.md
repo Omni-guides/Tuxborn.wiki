@@ -188,3 +188,31 @@ The final excavation takes place in the [Trial of Trinimac](https://legacy-of-th
 * Completing Much Ado About Snow Elves, and its followup quest, The Visage
 * Completing The Excavation of the Ruins of Rkund
 </details>
+
+## "Is there a recommended order to follow for LOTD quest content?"
+
+<details>
+<summary>What we recommend for LOTD quest order...</summary>
+<br>
+<p>Initially, LOTD structures its quest content around how many displays you have in the museum, as noted above. But once you hit the last milestone for display counts (550 displays), where Shattered Legacy launches, everything after that does have a logical narrative order. So with both of these things in mind, here is what we recommend you do as a rough guide to playing LOTD content:</p>
+
+### Early game
+
+1. Get set up as the museum relic hunter.
+2. Do Auryen's initial three fetch quests.
+3. Build up your displays through the course of your normal play. Look for displayable items as you play other content, and also, keep in mind that you can fill a bunch of displays just by crafting regular armor and weapons at forges.
+4. As you hit display count milestones, run the resulting quests. Weave these in between doing other content in the modpack as you like.
+5. Do the excavation at Windcaller Pass. 
+6. At some point, whenever your gameplay normally takes you to Markarth, run the quest The Lost Expedition, which has you explore Nchuand-Zel. This is a requirement for running Much Ado About Snow Elves, later. And if you want to run Remiel as a follower, you'll need to go into Nchuand-Zel with her regardless, so that's a real good opportunity to do this.
+
+### Mid game
+
+7. Once you hit 550 displays, Shattered Legacy should launch. This will be a multi-stage quest line, so you can weave this in between doing other content, too. Finish up as much of it as you can in your mid game, just because the eventual quest rewards are _very_ tasty and you'll want them before you really hit the end stages of your playthrough.
+8. Meanwhile, run the excavation at Rkund.
+9. Also run Much Ado About Snow Elves, and its followup quest, The Visage. Again, this will be a multi-stage effort.
+
+### Late game
+
+10. Finish up anything still pending from Shattered Legacy. Recommend you do this _before_ you do the final excavation.
+11. Run Trial of Trinimac. This will be the last official LOTD content to run.
+</details>

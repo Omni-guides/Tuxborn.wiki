@@ -5,7 +5,7 @@ Legacy of the Dragonborn has several options available as player homes: two actu
 ## The Safehouse
 
 <details>
-<summary>Overview of the Safehouse...</summary>
+<summary><i>Overview of the Safehouse...</i></summary>
 <br>
 <p>The Safehouse is by far the most important of the player homes available in LOTD. It's the player home space built into the Dragonborn Gallery, the main museum building added by the mod. It has a large variety of crafting stations, not only vanilla ones but additional custom ones as well. It has a very thorough storage system for many types of items, a storage system you can access from the Dev Aveza, from Rains' Shelter, from Explorer's Society outposts, and from the Stash Supplies spell. And it has a Sell Cart you can use to sell off excess loot that you don't want to have to personally haul to a merchant. It's also very customizable! In short, it's extremely worth getting.</p>
 
@@ -27,7 +27,7 @@ So if you go this route, you may wish to purchase Breezehome first or the land t
 ## The Dev Aveza
 
 <details>
-<summary>Overview of the Dev Aveza...</summary>
+<summary><i>Overview of the Dev Aveza...</i></summary>
 <br>
 <p>This is the airship you acquire as part of the Legacy of the Dragonborn plotline, and it's likely to be where you spend a lot of your time as you travel the land throughout your playthrough. While it doesn't have all the same custom craft stations the Safehouse does, it does have its own versions of all the vanilla crafting stations.</p>
 
@@ -76,7 +76,7 @@ If you use the Dev Aveza to return to Solitude and just travel to the markers fo
 ## Karagas' Tower
 
 <details>
-<summary>Overview of Karagas' Tower...</summary>
+<summary><i>Overview of Karagas' Tower...</i></summary>
 <br>
 <a href="https://legacy-of-the-dragonborn.fandom.com/wiki/Ruins_of_Rkund_-_Karagas%27_Tower">Karagas' Tower</a> is a subset of the Ruins of Rkund. This is a vanilla location greatly expanded by Legacy of the Dragonborn, and one of the major LOTD questlines involves you doing an excavation there with your guild.
 
@@ -88,7 +88,7 @@ Note that the tower, unlike the Dev Aveza, does not hook into Safehouse storage.
 ## The Explorer's Society outposts
 
 <details>
-<summary>Overview of the Explorer's Society outposts...</summary>
+<summary><i>Overview of the Explorer's Society outposts...</i></summary>
 <br>
 <p>Through the course of the LOTD plotline, if you trigger the correct circumstances, you can receive side quests to build outposts for your Explorer's Society. These are intended to serve as waystations where members of your guild can restock when they're in the field.</p>
 
@@ -105,7 +105,7 @@ Requirements to build these outposts are:
 ## Rains' Shelter
 
 <details>
-<summary>Overview of Rains' Shelter...</summary>
+<summary><i>Overview of Rains' Shelter...</i></summary>
 <br>
 <p>This is a player home only in the very loosest sense of the term, because it's not actually a house, it's a tent. But it's a tent that comes very well equipped--and it does hook into Safehouse storage.</p>
 

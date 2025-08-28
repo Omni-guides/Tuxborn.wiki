@@ -192,7 +192,7 @@ The final excavation takes place in the [Trial of Trinimac](https://legacy-of-th
 ## "Is there a recommended order to follow for LOTD quest content?"
 
 <details>
-<summary>What we recommend for LOTD quest order...</summary>
+<summary><i>What we recommend for LOTD quest order...</i></summary>
 <br>
 <p>Initially, LOTD structures its quest content around how many displays you have in the museum, as noted above. But once you hit the last milestone for display counts (550 displays), where Shattered Legacy launches, everything after that does have a logical narrative order. So with both of these things in mind, here is what we recommend you do as a rough guide to playing LOTD content:</p>
 

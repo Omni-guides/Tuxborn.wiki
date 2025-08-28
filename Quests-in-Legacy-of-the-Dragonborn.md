@@ -216,3 +216,13 @@ The final excavation takes place in the [Trial of Trinimac](https://legacy-of-th
 10. Finish up anything still pending from Shattered Legacy. Recommend you do this _before_ you do the final excavation.
 11. Run Trial of Trinimac. This will be the last official LOTD content to run.
 </details>
+
+## "What happens when I finish running LOTD content?"
+
+<details>
+<summary><i>What happens with LOTD at that point...</i></summary>
+<br>
+<p>Once you finish running Trial of Trinimac, you'll get some end-game credits and a little cutscene. That's the official end of LOTD's storyline.</p>
+
+However, you can of course keep filling your museum, if you haven't finished filling it yet! You can keep putting displays in for as long as you like.
+</details>

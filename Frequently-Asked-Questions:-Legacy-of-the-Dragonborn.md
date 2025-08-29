@@ -97,6 +97,10 @@ But still, they are an option to consider. Each of their pages on the LOTD wiki 
 At least a couple of these NPCs (Eriana, Latoria) are listed on the LOTD wiki as leveling with the player, as well, without a specified level cap.
 
 **BE ADVISED**: the linked pages here for Marassi and Kyre _do contain major spoilers for the overall Legacy plot_. Do NOT scroll down too far on their pages if you want to avoid those spoilers. Fortunately, you don't need to to see the info about using them as followers.
+
+In addition to the five members of the Explorers Society, once you have 350 displays, [Marcus Flynn](https://legacy-of-the-dragonborn.fandom.com/wiki/Marcus_Flynn) will spawn as one of the museum patrons. After you speak with him, you may randomly encounter him in a dungeon later, at which point he'll offer to join forces with you. If you take him up on it, he will then be available as a follower later.
+
+He is fixed at level 25, so he would most likely be useful as an early game follower.
 </details>
 
 ## "I want to make a replica of something, but the replica recipe doesn't show up at the station!"

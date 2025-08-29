@@ -72,6 +72,7 @@ The following mods impact Anniversary Edition content.
 | Creation name | LOTD impact |
 | --- | --- |
 | Bow of Shadows | The weapon you get from running the quest In the Shadows, where you save Jarl Balgruuf from assassination, is renamed the Bow of Obfuscation. This is because LOTD has the Bow of Shadows as an obtainable relic in its own content. |
+| Divine Crusader | LOTD alters the quest Relics of the Crusader, turning acquisition of those armor sets into a scavenger hunt. NOTE: Knight of the North alters that same quest, but LOTD's version and Knight of the North's version are supposed to co-exist in our load order, and you should be able to follow either path to find the items. |
 
 ## Notes
 1. Legacy of the Dragonborn _also_ changes the Lord's Mail AE quest. It swaps out the item you'd normally get via the AE quest with [Minor Lord's Mail](https://legacy-of-the-dragonborn.fandom.com/wiki/Minor_Lord%27s_Mail). Since both Morihaus' Refuge and LOTD impact the same quest, we will document here what actual item you get when running Morihaus' Refuge when that is confirmed.

@@ -33,6 +33,7 @@ This table covers faction questlines and what mods alter them.
 | Faction | Mod | Impact |
 | --- | --- | --- |
 | College of Winterhold | [College of Winterhold - Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/66666) | Adds seven lesson quests you must complete before you can go to Saarthal in the College of Winterhold's main quest. |
+| | [Finding Velekh Sain](https://www.nexusmods.com/skyrimspecialedition/mods/19815) | Adds additional content regarding the gauntlet you can find down in the Midden, and also the four missing apprentices you learn about from Phinis Gestor. |
 | | [The Tools of Kagrenac](https://www.nexusmods.com/skyrimspecialedition/mods/14168) | Alters the side quest Arniel's Endeavor. You will get a corrupted form of Keening, and will need to get the final form by running The Tools of Kagrenac. |
 | Companions | [Canis Hysteria](https://www.nexusmods.com/skyrimspecialedition/mods/52397) | New dialogue in the Companions quest line to account for if you're already a werewolf when you join. |
 | Dark Brotherhood | [Innocence Lost - Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/80974) | Provides additional ways you can take out Grelod the Kind, for a variety of play styles. |

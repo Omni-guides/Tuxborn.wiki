@@ -5,7 +5,13 @@ This page covers questions on the topic of how to display items in the Dragonbor
 <details>
 <summary><i>How to tell if an item is displayable...</i></summary>
 <br>
-The best way to do that is to look for the three symbols provided by the [Curator's Companion](https://www.nexusmods.com/skyrimspecialedition/mods/38529) mod. That mod integrates with moreHUD, so that you can easily see if an item is displayable in any of the following scenarios:
+<p>Our load order handles this by three symbols, provided via these mods working together:</p>
+
+* [The Curator's Companion](https://www.nexusmods.com/skyrimspecialedition/mods/38529)
+* [moreHUD](https://www.nexusmods.com/skyrimspecialedition/mods/12688)
+* [moreHUD Inventory Edition](https://www.nexusmods.com/skyrimspecialedition/mods/18619)
+
+These three mods should make the symbols visible in these scenarios:
 
 * The item is in your inventory
 * You're viewing items in a chest, a dead body you're looting, or any other type of container

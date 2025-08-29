@@ -17,6 +17,7 @@ This covers vanilla Skyrim side quests, including the ones for Daedric artifacts
 
 | Side quest | Mod | Impact |
 | --- | --- | --- |
+| Boethian's Calling | [Boethiah's Calling - Alternate Questline](https://www.nexusmods.com/skyrimspecialedition/mods/121499) | Adds a new quest which ties into the main Boethiah quest, and gives you an alternate route by which you can acquire the Ebony Mail without having to sacrifice a loyal friend. |
 | Caught Red Handed | [Caught Red Handed - Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/65708) | Changes the side quest in Riften where you discover way too much information about how Haelga likes to spend her time, and allows for alternate outcomes. |
 | Infiltration | [Infiltration - Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/114054) | An expansion of the local quest you can run at Treva's Watch in the Rift. |
 | No One Escapes Cidhna Mine | [Blood and Silver - Cidhna Mine Expanded](https://www.nexusmods.com/skyrimspecialedition/mods/20269) | Considerable expansion of Cidhna Mine, four recruitable followers, and significantly expanded options for how to break out of the place. |
@@ -24,11 +25,12 @@ This covers vanilla Skyrim side quests, including the ones for Daedric artifacts
 | The Heart of Dibella | [The Heart of Dibella - Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/94863) | Provides an alternate means to start this quest, as well as a general expansion of it. |
 | The House of Horrors | [House of Horrors - Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/57285) | Restructures the quest to allow for you to complete it without killing Vigilant Tyranus, if you're running a good guy playthrough. |
 | The Only Cure | [The Only Cure - Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/57683) | Expands the Peryite quest, by which you can get the shield Spellbreaker. |
+| The Taste of Death | [The Taste of Death - Quest Addon](https://www.nexusmods.com/skyrimspecialedition/mods/123173) | Adds a way to destroy the cult of Namira without having to miss out on acquiring the ring.
 | The Whispering Door | [The Whispering Door - Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/76606) | Expansion of Mephala's Daedric quest, for the Ebony Blade. |
 
 ## Factions
 
-This table covers faction questlines and what mods alter them.
+This table covers faction questlines (both main stories and faction-related side quests), and what mods alter them.
 
 | Faction | Mod | Impact |
 | --- | --- | --- |

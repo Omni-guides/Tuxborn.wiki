@@ -70,7 +70,9 @@ What you'd miss out on therefore would be LOTD-specific content, including but n
 * Additional conversation options with the modded Lydia, and Remiel
 </details>
 
-## Getting started in Legacy of the Dragonborn
+## Quest content in Legacy of the Dragonborn
+
+Please see the [[Quests in Legacy of the Dragonborn]] page for an overview of the mod's major and minor quest content, including how to launch LOTD in general.
 
 ### "How can I tell if an item is displayable in the Legacy of the Dragonborn museum?"
 

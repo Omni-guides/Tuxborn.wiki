@@ -2,7 +2,7 @@ This page is to give an overview of what parts of base game Skyrim quests are im
 
 ## Main quest
 
-These mods directly impact the main quest.
+These mods impact the main quest.
 
 | Main quest stage | Mod | Impact |
 | --- | --- | --- |

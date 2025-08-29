@@ -14,7 +14,7 @@ Tuxborn in general overhauls NPC appearances all over the place, so just about e
 
 ### Changes to the Face Sculptor
 
-While she is not part of the Dawnguard storyline, the Face Sculptor in the Ragged Flagon was added to the game by Dawnguard, so we're documenting this here: the mod [Face Sculptor Expanded](https://www.nexusmods.com/skyrimspecialedition/mods/110116) gives this character a bit more to do:
+While she is not part of the Dawnguard storyline, the Face Sculptor in the Ragged Flagon was added to the game by Dawnguard, so we're documenting this here. The mod [Face Sculptor Expanded](https://www.nexusmods.com/skyrimspecialedition/mods/110116) gives this character a bit more to do:
 
 * She now has two tiers of service she can give you, depending on whether you want her to arrange for any active bounties to be removed (on the grounds that the guards won't recognize your new appearance)
 * She will get up and move around the Flagon, and interact with other NPCs

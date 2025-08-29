@@ -24,7 +24,8 @@ This table covers faction questlines and what mods alter them.
 | College of Winterhold | [College of Winterhold - Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/66666) | Adds seven lesson quests you must complete before you can go to Saarthal in the College of Winterhold's main quest. |
 | Companions | [Canis Hysteria](https://www.nexusmods.com/skyrimspecialedition/mods/52397) | New dialogue in the Companions quest line to account for if you're already a werewolf when you join. |
 | Dark Brotherhood | [Innocence Lost - Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/80974) | Provides additional ways you can take out Grelod the Kind, for a variety of play styles. |\
-| | [Destroy the Dark Brotherhood - Question Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/118229) | Direct followup to previous. Expands the ways you can get kidnapped by Astrid once you've removed Grelod, and also expands the quest to follow if you go down the path of destroying the Brotherhood, rather than joining it. |
+| | [Destroy the Dark Brotherhood - Kidnapping Only](https://www.nexusmods.com/skyrimspecialedition/mods/118229) | Direct followup to previous. Expands the ways you can get kidnapped by Astrid once you've removed Grelod. |
+| | [Unfaltered Virtue - A Penitus Oculatus Story](https://www.nexusmods.com/skyrimspecialedition/mods/117478) | We're running this mod to greatly expand the quest to destroy the Dark Brotherhood, if you want to go down that path rather than joining them. |
 | Thieves Guild | [Thieves Guild Requirements](https://www.nexusmods.com/skyrimspecialedition/mods/33256) | Establishes starting conditions you must fulfill before Brynjolf will make his pitch to you to launch the Thieves Guild questline. |
 
 ## Dawnguard

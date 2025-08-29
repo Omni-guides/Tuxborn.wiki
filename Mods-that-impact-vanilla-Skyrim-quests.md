@@ -58,3 +58,4 @@ The following mods impact Anniversary Edition content.
 | Legacy of the Dragonborn | Several of the patches for LOTD impact how various artifacts normally provided by the AE are acquired. Notably, this includes the removal of the Sunder & Wraithguard Creation, in favor of The Tools of Kagrenac. |
 | [On a Crimson Trail](https://www.nexusmods.com/skyrimspecialedition/mods/52647) | Provides a structured framing story for all of the Alternative Armors related to the Crimson Dirks. |
 | [Rebalancing Anniversary Edition](https://www.nexusmods.com/skyrimspecialedition/mods/61004) | Adjusts a lot of the requirements for a large number of the AE quests, including getting houses and Alternative Armor sets |
+| [Skyrim Extended Cut - Saints and Seducers](https://www.nexusmods.com/skyrimspecialedition/mods/72772) | Significant overhaul of the Saints & Seducers Creation in the AE. |

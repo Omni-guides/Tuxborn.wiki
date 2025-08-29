@@ -8,7 +8,7 @@ These mods directly impact the main quest.
 | --- | --- | --- |
 | Unbound | [Alternate Start - Live Another Life](https://www.nexusmods.com/skyrimspecialedition/mods/272) | We've limited the number of options available for chargen in Alternate Start, and this includes removal of the original starting quest in Helgen. Accordingly, to kick off the main quest, you will need to visit Helgen on your own so that you can witness Alduin flying off after he's destroyed the place. See the [[Frequently Asked Questions: Main quest]] page for more details. |
 | All stages of the main quest | [Improved Follower Dialogue - Lydia](https://www.nexusmods.com/skyrimspecialedition/mods/38473) | While the Lydia mod we're running doesn't actually change any beats of the main Skyrim story, Lydia is significantly expanded as a character, and will have reactions to each and every part of the main quest. These, in turn, play into her new story arc. |
-| | Other custom followers | To one degree or another, just about all the custom followers we're running have reactions to main quest events, even if none of those mods actually change main quest events. |
+| | Other custom followers | To one degree or another, just about all the custom followers we're running have reactions to main quest events. |
 
 ## Side quests
 
@@ -48,6 +48,6 @@ The following mods impact Anniversary Edition content:
 | Mod | Impact |
 | --- | --- |
 | [CC Farming](https://www.nexusmods.com/skyrimspecialedition/mods/69029) | Significantly changes Goldenglow Plantation, and the quest for acquiring it. See the Goldenglow section of the [[Vanilla player homes available in Tuxborn]] page for details.
-| Legacy of the Dragonborn | Several of the patches for LOTD impact how various artifacts normally provided by the AE are acquired. |
+| Legacy of the Dragonborn | Several of the patches for LOTD impact how various artifacts normally provided by the AE are acquired. Notably, this includes the removal of the Sunder & Wraithguard Creation, in favor of The Tools of Kagrenac. |
 | [On a Crimson Trail](https://www.nexusmods.com/skyrimspecialedition/mods/52647) | Provides a structured framing story for all of the Alternative Armors related to the Crimson Dirks. |
 | [Rebalancing Anniversary Edition](https://www.nexusmods.com/skyrimspecialedition/mods/61004) | Adjusts a lot of the requirements for a large number of the AE quests, including getting houses and Alternative Armor sets |

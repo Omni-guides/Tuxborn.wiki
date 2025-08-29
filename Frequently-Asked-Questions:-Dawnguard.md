@@ -12,6 +12,14 @@ You will also see Serana casting some of the custom spells included in our load 
 
 Tuxborn in general overhauls NPC appearances all over the place, so just about every Dawnguard NPC will have a slightly different appearance than they do in vanilla.
 
+### Changes to the Face Sculptor
+
+While she is not part of the Dawnguard storyline, the Face Sculptor in the Ragged Flagon was added to the game by Dawnguard, so we're documenting this here: the mod [Face Sculptor Expanded](https://www.nexusmods.com/skyrimspecialedition/mods/110116) gives this character a bit more to do:
+
+* She now has two tiers of service she can give you, depending on whether you want her to arrange for any active bounties to be removed (on the grounds that the guards won't recognize your new appearance)
+* She will get up and move around the Flagon, and interact with other NPCs
+* Riften citizens may sometimes come into the Flagon in search of her services
+
 ### Adjusted Ancient Technology side quests from Sorine Jurard
 
 Running all six of Sorine Jurard's side quests to learn how to make crossbows and exploding crossbow bolts is still required if you want to be able to do that. However, the sixth and final quest now ties into the "Night Hunter" quest in the AE, where you can acquire Elven and Ebony crossbows. So there's a better connection in our load order for the various crossbow types.

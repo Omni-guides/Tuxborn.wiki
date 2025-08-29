@@ -2,9 +2,12 @@ This page is to give an overview of what parts of base game Skyrim quests are im
 
 ## Main quest
 
+These mods directly impact the main quest.
+
 | Main quest stage | Mod | Impact |
 | --- | --- | --- |
 | Unbound | Alternate Start - Live Another Life | We've limited the number of options available for chargen in Alternate Start, and this includes removal of the original starting quest in Helgen. Accordingly, to kick off the main quest, you will need to visit Helgen on your own so that you can witness Alduin flying off after he's destroyed the place. See the [[Frequently Asked Questions: Main quest]] page for more details. |
+| All stages of the main quest | [Improved Follower Dialogue - Lydia](https://www.nexusmods.com/skyrimspecialedition/mods/38473) | While the Lydia mod we're running doesn't actually change any beats of the main Skyrim story, Lydia is significantly expanded as a character, and will have reactions to each and every part of the main quest. These, in turn, play into her new story arc. |
 
 ## Side quests
 

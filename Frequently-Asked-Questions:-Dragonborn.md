@@ -52,7 +52,7 @@ Dumzbthar is a Dwemer ruin added by Lucien's mod, and you will visit that as par
 
 As you would expect from the name, the [Morrowind Creatures](https://www.nexusmods.com/skyrimspecialedition/mods/50435) mod adds creatures to the game that originated in Morrowind. The most significant one of these that you'll see on Solstheim in particular is a rideable guar in Raven Rock.
 
-## A New Source of Stalhrim
+### A New Source of Stalhrim
 
 The mod [Source of Stalhrim Quest Fix](https://www.nexusmods.com/skyrimspecialedition/mods/32329) provides a minor fix that allows you to kick off the stalhrim quest in case you see Deor and Fanari get stuck.
 

@@ -61,11 +61,17 @@ The following mods impact Anniversary Edition content.
 | --- | --- |
 | [CC Farming](https://www.nexusmods.com/skyrimspecialedition/mods/69029) | Significantly changes Goldenglow Plantation, and the quest for acquiring it. See the Goldenglow section of the [[Vanilla player homes available in Tuxborn]] page for details.
 | [Knight of the North](https://www.nexusmods.com/skyrimspecialedition/mods/45869) | Overhauls the Relics of the Crusader quest in the AE. Can work in tandem with a similar quest in Legacy of the Dragonborn. |
-| Legacy of the Dragonborn | Several of the patches for LOTD impact how various artifacts normally provided by the AE are acquired. Notably, this includes the removal of the Sunder & Wraithguard Creation, in favor of The Tools of Kagrenac. Also, LOTD overhauls the Relics of the Crusader quest, though LOTD's overhaul is compatible with Knight of the North. You can use either path to fulfill that quest. |
+| Legacy of the Dragonborn | LOTD has multiple impacts on AE content. See next table. |
 | [Morihaus' Refuge - Lord's Mail Reintegration](https://www.nexusmods.com/skyrimspecialedition/mods/68558) | Overhauls the quest to get the Lord's Mail, and moves acquiring it down to a location in Cyrodiil.[1] |
 | [On a Crimson Trail](https://www.nexusmods.com/skyrimspecialedition/mods/52647) | Provides a structured framing story for all of the Alternative Armors related to the Crimson Dirks. |
 | [Rebalancing Anniversary Edition](https://www.nexusmods.com/skyrimspecialedition/mods/61004) | Adjusts a lot of the requirements for a large number of the AE quests, including getting houses and Alternative Armor sets |
 | [Skyrim Extended Cut - Saints and Seducers](https://www.nexusmods.com/skyrimspecialedition/mods/72772) | Significant overhaul of the Saints & Seducers Creation in the AE. |
+
+### Legacy of the Dragonborn AE changes
+
+| Creation name | LOTD impact |
+| --- | --- |
+| Bow of Shadows | The weapon you get from running the quest In the Shadows, where you save Jarl Balgruuf from assassination, is renamed the Bow of Obfuscation. This is because LOTD has the Bow of Shadows as an obtainable relic in its own content. |
 
 ## Notes
 1. Legacy of the Dragonborn _also_ changes the Lord's Mail AE quest. It swaps out the item you'd normally get via the AE quest with [Minor Lord's Mail](https://legacy-of-the-dragonborn.fandom.com/wiki/Minor_Lord%27s_Mail). Since both Morihaus' Refuge and LOTD impact the same quest, we will document here what actual item you get when running Morihaus' Refuge when that is confirmed.

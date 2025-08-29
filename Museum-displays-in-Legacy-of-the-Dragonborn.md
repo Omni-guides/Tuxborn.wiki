@@ -2,9 +2,6 @@ This page covers questions on the topic of how to display items in the Dragonbor
 
 ## "How can I tell if an item is displayable in the museum?"
 
-<details>
-<summary><i>How to tell if an item is displayable...</i></summary>
-<br>
 <p>Our load order handles this by three symbols, provided via these mods working together:</p>
 
 * [The Curator's Companion](https://www.nexusmods.com/skyrimspecialedition/mods/38529)
@@ -25,7 +22,6 @@ As described on the Curator's Companion page linked here, there are three main t
 * Green checkmark: this means the item is displayed in the museum, or an item of the same type already is
 
 One caveat for this is that the Curator's Companion mod is known to be a little flaky when tracking items that have known variants, such as the backpacks from the Anniversary Edition. See below for more info on this.
-</details>
 
 ## "How can I get displayable versions of all the guard armor sets for the Armory?"
 

@@ -17,7 +17,8 @@ This covers vanilla Skyrim side quests, including the ones for Daedric artifacts
 
 | Side quest | Mod | Impact |
 | --- | --- | --- |
-| No One Escapes Cidhna Mine | [Blood and Silver - Cidhna Mine Expanded](https://www.nexusmods.com/skyrimspecialedition/mods/20269) | Considerable expansion of Cidhna Mine, four recruitable followers, and significantly expanded options for how to break out of the place |
+| No One Escapes Cidhna Mine | [Blood and Silver - Cidhna Mine Expanded](https://www.nexusmods.com/skyrimspecialedition/mods/20269) | Considerable expansion of Cidhna Mine, four recruitable followers, and significantly expanded options for how to break out of the place. |
+| Telrav's Request | Nilheim - Misc Quest Expansion | Small expansion of the local quest you can run at Nilheim. |
 | The House of Horrors | [House of Horrors - Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/57285) | Restructures the quest to allow for you to complete it without killing Vigilant Tyranus, if you're running a good guy playthrough. |
 | The Only Cure | [The Only Cure - Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/57683) | Expands the Peryite quest, by which you can get the shield Spellbreaker. |
 

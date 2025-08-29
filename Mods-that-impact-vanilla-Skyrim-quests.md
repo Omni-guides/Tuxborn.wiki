@@ -2,6 +2,10 @@ This page is to give an overview of what parts of base game Skyrim quests are im
 
 ## Main quest
 
+| Main quest stage | Mod | Impact |
+| --- | --- | --- |
+| Unbound | Alternate Start - Live Another Life | We've limited the number of options available for chargen in Alternate Start, and this includes removal of the original starting quest in Helgen. Accordingly, to kick off the main quest, you will need to visit Helgen on your own so that you can witness Alduin flying off after he's destroyed the place. See the [[Frequently Asked Questions: Main quest]] page for more details. |
+
 ## Side quests
 
 This covers vanilla Skyrim side quests, and what mods impact them.

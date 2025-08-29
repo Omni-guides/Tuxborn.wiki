@@ -1,6 +1,6 @@
 This page covers questions on the topic of how to display items in the Dragonborn Gallery, in Legacy of the Dragonborn. See the main [[Frequently Asked Questions: Legacy of the Dragonborn]] page for other topics pertinent to LOTD.
 
-## "How can I tell if an item is displayable in the Legacy of the Dragonborn museum?"
+## "How can I tell if an item is displayable in the museum?"
 
 <details>
 <summary><i>How to tell if an item is displayable...</i></summary>
@@ -41,7 +41,7 @@ Other possible things to check:
 
 Worst case scenario, you may need to spawn copies of the missing armors in your console. We'll add more info on how to do that as we confirm it.
 
-## "I already displayed an item, but another item of that same type tells me it's still displayable, is this a bug...?"
+## "I already displayed an item, but another item of that same type tells me it's still displayable, is this a bug?"
 
 LOTD is known to be a little flaky when trying to process items for display where there are known possible variations of the item. This most commonly happens with items added to Skyrim by the Anniversary Edition, but is _not_ limited to those.
 
@@ -60,9 +60,9 @@ Base game items where this is known to also be a problem include:
 
 * Mythic Dawn Robes (there are two versions, with and without a hood)
 
-Please do report to Annathepiper any other items that show this behavior, whether or not they are part of the wiki, and she'll update this page to add them.
+Please report to Annathepiper any other items that show this behavior, whether or not they are part of the wiki, and she'll update this page to add them.
 
-## "Are Fate Cards useful for something? They aren't displayable...?"
+## "Are Fate Cards useful for something? They aren't displayable?"
 
 Individual Fate Cards aren't useful for anything, but full decks of them _are_. Each full deck of Fate Cards gives a buff to the player, as documented [on the LOTD wiki](https://legacy-of-the-dragonborn.fandom.com/wiki/Fate_Cards). Players who like to do crafting may want the Deck of Builders in particular, as this is one of the few ways in Tuxborn's load order to buff your Smithing, Alchemy, and Enchanting. Thieves may well want the Deck of Shadows. And loot goblins, the Deck of Travelers.
 
@@ -91,7 +91,7 @@ It's also possible that Valmir may spawn with one set or the other of the pieces
 
 Last but not least, players inclined to thievery may be able to outright steal the pieces from named officers, with Security maxed out to 100 and the Perfect Touch perk unlocked. There should be at least one named officer in all cities in Skyrim, as well as the various military camps. With the exception of Aldis, almost all of these officers will be set Essential. So you won't be able to get their armor unless you steal it off of them.
 
-## "Is there a list of craftable items that are displayable in Legacy of the Dragonborn?"
+## "Is there a list of craftable items that are displayable?"
 
 Not really, because a full list would be too large to compile properly. But here are some guidelines:
 

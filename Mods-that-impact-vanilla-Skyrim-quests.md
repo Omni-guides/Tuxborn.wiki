@@ -7,6 +7,7 @@ These mods directly impact the main quest.
 | Main quest stage | Mod | Impact |
 | --- | --- | --- |
 | Unbound | [Alternate Start - Live Another Life](https://www.nexusmods.com/skyrimspecialedition/mods/272) | We've limited the number of options available for chargen in Alternate Start, and this includes removal of the original starting quest in Helgen. Accordingly, to kick off the main quest, you will need to visit Helgen on your own so that you can witness Alduin flying off after he's destroyed the place. See the [[Frequently Asked Questions: Main quest]] page for more details. |
+| Paarthurnax | [Paarthurnax - Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/51711) | Expansion of the quest that launches when the Blades demand that you kill Paarthurnax. |
 | All stages of the main quest | [Improved Follower Dialogue - Lydia](https://www.nexusmods.com/skyrimspecialedition/mods/38473) | While the Lydia mod we're running doesn't actually change any beats of the main Skyrim story, Lydia is significantly expanded as a character, and will have reactions to each and every part of the main quest. These, in turn, play into her new story arc. |
 | | Other custom followers | To one degree or another, just about all the custom followers we're running have reactions to main quest events. |
 

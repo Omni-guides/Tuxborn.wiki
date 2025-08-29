@@ -49,11 +49,25 @@ And there are some side quests you will run as well, including:
 
 Lastly, there are some optional minor quests you can run, although these are definitely optional:
 
-1. Auryen's fetch quests for random relics, once you become the Relic Hunter
+1. Finder's Keepers, which is Auryen's repeatable fetch quest for random relics
 2. Research projects you can launch via the research station in the library
 3. Building the Explorers Society research outposts
 
 See below for more on these, and also, the [[Player homes in Legacy of the Dragonborn]] page for more information about the outposts in particular.
+</details>
+
+## "Why can't I find the random relic Auryen asked me to bring him?"
+
+<details>
+<summary><i>I can't find this thing, Auryen, what do you want from me...?</i></summary>
+When you get started as Auryen's relic hunter, once you run his initial three fetch quests, you may also pick up a side quest from him that will involve you needing to find a randomly selected relic, in a randomly selected location.
+
+The randomly selected location _can_ be on Solstheim rather than the Skyrim mainland, and even in mod worldspaces, such as Wyrmstooth, Midwood Isle, Falskaar, etc.! So if you get the quest Finder's Keepers from Auryen, and you do not see an obvious quest marker for the item on your map, it is very likely in a different worldspace.
+
+You have two options in case this happens:
+
+1. Hold off on finding that item until you visit the worldspace in question
+2. Tell Auryen you're having trouble finding the relic, in which case he'll randomly select another one for you
 </details>
 
 ## "How do I start the Explorers Society guild?"

@@ -71,6 +71,21 @@ You have two options in case this happens:
 2. Tell Auryen you're having trouble finding the relic, in which case he'll randomly select another one for you
 </details>
 
+## "How do I do research projects?"
+
+<details>
+<summary><i>Because research is important to being a scholar, amirite...?</i></summary>
+<br>
+<p>Research Project is a radiant quest similar to Finder's Keepers, which will let you go hunt down a randomly chosen relic. To launch this, you will need to visit the Research Station in the museum library. You will spend Research Points on your project.</p>
+
+To get Research points, you will need to read books titled Greater Research Notes or Lesser Research Notes, which can show up as random loot. They may also appear in the Museum Spoils chest in the Hall of Heroes office.
+
+As with Finder's Keepers, if you do not get an obvious quest marker for the item, it may be located in a worldspace other than the Skyrim mainland. So you'll have similar options as to what to do:
+
+1. Hold off on finding the item until you're in the necessary worldspace
+2. Return to the Research Station so you can cancel the project (although you will not get back your Research Points if you do so)
+</details>
+
 ## "How do I start the Explorers Society guild?"
 
 <details>

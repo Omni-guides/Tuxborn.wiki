@@ -43,7 +43,7 @@ See the [[Frequently Asked Questions: Dragonborn]] page.
 
 ## Anniversary Edition
 
-The following mods impact Anniversary Edition content:
+The following mods impact Anniversary Edition content.
 
 | Mod | Impact |
 | --- | --- |

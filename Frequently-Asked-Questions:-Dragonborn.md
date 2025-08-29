@@ -34,6 +34,10 @@ The [Bloodskal Blade](https://www.nexusmods.com/skyrimspecialedition/mods/55988)
 
 Pretty much [what it says on the tin](https://www.nexusmods.com/skyrimspecialedition/mods/21238)!
 
+### DLC2 March of the Dead Fix
+
+[This mod](https://www.nexusmods.com/skyrimspecialedition/mods/53336) adjusts the position of the note from Carius, if you don't loot the Ash Spawn that holds it before the remains disappear.
+
 ### Elmlock Armor and Blade
 
 Related to Ancient Nord Stalhrim, since the Elmlock armor set can be smelted down into stalhrim due to how that mod constructs the armor (see the [[Armor and weapons available in Tuxborn]] page for details), this is also a sneaky backdoor way to build up a stock of stalhrim if you have enough ebony to burn to make multiple sets of that armor.

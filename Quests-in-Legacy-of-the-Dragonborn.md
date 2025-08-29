@@ -60,7 +60,8 @@ See below for more on these, and also, the [[Player homes in Legacy of the Drago
 
 <details>
 <summary><i>I can't find this thing, Auryen, what do you want from me...?</i></summary>
-When you get started as Auryen's relic hunter, once you run his initial three fetch quests, you may also pick up a side quest from him that will involve you needing to find a randomly selected relic, in a randomly selected location.
+<br>
+<p>When you get started as Auryen's relic hunter, once you run his initial three fetch quests, you may also pick up a side quest from him that will involve you needing to find a randomly selected relic, in a randomly selected location.</p>
 
 The randomly selected location _can_ be on Solstheim rather than the Skyrim mainland, and even in mod worldspaces, such as Wyrmstooth, Midwood Isle, Falskaar, etc.! So if you get the quest Finder's Keepers from Auryen, and you do not see an obvious quest marker for the item on your map, it is very likely in a different worldspace.
 

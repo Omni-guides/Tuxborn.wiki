@@ -66,5 +66,12 @@ The following mods impact Anniversary Edition content.
 | [Rebalancing Anniversary Edition](https://www.nexusmods.com/skyrimspecialedition/mods/61004) | Adjusts a lot of the requirements for a large number of the AE quests, including getting houses and Alternative Armor sets |
 | [Skyrim Extended Cut - Saints and Seducers](https://www.nexusmods.com/skyrimspecialedition/mods/72772) | Significant overhaul of the Saints & Seducers Creation in the AE. |
 
-### Notes
+## Notes
 1. Legacy of the Dragonborn _also_ changes the Lord's Mail AE quest. It swaps out the item you'd normally get via the AE quest with [Minor Lord's Mail](https://legacy-of-the-dragonborn.fandom.com/wiki/Minor_Lord%27s_Mail). Since both Morihaus' Refuge and LOTD impact the same quest, we will document here what actual item you get when running Morihaus' Refuge when that is confirmed.
+
+## Credits
+
+Thanks to the following players on #txbn-general for contributions to this page:
+
+* Arlemy, for proposing the page topic
+* Kok0, for calling out assorted quests for the lists I hadn't gotten to yet

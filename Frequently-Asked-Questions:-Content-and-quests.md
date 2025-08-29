@@ -31,7 +31,7 @@ RAE changes the access to Myrwatch. In addition to having the Flames spell, the 
 
 ### "Why is the family at Goldenhills Plantation still alive?"
 
-We're running the CC Farming mod which significantly changes the plot surrounding Goldenhills Plantation. See the [[Player homes available in Tuxborn]] page and the [[How to start various quests in Tuxborn]] page for additional details.
+We're running the CC Farming mod which significantly changes the plot surrounding Goldenhills Plantation. See the [[Vanilla player homes available in Tuxborn]] page and the [[How to start various quests in Tuxborn]] page for additional details.
 
 ### "I wanted to run the In the Shadows plot, but Proventus doesn't have a prompt for it!"
 

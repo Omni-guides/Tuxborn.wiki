@@ -69,6 +69,8 @@ You have two options in case this happens:
 
 1. Hold off on finding that item until you visit the worldspace in question
 2. Tell Auryen you're having trouble finding the relic, in which case he'll randomly select another one for you
+
+Check the description of the quest to verify the expected location you need to visit. If you don't see a location specified, we recommend returning to Auryen to try again, as the location selection may have gotten confused due to it being in a mod area.
 </details>
 
 ## "How do I do research projects?"
@@ -84,6 +86,8 @@ As with Finder's Keepers, if you do not get an obvious quest marker for the item
 
 1. Hold off on finding the item until you're in the necessary worldspace
 2. Return to the Research Station so you can cancel the project (although you will not get back your Research Points if you do so)
+
+And as with Finder's Keepers, verify the quest description in your journal to see where it thinks you need to go. If you don't see a location specified, the quest may be confused because of trying to target a mod location that LOTD doesn't know about. In that case, return to the Research Station to cancel the current project and try again if you so wish.
 </details>
 
 ## "How do I start the Explorers Society guild?"

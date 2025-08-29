@@ -70,6 +70,10 @@ What you'd miss out on therefore would be LOTD-specific content, including but n
 * Additional conversation options with the modded Lydia, and Remiel
 </details>
 
+## Player homes in Legacy of the Dragonborn
+
+See the [[Player homes in Legacy of the Dragonborn]] page for more information on all the player homes covered in LOTD, including (but not limited to!) the Safehouse and the Dev Aveza.
+
 ## Quest content in Legacy of the Dragonborn
 
 Please see the [[Quests in Legacy of the Dragonborn]] page for an overview of the mod's major and minor quest content, including how to launch LOTD in general.

@@ -4,9 +4,12 @@ This page is to give an overview of what parts of base game Skyrim content are i
 
 ## Factions
 
+This table covers faction questlines and what mods alter them.
+
 | Faction | Mod | Impact |
 | --- | --- | --- |
 | College of Winterhold | [College of Winterhold - Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/66666) | Adds seven lesson quests you must complete before you can go to Saarthal in the College of Winterhold's main quest |
+| Companions | Canis Hysteria | Adjustment to the Companions quest to account for if you're already a werewolf when you join |
 
 ## Dawnguard
 

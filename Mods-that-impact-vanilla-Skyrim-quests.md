@@ -66,6 +66,8 @@ The following mods impact Anniversary Edition content.
 | [On a Crimson Trail](https://www.nexusmods.com/skyrimspecialedition/mods/52647) | Provides a structured framing story for all of the Alternative Armors related to the Crimson Dirks. |
 | [Rebalancing Anniversary Edition](https://www.nexusmods.com/skyrimspecialedition/mods/61004) | Adjusts a lot of the requirements for a large number of the AE quests, including getting houses and Alternative Armor sets |
 | [Skyrim Extended Cut - Saints and Seducers](https://www.nexusmods.com/skyrimspecialedition/mods/72772) | Significant overhaul of the Saints & Seducers Creation in the AE. |
+| [Starfrost - A Survival Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/97536) | This is the primary mod we run to overhaul how Survival Mode works. |
+| [Survival Mode Improved](https://www.nexusmods.com/skyrimspecialedition/mods/78244) | This is the other mod we use to overhaul Survival Mode. Starfrost is based off of this, and requires it to function. |
 
 ### Legacy of the Dragonborn AE changes
 

@@ -83,7 +83,9 @@ What it says on the tin. These links all complement the previous section, but wi
 As a core feature of our modpack, Legacy of the Dragonborn has several pages specific to it, as follows:
 
 * [[Frequently Asked Questions: Legacy of the Dragonborn]]
+* [[Museum displays in Legacy of the Dragonborn]]
 * [[Player homes in Legacy of the Dragonborn]]
+* [[Quests in Legacy of the Dragonborn]]
 
 ## Additional links
 

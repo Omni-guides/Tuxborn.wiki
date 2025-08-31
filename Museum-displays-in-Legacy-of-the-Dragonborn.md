@@ -74,6 +74,8 @@ Our load order blocks players from running Battle of the Champions without commi
 
 Captain Aldis in Castle Dour wears the Imperial Dragon armor, and he is _not_ set Essential. Since dragons are very likely to strafe Solitude during an LOTD run, any dragon that attacks within range of Castle Dour should cause Aldis and other Imperials to join the fight. And a suitably high-level dragon may in fact kill Aldis. Aldis is therefore your likely best bet as a source for the Imperial pieces.
 
+One other likely bet is to run the plot When The Cat's Away, in the AE content. This is the plot to get the Silver Armor at Lund's Hut, and it will end by you being attacked by an Imperial captain and two East Empire Company guards as soon as you come out of the hut. The captain will probably have Imperial Dragon armor on, although he may not have all of the required pieces.
+
 The Stormcloak pieces would take a bit more luck and work. You may find officers spawning, alive or dead, as part of the following world encounters:
 
 * Imperials vs. Stormcloaks

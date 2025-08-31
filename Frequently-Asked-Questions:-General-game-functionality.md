@@ -172,7 +172,8 @@ This is basically referring to the size of the total value of your gold:
 * 1, 2, 3 ... 9 - 1 digit
 * 11, 12, 14 ... 99 - 2 digits
 * 10000 ... 99999 - 5 digits 
-Etc.
+
+And so on.
 
 ## Credits
 

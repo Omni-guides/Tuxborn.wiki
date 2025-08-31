@@ -167,7 +167,7 @@ Until we have a new Tuxborn version, some workarounds you can use if this happen
 
 The Mage, Thief, and Warrior Standing Stone abilities provided to Khajiit courtesy of the [Freyr](https://www.nexusmods.com/skyrimspecialedition/mods/88043) mod are scaled off of "each digit of gold carried". (This only impacts the Mage, Thief, and Warrior Stones, the ones near Riverwood; it's not a question on any other Standing Stone in the game. See the Freyr link for full descriptions of what the various Standing Stones do for all races.)
 
-This is basically referring to the size of the total value of your gold:
+This is basically referring to how many numbers long the total value of your gold is:
 
 * 1, 2, 3 ... 9 - 1 digit
 * 11, 12, 14 ... 99 - 2 digits

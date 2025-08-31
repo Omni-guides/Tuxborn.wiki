@@ -163,6 +163,17 @@ Until we have a new Tuxborn version, some workarounds you can use if this happen
 * You can get a Homecooked Meal from your spouse if you have one, but you can _also_ get one from Millie, the cook at the LOTD museum. This will buff all three attribute regenerations by 25 points for 600 seconds when consumed
 * Pay a bit more attention to cooking in general, and try to make yourself foods that will buff your Health regen when critical to do so. This will require you to buy recipes from vendors when you see them for sale
 
+## "What does digits of coin mean in the Khajiit Standing Stone abilities?"
+
+The Mage, Thief, and Warrior Standing Stone abilities provided to Khajiit courtesy of the [Freyr](https://www.nexusmods.com/skyrimspecialedition/mods/88043) mod are scaled off of "each digit of gold carried". (This only impacts the Mage, Thief, and Warrior Stones, the ones near Riverwood; it's not a question on any other Standing Stone in the game. See the Freyr link for full descriptions of what the various Standing Stones do for all races.)
+
+This is basically referring to the size of the total value of your gold:
+
+* 1, 2, 3 ... 9 - 1 digit
+* 11, 12, 14 ... 99 - 2 digits
+* 10000 ... 99999 - 5 digits 
+Etc.
+
 ## Credits
 
 Thanks to the following users on #txbn-general for content on this page:
@@ -172,3 +183,4 @@ Thanks to the following users on #txbn-general for content on this page:
 * skype, LandD, and jbuggydroid for helping with FrameGen testing
 * Gully, for the question about subtitles behavior
 * KoldPT, for alerting me to the issue about health regen sometimes stopping for no apparent reason
+* Shast, for looking up what "digits of gold" means for Khajiit Standing Stone abilities

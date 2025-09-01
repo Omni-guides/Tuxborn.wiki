@@ -51,7 +51,7 @@ This information can be considered spoilers. But for players who'd like the help
 | Vanilla Potion | Tuxborn Potion | Required Ingredients |
 | --- | --- | --- |
 | Damage Magicka Regen | Damage Armor | Bear Claws, Blue Mountain Flower, Chaurus Hunter Antennae, Human Heart, Nightshade, Spriggan Sap |
-| Damage Magicka Regen | Damage Weapon | Blue Butterfly Wing, Chicken's Egg, Chokeberry, Hanging Moss |
+| Damage Magicka Regen | Damage Weapon | Blue Butterfly Wing, Chicken's Egg, Chokeberry, Hanging Moss, Zahilisk Eyeball[2] |
 | **Damage Stamina** | Become Ethereal | Bone Meal, Giant's Toe, Rock Warbler Egg |
 | Damage Stamina Regen | Fortify Unarmed | Creep Cluster, Daedra Heart, Frost Mirriam, Juniper Berries |
 | Damage Stamina Regen | Fortify Shouts | Giant's Toe, Histcarp, Large Antlers Silverside Perch, Skeever Tail |
@@ -75,4 +75,4 @@ This information can be considered spoilers. But for players who'd like the help
 
 ### Footnotes
 1. Blue Butterfly Wing + Chaurus Hunter Antennae creates a Potion of Fortify Conjuration, or in this case Fortify Conjuration Power.
-2. Zahilisk Tooth is an ingredient available via Moonpath to Elsweyr.
+2. Zahilisk Tooth and Zahilisk Eyeball are ingredients available via Moonpath to Elsweyr.

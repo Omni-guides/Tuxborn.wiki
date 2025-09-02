@@ -37,6 +37,8 @@ These custom sets are all sold by Nostos, the vendor who spawns in the Roadside 
 | Armor type | Notes |
 | --- | --- |
 | Assassin | Close-fitting set in dark gray and ivory. Includes armor, mask, gauntlets, and boots. Main armor piece comes with a cape, so you may or may not want to wear a cloak with this. Possibly suitable for members of the Thieves Guild or Dark Brotherhood. |
+| Apostate | Only seems to include a mask/hat, but it does count for light armor. |
+| Aradia's | Also only seems to include a mask/hat, but again, light armor. Witch hat style with a skull mask. |
 | Beast Hunter | Includes coat, boots, gloves, hat, and mask. The coat and boots come in black and brown varieties, the hat is a wide-brimmed hat that sits atop the head, and the mask covers the lower half of the face. |
 | Brethren Hunter | Shades of blue, brown, and ivory. Comes with a wide-brimmed hat of a jauntier design than the Beast Hunter one, coat, gloves, and boots. |
 | Chief Assassin | Very similar to the Assassin armor in style, just in different colors, brown, cream, and ivory. |
@@ -54,9 +56,23 @@ General notes:
 
 <details>
 <summary><i>Details on heavy armor in Glenmoril...</i></summary>
-<br>
+<p>&nbsp;<p>
+| Armor type | Notes |
+| Anequina | Mostly looks like the Wolf armor set for the Companions, but with a Khajiit-style helmet. |
+| Arcane Cage | Only includes a "helmet", for values of "helmet" meaning "for some reason you have a literal cage on your head". (May make more actual sense if you run Glenmoril.) |
+
 </details>
 
+### Ahzidal's gear
+
+Players familiar with Dragonborn will recognize Ahzidal as the name of the dragon priest in Kolbjorn Barrow on Solstheim. Glenmoril has a large number of items related to him, so they get their own section on this page.
+
+<details>
+<summary><i>Details on Ahzidal items in Glenmoril...</i></summary>
+<p>&nbsp;</p>
+| Item | Notes |
+| --- | --- |
+| Ahzidal's Mask | Dragon Priest mask. Elemental spells do 50% more damage. Should <b>not</b> be confused with the Ahzidal mask available in Kolbjorn Barrow, which has a different enchantment. The Kolbjorn Barrow version is a displayable artifact for the LOTD museum, but this one is <b>not</i>. Can be improved with an ebony ingot, but cannot be disenchanted. |
 
 ## "What clothing items are available in Glenmoril?"
 
@@ -64,6 +80,8 @@ In addition to a variety of armor sets, there are also some unique clothing item
 
 | Clothing type | Enchantable? | Notes |
 | --- | --- | --- |
+| Anatomancer's Hood | Yes | Looks like a standard Mage Hood, but comes in three different colors. |
+| Anequina Mask | Yes | Looks like a standard Redguard turban, but with a beast face mask. Comes in a gold variety (with red turban) and a silver variety (with gray turban). |
 | Technologist Boots | Yes | Boots to go with the Technologist clothing. |
 | Technologist Clothing | Yes | A very simple outfit of shirt, vest, and trousers, which might appeal as an alternate to mage robes, if you're a mage. |
 | Technologist Glasses | No | Come in a gold version and a silver version, and occupy the circlet slot in your gear, so cannot be worn with circlets and helmets, but should be wearable with hoods. Marked with a red lightning bolt in your inventory, which signifies that they cannot be disenchanted at an enchanter table. Nor can they be enchanted. They have no obvious enchantment on them. Whether they have some kind of hidden effect or enchantment is TBD. |

@@ -56,7 +56,7 @@ General notes:
 
 <details>
 <summary><i>Details on heavy armor in Glenmoril...</i></summary>
-<p>&nbsp;<p>
+<p>&nbsp;</p>
 | Armor type | Notes |
 | Anequina | Mostly looks like the Wolf armor set for the Companions, but with a Khajiit-style helmet. |
 | Arcane Cage | Only includes a "helmet", for values of "helmet" meaning "for some reason you have a literal cage on your head". (May make more actual sense if you run Glenmoril.) |
@@ -73,6 +73,7 @@ Players familiar with Dragonborn will recognize Ahzidal as the name of the drago
 | Item | Notes |
 | --- | --- |
 | Ahzidal's Mask | Dragon Priest mask. Elemental spells do 50% more damage. Should <b>not</b> be confused with the Ahzidal mask available in Kolbjorn Barrow, which has a different enchantment. The Kolbjorn Barrow version is a displayable artifact for the LOTD museum, but this one is <b>not</i>. Can be improved with an ebony ingot, but cannot be disenchanted. |
+</details>
 
 ## "What clothing items are available in Glenmoril?"
 

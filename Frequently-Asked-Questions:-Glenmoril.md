@@ -28,15 +28,17 @@ There are several custom armor sets available with this mod. None of them have a
 
 These custom sets are all sold by Nostos, the vendor who spawns in the Roadside Ruins as of when you reach level 30.
 
+### Light armor
+
 | Armor type | Notes |
 | --- | --- |
-| Assassin | Close-fitting light armor set in dark gray and ivory. Includes armor, mask, gauntlets, and boots. Main armor piece comes with a cape, so you may or may not want to wear a cloak with this. Possibly suitable for members of the Thieves Guild or Dark Brotherhood. |
-| Beast Hunter | Light armor set that includes coat, boots, gloves, hat, and mask. The coat and boots come in black and brown varieties, the hat is a wide-brimmed hat that sits atop the head, and the mask covers the lower half of the face. |
-| Brethren Hunter | Light armor set in shades of blue, brown, and ivory. Comes with a wide-brimmed hat of a jauntier design than the Beast Hunter one, coat, gloves, and boots. |
-| Chief Assassin | Very similar to the Assassin armor in style, just in different colors, brown, cream, and ivory. 
-* Huntress
-* Pailune Musketeer
-* Witch Hunter
+| Assassin | Close-fitting set in dark gray and ivory. Includes armor, mask, gauntlets, and boots. Main armor piece comes with a cape, so you may or may not want to wear a cloak with this. Possibly suitable for members of the Thieves Guild or Dark Brotherhood. |
+| Beast Hunter | Includes coat, boots, gloves, hat, and mask. The coat and boots come in black and brown varieties, the hat is a wide-brimmed hat that sits atop the head, and the mask covers the lower half of the face. |
+| Brethren Hunter | Shades of blue, brown, and ivory. Comes with a wide-brimmed hat of a jauntier design than the Beast Hunter one, coat, gloves, and boots. |
+| Chief Assassin | Very similar to the Assassin armor in style, just in different colors, brown, cream, and ivory. |
+| Huntress | As with above armor sets, includes hat, coat, gloves, and boots. This one is in shades of black and red with accents of brass, and the hat is a tricorne style.
+| Pailune Musketeer | Very ornate style. Includes hat/mask, coat, gloves, and boots. The hat and mask are a single piece, so you can't wear one without the other. The mask is a stylized bird face in ivory. |
+| Witch Hunter | Understated in style compared to the other sets, close to Beast Hunter in look, with a long coat, tricorne hat, mask, gloves, and boots. Overall colors are dark gray and tan, with brown leather trim. The mask is another one that covers the lower half of the face. |
 
 General notes:
 1. Light armor items can all be improved at a workbench with leather.

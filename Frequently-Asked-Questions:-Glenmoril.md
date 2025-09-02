@@ -78,6 +78,7 @@ Note that we are putting crossbows and rifles into the same table here. Glenmori
 
 | Weapon name | Material to improve | Notes |
 | --- | --- | --- |
+| 16-D Mathematics Cannon | | Armor penetration: 75%, Reload speed: -35%. Especially effective against dragons. |
 | Assassin Crossbow | Steel | Ignores 50% of armor, similar to vanilla enhanced Steel crossbows. |
 | Witch Hunter Rifle | Steel | Armor penetration: 50%, Reload speed: +20%. |
 

@@ -59,6 +59,29 @@ The glasses come in a gold version and a silver version, and occupy the circlet 
 
 Note that the glasses are marked with a red lightning bolt in your inventory, which signifies that they cannot be disenchanted at an enchanter table. Nor can they be enchanted. They have no obvious enchantment on them. Whether they have some kind of hidden effect or enchantment is TBD.
 
+## "What weapons are available in Glenmoril?"
+
+### One-handed weapons
+
+| Weapon name | Weapon type | Notes |
+| --- | --- | --- |
+| Assassin Blade | Sword | Slightly curved, pointed sword. Stats comparable to Glass swords. Can be improved with a steel ingot. |
+| Assassin Dagger | Dagger | Very simple dagger. Can be improved with a steel ingot. |
+
+### Two-handed weapons
+
+### Crossbows and rifles
+
+Note that we are putting crossbows and rifles into the same table here. Glenmoril is counting two-handed guns as rifles, and those are classed as Crossbows when viewed in your inventory. We are following that classification here.
+
+| Weapon name | Material to improve | Notes |
+| --- | --- | --- |
+| Assassin Crossbow | Steel | Ignores 50% of armor, similar to vanilla enhanced Steel crossbows. |
+| Witch Hunter Rifle | Steel | Armor penetration: 50%, Reload speed: +20%. |
+
+
+
+
 ## "If there are guns in Glenmoril, how can I get them?"
 
 They are sold by a vendor who spawns at the [Roadside Ruins](https://en.uesp.net/wiki/Skyrim:Roadside_Ruins) as soon as you hit level 30. If you're not familiar with the location, it is a short distance roughly northwest of Falkreath, and north-ish of the Dark Brotherhood Sanctuary. It's along the same road that runs past the Sanctuary. Keep following that road a short ways north and you should find it to the west of the road.

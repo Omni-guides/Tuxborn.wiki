@@ -66,7 +66,7 @@ Note that the glasses are marked with a red lightning bolt in your inventory, wh
 ### One-handed weapons
 
 | Weapon name | Weapon type | Material to improve | Notes |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | Assassin Blade | Sword | Steel | Slightly curved, pointed sword. Stats comparable to Glass swords. |
 | Assassin Dagger | Dagger | Steel | Very simple dagger. |
 

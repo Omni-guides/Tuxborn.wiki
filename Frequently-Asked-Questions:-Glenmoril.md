@@ -51,15 +51,11 @@ General notes:
 
 In addition to a variety of armor sets, there are also some unique clothing items you may be interested in. These are sold by Nostos the vendor:
 
-* Technologist Boots
-* Technologist Clothing
-* Technologist Glasses
-
-The Technologist outfit items are very simple in design, and might appeal as an outfit to wear in between active adventuring--or as an alternate to mage robes, if you're a mage. The clothing and boots are enchantable.
-
-The glasses come in a gold version and a silver version, and occupy the circlet slot in your gear. So you won't be able to wear them in conjunction with circlets and probably not most helmets either, but you should be able to wear the glasses along with a hood.
-
-Note that the glasses are marked with a red lightning bolt in your inventory, which signifies that they cannot be disenchanted at an enchanter table. Nor can they be enchanted. They have no obvious enchantment on them. Whether they have some kind of hidden effect or enchantment is TBD.
+| Clothing type | Enchantable? | Notes |
+| --- | --- | --- |
+| Technologist Boots | Yes | Boots to go with the Technologist clothing. |
+| Technologist Clothing | Yes | A very simple outfit of shirt, vest, and trousers, which might appeal as an alternate to mage robes, if you're a mage. |
+| Technologist Glasses | No | Come in a gold version and a silver version, and occupy the circlet slot in your gear, so cannot be worn with circlets and helmets, but should be wearable with hoods. Marked with a red lightning bolt in your inventory, which signifies that they cannot be disenchanted at an enchanter table. Nor can they be enchanted. They have no obvious enchantment on them. Whether they have some kind of hidden effect or enchantment is TBD. |
 
 ## "What weapons are available in Glenmoril?"
 

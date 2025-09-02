@@ -40,6 +40,8 @@ These custom sets are all sold by Nostos, the vendor who spawns in the Roadside 
 
 General notes:
 1. Light armor items can all be improved at a workbench with leather.
+2. Depending on what hairstyle you're using, you may see clipping issues with some of the hats. Experimentation is advised to choose the one that looks best with your character.
+3. Female Dragonborns may find that your chest is noticeably larger when trying these armor sets. Root cause of this appears to be the Glenmoril CBBE patch in our load order.
 
 ## "What clothing items are available in Glenmoril?"
 

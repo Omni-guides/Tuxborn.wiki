@@ -32,7 +32,8 @@ These custom sets are all sold by Nostos, the vendor who spawns in the Roadside 
 
 <details>
 <summary><i>Details on light armor in Glenmoril...</i></summary>
-&nbsp;<br>
+<p>&nbsp;</p>
+
 | Armor type | Notes |
 | --- | --- |
 | Assassin | Close-fitting set in dark gray and ivory. Includes armor, mask, gauntlets, and boots. Main armor piece comes with a cape, so you may or may not want to wear a cloak with this. Possibly suitable for members of the Thieves Guild or Dark Brotherhood. |

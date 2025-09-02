@@ -53,9 +53,9 @@ In addition to a variety of armor sets, there are also some unique clothing item
 * Technologist Clothing
 * Technologist Glasses
 
-The Technologist outfit items are very simple in design, and might appeal as an outfit to wear in between active adventuring. The glasses come in a gold version and a silver version, and occupy the circlet slot in your gear. So you won't be able to wear them in conjunction with circlets and probably not most helmets either, but you should be able to wear the glasses along with a hood.
+The Technologist outfit items are very simple in design, and might appeal as an outfit to wear in between active adventuring--or as an alternate to mage robes, if you're a mage. The glasses come in a gold version and a silver version, and occupy the circlet slot in your gear. So you won't be able to wear them in conjunction with circlets and probably not most helmets either, but you should be able to wear the glasses along with a hood.
 
-Note, however, that the glasses are _not_ enchantable.
+Note that the glasses are _not_ enchantable. The clothing and boots items, however, are.
 
 ## "If there are guns in Glenmoril, how can I get them?"
 

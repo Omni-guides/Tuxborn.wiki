@@ -31,12 +31,15 @@ These custom sets are all sold by Nostos, the vendor who spawns in the Roadside 
 | Armor type | Notes |
 | --- | --- |
 | Assassin | Close-fitting light armor set in dark gray and ivory. Includes armor, mask, gauntlets, and boots. Main armor piece comes with a cape, so you may or may not want to wear a cloak with this. Possibly suitable for members of the Thieves Guild or Dark Brotherhood. |
-* Beast Hunter
-* Brethren Hunter
-* Chief Assassin
+| Beast Hunter | Light armor set that includes coat, boots, gloves, hat, and mask. The coat and boots come in black and brown varieties, the hat is a wide-brimmed hat that sits atop the head, and the mask covers the lower half of the face. |
+| Brethren Hunter | Light armor set in shades of blue, brown, and ivory. Comes with a wide-brimmed hat of a jauntier design than the Beast Hunter one, coat, gloves, and boots. |
+| Chief Assassin | Very similar to the Assassin armor in style, just in different colors, brown, cream, and ivory. 
 * Huntress
 * Pailune Musketeer
 * Witch Hunter
+
+General notes:
+1. Light armor items can all be improved at a workbench with leather.
 
 ## "What clothing items are available in Glenmoril?"
 

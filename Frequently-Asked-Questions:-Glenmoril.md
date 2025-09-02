@@ -45,6 +45,8 @@ General notes:
 2. Depending on what hairstyle you're using, you may see clipping issues with some of the hats. Experimentation is advised to choose the one that looks best with your character.
 3. Female Dragonborns may find that your chest is noticeably larger when trying these armor sets. Root cause of this appears to be the Glenmoril CBBE patch in our load order.
 
+### Heavy armor
+
 ## "What clothing items are available in Glenmoril?"
 
 In addition to a variety of armor sets, there are also some unique clothing items you may be interested in. These are sold by Nostos the vendor:
@@ -63,10 +65,10 @@ Note that the glasses are marked with a red lightning bolt in your inventory, wh
 
 ### One-handed weapons
 
-| Weapon name | Weapon type | Notes |
+| Weapon name | Weapon type | Material to improve | Notes |
 | --- | --- | --- |
-| Assassin Blade | Sword | Slightly curved, pointed sword. Stats comparable to Glass swords. Can be improved with a steel ingot. |
-| Assassin Dagger | Dagger | Very simple dagger. Can be improved with a steel ingot. |
+| Assassin Blade | Sword | Steel | Slightly curved, pointed sword. Stats comparable to Glass swords. |
+| Assassin Dagger | Dagger | Steel | Very simple dagger. |
 
 ### Two-handed weapons
 
@@ -79,32 +81,23 @@ Note that we are putting crossbows and rifles into the same table here. Glenmori
 | Assassin Crossbow | Steel | Ignores 50% of armor, similar to vanilla enhanced Steel crossbows. |
 | Witch Hunter Rifle | Steel | Armor penetration: 50%, Reload speed: +20%. |
 
+## "Where can I find the Glenmoril vendor?"
 
+Items in Glenmoril are sold by a vendor, Nostos, who spawns at the [Roadside Ruins](https://en.uesp.net/wiki/Skyrim:Roadside_Ruins) as soon as you hit level 30. If you're not familiar with the location, it is a short distance roughly northwest of Falkreath, and north-ish of the Dark Brotherhood Sanctuary. It's along the same road that runs past the Sanctuary. Keep following that road a short ways north and you should find it to the west of the road.
 
-
-## "If there are guns in Glenmoril, how can I get them?"
-
-They are sold by a vendor who spawns at the [Roadside Ruins](https://en.uesp.net/wiki/Skyrim:Roadside_Ruins) as soon as you hit level 30. If you're not familiar with the location, it is a short distance roughly northwest of Falkreath, and north-ish of the Dark Brotherhood Sanctuary. It's along the same road that runs past the Sanctuary. Keep following that road a short ways north and you should find it to the west of the road.
-
-The vendor sits in the center of the ruins, along with his dog.
-
-This same vendor sells a lot of the other gear from the mod as well, and, will be there even if you haven't officially started running the mod yet.
-
-There are quite a few gun types available, both one-handed and two-handed forms. Ammo for these weapons can be crafted at any forge.
+Nostos sits in the center of the ruins, along with his dog. 
 
 ## "If I skip running the mod, can I still get items from it?"
 
-Yes. The same vendor that sells the guns sells a bunch of other items as well, as follows:
+Yes. Nostos will be available even if you haven't formally launched the mod, so you can swing by the Roadside Ruins at your convenience to see what he's selling.
 
-<details>
-<summary>List of items known to be sold by this vendor...</summary>
-<ul>
-<li>All guns in the mod
-<li>Glasses
-<li>A wide variety of clothing items
-</ul>
+He sells a wide variety of items (possibly everything in the mod), including:
 
-</summary>
+* Weapons of all types included in the mod (one-handed, two-handed, crossbows, bows, pistols, rifles)
+* A selection of ammo for the pistols and rifles
+* Multiple sets of armor
+* An assortment of clothing items
+* An assortment of books
 
 ## Credits
 

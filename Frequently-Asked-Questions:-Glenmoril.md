@@ -58,6 +58,7 @@ General notes:
 <summary><i>Details on heavy armor in Glenmoril...</i></summary>
 <p>&nbsp;</p>
 | Armor type | Notes |
+| --- | --- |
 | Anequina | Mostly looks like the Wolf armor set for the Companions, but with a Khajiit-style helmet. |
 | Arcane Cage | Only includes a "helmet", for values of "helmet" meaning "for some reason you have a literal cage on your head". (May make more actual sense if you run Glenmoril.) |
 

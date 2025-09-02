@@ -30,6 +30,9 @@ These custom sets are all sold by Nostos, the vendor who spawns in the Roadside 
 
 ### Light armor
 
+<details>
+<summary><i>Details on light armor in Glenmoril...</i></summary>
+<br>
 | Armor type | Notes |
 | --- | --- |
 | Assassin | Close-fitting set in dark gray and ivory. Includes armor, mask, gauntlets, and boots. Main armor piece comes with a cape, so you may or may not want to wear a cloak with this. Possibly suitable for members of the Thieves Guild or Dark Brotherhood. |
@@ -44,8 +47,15 @@ General notes:
 1. Light armor items can all be improved at a workbench with leather.
 2. Depending on what hairstyle you're using, you may see clipping issues with some of the hats. Experimentation is advised to choose the one that looks best with your character.
 3. Female Dragonborns may find that your chest is noticeably larger when trying these armor sets. Root cause of this appears to be the Glenmoril CBBE patch in our load order.
+</details>
 
 ### Heavy armor
+
+<details>
+<summary><i>Details on heavy armor in Glenmoril...</i></summary>
+<br>
+</details>
+
 
 ## "What clothing items are available in Glenmoril?"
 

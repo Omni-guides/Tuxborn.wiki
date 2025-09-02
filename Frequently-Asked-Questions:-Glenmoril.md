@@ -22,6 +22,32 @@ We are running Foamimi's mod to overhaul NPC appearances in Glenmoril, but her a
 
 Two: Brandt and Ozwald. However, they are temporary followers, and are only present during certain scenes. Their dialogue is not as extensive as fully custom followers such as Gore or Auri, but they do have reactions to locations specific to the mod.
 
+## "What armor sets are available in Glenmoril?"
+
+There are several custom armor sets available with this mod. None of them have any special abilities or enchantments, but they do have very unique looks. So if you're looking for something unusual for your Dragonborn to wear, you might have a look at these.
+
+These custom sets are all sold by Nostos, the vendor who spawns in the Roadside Ruins as of when you reach level 30.
+
+| Armor type | Notes |
+| --- | --- |
+| Assassin | Close-fitting light armor set in dark gray and ivory. Includes armor, mask, gauntlets, and boots. Main armor piece comes with a cape, so you may or may not want to wear a cloak with this. Possibly suitable for members of the Thieves Guild or Dark Brotherhood. |
+* Beast Hunter
+* Brethren Hunter
+* Chief Assassin
+* Huntress
+* Pailune Musketeer
+* Witch Hunter
+
+## "What clothing items are available in Glenmoril?"
+
+In addition to a variety of armor sets, there are also some unique clothing items you may be interested in. These are sold by Nostos the vendor:
+
+* Technologist Boots
+* Technologist Clothing
+* Technologist Glasses
+
+The glasses come in a gold version and a silver version, and occupy the circlet slot in your gear. So you won't be able to wear them in conjunction with circlets, 
+
 ## "If there are guns in Glenmoril, how can I get them?"
 
 They are sold by a vendor who spawns at the [Roadside Ruins](https://en.uesp.net/wiki/Skyrim:Roadside_Ruins) as soon as you hit level 30. If you're not familiar with the location, it is a short distance roughly northwest of Falkreath, and north-ish of the Dark Brotherhood Sanctuary. It's along the same road that runs past the Sanctuary. Keep following that road a short ways north and you should find it to the west of the road.

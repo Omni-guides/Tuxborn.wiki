@@ -122,10 +122,14 @@ There are a wide variety of weapons available in Glenmoril. Most notably, Glenmo
 | Assassin Dagger | Dagger | Steel | Very simple dagger. |
 | Alduin's Claw | Dagger | Dragon Scales | Target bleeds for 20 points.<sup>2</sup> |
 | Alduin's Fang | Sword | Dragon Scales | Target bleeds for 25 points.<sup>2</sup> |
+| Brandt's War Axe | War Axe | Steel | No special abilities or enchantments. |
+| Hammer of Admonishment | Mace | Steel | No special abilities or enchantments. Very large for a one-handed weapon, and probably not plausible for most Dragonborns to lift, much less carry, unless you are a massive tank.<sup>3</sup>|
+| Piper Pear | Mace | Steel | No special abilities or enchantments. |
 
 General notes:
 1. Since Glenmoril is treating this as a staff, by definition it can't be improved, since the base game does not allow for improvements to staves. Similarly, it cannot be deconstructed.
 2. Gives back Dragon Bone when deconstructed at a smelter, even though it requires Dragon Scales to improve.
+3. That said, this mace does not have any carry weight restriction on it, so RP that as you will.
 </details>
 
 ### Two-handed weapons
@@ -139,13 +143,32 @@ General notes:
 | Alduin's Greatfang | Greatsword | Refined Moonstone | Target bleeds for 30 points.<sup>1</sup>|
 | Anequina Great Scimitar | Greatsword | Refined Moonstone | No special abilities or enchantments. |
 | Boom Hammer | Warhammer | Fire Salts | Burns the target for 30 points. Targets on fire take extra damage.<sup>2</sup> |
+| Burnt Pillar | Greatsword | Firewood | Deals 30 fire damage. Targets on fire take extra damage over time.<sup>7</sup> |
+| Chaplain Halberd | Battleaxe | Steel | No special abilities or enchantments. |
+| Elven Greatblade | Greatsword | Refined Moonstone | No special abilities or enchantments. |
+| Great Ignis | Warhammer | Fire Salts | Burns the target for 30 points. Targets on fire take extra damage.<sup>2</sup> |
+| Great Pruina | Warhammer | Frost Salts | Target takes 40 points of frost damage to Health and Stamina.<sup>4</sup> |
+| Great Tonitrus | Warhammer | Void Salts | Target takes 40 points of shock damage, and half as much Magicka damage.<sup>5</sup>|
+| Great Whirligig Saw | Warhammer | No special abilities or enchantments. |
+| Greatsword of Admonishment | Greatsword | Steel | No special abilities or enchantments. |
+| Greatsword of Jhunal | Greatsword | Dragon Bone | Deals 30 Stamina damage per second for 0 seconds.<sup>8</sup>|
+| Gulakhan's Spear | Battleaxe | Ebony | No special abilities or enchantments.<sup>6</sup>|
+| Hunter Rifle Spear | Battleaxe | Spear | Trick: Fires an explosive (if equipped in right hand).<sup>9</sup>|
 | Piper Wheel | Warhammer | Steel | No special abilities or enchantments. |
 | Warhammer of Admonishment | Greatsword | Steel | No special abilities or enchantments. _Extremely_ large, and probably not plausible for most Dragonborns to lift, much less carry, unless you are a massive tank.<sup>3</sup> Large enough to potentially cause clipping problems with other items you might be wearing.|
+| Warpick of Admonishment | Battleaxe | Steel | No special abilities or enchantments. |
+| Witch Hunter Battleaxe | Battleaxe | Steel | No special abilities or enchantments. |
 
 General notes:
 1. Gives back Dragon Bone when deconstructed at a smelter, even though it requires Dragon Scales to improve.
 2. Has the same enchantment description as Ahzidal's Flame Bow, and may be disenchantable. Gives back steel if deconstructed at a smelter.
 3. That said, this warhammer does not have any carry weight restriction on it, so RP that as you will.
+4. _Not_ quite the same enchantment as Ahdizal's Frost Bow. May be disenchantable. Gives back steel if deconstructed at a smelter.
+5. _Not_ quite the same enchantment as Ahzidal's Shock Bow. May be disenchantable. Gives back steel if deconstructed at a smelter.
+6. Called a spear, but classed as battleaxe in inventory.
+7. This appears to be the standard Fire Damage enchantment. Object is disenchantable.
+8. This appears to be the Damage Stamina enchantment. Object is disenchantable.
+9. Description on this is misleading. It's a two-handed weapon so by definition, it will be wielded in _both_ hands. Adds a Lesser Power to your powers list that fires an explosive with it, but this only works if the weapon is actively wielded. Does not appear to consume ammo.|
 </details>
 
 ### Crossbows and rifles

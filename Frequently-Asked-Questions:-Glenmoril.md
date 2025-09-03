@@ -42,8 +42,9 @@ These custom sets are all sold by Nostos, the vendor who spawns in the Roadside 
 | Ashlander | Chitin Plate | No | Close-fitting hood and mask similar to chitin helmets on Solstheim. Comes in two variants, one with a three-part left eyepiece rather than a standard one. |
 | Beast Hunter | Leather | Yes | Includes coat, boots, gloves, hat, and mask. The coat and boots come in black and brown varieties, the hat is a wide-brimmed hat that sits atop the head, and the mask covers the lower half of the face. |
 | Black Owl | Leather, Ebony | Mostly | Mostly light armor in black and gold. Head piece comes in two variants, a hat and a mask. Back piece is a coffin but appears to function only as armor, rather than a literal coffin. Coffin piece requires ebony to improve, but all other pieces take leather. The leather items can all be deconstructed at a tanning rack, but the coffin item cannot be deconstructed at a smelter. |
-| Black Worm | Corundum or Quicksilver | No | Necromancer-like light armor set that comes in two variants, regular and silver. The regular version requires corundum to improve, and the silver version requires quicksilver. Neither are deconstructable. |
+| Black Worm | Corundum or Quicksilver | Yes | Necromancer-like light armor set that comes in two variants, regular and silver. The regular version requires corundum to improve, and the silver version requires quicksilver. However, weirdly, both sets deconstruct at a smelter into Refined Moonstone. |
 | Brethren Hunter | Leather | Yes | Shades of blue, brown, and ivory. Comes with a wide-brimmed hat of a jauntier design than the Beast Hunter one, coat, gloves, and boots. |
+| Chaplain | Leather | Leather, Iron | Modest light armor set in grays and browns that would befit a religious Dragonborn. Mask is separate from the hood, and comes in two variants, a regular one that works with the hood and an iron one that does not. All pieces can be deconstructed for leather strips at a tanning rack, even the iron mask, even though the iron mask requires iron to improve. |
 | Chief Assassin | Leather | Yes | Very similar to the Assassin armor in style, just in different colors, brown, cream, and ivory. |
 | Huntress | Leather | Yes | As with above armor sets, includes hat, coat, gloves, and boots. This one is in shades of black and red with accents of brass, and the hat is a tricorne style.
 | Pailune Musketeer | Leather | Yes | Very ornate style. Includes hat/mask, coat, gloves, and boots. The hat and mask are a single piece, so you can't wear one without the other. The mask is a stylized bird face in ivory. |
@@ -66,6 +67,7 @@ General notes:
 | Anequina | Refined Moonstone | No | Mostly looks like the Wolf armor set for the Companions, but with a Khajiit-style helmet. |
 | Arcane Cage | Iron | No | Only includes a "helmet", for values of "helmet" meaning "for some reason you have a literal cage on your head". (May make more actual sense if you run Glenmoril.) |
 | Ashkan | Chitin Plate | No | Looks like a variant of Orcish armor, but with decoration to fit the Ashlander tribes of Morrowind. |
+| Champion of Anequina | Refined Moonstone | Looks like an ebony armor variant, but 
 
 </details>
 

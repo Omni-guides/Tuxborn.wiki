@@ -42,11 +42,12 @@ These custom sets are all sold by Nostos, the vendor who spawns in the Roadside 
 | Ashlander | Chitin Plate | No | Close-fitting hood and mask similar to chitin helmets on Solstheim. Comes in two variants, one with a three-part left eyepiece rather than a standard one. |
 | Beast Hunter | Leather | Yes | Includes coat, boots, gloves, hat, and mask. The coat and boots come in black and brown varieties, the hat is a wide-brimmed hat that sits atop the head, and the mask covers the lower half of the face. |
 | Black Owl | Leather, Ebony | Mostly | Mostly light armor in black and gold. Head piece comes in two variants, a hat and a mask. Back piece is a coffin but appears to function only as armor, rather than a literal coffin. Coffin piece requires ebony to improve, but all other pieces take leather. The leather items can all be deconstructed at a tanning rack, but the coffin item cannot be deconstructed at a smelter. |
-| Black Worm | Corundum or Quicksilver | Yes | Necromancer-like light armor set that comes in two variants, regular and silver. The regular version requires corundum to improve, and the silver version requires quicksilver. However, weirdly, both sets deconstruct at a smelter into Refined Moonstone. |
+| Black Worm | Corundum, Quicksilver | Yes | Necromancer-like light armor set that comes in two variants, regular and silver. The regular version requires corundum to improve, and the silver version requires quicksilver. However, weirdly, both sets deconstruct at a smelter into Refined Moonstone. |
 | Brethren Hunter | Leather | Yes | Shades of blue, brown, and ivory. Comes with a wide-brimmed hat of a jauntier design than the Beast Hunter one, coat, gloves, and boots. |
-| Chaplain | Leather | Leather, Iron | Modest light armor set in grays and browns that would befit a religious Dragonborn. Mask is separate from the hood, and comes in two variants, a regular one that works with the hood and an iron one that does not. All pieces can be deconstructed for leather strips at a tanning rack, even the iron mask, even though the iron mask requires iron to improve. |
+| Chaplain | Leather, Iron | Yes | Modest light armor set in grays and browns that would befit a religious Dragonborn. Mask is separate from the hood, and comes in two variants, a regular one that works with the hood and an iron one that does not. All pieces can be deconstructed for leather strips at a tanning rack, even the iron mask, even though the iron mask requires iron to improve. |
+| Chick Trader | Leather | Yes | Looks identical in style to the Witch Hunter set, only in different colors. Includes a cloak, although the cloak clips oddly with the cloak and may not be properly usable.[4]|
 | Chief Assassin | Leather | Yes | Very similar to the Assassin armor in style, just in different colors, brown, cream, and ivory. |
-| Huntress | Leather | Yes | As with above armor sets, includes hat, coat, gloves, and boots. This one is in shades of black and red with accents of brass, and the hat is a tricorne style.
+| Huntress | Leather | Yes | As with above armor sets, includes hat, coat, gloves, and boots. This one is in shades of black and red with accents of brass, and the hat is a tricorne style. |
 | Pailune Musketeer | Leather | Yes | Very ornate style. Includes hat/mask, coat, gloves, and boots. The hat and mask are a single piece, so you can't wear one without the other. The mask is a stylized bird face in ivory. |
 | Witch Hunter | Leather | Yes | Understated in style compared to the other sets, close to Beast Hunter in look, with a long coat, two variants of hat, mask, gloves, and boots. Overall colors are dark gray and tan, with brown leather trim. The mask is another one that covers the lower half of the face. The hat variants are a tricorne and a top hat. |
 
@@ -54,6 +55,7 @@ General notes:
 1. Unless an item on this list takes material other than leather to improve, you should be able to deconstruct it at a tanning rack. Otherwise, you will need to use a smelter.
 2. Depending on what hairstyle you're using, you may see clipping issues with some of the hats. Experimentation is advised to choose the one that looks best with your character.
 3. Female Dragonborns may find that your chest is noticeably larger when trying these armor sets. Root cause of this appears to be the Glenmoril CBBE patch in our load order.
+4. Also, given what the chick traders actually are in Glenmoril (i.e., slavers), you may or may not want to wear an armor set named after them. Your call!
 </details>
 
 ### Heavy armor
@@ -100,9 +102,13 @@ In addition to a variety of armor sets, there are also some unique clothing item
 | --- | --- | --- |
 | Anatomancer's Hood | Yes | Looks like a standard Mage Hood, but comes in three different colors. |
 | Anequina Mask | Yes | Looks like a standard Redguard turban, but with a beast face mask. Comes in a gold variety (with red turban) and a silver variety (with gray turban). |
+| Chick Mask | Yes | Literally a sack with eyeholes.[1] |
 | Technologist Boots | Yes | Boots to go with the Technologist clothing. |
 | Technologist Clothing | Yes | A very simple outfit of shirt, vest, and trousers, which might appeal as an alternate to mage robes, if you're a mage. |
 | Technologist Glasses | No | Come in a gold version and a silver version, and occupy the circlet slot in your gear, so cannot be worn with circlets and helmets, but should be wearable with hoods. Marked with a red lightning bolt in your inventory, which signifies that they cannot be disenchanted at an enchanter table. Nor can they be enchanted. They have no obvious enchantment on them. Whether they have some kind of hidden effect or enchantment is TBD. |
+
+General notes:
+1. You _could_ wear and/or enchant this, but the question arises, why _would_ you?
 
 ## "What weapons are available in Glenmoril?"
 

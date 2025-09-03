@@ -73,26 +73,6 @@ General notes:
 
 </details>
 
-### Ahzidal's gear
-<details>
-<summary><i>Details on Ahzidal items in Glenmoril...</i></summary>
-<br>
-<p>Players familiar with Dragonborn will recognize Ahzidal as the name of the dragon priest in Kolbjorn Barrow on Solstheim. Glenmoril has a large number of items related to him, so they get their own section on this page.</p>
-
-| Item | Notes |
-| --- | --- |
-| Ahzidal's Mask | Dragon Priest mask. Elemental spells do 50% more damage. Should <i>not</i> be confused with the Ahzidal mask available in Kolbjorn Barrow, which has a different enchantment. The Kolbjorn Barrow version is a displayable artifact for the LOTD museum, but this one is <i>not</i>. Can be improved with an ebony ingot, or smelted to get back an ebony ingot. |
-| Ahzidal's Signet Ring of Fire | Your Fire Resistance is increased by 50%. Fire spells do 25% more damage. |
-| Ahzidal's Signet Ring of Frost | Your Frost Resistance is increased by 50%. Frost spells do 25% more damage. |
-| Ahzidal's Signet Ring of Homecoming | Your Magic Resistance is increased by 30%. Your Poison Resistance is increased by 50%. Your Disease Resistance is increased by 50%. |
-| Ahzidal's Signet Ring of Shock | Your Shock Resistance is increased by 50%. Shock spells do 25% more damage. |
-| Ahzidal's Signet Ring of Visions | 10% chance of avoiding all damage from a melee attack. |
-
-General notes:
-1. Unless otherwise specified, none of the items in this list can be disenchanted.
-
-</details>
-
 ## "What clothing items are available in Glenmoril?"
 
 <details>
@@ -137,6 +117,28 @@ Note that we are putting crossbows and rifles into the same table here. Glenmori
 ### Ammo
 
 Several types of ammunition are craftable at any forge, and Glenmoril's guns are what that ammunition is for. The various ammunition types take different materials to make, and will be impacted by what perks you've unlocked in Smithing. So be sure to review which ammo types you might be interested in, and make sure you have relevant perks and materials to make those types.
+
+## "What are the Glenmoril items related to Ahzidal?"
+
+Players familiar with Dragonborn will recognize Ahzidal as the name of the dragon priest in Kolbjorn Barrow on Solstheim. Glenmoril has a large number of items related to him, so they get their own section on this page.
+
+<details>
+<summary><i>Details on Ahzidal items in Glenmoril...</i></summary>
+<br>
+| Item | Notes |
+| --- | --- |
+| Ahzidal's Mask | Dragon Priest mask. Elemental spells do 50% more damage. Should <i>not</i> be confused with the Ahzidal mask available in Kolbjorn Barrow, which has a different enchantment. The Kolbjorn Barrow version is a displayable artifact for the LOTD museum, but this one is <i>not</i>. Can be improved with an ebony ingot, or smelted to get back an ebony ingot. |
+| Ahzidal's Signet Ring of Fire | Your Fire Resistance is increased by 50%. Fire spells do 25% more damage. |
+| Ahzidal's Signet Ring of Frost | Your Frost Resistance is increased by 50%. Frost spells do 25% more damage. |
+| Ahzidal's Signet Ring of Homecoming | Your Magic Resistance is increased by 30%. Your Poison Resistance is increased by 50%. Your Disease Resistance is increased by 50%. |
+| Ahzidal's Signet Ring of Shock | Your Shock Resistance is increased by 50%. Shock spells do 25% more damage. |
+| Ahzidal's Signet Ring of Visions | 10% chance of avoiding all damage from a melee attack. |
+
+General notes:
+1. Unless otherwise specified, none of the items in this list can be disenchanted.
+
+</details>
+
 
 ## "Where can I find the Glenmoril vendor?"
 

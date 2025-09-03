@@ -140,7 +140,7 @@ General notes:
 | Anequina Great Scimitar | Greatsword | Refined Moonstone | No special abilities or enchantments. |
 | Boom Hammer | Warhammer | Fire Salts | Burns the target for 30 points. Targets on fire take extra damage.<sup>2</sup> |
 | Piper Wheel | Warhammer | Steel | No special abilities or enchantments. |
-| Warhammer of Admonishment | Greatsword | Steel | No special abilities or enchantments. _Extremely_ large, and probably not plausible for most Dragonborns to lift, much less carry, unless you are a massive tank.<sup>3</sup> |
+| Warhammer of Admonishment | Greatsword | Steel | No special abilities or enchantments. _Extremely_ large, and probably not plausible for most Dragonborns to lift, much less carry, unless you are a massive tank.<sup>3</sup> Large enough to potentially cause clipping problems with other items you might be wearing.|
 
 General notes:
 1. Gives back Dragon Bone when deconstructed at a smelter, even though it requires Dragon Scales to improve.

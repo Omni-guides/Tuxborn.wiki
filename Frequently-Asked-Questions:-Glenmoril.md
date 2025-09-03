@@ -101,6 +101,8 @@ General notes:
 
 ## "What weapons are available in Glenmoril?"
 
+There are a wide variety of weapons available in Glenmoril. Most notably, Glenmoril is one of two mods in Tuxborn that offers guns as potential weapons for the player. The guns come in one- and two-handed varieties, although how they are classed in your inventory depends on the specific gun. See below sections for more details.
+
 ### One-handed weapons
 
 <details>
@@ -114,12 +116,22 @@ General notes:
 | Aetherium Beam Emitter | Staff | None<sup>1</sup>| Target takes 60 points of shock damage per second to Health, and half that to Magicka. Looks like a chonky Dwemer metal pistol, but is classed as a staff in your inventory, even though it is a one-handed weapon. |
 | Assassin Blade | Sword | Steel | Slightly curved, pointed sword. Stats comparable to Glass swords. |
 | Assassin Dagger | Dagger | Steel | Very simple dagger. |
+| Alduin's Claw | Dagger | Dragon Scales | Target bleeds for 20 points.<sup>2</sup> |
+| Alduin's Fang | Sword | Dragon Scales | Target bleeds for 25 points.<sup>2</sup> |
 
-General notes
+General notes:
 1. Since Glenmoril is treating this as a staff, by definition it can't be improved, since the base game does not allow for improvements to staves. Similarly, it cannot be deconstructed.
+2. Gives back Dragon Bone when deconstructed at a smelter, even though it requires Dragon Scales to improve.
 </details>
 
 ### Two-handed weapons
+
+| Weapon name | Weapon type | Material to improve | Notes |
+| --- | --- | --- | --- |
+| Alduin's Greatfang | Greatsword | Target bleeds for 30 points.<sup>1</sup>|
+
+General notes:
+1. Gives back Dragon Bone when deconstructed at a smelter, even though it requires Dragon Scales to improve.
 
 ### Crossbows and rifles
 
@@ -158,7 +170,10 @@ Players familiar with Dragonborn will recognize Ahzidal as the name of the drago
 | Ahzidal's Flame Bow | Burns the target for 30 points. Targets on fire take extra damage.<sup>3</sup>|
 | Ahzidal's Flame Sword | Burns the target for 25 points.<sup>4</sup>|
 | Ahzidal's Frost Bow | Target takes 30 points of frost damage to Health and Stamina.<sup>5</sup>|
+| Ahzidal's Frost Sword | Target takes 25 points of frost damage to Health and Stamina.<sup>6</sup>|
+| Ahzidal's Glave | Target takes 30 points of shock damage per second to Health, and half that to magicka.<sup>7</sup>|
 | Ahzidal's Mask | Dragon Priest mask. Elemental spells do 50% more damage. Should <i>not</i> be confused with the Ahzidal mask available in Kolbjorn Barrow, which has a different enchantment. The Kolbjorn Barrow version is a displayable artifact for the LOTD museum, but this one is <i>not</i>. Can be improved with an ebony ingot, or smelted to get back an ebony ingot. |
+| Ahzidal's Shock Bow | Target takes 30 points of shock damage per second to Health, and half that to magicka.<sup>8</sup>|
 | Ahzidal's Signet Ring of Fire | Your Fire Resistance is increased by 50%. Fire spells do 25% more damage. |
 | Ahzidal's Signet Ring of Frost | Your Frost Resistance is increased by 50%. Frost spells do 25% more damage. |
 | Ahzidal's Signet Ring of Homecoming | Your Magic Resistance is increased by 30%. Your Poison Resistance is increased by 50%. Your Disease Resistance is increased by 50%. |
@@ -171,6 +186,9 @@ General notes:
 3. _Can_ be disenchanted. Teaches the enchantment Ahzidal's Flame.
 4. Requires Fire Salts to improve at a grindstone. Gives back steel when smelted.
 5. _Can_ be disenchanted. Teaches the enchantment Ahzidal's Frost.
+6. Requires Frost Salts to improve at a grindstone. Gives back steel when smelted.
+7. Requires Void Salts to improve at a grindstone. Gives back steel when smelted.
+8. _Can_ be disenchanted. Teaches the enchantment Ahzidal's Shock.
 </details>
 
 ## "Where can I find the Glenmoril vendor?"

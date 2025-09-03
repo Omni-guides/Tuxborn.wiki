@@ -73,10 +73,8 @@ General notes:
 | Ashkan | Chitin Plate | Yes | Looks like a variant of Orcish armor, but with decoration to fit the Ashlander tribes of Morrowind. While the armor requires chitin plate to improve, it smelts down to bone meal at a smelter. |
 | Champion of Anequina | Refined Moonstone | Yes | Looks like an ebony armor variant, but yields Refined Moonstone if you smelt it down, not ebony. |
 | Ghost Knight | Steel | Yes | Looks appropriate for religious characters/paladins to use. Armor comes with a regular and a red variant; other pieces are in shades of gray and brown. 
-| Nord Warrior | Orichalcum | Yes | In shades of green and brown. May be intended for forest-based camouflage? Helmet has a full face mask.<sup>1</sup> |
+| Nord Warrior | Orichalcum | Yes | In shades of green and brown. May be intended for forest-based camouflage? Helmet has a full face mask. Requires orichalcum to improve, but gives back steel if deconstructed at a smelter. |
 
-General notes:
-1. Requires orichalcum to improve, but gives back steel if deconstructed at a smelter.
 </details>
 
 ## "What clothing and jewelry items are available in Glenmoril?"

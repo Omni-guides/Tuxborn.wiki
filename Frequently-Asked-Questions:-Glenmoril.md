@@ -72,7 +72,11 @@ General notes:
 | Arcane Cage | Iron | Yes | Only includes a "helmet", for values of "helmet" meaning "for some reason you have a literal cage on your head". (May make more actual sense if you run Glenmoril.) Requires iron to improve, but gives back steel when deconstructed at a smelter. |
 | Ashkan | Chitin Plate | Yes | Looks like a variant of Orcish armor, but with decoration to fit the Ashlander tribes of Morrowind. While the armor requires chitin plate to improve, it smelts down to bone meal at a smelter. |
 | Champion of Anequina | Refined Moonstone | Yes | Looks like an ebony armor variant, but yields Refined Moonstone if you smelt it down, not ebony. |
+| Ghost Knight | Steel | Yes | Looks appropriate for religious characters/paladins to use. Armor comes with a regular and a red variant; other pieces are in shades of gray and brown. 
+| Nord Warrior | Orichalcum | Yes | In shades of green and brown. May be intended for forest-based camouflage? Helmet has a full face mask.<sup>1</sup> |
 
+General notes:
+1. Requires orichalcum to improve, but gives back steel if deconstructed at a smelter.
 </details>
 
 ## "What clothing and jewelry items are available in Glenmoril?"
@@ -132,7 +136,8 @@ General notes:
 
 | Weapon name | Weapon type | Material to improve | Notes |
 | --- | --- | --- | --- |
-| Alduin's Greatfang | Greatsword | Target bleeds for 30 points.<sup>1</sup>|
+| Alduin's Greatfang | Greatsword | Refined Moonstone | Target bleeds for 30 points.<sup>1</sup>|
+| Anequina Great Scimitar | Greatsword | Refined Moonstone | No special abilities or enchantments. |
 
 General notes:
 1. Gives back Dragon Bone when deconstructed at a smelter, even though it requires Dragon Scales to improve.

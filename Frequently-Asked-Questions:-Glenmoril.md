@@ -126,12 +126,17 @@ General notes:
 
 ### Two-handed weapons
 
+<details>
+<summary><i>Details on two-handed weapons in Glenmoril...</i></summary>
+<br>
+
 | Weapon name | Weapon type | Material to improve | Notes |
 | --- | --- | --- | --- |
 | Alduin's Greatfang | Greatsword | Target bleeds for 30 points.<sup>1</sup>|
 
 General notes:
 1. Gives back Dragon Bone when deconstructed at a smelter, even though it requires Dragon Scales to improve.
+</details>
 
 ### Crossbows and rifles
 

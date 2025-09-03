@@ -113,11 +113,16 @@ General notes:
 
 Note that we are putting crossbows and rifles into the same table here. Glenmoril is counting two-handed guns as rifles, and those are classed as Crossbows when viewed in your inventory. We are following that classification here.
 
+<details>
+<summary><i>Details of crossbows and rifles in Glenmoril...</i></summary>
+<br>
+
 | Weapon name | Material to improve | Notes |
 | --- | --- | --- |
 | 16-D Mathematics Cannon | | Armor penetration: 75%, Reload speed: -35%. Especially effective against dragons. |
 | Assassin Crossbow | Steel | Ignores 50% of armor, similar to vanilla enhanced Steel crossbows. |
 | Witch Hunter Rifle | Steel | Armor penetration: 50%, Reload speed: +20%. |
+</details>
 
 ### Ammo
 

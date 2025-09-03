@@ -113,6 +113,7 @@ General notes:
 
 <details>
 <summary><i>Details of crossbows and rifles in Glenmoril...</i></summary>
+<br>
 <p>Note that we are putting crossbows and rifles into the same table here. Glenmoril is counting two-handed guns as rifles, and those are classed as Crossbows when viewed in your inventory. We are following that classification here.</p>
 
 | Weapon name | Material to improve | Notes |

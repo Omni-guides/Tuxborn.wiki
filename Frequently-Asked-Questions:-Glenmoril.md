@@ -34,20 +34,23 @@ These custom sets are all sold by Nostos, the vendor who spawns in the Roadside 
 <summary><i>Details on light armor in Glenmoril...</i></summary>
 <p>&nbsp;</p>
 
-| Armor type | Notes |
-| --- | --- |
-| Assassin | Close-fitting set in dark gray and ivory. Includes armor, mask, gauntlets, and boots. Main armor piece comes with a cape, so you may or may not want to wear a cloak with this. Possibly suitable for members of the Thieves Guild or Dark Brotherhood. |
-| Apostate | Only seems to include a mask/hat, but it does count for light armor. |
-| Aradia's | Also only seems to include a mask/hat, but again, light armor. Witch hat style with a skull mask. |
-| Beast Hunter | Includes coat, boots, gloves, hat, and mask. The coat and boots come in black and brown varieties, the hat is a wide-brimmed hat that sits atop the head, and the mask covers the lower half of the face. |
-| Brethren Hunter | Shades of blue, brown, and ivory. Comes with a wide-brimmed hat of a jauntier design than the Beast Hunter one, coat, gloves, and boots. |
-| Chief Assassin | Very similar to the Assassin armor in style, just in different colors, brown, cream, and ivory. |
-| Huntress | As with above armor sets, includes hat, coat, gloves, and boots. This one is in shades of black and red with accents of brass, and the hat is a tricorne style.
-| Pailune Musketeer | Very ornate style. Includes hat/mask, coat, gloves, and boots. The hat and mask are a single piece, so you can't wear one without the other. The mask is a stylized bird face in ivory. |
-| Witch Hunter | Understated in style compared to the other sets, close to Beast Hunter in look, with a long coat, two variants of hat, mask, gloves, and boots. Overall colors are dark gray and tan, with brown leather trim. The mask is another one that covers the lower half of the face. The hat variants are a tricorne and a top hat. |
+| Armor type | Material to improve | Deconstructable? | Notes |
+| --- | --- | --- | --- |
+| Assassin | Leather | Yes | Close-fitting set in dark gray and ivory. Includes armor, mask, gauntlets, and boots. Main armor piece comes with a cape, so you may or may not want to wear a cloak with this. Possibly suitable for members of the Thieves Guild or Dark Brotherhood. |
+| Apostate | Leather | Yes | Only seems to include a mask/hat, but it does count for light armor. |
+| Aradia's | Ebony | Yes | Also only seems to include a mask/hat, but again, light armor. Witch hat style with a skull mask. |
+| Ashlander | Chitin Plate | No | Close-fitting hood and mask similar to chitin helmets on Solstheim. Comes in two variants, one with a three-part left eyepiece rather than a standard one. |
+| Beast Hunter | Leather | Yes | Includes coat, boots, gloves, hat, and mask. The coat and boots come in black and brown varieties, the hat is a wide-brimmed hat that sits atop the head, and the mask covers the lower half of the face. |
+| Black Owl | Leather, Ebony | Mostly | Mostly light armor in black and gold. Head piece comes in two variants, a hat and a mask. Back piece is a coffin but appears to function only as armor, rather than a literal coffin. Coffin piece requires ebony to improve, but all other pieces take leather. The leather items can all be deconstructed at a tanning rack, but the coffin item cannot be deconstructed at a smelter. |
+| Black Worm | Corundum or Quicksilver | No | Necromancer-like light armor set that comes in two variants, regular and silver. The regular version requires corundum to improve, and the silver version requires quicksilver. Neither are deconstructable. |
+| Brethren Hunter | Leather | Yes | Shades of blue, brown, and ivory. Comes with a wide-brimmed hat of a jauntier design than the Beast Hunter one, coat, gloves, and boots. |
+| Chief Assassin | Leather | Yes | Very similar to the Assassin armor in style, just in different colors, brown, cream, and ivory. |
+| Huntress | Leather | Yes | As with above armor sets, includes hat, coat, gloves, and boots. This one is in shades of black and red with accents of brass, and the hat is a tricorne style.
+| Pailune Musketeer | Leather | Yes | Very ornate style. Includes hat/mask, coat, gloves, and boots. The hat and mask are a single piece, so you can't wear one without the other. The mask is a stylized bird face in ivory. |
+| Witch Hunter | Leather | Yes | Understated in style compared to the other sets, close to Beast Hunter in look, with a long coat, two variants of hat, mask, gloves, and boots. Overall colors are dark gray and tan, with brown leather trim. The mask is another one that covers the lower half of the face. The hat variants are a tricorne and a top hat. |
 
 General notes:
-1. Light armor items can all be improved at a workbench with leather.
+1. Unless an item on this list takes material other than leather to improve, you should be able to deconstruct it at a tanning rack. Otherwise, you will need to use a smelter.
 2. Depending on what hairstyle you're using, you may see clipping issues with some of the hats. Experimentation is advised to choose the one that looks best with your character.
 3. Female Dragonborns may find that your chest is noticeably larger when trying these armor sets. Root cause of this appears to be the Glenmoril CBBE patch in our load order.
 </details>
@@ -58,10 +61,11 @@ General notes:
 <summary><i>Details on heavy armor in Glenmoril...</i></summary>
 <p>&nbsp;</p>
 
-| Armor type | Notes |
-| --- | --- |
-| Anequina | Mostly looks like the Wolf armor set for the Companions, but with a Khajiit-style helmet. |
-| Arcane Cage | Only includes a "helmet", for values of "helmet" meaning "for some reason you have a literal cage on your head". (May make more actual sense if you run Glenmoril.) |
+| Armor type | Material to improve | Smeltable? | Notes |
+| --- | --- | --- | --- |
+| Anequina | Refined Moonstone | No | Mostly looks like the Wolf armor set for the Companions, but with a Khajiit-style helmet. |
+| Arcane Cage | Iron | No | Only includes a "helmet", for values of "helmet" meaning "for some reason you have a literal cage on your head". (May make more actual sense if you run Glenmoril.) |
+| Ashkan | Chitin Plate | No | Looks like a variant of Orcish armor, but with decoration to fit the Ashlander tribes of Morrowind. |
 
 </details>
 
@@ -75,11 +79,16 @@ Players familiar with Dragonborn will recognize Ahzidal as the name of the drago
 
 | Item | Notes |
 | --- | --- |
-| Ahzidal's Mask | Dragon Priest mask. Elemental spells do 50% more damage. Should <i>not</i> be confused with the Ahzidal mask available in Kolbjorn Barrow, which has a different enchantment. The Kolbjorn Barrow version is a displayable artifact for the LOTD museum, but this one is <i>not</i>. Can be improved with an ebony ingot, but cannot be disenchanted. |
+| Ahzidal's Mask | Dragon Priest mask. Elemental spells do 50% more damage. Should <i>not</i> be confused with the Ahzidal mask available in Kolbjorn Barrow, which has a different enchantment. The Kolbjorn Barrow version is a displayable artifact for the LOTD museum, but this one is <i>not</i>. Can be improved with an ebony ingot, or smelted to get back an ebony ingot. |
 | Ahzidal's Signet Ring of Fire | Your Fire Resistance is increased by 50%. Fire spells do 25% more damage. |
 | Ahzidal's Signet Ring of Frost | Your Frost Resistance is increased by 50%. Frost spells do 25% more damage. |
 | Ahzidal's Signet Ring of Homecoming | Your Magic Resistance is increased by 30%. Your Poison Resistance is increased by 50%. Your Disease Resistance is increased by 50%. |
+| Ahzidal's Signet Ring of Shock | Your Shock Resistance is increased by 50%. Shock spells do 25% more damage. |
+| Ahzidal's Signet Ring of Visions | 10% chance of avoiding all damage from a melee attack. |
 </details>
+
+General notes:
+1. Unless otherwise specified, none of the items in this list can be disenchanted.
 
 ## "What clothing items are available in Glenmoril?"
 

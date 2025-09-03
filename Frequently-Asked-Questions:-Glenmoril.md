@@ -124,7 +124,8 @@ Players familiar with Dragonborn will recognize Ahzidal as the name of the drago
 
 <details>
 <summary><i>Details on Ahzidal items in Glenmoril...</i></summary>
-<br>
+<p>&nbsp;</p>
+
 | Item | Notes |
 | --- | --- |
 | Ahzidal's Mask | Dragon Priest mask. Elemental spells do 50% more damage. Should <i>not</i> be confused with the Ahzidal mask available in Kolbjorn Barrow, which has a different enchantment. The Kolbjorn Barrow version is a displayable artifact for the LOTD museum, but this one is <i>not</i>. Can be improved with an ebony ingot, or smelted to get back an ebony ingot. |

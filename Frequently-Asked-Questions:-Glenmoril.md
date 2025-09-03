@@ -39,7 +39,7 @@ These custom sets are all sold by Nostos, the vendor who spawns in the Roadside 
 | Assassin | Leather | Yes | Close-fitting set in dark gray and ivory. Includes armor, mask, gauntlets, and boots. Main armor piece comes with a cape, so you may or may not want to wear a cloak with this. Possibly suitable for members of the Thieves Guild or Dark Brotherhood. |
 | Apostate | Leather | Yes | Only seems to include a mask/hat, but it does count for light armor. |
 | Aradia's | Ebony | Yes | Also only seems to include a mask/hat, but again, light armor. Witch hat style with a skull mask. |
-| Ashlander | Chitin Plate | No | Close-fitting hood and mask similar to chitin helmets on Solstheim. Comes in two variants, one with a three-part left eyepiece rather than a standard one. |
+| Ashlander | Chitin Plate | Yes | Close-fitting hood and mask similar to chitin helmets on Solstheim. Comes in two variants, one with a three-part left eyepiece rather than a standard one. |
 | Beast Hunter | Leather | Yes | Includes coat, boots, gloves, hat, and mask. The coat and boots come in black and brown varieties, the hat is a wide-brimmed hat that sits atop the head, and the mask covers the lower half of the face. |
 | Black Owl | Leather, Ebony | Mostly | Mostly light armor in black and gold. Head piece comes in two variants, a hat and a mask. Back piece is a coffin but appears to function only as armor, rather than a literal coffin. Coffin piece requires ebony to improve, but all other pieces take leather. The leather items can all be deconstructed at a tanning rack, but the coffin item cannot be deconstructed at a smelter. |
 | Black Worm | Corundum, Quicksilver | Yes | Necromancer-like light armor set that comes in two variants, regular and silver. The regular version requires corundum to improve, and the silver version requires quicksilver. However, weirdly, both sets deconstruct at a smelter into Refined Moonstone. |
@@ -66,31 +66,33 @@ General notes:
 
 | Armor type | Material to improve | Smeltable? | Notes |
 | --- | --- | --- | --- |
-| Anequina | Refined Moonstone | No | Mostly looks like the Wolf armor set for the Companions, but with a Khajiit-style helmet. |
-| Arcane Cage | Iron | No | Only includes a "helmet", for values of "helmet" meaning "for some reason you have a literal cage on your head". (May make more actual sense if you run Glenmoril.) |
-| Ashkan | Chitin Plate | No | Looks like a variant of Orcish armor, but with decoration to fit the Ashlander tribes of Morrowind. |
+| Anequina | Refined Moonstone | Yes | Mostly looks like the Wolf armor set for the Companions, but with a Khajiit-style helmet. You can deconstruct the armor at a smelter, but you will get back steel rather than moonstone. |
+| Arcane Cage | Iron | Yes | Only includes a "helmet", for values of "helmet" meaning "for some reason you have a literal cage on your head". (May make more actual sense if you run Glenmoril.) Requires iron to improve, but gives back steel when deconstructed at a smelter. |
+| Ashkan | Chitin Plate | Yes | Looks like a variant of Orcish armor, but with decoration to fit the Ashlander tribes of Morrowind. While the armor requires chitin plate to improve, it smelts down to bone meal at a smelter. |
 | Champion of Anequina | Refined Moonstone | Yes | Looks like an ebony armor variant, but yields Refined Moonstone if you smelt it down, not ebony. |
 
 </details>
 
-## "What clothing items are available in Glenmoril?"
+## "What clothing and jewelry items are available in Glenmoril?"
 
 <details>
-<summary><i>Details on clothing items in Glenmoril...</i></summary>
+<summary><i>Details on clothing and jewelry items in Glenmoril...</i></summary>
 <br>
-<p>In addition to a variety of armor sets, there are also some unique clothing items you may be interested in. These are sold by Nostos the vendor:</p>
+<p>In addition to a variety of armor sets, there are also some unique clothing and jewelry items you may be interested in. These are sold by Nostos the vendor:</p>
 
 | Clothing type | Enchantable? | Notes |
 | --- | --- | --- |
 | Anatomancer's Hood | Yes | Looks like a standard Mage Hood, but comes in three different colors. |
 | Anequina Mask | Yes | Looks like a standard Redguard turban, but with a beast face mask. Comes in a gold variety (with red turban) and a silver variety (with gray turban). |
 | Chick Mask | Yes | Literally a sack with eyeholes.[1] |
+| Corrupted Amulet of Stendarr | No | Looks like an Amulet of Stendarr, only colored crimson.[2]
 | Technologist Boots | Yes | Boots to go with the Technologist clothing. |
 | Technologist Clothing | Yes | A very simple outfit of shirt, vest, and trousers, which might appeal as an alternate to mage robes, if you're a mage. |
-| Technologist Glasses | No | Come in a gold version and a silver version, and occupy the circlet slot in your gear, so cannot be worn with circlets and helmets, but should be wearable with hoods. Marked with a red lightning bolt in your inventory, which signifies that they cannot be disenchanted at an enchanter table. Nor can they be enchanted. They have no obvious enchantment on them. Whether they have some kind of hidden effect or enchantment is TBD. |
+| Technologist Glasses | No | Come in a gold version and a silver version, and occupy the circlet slot in your gear, so cannot be worn with circlets and helmets, but should be wearable with hoods.[2] |
 
 General notes:
 1. You _could_ wear and/or enchant this, but the question arises, why _would_ you?
+2. Marked with a red lightning bolt in your inventory, which signifies that this item cannot be disenchanted _or_ enchanted at an enchanter table. No obvious enchantment appears on the item, but it may have a hidden effect when the mod plot is active.
 </details>
 
 ## "What weapons are available in Glenmoril?"

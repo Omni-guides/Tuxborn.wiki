@@ -76,6 +76,7 @@ General notes:
 ### Ahzidal's gear
 <details>
 <summary><i>Details on Ahzidal items in Glenmoril...</i></summary>
+<br>
 <p>Players familiar with Dragonborn will recognize Ahzidal as the name of the dragon priest in Kolbjorn Barrow on Solstheim. Glenmoril has a large number of items related to him, so they get their own section on this page.</p>
 
 | Item | Notes |
@@ -96,6 +97,7 @@ General notes:
 
 <details>
 <summary><i>Details on clothing items in Glenmoril...</i></summary>
+<br>
 <p>In addition to a variety of armor sets, there are also some unique clothing items you may be interested in. These are sold by Nostos the vendor:</p>
 
 | Clothing type | Enchantable? | Notes |

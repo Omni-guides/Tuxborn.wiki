@@ -43,7 +43,7 @@ There are several custom armor sets available with this mod. None of them have a
 | Black Worm | Corundum, Quicksilver | Refined Moonstone | Necromancer-like light armor set that comes in two variants, regular and silver. The regular version requires corundum to improve, and the silver version requires quicksilver. |
 | Brethren Hunter | Leather | Leather Strips | Shades of blue, brown, and ivory. Comes with a wide-brimmed hat of a jauntier design than the Beast Hunter one, coat, gloves, and boots. |
 | Chaplain | Leather, Iron | Leather Strips | Modest light armor set in grays and browns that would befit a religious Dragonborn. Mask is separate from the hood, and comes in two variants, a regular one that works with the hood and an iron one that does not. All pieces can be deconstructed for leather strips at a tanning rack, even the iron mask, even though the iron mask requires iron to improve. |
-| Chick Trader | Leather | Leather Strips | Looks identical in style to the Witch Hunter set, only in different colors. Includes a cloak, although the cloak clips oddly with the cloak and may not be properly usable.<sup>4</sup>|
+| Chick Trader | Leather | Leather Strips | Looks identical in style to the Witch Hunter set, only in different colors. Includes a cloak, although the cloak clips oddly with the armor.<sup>4</sup>|
 | Chief Assassin | Leather | Leather Strips | Very similar to the Assassin armor in style, just in different colors, brown, cream, and ivory. |
 | Copper Ardeo | Corundum | Refined Moonstone | Looks like a giant traffic cone when placed on your head. |
 | Enlarged Head | Human Flesh | Ebony | Looks like a giant, goopy brain with a lot of eyeballs poking out of it. |
@@ -68,14 +68,14 @@ General notes:
 <summary><i>Details on heavy armor in Glenmoril...</i></summary>
 <p>&nbsp;</p>
 
-| Armor type | Material to improve | Smeltable? | Notes |
+| Armor type | Material to improve | Material on deconstruct | Notes |
 | --- | --- | --- | --- |
-| Anequina | Refined Moonstone | Yes | Mostly looks like the Wolf armor set for the Companions, but with a Khajiit-style helmet. You can deconstruct the armor at a smelter, but you will get back steel rather than moonstone. |
-| Arcane Cage | Iron | Yes | Only includes a "helmet", for values of "helmet" meaning "for some reason you have a literal cage on your head". (May make more actual sense if you run Glenmoril.) Requires iron to improve, but gives back steel when deconstructed at a smelter. |
-| Ashkan | Chitin Plate | Yes | Looks like a variant of Orcish armor, but with decoration to fit the Ashlander tribes of Morrowind. While the armor requires chitin plate to improve, it smelts down to bone meal at a smelter. |
-| Champion of Anequina | Refined Moonstone | Yes | Looks like an ebony armor variant, but yields Refined Moonstone if you smelt it down, not ebony. |
-| Ghost Knight | Steel | Yes | Looks appropriate for religious characters/paladins to use. Armor comes with a regular and a red variant; other pieces are in shades of gray and brown. 
-| Nord Warrior | Orichalcum | Yes | In shades of green and brown. May be intended for forest-based camouflage? Helmet has a full face mask. Requires orichalcum to improve, but gives back steel if deconstructed at a smelter. |
+| Anequina | Refined Moonstone | Steel | Mostly looks like the Wolf armor set for the Companions, but with a Khajiit-style helmet. |
+| Arcane Cage | Iron | Steel | Only includes a "helmet", for values of "helmet" meaning "for some reason you have a literal cage on your head". (May make more actual sense if you run Glenmoril.)|
+| Ashkan | Chitin Plate | Bone Meal | Looks like a variant of Orcish armor, but with decoration to fit the Ashlander tribes of Morrowind. |
+| Champion of Anequina | Refined Moonstone | Refined Moonstone | Looks like an ebony armor variant, but required Refined Moonstone to improve, and yields Refined Moonstone if you smelt it down. |
+| Ghost Knight | Steel | Steel | Looks appropriate for religious characters/paladins to use. Armor comes with a regular and a red variant; other pieces are in shades of gray and brown. 
+| Nord Warrior | Orichalcum | Steel | In shades of green and brown. May be intended for forest-based camouflage? Helmet has a full face mask. |
 
 </details>
 

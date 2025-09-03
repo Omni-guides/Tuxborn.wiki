@@ -47,11 +47,13 @@ There are several custom armor sets available with this mod. None of them have a
 | Chief Assassin | Leather | Leather Strips | Very similar to the Assassin armor in style, just in different colors, brown, cream, and ivory. |
 | Copper Ardeo | Corundum | Refined Moonstone | Looks like a giant traffic cone when placed on your head. |
 | Enlarged Head | Human Flesh | Ebony | Looks like a giant, goopy brain with a lot of eyeballs poking out of it. |
+| Falkreath Guard Vice-Captain | Steel | Steel | Variant on Falkreath-style guard armor, with chain mail. Has two variants of the helmet.|
 | Huntress | Leather | Leather Strips | As with above armor sets, includes hat, coat, gloves, and boots. This one is in shades of black and red with accents of brass, and the hat is a tricorne style. |
 | Overgrown Crimson Nirnroot | Crimson Nirnroot | Ebony | Your Magic Resistance is increased by 25%. Your Magicka Regeneration is increased by 50%. Your Magicka is increased by 150.<sup>5</sup>|
 | Overgrown Nirnroot | Nirnroot | Ebony | Your Magic Resistance is increased by 25%. Your Health Regeneration is increased by 50%. Your Health is increased by 150.<sup>5</sup>|
 | Pailune Musketeer | Leather | Leather Strips | Very ornate style. Includes hat/mask, coat, gloves, and boots. The hat and mask are a single piece, so you can't wear one without the other. The mask is a stylized bird face in ivory. |
 | Witch Hunter | Leather | Leather Strips | Understated in style compared to the other sets, close to Beast Hunter in look, with a long coat, two variants of hat, mask, gloves, and boots. Overall colors are dark gray and tan, with brown leather trim. The mask is another one that covers the lower half of the face. The hat variants are a tricorne and a top hat. |
+| Yelem School | Dwarven Metal Ingot | Dwarven Metal Ingot | Dwemer-ish light armor set, with metal parts mostly around the head and chest.|
 | Yellow | Leather | Leather Strips | Looks to be mostly made of bandages, in shades of bright yellow and purple. Does some _very_ strange distortion of your head. |
 
 General notes:
@@ -74,8 +76,13 @@ General notes:
 | Arcane Cage | Iron | Steel | Only includes a "helmet", for values of "helmet" meaning "for some reason you have a literal cage on your head". (May make more actual sense if you run Glenmoril.)|
 | Ashkan | Chitin Plate | Bone Meal | Looks like a variant of Orcish armor, but with decoration to fit the Ashlander tribes of Morrowind. |
 | Champion of Anequina | Refined Moonstone | Refined Moonstone | Looks like an ebony armor variant, but required Refined Moonstone to improve, and yields Refined Moonstone if you smelt it down. |
-| Ghost Knight | Steel | Steel | Looks appropriate for religious characters/paladins to use. Armor comes with a regular and a red variant; other pieces are in shades of gray and brown. 
+| Ghost Knight | Steel | Steel | Looks appropriate for religious characters/paladins to use. Armor comes with a regular and a red variant; other pieces are in shades of gray and brown. |
 | Nord Warrior | Orichalcum | Steel | In shades of green and brown. May be intended for forest-based camouflage? Helmet has a full face mask. |
+| Void Keeper | Ebony | Ebony | Skeletal-themed armor set in shades of black, gray, and very dark reddish-brown. Head piece is a skull mask. Chest piece looks like a rib cage.|
+| Wraith | Steel | Steel | Not a full armor set, just includes four variants on steel head pieces, all of which look like bloodied or rusted steel to varying degrees.<sup>1</sup>|
+
+General notes:
+1. The mask piece is classed as a circlet in inventory, but still counts as Heavy Armor, so listing it on this table.
 
 </details>
 
@@ -153,7 +160,6 @@ General notes:
 | Greatsword of Admonishment | Greatsword | Steel | No special abilities or enchantments. |
 | Greatsword of Jhunal | Greatsword | Dragon Bone | Deals 30 Stamina damage per second for 0 seconds.<sup>8</sup>|
 | Gulakhan's Spear | Battleaxe | Ebony | No special abilities or enchantments.<sup>6</sup>|
-| Hunter Rifle Spear | Battleaxe | Spear | Trick: Fires an explosive (if equipped in right hand).<sup>9</sup>|
 | Piper Wheel | Warhammer | Steel | No special abilities or enchantments. |
 | Warhammer of Admonishment | Greatsword | Steel | No special abilities or enchantments. _Extremely_ large, and probably not plausible for most Dragonborns to lift, much less carry, unless you are a massive tank.<sup>3</sup> Large enough to potentially cause clipping problems with other items you might be wearing.|
 | Warpick of Admonishment | Battleaxe | Steel | No special abilities or enchantments. |
@@ -168,7 +174,6 @@ General notes:
 6. Called a spear, but classed as battleaxe in inventory.
 7. This appears to be the standard Fire Damage enchantment. Object is disenchantable.
 8. This appears to be the Damage Stamina enchantment. Object is disenchantable.
-9. Description on this is misleading. It's a two-handed weapon so by definition, it will be wielded in _both_ hands. Adds a Lesser Power to your powers list that fires an explosive with it, but this only works if the weapon is actively wielded. Does not appear to consume ammo.|
 </details>
 
 ### Crossbows and rifles
@@ -176,7 +181,7 @@ General notes:
 <details>
 <summary><i>Details of crossbows and rifles in Glenmoril...</i></summary>
 <br>
-<p>Note that we are putting crossbows and rifles into the same table here. Glenmoril is counting two-handed guns as rifles, and those are classed as Crossbows when viewed in your inventory. We are following that classification here.</p>
+<p>Note that we are putting crossbows and rifles into the same table here. Glenmoril is counting most two-handed guns as rifles, and those are classed as Crossbows when viewed in your inventory. Certain other items with Rifle in the name are classed as Battleaxes, but noting those on this table too.</p>
 
 | Weapon name | Material to improve | Notes |
 | --- | --- | --- |
@@ -186,7 +191,11 @@ General notes:
 | 9E Histus Spear | Ebony | Especially effective against dragons. Has spear in the name, but is classed as a battleaxe in your inventory. |
 | Aba-Kam | Steel | Armor penetration: 70%. Reload speed: -20%. |
 | Assassin Crossbow | Steel | Ignores 50% of armor, similar to vanilla enhanced Steel crossbows. |
+| Hunter Rifle Spear | Battleaxe | Spear | Trick: Fires an explosive (if equipped in right hand).<sup>9</sup>|
 | Witch Hunter Rifle | Steel | Armor penetration: 50%, Reload speed: +20%. |
+
+General notes:
+1. Description on this is misleading. It's a two-handed weapon so by definition, it will be wielded in _both_ hands. Adds a Lesser Power to your powers list that fires an explosive with it, but this only works if the weapon is actively wielded. Does not appear to consume ammo.|
 </details>
 
 ### Ammo

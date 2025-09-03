@@ -169,6 +169,8 @@ General notes:
 
 Several types of ammunition are craftable at any forge, and Glenmoril's guns are what that ammunition is for. The various ammunition types take different materials to make, and will be impacted by what perks you've unlocked in Smithing. So be sure to review which ammo types you might be interested in, and make sure you have relevant perks and materials to make those types.
 
+If you do not care to make ammo yourself, Nostos the vendor carries a lot of ammo you can purchase from him.
+
 ## "What are the Glenmoril items related to Ahzidal?"
 
 Players familiar with Dragonborn will recognize Ahzidal as the name of the dragon priest in Kolbjorn Barrow on Solstheim. Glenmoril has a large number of items related to him, so they get their own section on this page.

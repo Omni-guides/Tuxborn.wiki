@@ -32,16 +32,16 @@ There are several custom armor sets available with this mod. None of them have a
 <summary><i>Details on light armor in Glenmoril...</i></summary>
 <p>&nbsp;</p>
 
-| Armor type | Material to improve | Deconstructable? | Notes |
+| Armor type | Material to improve | Material on deconstruct | Notes |
 | --- | --- | --- | --- |
-| Assassin | Leather | Yes | Close-fitting set in dark gray and ivory. Includes armor, mask, gauntlets, and boots. Main armor piece comes with a cape, so you may or may not want to wear a cloak with this. Possibly suitable for members of the Thieves Guild or Dark Brotherhood. |
-| Apostate | Leather | Yes | Only seems to include a mask/hat, but it does count for light armor. |
+| Assassin | Leather | Leather Strips | Close-fitting set in dark gray and ivory. Includes armor, mask, gauntlets, and boots. Main armor piece comes with a cape, so you may or may not want to wear a cloak with this. Possibly suitable for members of the Thieves Guild or Dark Brotherhood. |
+| Apostate | Leather | Leather Strips | Only seems to include a mask/hat, but it does count for light armor. |
 | Aradia's | Ebony | Yes | Also only seems to include a mask/hat, but again, light armor. Witch hat style with a skull mask. |
-| Ashlander | Chitin Plate | Yes | Close-fitting hood and mask similar to chitin helmets on Solstheim. Comes in two variants, one with a three-part left eyepiece rather than a standard one. |
-| Beast Hunter | Leather | Yes | Includes coat, boots, gloves, hat, and mask. The coat and boots come in black and brown varieties, the hat is a wide-brimmed hat that sits atop the head, and the mask covers the lower half of the face. |
-| Black Owl | Leather, Ebony | Yes | Mostly light armor in black and gold. Head piece comes in two variants, a hat and a mask. Back piece is a coffin but appears to function only as armor, rather than a literal coffin. Coffin piece requires ebony to improve, but all other pieces take leather. The leather items can all be deconstructed at a tanning rack. The coffin item can be deconstructed at a smelter, but it gives back firewood, rather than ebony. |
-| Black Worm | Corundum, Quicksilver | Yes | Necromancer-like light armor set that comes in two variants, regular and silver. The regular version requires corundum to improve, and the silver version requires quicksilver. However, weirdly, both sets deconstruct at a smelter into Refined Moonstone. |
-| Brethren Hunter | Leather | Yes | Shades of blue, brown, and ivory. Comes with a wide-brimmed hat of a jauntier design than the Beast Hunter one, coat, gloves, and boots. |
+| Ashlander | Chitin Plate | Chitin Plate | Close-fitting hood and mask similar to chitin helmets on Solstheim. Comes in two variants, one with a three-part left eyepiece rather than a standard one. |
+| Beast Hunter | Leather | Leather Strips | Includes coat, boots, gloves, hat, and mask. The coat and boots come in black and brown varieties, the hat is a wide-brimmed hat that sits atop the head, and the mask covers the lower half of the face. |
+| Black Owl | Leather, Ebony | Leather Strips, Firewood | Mostly light armor in black and gold. Head piece comes in two variants, a hat and a mask. Back piece is a coffin but appears to function only as armor, rather than a literal coffin. Coffin piece requires ebony to improve, but all other pieces take leather. The leather items can all be deconstructed at a tanning rack. The coffin item can be deconstructed at a smelter, but it gives back firewood, rather than ebony. |
+| Black Worm | Corundum, Quicksilver | Refined Moonstone | Necromancer-like light armor set that comes in two variants, regular and silver. The regular version requires corundum to improve, and the silver version requires quicksilver. |
+| Brethren Hunter | Leather | Leather Strips | Shades of blue, brown, and ivory. Comes with a wide-brimmed hat of a jauntier design than the Beast Hunter one, coat, gloves, and boots. |
 | Chaplain | Leather, Iron | Yes | Modest light armor set in grays and browns that would befit a religious Dragonborn. Mask is separate from the hood, and comes in two variants, a regular one that works with the hood and an iron one that does not. All pieces can be deconstructed for leather strips at a tanning rack, even the iron mask, even though the iron mask requires iron to improve. |
 | Chick Trader | Leather | Yes | Looks identical in style to the Witch Hunter set, only in different colors. Includes a cloak, although the cloak clips oddly with the cloak and may not be properly usable.<sup>4</sup>|
 | Chief Assassin | Leather | Yes | Very similar to the Assassin armor in style, just in different colors, brown, cream, and ivory. |

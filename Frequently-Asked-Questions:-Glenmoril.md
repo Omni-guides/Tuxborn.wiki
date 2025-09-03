@@ -50,14 +50,18 @@ These custom sets are all sold by Nostos, the vendor who spawns in the Roadside 
 | Copper Ardeo | Corundum | Yes | Looks like a giant traffic cone when placed on your head. Requires corundum to improve, but gives back refined moonstone at a smelter. |
 | Enlarged Head | Human Flesh | Yes | Looks like a giant, goopy brain with a lot of eyeballs poking out of it. Requires Human Flesh to improve, but deconstructs to ebony at a smelter. |
 | Huntress | Leather | Yes | As with above armor sets, includes hat, coat, gloves, and boots. This one is in shades of black and red with accents of brass, and the hat is a tricorne style. |
+| Overgrown Crimson Nirnroot | Crimson Nirnroot | Your Magic Resistance is increased by 25%. Your Magicka Regeneration is increased by 50%. Your Magicka is increased by 150.<sup>5</sup>|
+| Overgrown Nirnroot | Nirnroot | Your Magic Resistance is increased by 25%. Your Health Regeneration is increased by 50%. Your Health is increased by 150.<sup>5</sup>|
 | Pailune Musketeer | Leather | Yes | Very ornate style. Includes hat/mask, coat, gloves, and boots. The hat and mask are a single piece, so you can't wear one without the other. The mask is a stylized bird face in ivory. |
 | Witch Hunter | Leather | Yes | Understated in style compared to the other sets, close to Beast Hunter in look, with a long coat, two variants of hat, mask, gloves, and boots. Overall colors are dark gray and tan, with brown leather trim. The mask is another one that covers the lower half of the face. The hat variants are a tricorne and a top hat. |
+| Yellow | Leather | Yes | Looks to be mostly made of bandages, in shades of bright yellow and purple. Does some _very_ strange distortion of your head. |
 
 General notes:
 1. Unless an item on this list takes material other than leather to improve, you should be able to deconstruct it at a tanning rack. Otherwise, you will need to use a smelter.
 2. Depending on what hairstyle you're using, you may see clipping issues with some of the hats. Experimentation is advised to choose the one that looks best with your character.
 3. Female Dragonborns may find that your chest is noticeably larger when trying these armor sets. Root cause of this appears to be the Glenmoril CBBE patch in our load order.
 4. Also, given what the chick traders actually are in Glenmoril (i.e., slavers), you may or may not want to wear an armor set named after them. Your call!
+5. Cannot be disenchanted or enchanted. Gives back ebony if deconstructed at a smelter.
 </details>
 
 ### Heavy armor
@@ -136,9 +140,13 @@ General notes:
 | --- | --- | --- | --- |
 | Alduin's Greatfang | Greatsword | Refined Moonstone | Target bleeds for 30 points.<sup>1</sup>|
 | Anequina Great Scimitar | Greatsword | Refined Moonstone | No special abilities or enchantments. |
+| Boom Hammer | Warhammer | Fire Salts | Burns the target for 30 points. Targets on fire take extra damage.<sup>2</sup> |
+| Piper Wheel | Warhammer | Steel | No special abilities or enchantments. |
+| Warhammer of Admonishment | Greatsword | Steel | No special abilities or enchantments. _Extremely_ large, and probably not plausible for most Dragonborns to carry, unless you are a massive tank. |
 
 General notes:
 1. Gives back Dragon Bone when deconstructed at a smelter, even though it requires Dragon Scales to improve.
+2. Has the same enchantment description as Ahzidal's Flame Bow, and may be disenchantable. Gives back steel if deconstructed at a smelter.
 </details>
 
 ### Crossbows and rifles

@@ -92,8 +92,8 @@ General notes:
 | Anequina Mask | Yes | Looks like a standard Redguard turban, but with a beast face mask. Comes in a gold variety (with red turban) and a silver variety (with gray turban). |
 | Chick Mask | Yes | Literally a sack with eyeholes.<sup>1</sup> |
 | Corrupted Amulet of Stendarr | No | Looks like an Amulet of Stendarr, only colored crimson.<sup>2</sup> |
-| Druidess Mask | Headpiece similar in style to the Helmet of the Old Gods, but with a large skull obscuring most of the face. |
-| Druidess Robe | Robe similar in style to the Armor of the Old Gods. |
+| Druidess Mask | Yes | Headpiece similar in style to the Helmet of the Old Gods, but with a large skull obscuring most of the face. |
+| Druidess Robe | Yes | Robe similar in style to the Armor of the Old Gods. |
 | Technologist Boots | Yes | Boots to go with the Technologist clothing. |
 | Technologist Clothing | Yes | A very simple outfit of shirt, vest, and trousers, which might appeal as an alternate to mage robes, if you're a mage. |
 | Technologist Glasses | No | Come in a gold version and a silver version, and occupy the circlet slot in your gear, so cannot be worn with circlets and helmets, but should be wearable with hoods.<sup>2</sup> |

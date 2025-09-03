@@ -75,7 +75,10 @@ Players familiar with Dragonborn will recognize Ahzidal as the name of the drago
 
 | Item | Notes |
 | --- | --- |
-| Ahzidal's Mask | Dragon Priest mask. Elemental spells do 50% more damage. Should <b>not</b> be confused with the Ahzidal mask available in Kolbjorn Barrow, which has a different enchantment. The Kolbjorn Barrow version is a displayable artifact for the LOTD museum, but this one is <b>not</i>. Can be improved with an ebony ingot, but cannot be disenchanted. |
+| Ahzidal's Mask | Dragon Priest mask. Elemental spells do 50% more damage. Should <i>not</i> be confused with the Ahzidal mask available in Kolbjorn Barrow, which has a different enchantment. The Kolbjorn Barrow version is a displayable artifact for the LOTD museum, but this one is <i>not</i>. Can be improved with an ebony ingot, but cannot be disenchanted. |
+| Ahzidal's Signet Ring of Fire | Your Fire Resistance is increased by 50%. Fire spells do 25% more damage. |
+| Ahzidal's Signet Ring of Frost | Your Frost Resistance is increased by 50%. Frost spells do 25% more damage. |
+| Ahzidal's Signet Ring of Homecoming | Your Magic Resistance is increased by 30%. Your Poison Resistance is increased by 50%. Your Disease Resistance is increased by 50%. |
 </details>
 
 ## "What clothing items are available in Glenmoril?"

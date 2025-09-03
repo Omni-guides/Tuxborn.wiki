@@ -69,7 +69,7 @@ General notes:
 | Anequina | Refined Moonstone | No | Mostly looks like the Wolf armor set for the Companions, but with a Khajiit-style helmet. |
 | Arcane Cage | Iron | No | Only includes a "helmet", for values of "helmet" meaning "for some reason you have a literal cage on your head". (May make more actual sense if you run Glenmoril.) |
 | Ashkan | Chitin Plate | No | Looks like a variant of Orcish armor, but with decoration to fit the Ashlander tribes of Morrowind. |
-| Champion of Anequina | Refined Moonstone | Looks like an ebony armor variant, but 
+| Champion of Anequina | Refined Moonstone | Yes | Looks like an ebony armor variant, but yields Refined Moonstone if you smelt it down, not ebony. |
 
 </details>
 

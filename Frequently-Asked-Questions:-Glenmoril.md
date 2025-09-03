@@ -209,15 +209,13 @@ General notes:
 
 Items in Glenmoril are sold by a vendor, Nostos, who spawns at the [Roadside Ruins](https://en.uesp.net/wiki/Skyrim:Roadside_Ruins) as soon as you hit level 30. If you're not familiar with the location, it is a short distance roughly northwest of Falkreath, and north-ish of the Dark Brotherhood Sanctuary. It's along the same road that runs past the Sanctuary. Keep following that road a short ways north and you should find it to the west of the road.
 
-Nostos sits in the center of the ruins, along with his dog. 
+Nostos sits in the center of the ruins, along with his dog. He sells a wide variety of items (possibly everything in the mod). All items listed further up the page are ones confirmed to be in Nostos' sale inventory. In addition to those things, he also sells the following:
+
+* An assortment of books, including four skill books for Alteration
 
 ## "If I skip running the mod, can I still get items from it?"
 
 Yes. Nostos will be available even if you haven't formally launched the mod, so you can swing by the Roadside Ruins at your convenience to see what he's selling.
-
-He sells a wide variety of items (possibly everything in the mod). All items listed further up the page are ones confirmed to be in Nostos' sale inventory. In addition to those things, he also sells the following:
-
-* An assortment of books, including four skill books for Alteration
 
 ## Credits
 

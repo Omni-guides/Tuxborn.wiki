@@ -131,7 +131,7 @@ General notes:
 | 9E Histus Battleaxe | Ebony | Especially effective against dragons. |
 | 9E Histus Greatsword | Ebony | Especially effective against dragons. |
 | 9E Histus Spear | Ebony | Especially effective against dragons. Has spear in the name, but is classed as a battleaxe in your inventory. |
-| Aba-Kam | Steel | |
+| Aba-Kam | Steel | Armor penetration: 70%. Reload speed: -20%. |
 | Assassin Crossbow | Steel | Ignores 50% of armor, similar to vanilla enhanced Steel crossbows. |
 | Witch Hunter Rifle | Steel | Armor penetration: 50%, Reload speed: +20%. |
 </details>

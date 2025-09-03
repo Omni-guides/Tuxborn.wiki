@@ -74,12 +74,9 @@ General notes:
 </details>
 
 ### Ahzidal's gear
-
-Players familiar with Dragonborn will recognize Ahzidal as the name of the dragon priest in Kolbjorn Barrow on Solstheim. Glenmoril has a large number of items related to him, so they get their own section on this page.
-
 <details>
 <summary><i>Details on Ahzidal items in Glenmoril...</i></summary>
-<p>&nbsp;</p>
+<p>Players familiar with Dragonborn will recognize Ahzidal as the name of the dragon priest in Kolbjorn Barrow on Solstheim. Glenmoril has a large number of items related to him, so they get their own section on this page.</p>
 
 | Item | Notes |
 | --- | --- |

@@ -26,8 +26,6 @@ Two: Brandt and Ozwald. However, they are temporary followers, and are only pres
 
 There are several custom armor sets available with this mod. None of them have any special abilities or enchantments, but they do have very unique looks. So if you're looking for something unusual for your Dragonborn to wear, you might have a look at these.
 
-These custom sets are all sold by Nostos, the vendor who spawns in the Roadside Ruins as of when you reach level 30.
-
 ### Light armor
 
 <details>
@@ -86,7 +84,7 @@ General notes:
 <details>
 <summary><i>Details on clothing and jewelry items in Glenmoril...</i></summary>
 <br>
-<p>In addition to a variety of armor sets, there are also some unique clothing and jewelry items you may be interested in. These are sold by Nostos the vendor:</p>
+<p>In addition to a variety of armor sets, there are also some unique clothing and jewelry items you may be interested in:</p>
 
 | Clothing type | Enchantable? | Notes |
 | --- | --- | --- |
@@ -217,13 +215,9 @@ Nostos sits in the center of the ruins, along with his dog.
 
 Yes. Nostos will be available even if you haven't formally launched the mod, so you can swing by the Roadside Ruins at your convenience to see what he's selling.
 
-He sells a wide variety of items (possibly everything in the mod), including:
+He sells a wide variety of items (possibly everything in the mod). All items listed further up the page are ones confirmed to be in Nostos' sale inventory. In addition to those things, he also sells the following:
 
-* Weapons of all types included in the mod (one-handed, two-handed, crossbows, bows, pistols, rifles)
-* A selection of ammo for the pistols and rifles
-* Multiple sets of armor
-* An assortment of clothing items
-* An assortment of books
+* An assortment of books, including four skill books for Alteration
 
 ## Credits
 

@@ -47,6 +47,7 @@ These custom sets are all sold by Nostos, the vendor who spawns in the Roadside 
 | Chaplain | Leather, Iron | Yes | Modest light armor set in grays and browns that would befit a religious Dragonborn. Mask is separate from the hood, and comes in two variants, a regular one that works with the hood and an iron one that does not. All pieces can be deconstructed for leather strips at a tanning rack, even the iron mask, even though the iron mask requires iron to improve. |
 | Chick Trader | Leather | Yes | Looks identical in style to the Witch Hunter set, only in different colors. Includes a cloak, although the cloak clips oddly with the cloak and may not be properly usable.[4]|
 | Chief Assassin | Leather | Yes | Very similar to the Assassin armor in style, just in different colors, brown, cream, and ivory. |
+| Enlarged Head | Human Flesh | Yes | Looks like a giant, goopy brain with a lot of eyeballs poking out of it. Requires Human Flesh to improve, but deconstructs to ebony at a smelter. |
 | Huntress | Leather | Yes | As with above armor sets, includes hat, coat, gloves, and boots. This one is in shades of black and red with accents of brass, and the hat is a tricorne style. |
 | Pailune Musketeer | Leather | Yes | Very ornate style. Includes hat/mask, coat, gloves, and boots. The hat and mask are a single piece, so you can't wear one without the other. The mask is a stylized bird face in ivory. |
 | Witch Hunter | Leather | Yes | Understated in style compared to the other sets, close to Beast Hunter in look, with a long coat, two variants of hat, mask, gloves, and boots. Overall colors are dark gray and tan, with brown leather trim. The mask is another one that covers the lower half of the face. The hat variants are a tricorne and a top hat. |
@@ -85,7 +86,9 @@ General notes:
 | Anatomancer's Hood | Yes | Looks like a standard Mage Hood, but comes in three different colors. |
 | Anequina Mask | Yes | Looks like a standard Redguard turban, but with a beast face mask. Comes in a gold variety (with red turban) and a silver variety (with gray turban). |
 | Chick Mask | Yes | Literally a sack with eyeholes.[1] |
-| Corrupted Amulet of Stendarr | No | Looks like an Amulet of Stendarr, only colored crimson.[2]
+| Corrupted Amulet of Stendarr | No | Looks like an Amulet of Stendarr, only colored crimson.[2] |
+| Druidess Mask | Headpiece similar in style to the Helmet of the Old Gods, but with a large skull obscuring most of the face. |
+| Druidess Robe | Robe similar in style to the Armor of the Old Gods. |
 | Technologist Boots | Yes | Boots to go with the Technologist clothing. |
 | Technologist Clothing | Yes | A very simple outfit of shirt, vest, and trousers, which might appeal as an alternate to mage robes, if you're a mage. |
 | Technologist Glasses | No | Come in a gold version and a silver version, and occupy the circlet slot in your gear, so cannot be worn with circlets and helmets, but should be wearable with hoods.[2] |

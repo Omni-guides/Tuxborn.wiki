@@ -89,14 +89,17 @@ Players familiar with Dragonborn will recognize Ahzidal as the name of the drago
 | Ahzidal's Signet Ring of Homecoming | Your Magic Resistance is increased by 30%. Your Poison Resistance is increased by 50%. Your Disease Resistance is increased by 50%. |
 | Ahzidal's Signet Ring of Shock | Your Shock Resistance is increased by 50%. Shock spells do 25% more damage. |
 | Ahzidal's Signet Ring of Visions | 10% chance of avoiding all damage from a melee attack. |
-</details>
 
 General notes:
 1. Unless otherwise specified, none of the items in this list can be disenchanted.
 
+</details>
+
 ## "What clothing items are available in Glenmoril?"
 
-In addition to a variety of armor sets, there are also some unique clothing items you may be interested in. These are sold by Nostos the vendor:
+<details>
+<summary><i>Details on clothing items in Glenmoril...</i></summary>
+<p>In addition to a variety of armor sets, there are also some unique clothing items you may be interested in. These are sold by Nostos the vendor:</p>
 
 | Clothing type | Enchantable? | Notes |
 | --- | --- | --- |
@@ -109,6 +112,7 @@ In addition to a variety of armor sets, there are also some unique clothing item
 
 General notes:
 1. You _could_ wear and/or enchant this, but the question arises, why _would_ you?
+</details>
 
 ## "What weapons are available in Glenmoril?"
 

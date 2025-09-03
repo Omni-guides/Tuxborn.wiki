@@ -42,24 +42,24 @@ There are several custom armor sets available with this mod. None of them have a
 | Black Owl | Leather, Ebony | Leather Strips, Firewood | Mostly light armor in black and gold. Head piece comes in two variants, a hat and a mask. Back piece is a coffin but appears to function only as armor, rather than a literal coffin. Coffin piece requires ebony to improve, but all other pieces take leather. The leather items can all be deconstructed at a tanning rack. The coffin item can be deconstructed at a smelter, but it gives back firewood, rather than ebony. |
 | Black Worm | Corundum, Quicksilver | Refined Moonstone | Necromancer-like light armor set that comes in two variants, regular and silver. The regular version requires corundum to improve, and the silver version requires quicksilver. |
 | Brethren Hunter | Leather | Leather Strips | Shades of blue, brown, and ivory. Comes with a wide-brimmed hat of a jauntier design than the Beast Hunter one, coat, gloves, and boots. |
-| Chaplain | Leather, Iron | Yes | Modest light armor set in grays and browns that would befit a religious Dragonborn. Mask is separate from the hood, and comes in two variants, a regular one that works with the hood and an iron one that does not. All pieces can be deconstructed for leather strips at a tanning rack, even the iron mask, even though the iron mask requires iron to improve. |
-| Chick Trader | Leather | Yes | Looks identical in style to the Witch Hunter set, only in different colors. Includes a cloak, although the cloak clips oddly with the cloak and may not be properly usable.<sup>4</sup>|
-| Chief Assassin | Leather | Yes | Very similar to the Assassin armor in style, just in different colors, brown, cream, and ivory. |
-| Copper Ardeo | Corundum | Yes | Looks like a giant traffic cone when placed on your head. Requires corundum to improve, but gives back refined moonstone at a smelter. |
-| Enlarged Head | Human Flesh | Yes | Looks like a giant, goopy brain with a lot of eyeballs poking out of it. Requires Human Flesh to improve, but deconstructs to ebony at a smelter. |
-| Huntress | Leather | Yes | As with above armor sets, includes hat, coat, gloves, and boots. This one is in shades of black and red with accents of brass, and the hat is a tricorne style. |
-| Overgrown Crimson Nirnroot | Crimson Nirnroot | Yes | Your Magic Resistance is increased by 25%. Your Magicka Regeneration is increased by 50%. Your Magicka is increased by 150.<sup>5</sup>|
-| Overgrown Nirnroot | Nirnroot | Yes | Your Magic Resistance is increased by 25%. Your Health Regeneration is increased by 50%. Your Health is increased by 150.<sup>5</sup>|
-| Pailune Musketeer | Leather | Yes | Very ornate style. Includes hat/mask, coat, gloves, and boots. The hat and mask are a single piece, so you can't wear one without the other. The mask is a stylized bird face in ivory. |
-| Witch Hunter | Leather | Yes | Understated in style compared to the other sets, close to Beast Hunter in look, with a long coat, two variants of hat, mask, gloves, and boots. Overall colors are dark gray and tan, with brown leather trim. The mask is another one that covers the lower half of the face. The hat variants are a tricorne and a top hat. |
-| Yellow | Leather | Yes | Looks to be mostly made of bandages, in shades of bright yellow and purple. Does some _very_ strange distortion of your head. |
+| Chaplain | Leather, Iron | Leather Strips | Modest light armor set in grays and browns that would befit a religious Dragonborn. Mask is separate from the hood, and comes in two variants, a regular one that works with the hood and an iron one that does not. All pieces can be deconstructed for leather strips at a tanning rack, even the iron mask, even though the iron mask requires iron to improve. |
+| Chick Trader | Leather | Leather Strips | Looks identical in style to the Witch Hunter set, only in different colors. Includes a cloak, although the cloak clips oddly with the cloak and may not be properly usable.<sup>4</sup>|
+| Chief Assassin | Leather | Leather Strips | Very similar to the Assassin armor in style, just in different colors, brown, cream, and ivory. |
+| Copper Ardeo | Corundum | Refined Moonstone | Looks like a giant traffic cone when placed on your head. |
+| Enlarged Head | Human Flesh | Ebony | Looks like a giant, goopy brain with a lot of eyeballs poking out of it. |
+| Huntress | Leather | Leather Strips | As with above armor sets, includes hat, coat, gloves, and boots. This one is in shades of black and red with accents of brass, and the hat is a tricorne style. |
+| Overgrown Crimson Nirnroot | Crimson Nirnroot | Ebony | Your Magic Resistance is increased by 25%. Your Magicka Regeneration is increased by 50%. Your Magicka is increased by 150.<sup>5</sup>|
+| Overgrown Nirnroot | Nirnroot | Ebony | Your Magic Resistance is increased by 25%. Your Health Regeneration is increased by 50%. Your Health is increased by 150.<sup>5</sup>|
+| Pailune Musketeer | Leather | Leather Strips | Very ornate style. Includes hat/mask, coat, gloves, and boots. The hat and mask are a single piece, so you can't wear one without the other. The mask is a stylized bird face in ivory. |
+| Witch Hunter | Leather | Leather Strips | Understated in style compared to the other sets, close to Beast Hunter in look, with a long coat, two variants of hat, mask, gloves, and boots. Overall colors are dark gray and tan, with brown leather trim. The mask is another one that covers the lower half of the face. The hat variants are a tricorne and a top hat. |
+| Yellow | Leather | Leather Strips | Looks to be mostly made of bandages, in shades of bright yellow and purple. Does some _very_ strange distortion of your head. |
 
 General notes:
 1. Unless an item on this list takes material other than leather to improve, you should be able to deconstruct it at a tanning rack. Otherwise, you will need to use a smelter.
 2. Depending on what hairstyle you're using, you may see clipping issues with some of the hats. Experimentation is advised to choose the one that looks best with your character.
 3. Female Dragonborns may find that your chest is noticeably larger when trying these armor sets. Root cause of this appears to be the Glenmoril CBBE patch in our load order.
 4. Also, given what the chick traders actually are in Glenmoril (i.e., slavers), you may or may not want to wear an armor set named after them. Your call!
-5. Cannot be disenchanted or enchanted. Gives back ebony if deconstructed at a smelter.
+5. Cannot be disenchanted or enchanted.
 </details>
 
 ### Heavy armor

@@ -45,7 +45,7 @@ These custom sets are all sold by Nostos, the vendor who spawns in the Roadside 
 | Black Worm | Corundum, Quicksilver | Yes | Necromancer-like light armor set that comes in two variants, regular and silver. The regular version requires corundum to improve, and the silver version requires quicksilver. However, weirdly, both sets deconstruct at a smelter into Refined Moonstone. |
 | Brethren Hunter | Leather | Yes | Shades of blue, brown, and ivory. Comes with a wide-brimmed hat of a jauntier design than the Beast Hunter one, coat, gloves, and boots. |
 | Chaplain | Leather, Iron | Yes | Modest light armor set in grays and browns that would befit a religious Dragonborn. Mask is separate from the hood, and comes in two variants, a regular one that works with the hood and an iron one that does not. All pieces can be deconstructed for leather strips at a tanning rack, even the iron mask, even though the iron mask requires iron to improve. |
-| Chick Trader | Leather | Yes | Looks identical in style to the Witch Hunter set, only in different colors. Includes a cloak, although the cloak clips oddly with the cloak and may not be properly usable.[4]|
+| Chick Trader | Leather | Yes | Looks identical in style to the Witch Hunter set, only in different colors. Includes a cloak, although the cloak clips oddly with the cloak and may not be properly usable.<sup>4</sup>|
 | Chief Assassin | Leather | Yes | Very similar to the Assassin armor in style, just in different colors, brown, cream, and ivory. |
 | Copper Ardeo | Corundum | Yes | Looks like a giant traffic cone when placed on your head. Requires corundum to improve, but gives back refined moonstone at a smelter. |
 | Enlarged Head | Human Flesh | Yes | Looks like a giant, goopy brain with a lot of eyeballs poking out of it. Requires Human Flesh to improve, but deconstructs to ebony at a smelter. |
@@ -86,13 +86,13 @@ General notes:
 | --- | --- | --- |
 | Anatomancer's Hood | Yes | Looks like a standard Mage Hood, but comes in three different colors. |
 | Anequina Mask | Yes | Looks like a standard Redguard turban, but with a beast face mask. Comes in a gold variety (with red turban) and a silver variety (with gray turban). |
-| Chick Mask | Yes | Literally a sack with eyeholes.[1] |
-| Corrupted Amulet of Stendarr | No | Looks like an Amulet of Stendarr, only colored crimson.[2] |
+| Chick Mask | Yes | Literally a sack with eyeholes.<sup>1</sup> |
+| Corrupted Amulet of Stendarr | No | Looks like an Amulet of Stendarr, only colored crimson.<sup>2</sup> |
 | Druidess Mask | Headpiece similar in style to the Helmet of the Old Gods, but with a large skull obscuring most of the face. |
 | Druidess Robe | Robe similar in style to the Armor of the Old Gods. |
 | Technologist Boots | Yes | Boots to go with the Technologist clothing. |
 | Technologist Clothing | Yes | A very simple outfit of shirt, vest, and trousers, which might appeal as an alternate to mage robes, if you're a mage. |
-| Technologist Glasses | No | Come in a gold version and a silver version, and occupy the circlet slot in your gear, so cannot be worn with circlets and helmets, but should be wearable with hoods.[2] |
+| Technologist Glasses | No | Come in a gold version and a silver version, and occupy the circlet slot in your gear, so cannot be worn with circlets and helmets, but should be wearable with hoods.<sup>2</sup> |
 
 General notes:
 1. You _could_ wear and/or enchant this, but the question arises, why _would_ you?
@@ -151,7 +151,7 @@ Players familiar with Dragonborn will recognize Ahzidal as the name of the drago
 
 | Item | Notes |
 | --- | --- |
-| Ahzidal's Chaos Greatsword | Target is affected by chaos and takes 40 points of magic damage.[2]|
+| Ahzidal's Chaos Greatsword | Target is affected by chaos and takes 40 points of magic damage.<sup>2</sup>|
 | Ahzidal's Chaos Sword | Target is affected by chaos and takes 30 points of magic damage.<sup>3</sup>|
 | Ahzidal's Mask | Dragon Priest mask. Elemental spells do 50% more damage. Should <i>not</i> be confused with the Ahzidal mask available in Kolbjorn Barrow, which has a different enchantment. The Kolbjorn Barrow version is a displayable artifact for the LOTD museum, but this one is <i>not</i>. Can be improved with an ebony ingot, or smelted to get back an ebony ingot. |
 | Ahzidal's Signet Ring of Fire | Your Fire Resistance is increased by 50%. Fire spells do 25% more damage. |
@@ -164,9 +164,7 @@ General notes:
 1. Unless otherwise specified, none of the items in this list can be disenchanted.
 2. Can be improved at a grindstone with a Daedra Heart, but cannot be deconstructed at a smelter.
 3. Can be improved at a grindstone with a Daedra Heart, but gives back steel when deconstructed at a smelter.
-
 </details>
-
 
 ## "Where can I find the Glenmoril vendor?"
 

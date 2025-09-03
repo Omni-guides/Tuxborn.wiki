@@ -111,6 +111,7 @@ General notes:
 | --- | --- | --- | --- |
 | 9E Histus Sword | Sword | Ebony | Especially effective against dragons. |
 | 9E Histus War Axe | War Axe | Ebony | Especially effective against dragons. |
+| Aetherium Beam Emitter | Staff | Target takes 60 points of shock damage per second to Health, and half that to Magicka. Looks like a chonky Dwemer metal pistol, but is classed as a staff in your inventory, even though it is a one-handed weapon. |
 | Assassin Blade | Sword | Steel | Slightly curved, pointed sword. Stats comparable to Glass swords. |
 | Assassin Dagger | Dagger | Steel | Very simple dagger. |
 
@@ -150,6 +151,8 @@ Players familiar with Dragonborn will recognize Ahzidal as the name of the drago
 
 | Item | Notes |
 | --- | --- |
+| Ahzidal's Chaos Greatsword | Target is affected by chaos and takes 40 points of magic damage.[2]|
+| Ahzidal's Chaos Sword | Target is affected by chaos and takes 30 points of magic damage.<sup>3</sup>|
 | Ahzidal's Mask | Dragon Priest mask. Elemental spells do 50% more damage. Should <i>not</i> be confused with the Ahzidal mask available in Kolbjorn Barrow, which has a different enchantment. The Kolbjorn Barrow version is a displayable artifact for the LOTD museum, but this one is <i>not</i>. Can be improved with an ebony ingot, or smelted to get back an ebony ingot. |
 | Ahzidal's Signet Ring of Fire | Your Fire Resistance is increased by 50%. Fire spells do 25% more damage. |
 | Ahzidal's Signet Ring of Frost | Your Frost Resistance is increased by 50%. Frost spells do 25% more damage. |
@@ -159,6 +162,8 @@ Players familiar with Dragonborn will recognize Ahzidal as the name of the drago
 
 General notes:
 1. Unless otherwise specified, none of the items in this list can be disenchanted.
+2. Can be improved at a grindstone with a Daedra Heart, but cannot be deconstructed at a smelter.
+3. Can be improved at a grindstone with a Daedra Heart, but gives back steel when deconstructed at a smelter.
 
 </details>
 

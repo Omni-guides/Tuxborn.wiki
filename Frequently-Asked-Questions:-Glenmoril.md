@@ -97,10 +97,15 @@ General notes:
 
 ### One-handed weapons
 
+<details>
+<summary><i>Details on one-handed weapons in Glenmoril...</i></summary>
+<br>
+
 | Weapon name | Weapon type | Material to improve | Notes |
 | --- | --- | --- | --- |
 | Assassin Blade | Sword | Steel | Slightly curved, pointed sword. Stats comparable to Glass swords. |
 | Assassin Dagger | Dagger | Steel | Very simple dagger. |
+</details>
 
 ### Two-handed weapons
 

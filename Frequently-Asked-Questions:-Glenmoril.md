@@ -166,8 +166,8 @@ Unless otherwise specified, pistols classed as staves on this table cannot be im
 | Augur of Abyss | None | Sprays tentacles on the ground, poisoning and staggering incoming enemies. |
 | Beast Hunter Axegun | Steel | Trick: Launches a shotgun shell (if equipped in right hand).<sup>3</sup>|
 | Beast Hunter Pistol | None | Does 50 points of damage. Beasts on fire take extra damage.<sup>4</sup>|
-| Beast Hunter Pistol | None | Does 53 points of damage. Beasts on fire take extra damage.<sup>4</sup>|
-| Beast Hunter Pistol | None | Does 55 points of damage. Beasts on fire take extra damage.<sup>4</sup>|
+| Beast Hunter Pistol (Bronze) | None | Does 53 points of damage. Beasts on fire take extra damage.<sup>4</sup>|
+| Beast Hunter Pistol (Silver) | None | Does 55 points of damage. Beasts on fire take extra damage.<sup>4</sup>|
 
 General notes:
 1. This item cannot be tempered, although it yields Refined Moonstone if deconstructed at a smelter. Cannot be disenchanted either.

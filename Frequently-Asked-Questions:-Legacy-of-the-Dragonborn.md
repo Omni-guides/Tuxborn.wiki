@@ -23,7 +23,7 @@ Legacy of the Dragonborn adds a museum to Solitude, and has the following notabl
 <details>
 <summary><i>What you need to know about LOTD performance, especially if you play on Steam Deck...</i></summary>
 <br>
-Legacy of the Dragonborn performance is a top goal of this modpack, and we have curated the load order with that goal explicitly in mind. It should perform well on all of our supported platforms, especially the Steam Deck. As part of our first formal release, we playtested LOTD up through 300 displays in the museum, and running the Night At the Museum quest. We're reasonably confident of its stability.
+<p>Legacy of the Dragonborn performance is a top goal of this modpack, and we have curated the load order with that goal explicitly in mind. It should perform well on all of our supported platforms, especially the Steam Deck. As part of our first formal release, we playtested LOTD up through 300 displays in the museum, and running the Night At the Museum quest. We're reasonably confident of its stability.</p>
 
 So don't be afraid to give it a try! But also, if you do run into performance issues, please inform us, so that we can work to address them for a future release.
 

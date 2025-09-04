@@ -135,7 +135,8 @@ The table for one-handed weapons includes the one-handed guns in Glenmoril, gene
 | Ash Hopper Mace | Mace | Chitin Plate | No special abilities or enchantments. Looks like an Ash Hopper leg.<sup>4</sup> |
 | Bayonet | Sword | Iron | No special abilities or enchantments. |
 | Bayonet (Rusty) | Sword | Iron | No special abilities or enchantments. |
-| Beast Cutter | Mace | 
+| Beast Cutter | Mace | Steel | Especially effective against beasts. |
+| Beast Hunter Hatchet | Steel | Especially effective against beasts. Comes in two slightly different forms and weights. |
 | Brandt's War Axe | War Axe | Steel | No special abilities or enchantments. |
 | Hammer of Admonishment | Mace | Steel | No special abilities or enchantments. Very large for a one-handed weapon, and probably not plausible for most Dragonborns to lift, much less carry, unless you are a massive tank.<sup>2</sup>|
 | Piper Pear | Mace | Steel | No special abilities or enchantments. |
@@ -149,7 +150,7 @@ General notes:
 
 ### Staves and pistols
 
-Glenmoril appears to class its one-handed guns (generally, pistols) as "staves", so we're putting them into a separate table here. Along with any actual staves.
+Glenmoril appears to class its one-handed guns (generally, pistols) as "staves", so we're putting them into a separate table here. Along with any actual staves, as well as one-handed guns classed as other types of weapons.
 
 <details>
 <summary><i>Details on staves and pistols in Glenmoril...</i></summary>
@@ -158,14 +159,16 @@ Glenmoril appears to class its one-handed guns (generally, pistols) as "staves",
 
 | Weapon name | Material to improve | Notes |
 | --- | --- | --- |
-| Aetherium Beam Emitter | None<sup>1</sup>| Target takes 60 points of shock damage per second to Health, and half that to Magicka. Looks like a chonky Dwemer metal pistol, but is classed as a staff in your inventory, even though it is a one-handed weapon. |
+| Aetherium Beam Emitter | None<sup>1</sup>| Target takes 60 points of shock damage per second to Health, and half that to Magicka. Looks like a chonky Dwemer metal pistol. |
 | Anti-Jillian<sup>3</sup> Pistol | None | Does 25 points of damage to Health and Magicka.<sup>2</sup>|
 | Augur of Abyss | None<sup>1</sup> | Sprays tentacles on the ground, poisoning and staggering incoming enemies. |
+| Beast Hunter Axegun | Steel | Trick: Launches a shotgun shell (if equipped in right hand).<sup>4</sup>|
 
 General notes:
 1. Since Glenmoril is treating this as a staff, by definition it can't be improved, since the base game does not allow for improvements to staves. Similarly, it cannot be deconstructed.
 2. This item cannot be tempered, although it yields Refined Moonstone if deconstructed at a smelter. Cannot be disenchanted either.
 3. Probable reference to [Jills](https://en.uesp.net/wiki/Lore:Bestiary_J#Jill) in Elder Scrolls lore.
+4. Adds the Trick: Shotshell power to your Powers list. Description is misleading, though, as the power becomes active if the weapon is equipped in either hand.
 
 </details>
 

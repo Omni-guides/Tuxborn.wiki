@@ -167,6 +167,9 @@ See below sections for more details.
 | Fishman Mace | Mace | Blue Fat<sup>5</sup>/Ebony | No special abilities or enchantments.|
 | Fishman Shotel | Sword | Blue Fat<sup>5</sup>/Ebony | No special abilities or enchantments.|
 | Fishman Sword | Sword | Blue Fat<sup>5</sup>/Ebony | No special abilities or enchantments.|
+| Golden Runed Sword | Corundum/Refined Moonstone | Target is affected by wind and takes 30 points of magic damage.<sup>3</sup>|
+| Ignis | Mace | Fire Salts/Steel | Burns the target for 40 points. Targets on fire take extra damage. |
+| Knight of Radiance Sword | Sword | Steel | No special abilities or enchantments. |
 | Piper Pear | Mace | Steel | No special abilities or enchantments. |
 
 General notes:
@@ -206,6 +209,7 @@ Unless otherwise specified, pistols classed as staves on this table cannot be im
 | Flamesprayer | None/Steel | Deals 10 Fire damage per second. Targets on fire take extra damage over time.<sup>3</sup>|
 | Flute of Queen Ayrenn<sup>4</sup> | None/Steel | A fiery explosion for 80 points of damage.<sup>3</sup> |
 | Frostsprayer | None/Steel | Deals 10 Frost damage per second to Health and Stamina.<sup>3</sup> |
+| Histus Gravity Pistol | None/Refined Moonstone | Gravity Ball does 100 points of damage.<sup>3</sup>|
 | M-ARM | None/Refined Moonstone | Target takes 50 points of Health and Magicka damage per second.<sup>3</sup> |
 
 General notes:
@@ -253,6 +257,7 @@ General notes:
 | Gulakhan's Spear | Battleaxe | Ebony | No special abilities or enchantments. |
 | Holy Moonlight Greatsword | Greatsword | Steel/Ebony | No special abilities or enchantments. Might suit a paladin character. |
 | Knight of Radiance Greatsword | Greatsword | Steel | No special abilities or enchantments. |
+| Marionette [Estoc](https://en.wikipedia.org/wiki/Estoc) | Greatsword | Steel | No special abilities or enchantments. |
 | Piper Cradle | Warhammer | Steel | No special abilities or enchantments. | 
 | Piper Wheel | Warhammer | Steel | No special abilities or enchantments. |
 | Warhammer of Admonishment | Greatsword | Steel | No special abilities or enchantments. _Extremely_ large, and probably not plausible for most Dragonborns to lift, much less carry, unless you are a massive tank.<sup>1</sup> Large enough to potentially cause clipping problems with other items you might be wearing.|

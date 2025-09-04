@@ -133,6 +133,9 @@ The table for one-handed weapons includes the one-handed guns in Glenmoril, gene
 | Alduin's Claw | Dagger | Dragon Scales | Target bleeds for 20 points.<sup>1</sup> |
 | Alduin's Fang | Sword | Dragon Scales | Target bleeds for 25 points.<sup>1</sup> |
 | Ash Hopper Mace | Mace | Chitin Plate | No special abilities or enchantments. Looks like an Ash Hopper leg.<sup>4</sup> |
+| Bayonet | Sword | Iron | No special abilities or enchantments. |
+| Bayonet (Rusty) | Sword | Iron | No special abilities or enchantments. |
+| Beast Cutter | Mace | 
 | Brandt's War Axe | War Axe | Steel | No special abilities or enchantments. |
 | Hammer of Admonishment | Mace | Steel | No special abilities or enchantments. Very large for a one-handed weapon, and probably not plausible for most Dragonborns to lift, much less carry, unless you are a massive tank.<sup>2</sup>|
 | Piper Pear | Mace | Steel | No special abilities or enchantments. |
@@ -148,6 +151,11 @@ General notes:
 
 Glenmoril appears to class its one-handed guns (generally, pistols) as "staves", so we're putting them into a separate table here. Along with any actual staves.
 
+<details>
+<summary><i>Details on staves and pistols in Glenmoril...</i></summary>
+<br>
+<p>&nbsp;</p>
+
 | Weapon name | Material to improve | Notes |
 | --- | --- | --- |
 | Aetherium Beam Emitter | None<sup>1</sup>| Target takes 60 points of shock damage per second to Health, and half that to Magicka. Looks like a chonky Dwemer metal pistol, but is classed as a staff in your inventory, even though it is a one-handed weapon. |
@@ -158,6 +166,8 @@ General notes:
 1. Since Glenmoril is treating this as a staff, by definition it can't be improved, since the base game does not allow for improvements to staves. Similarly, it cannot be deconstructed.
 2. This item cannot be tempered, although it yields Refined Moonstone if deconstructed at a smelter. Cannot be disenchanted either.
 3. Probable reference to [Jills](https://en.uesp.net/wiki/Lore:Bestiary_J#Jill) in Elder Scrolls lore.
+
+</details>
 
 ### Two-handed weapons
 

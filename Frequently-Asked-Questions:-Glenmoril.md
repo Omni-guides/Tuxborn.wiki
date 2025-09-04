@@ -163,8 +163,10 @@ See below sections for more details.
 | Hammer of Admonishment | Mace | Steel | No special abilities or enchantments. Very large for a one-handed weapon, and probably not plausible for most Dragonborns to lift, much less carry, unless you are a massive tank.<sup>1</sup>|
 | Elven Flame Baton | Mace | Refined Moonstone | Burns the target for 30 points. Targets on fire take extra damage. |
 | Elven Frost Baton | Mace | Refined Moonstone | Target takes 30 points of frost damage to Health and Stamina. |
+| Elven Shock Baton | Mace | Refined Moonstone | Target takes 30 points of shock damage, and half as much Magicka damage. |
 | Fishman Mace | Mace | Blue Fat<sup>5</sup>/Ebony | No special abilities or enchantments.|
 | Fishman Shotel | Sword | Blue Fat<sup>5</sup>/Ebony | No special abilities or enchantments.|
+| Fishman Sword | Sword | Blue Fat<sup>5</sup>/Ebony | No special abilities or enchantments.|
 | Piper Pear | Mace | Steel | No special abilities or enchantments. |
 
 General notes:
@@ -198,12 +200,19 @@ Unless otherwise specified, pistols classed as staves on this table cannot be im
 | Door Knocker | None/Steel | Staggers powerfully and does 100 points of damage.|
 | Dwemer Cross Gatling Gun | None/Dwarven Metal | Does 40 points of damage to Health and Magicka per second. Very large and chonky for a one-handed weapon.|
 | Dwemer Portable Ballista | None/Dwarven Metal | Does 45 points of damage. Design is pretty much what it says on the name! |
-| Elven Gatling Gun | None/Refined Moonstone | Does 20 points of damage to Health and Magicka per second. Item cannot be disenchanted. |
-| M-ARM | None/Refined Moonstone | Target takes 50 points of Health and Magicka damage per second. Item cannot be disenchanted. |
+| Elven Gatling Gun | None/Refined Moonstone | Does 20 points of damage to Health and Magicka per second.<sup>3</sup> |
+| Elven Pistol | None/Refined Moonstone | Does 25 points of damage to Health and Magicka.<sup>3</sup> |
+| Elven Shotgun | None/Refined Moonstone | Staggers and does 35 points of damage to Health and Magicka.<sup>3</sup> |
+| Flamesprayer | None/Steel | Deals 10 Fire damage per second. Targets on fire take extra damage over time.<sup>3</sup>|
+| Flute of Queen Ayrenn<sup>4</sup> | None/Steel | A fiery explosion for 80 points of damage.<sup>3</sup> |
+| Frostsprayer | None/Steel | Deals 10 Frost damage per second to Health and Stamina.<sup>3</sup> |
+| M-ARM | None/Refined Moonstone | Target takes 50 points of Health and Magicka damage per second.<sup>3</sup> |
 
 General notes:
 1. Name is probably a reference to [Jills](https://en.uesp.net/wiki/Lore:Bestiary_J#Jill) in Elder Scrolls lore.
 2. Adds the Trick: Shotshell power to your Powers list. Description is misleading, though, as the power becomes active if the weapon is equipped in either hand.
+3. Item cannot be disenchanted.
+4. ESO players know who this is: [the leader of the Aldmeri Dominion](https://en.uesp.net/wiki/Lore:Ayrenn) in the Second Era, as portrayed on ESO.
 
 </details>
 
@@ -266,15 +275,16 @@ General notes:
 <br>
 <p>Note that we are putting crossbows and rifles into the same table here. Glenmoril is counting most two-handed guns as rifles, and those are classed as Crossbows when viewed in your inventory. Certain other items with Rifle in the name are classed as Battleaxes, but noting those on this table too.</p>
 
-| Weapon name | Material to improve | Notes |
+| Weapon name | Material to improve/deconstruct | Notes |
 | --- | --- | --- |
 | 16-D Mathematics Cannon | Ebony | Armor penetration: 75%, Reload speed: -35%. Especially effective against dragons. |
 | Aba-Kam | Steel | Armor penetration: 70%, Reload speed: -20%. |
 | Anti-Jillian<sup>2</sup> Rifle | Ebony | Armor Penetration: 60%, Reload speed +30%. Especially effective against dragons.<sup>3</sup> |
 | Assassin Crossbow | Steel | Ignores 50% of armor, similar to vanilla enhanced Steel crossbows. |
 | Beast Hunter Rifle | Steel | Armor penetration: 50%, Reload speed: +15%. Especially effective against beasts. |
-| Beast Hunter Rifle (Bronze) | Dwarven Metal | Armor penetration: 50%, Reload speed: +20%. Especially effective against beasts.<sup>4</sup> |
-| Beast Hunter Rifle (Silver) | Quicksilver | Armor penetration: 50%, Reload speed: +20%. Especially effective against beasts.<sup>5</sup> |
+| Beast Hunter Rifle (Bronze) | Dwarven Metal/Steel | Armor penetration: 50%, Reload speed: +20%. Especially effective against beasts. |
+| Beast Hunter Rifle (Silver) | Quicksilver/Steel | Armor penetration: 50%, Reload speed: +20%. Especially effective against beasts. |
+| Elven Rifle | Refined Moonstone/Steel | Armor penetration: 50%, Reload speed: +10%.<sup>3</sup> |
 | Hunter Rifle Spear | Steel | Trick: Fires an explosive (if equipped in right hand).<sup>1</sup>|
 | Witch Hunter Rifle | Steel | Armor penetration: 50%, Reload speed: +20%. |
 
@@ -282,8 +292,6 @@ General notes:
 1. Description on this is misleading. It's a two-handed weapon so by definition, it will be wielded in _both_ hands. Adds a Lesser Power to your powers list that fires an explosive with it, but this only works if the weapon is actively wielded. Does not appear to consume ammo.|
 2. Probable reference to [Jills](https://en.uesp.net/wiki/Lore:Bestiary_J#Jill) in Elder Scrolls lore.
 3. Cannot be disenchanted.
-4. Requires Dwarven Metal to improve, but yields Steel if deconstructed at a smelter.
-5. Requires Quicksilver to improve, but yields Steel if deconstructed at a smelter.
 
 </details>
 

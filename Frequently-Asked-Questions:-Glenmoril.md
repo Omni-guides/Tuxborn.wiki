@@ -216,7 +216,7 @@ General notes:
 | Great Ignis | Warhammer | Fire Salts/Steel | Burns the target for 30 points. Targets on fire take extra damage. |
 | Great Pruina | Warhammer | Frost Salts/Steel | Target takes 40 points of frost damage to Health and Stamina.<sup>2</sup> |
 | Great Tonitrus | Warhammer | Void Salts/Steel | Target takes 40 points of shock damage, and half as much Magicka damage.<sup>3</sup>|
-| Great Whirligig Saw | Warhammer | No special abilities or enchantments. |
+| Great Whirligig Saw | Warhammer | Steel | No special abilities or enchantments. |
 | Greatsword of Admonishment | Greatsword | Steel | No special abilities or enchantments. |
 | Greatsword of Jhunal | Greatsword | Dragon Bone | Deals 30 Stamina damage per second for 0 seconds.<sup>5</sup>|
 | Gulakhan's Spear | Battleaxe | Ebony | No special abilities or enchantments. |

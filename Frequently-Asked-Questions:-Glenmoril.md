@@ -48,6 +48,7 @@ There are several custom armor sets available with this mod. None of them have a
 | Copper Ardeo | Corundum | Refined Moonstone | Looks like a giant traffic cone when placed on your head. |
 | Enlarged Head | Human Flesh | Ebony | Looks like a giant, goopy brain with a lot of eyeballs poking out of it. |
 | Falkreath Guard Vice-Captain | Steel | Steel | Variant on Falkreath-style guard armor, with chain mail. Has two variants of the helmet.|
+| Gold Ardeo | Gold | Refined Moonstone | Gold version of the Copper Ardeo. |
 | Huntress | Leather | Leather Strips | As with above armor sets, includes hat, coat, gloves, and boots. This one is in shades of black and red with accents of brass, and the hat is a tricorne style. |
 | Institute Agent | Leather | Leather Strips | Looks like modified Thalmor mage robes. Head piece is a gas mask. |
 | Institute Officer | Leather | Leather Strips | Looks like slightly more ornate modified Thalmor mage robes. Head piece is a jagged skull mask. |
@@ -160,6 +161,10 @@ See below sections for more details.
 | Elven Blade | Sword | Refined Moonstone | No special abilities or enchantments. |
 | Elven Bowblade | Sword | Refined Moonstone | No special abilities or enchantments. |
 | Hammer of Admonishment | Mace | Steel | No special abilities or enchantments. Very large for a one-handed weapon, and probably not plausible for most Dragonborns to lift, much less carry, unless you are a massive tank.<sup>1</sup>|
+| Elven Flame Baton | Mace | Refined Moonstone | Burns the target for 30 points. Targets on fire take extra damage. |
+| Elven Frost Baton | Mace | Refined Moonstone | Target takes 30 points of frost damage to Health and Stamina. |
+| Fishman Mace | Mace | Blue Fat<sup>5</sup>/Ebony | No special abilities or enchantments.|
+| Fishman Shotel | Sword | Blue Fat<sup>5</sup>/Ebony | No special abilities or enchantments.|
 | Piper Pear | Mace | Steel | No special abilities or enchantments. |
 
 General notes:
@@ -167,6 +172,7 @@ General notes:
 2. Not to be confused with the vanilla Ancient Nord Sword. This has a different design.
 3. Cannot be disenchanted.
 4. Teaches standard Chaos Damage enchantment if disenchanted.
+5. Presumably an ingredient only available in Glenmoril.
 </details>
 
 ### Staves and pistols
@@ -191,7 +197,8 @@ Unless otherwise specified, pistols classed as staves on this table cannot be im
 | Beast Hunter Pistol (Silver) | None/Steel | Does 55 points of damage. Beasts on fire take extra damage.|
 | Door Knocker | None/Steel | Staggers powerfully and does 100 points of damage.|
 | Dwemer Cross Gatling Gun | None/Dwarven Metal | Does 40 points of damage to Health and Magicka per second. Very large and chonky for a one-handed weapon.|
-| Dwemer Portable Ballista | | Does 45 points of damage. Design is pretty much what it says on the name! |
+| Dwemer Portable Ballista | None/Dwarven Metal | Does 45 points of damage. Design is pretty much what it says on the name! |
+| Elven Gatling Gun | None/Refined Moonstone | Does 20 points of damage to Health and Magicka per second. Item cannot be disenchanted. |
 
 General notes:
 1. Name is probably a reference to [Jills](https://en.uesp.net/wiki/Lore:Bestiary_J#Jill) in Elder Scrolls lore.
@@ -222,6 +229,7 @@ General notes:
 | Dark Moonlight Greatsword of Lorkhaj | Greatsword | Blue Fat<sup>6</sup>/Ebony | Ignores armor. Cannot be disenchanted. |
 | Distorted Greatsword | Greatsword | Ebony/Steel | No special abilities or enchantment. Blade has a very wavy design. |
 | Elven Greatblade | Greatsword | Refined Moonstone | No special abilities or enchantments. |
+| Fishman Spear | Greatsword | Blue Fat<sup>6</sup>/Ebony | No special abilities or enchantments. |
 | Great Ignis | Warhammer | Fire Salts/Steel | Burns the target for 30 points. Targets on fire take extra damage. |
 | Great Pruina | Warhammer | Frost Salts/Steel | Target takes 40 points of frost damage to Health and Stamina.<sup>2</sup> |
 | Great Tonitrus | Warhammer | Void Salts/Steel | Target takes 40 points of shock damage, and half as much Magicka damage.<sup>3</sup>|
@@ -240,8 +248,7 @@ General notes:
 3. _Not_ quite the same enchantment as Ahzidal's Shock Bow. May be disenchantable.
 4. This appears to be the standard Fire Damage enchantment. Object is disenchantable.
 5. This appears to be the Damage Stamina enchantment. Object is disenchantable.
-6. Presumably an ingredient found while playing Glenmoril. Item yields Ebony if disenchanted at a smelter.
-11. Requires Ebony to improve, but yields Steel if deconstructed at a smelter.
+6. Presumably an ingredient found while playing Glenmoril.
 </details>
 
 ### Crossbows and rifles

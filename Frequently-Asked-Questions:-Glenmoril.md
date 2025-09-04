@@ -116,6 +116,8 @@ There are a wide variety of weapons available in Glenmoril. Most notably, Glenmo
 
 ### One-handed weapons
 
+The table for one-handed weapons includes the one-handed guns in Glenmoril, generally classed as staves, even though they have pistol in the name and are one-handed weapons.
+
 <details>
 <summary><i>Details on one-handed weapons in Glenmoril...</i></summary>
 <br>
@@ -124,20 +126,38 @@ There are a wide variety of weapons available in Glenmoril. Most notably, Glenmo
 | --- | --- | --- | --- |
 | 9E Histus Sword | Sword | Ebony | Especially effective against dragons. |
 | 9E Histus War Axe | War Axe | Ebony | Especially effective against dragons. |
-| Aetherium Beam Emitter | Staff | None<sup>1</sup>| Target takes 60 points of shock damage per second to Health, and half that to Magicka. Looks like a chonky Dwemer metal pistol, but is classed as a staff in your inventory, even though it is a one-handed weapon. |
+| Ancient Nordic Sword | Sword | Steel | No special abilities or enchantments.<sup>3</sup>|
+| Anequina Scimitar | Sword | Refined Moonstone | No special abilities or enchantments. |
 | Assassin Blade | Sword | Steel | Slightly curved, pointed sword. Stats comparable to Glass swords. |
-| Assassin Dagger | Dagger | Steel | Very simple dagger. |
-| Alduin's Claw | Dagger | Dragon Scales | Target bleeds for 20 points.<sup>2</sup> |
-| Alduin's Fang | Sword | Dragon Scales | Target bleeds for 25 points.<sup>2</sup> |
+| Assassin Dagger | Dagger | Steel | Very simple dagger. No special abilities or enchantments. |
+| Alduin's Claw | Dagger | Dragon Scales | Target bleeds for 20 points.<sup>1</sup> |
+| Alduin's Fang | Sword | Dragon Scales | Target bleeds for 25 points.<sup>1</sup> |
+| Ash Hopper Mace | Mace | Chitin Plate | No special abilities or enchantments. Looks like an Ash Hopper leg.<sup>4</sup> |
 | Brandt's War Axe | War Axe | Steel | No special abilities or enchantments. |
-| Hammer of Admonishment | Mace | Steel | No special abilities or enchantments. Very large for a one-handed weapon, and probably not plausible for most Dragonborns to lift, much less carry, unless you are a massive tank.<sup>3</sup>|
+| Hammer of Admonishment | Mace | Steel | No special abilities or enchantments. Very large for a one-handed weapon, and probably not plausible for most Dragonborns to lift, much less carry, unless you are a massive tank.<sup>2</sup>|
 | Piper Pear | Mace | Steel | No special abilities or enchantments. |
 
 General notes:
-1. Since Glenmoril is treating this as a staff, by definition it can't be improved, since the base game does not allow for improvements to staves. Similarly, it cannot be deconstructed.
-2. Gives back Dragon Bone when deconstructed at a smelter, even though it requires Dragon Scales to improve.
-3. That said, this mace does not have any carry weight restriction on it, so RP that as you will.
+1. Gives back Dragon Bone when deconstructed at a smelter, even though it requires Dragon Scales to improve.
+2. That said, this mace does not have any carry weight restriction on it, so RP that as you will.
+3. Not to be confused with the vanilla Ancient Nord Sword. This has a different design.
+4. Requires Chitin Plate to improve, but gives back Iron if deconstructed at a smelter.
 </details>
+
+### Staves and pistols
+
+Glenmoril appears to class its one-handed guns (generally, pistols) as "staves", so we're putting them into a separate table here. Along with any actual staves.
+
+| Weapon name | Material to improve | Notes |
+| --- | --- | --- |
+| Aetherium Beam Emitter | None<sup>1</sup>| Target takes 60 points of shock damage per second to Health, and half that to Magicka. Looks like a chonky Dwemer metal pistol, but is classed as a staff in your inventory, even though it is a one-handed weapon. |
+| Anti-Jillian<sup>3</sup> Pistol | None | Does 25 points of damage to Health and Magicka.<sup>2</sup>|
+| Augur of Abyss | None<sup>1</sup> | Sprays tentacles on the ground, poisoning and staggering incoming enemies. |
+
+General notes:
+1. Since Glenmoril is treating this as a staff, by definition it can't be improved, since the base game does not allow for improvements to staves. Similarly, it cannot be deconstructed.
+2. This item cannot be tempered, although it yields Refined Moonstone if deconstructed at a smelter. Cannot be disenchanted either.
+3. Probable reference to [Jills](https://en.uesp.net/wiki/Lore:Bestiary_J#Jill) in Elder Scrolls lore.
 
 ### Two-handed weapons
 
@@ -147,8 +167,13 @@ General notes:
 
 | Weapon name | Weapon type | Material to improve | Notes |
 | --- | --- | --- | --- |
+| 9E Histus Battleaxe | Ebony | Especially effective against dragons. |
+| 9E Histus Greatsword | Ebony | Especially effective against dragons. |
+| 9E Histus Spear | Ebony | Especially effective against dragons. Has spear in the name, but is classed as a battleaxe in your inventory. |
 | Alduin's Greatfang | Greatsword | Refined Moonstone | Target bleeds for 30 points.<sup>1</sup>|
+| Ancient Nord Spear | Battleaxe | Steel | No special abilities or enchantments. |
 | Anequina Great Scimitar | Greatsword | Refined Moonstone | No special abilities or enchantments. |
+| Artur's Greatsword | Greatsword | Iron | No special abilities or enchantments. |
 | Boom Hammer | Warhammer | Fire Salts | Burns the target for 30 points. Targets on fire take extra damage.<sup>2</sup> |
 | Burnt Pillar | Greatsword | Firewood | Deals 30 fire damage. Targets on fire take extra damage over time.<sup>7</sup> |
 | Chaplain Halberd | Battleaxe | Steel | No special abilities or enchantments. |
@@ -186,16 +211,17 @@ General notes:
 | Weapon name | Material to improve | Notes |
 | --- | --- | --- |
 | 16-D Mathematics Cannon | Ebony | Armor penetration: 75%, Reload speed: -35%. Especially effective against dragons. |
-| 9E Histus Battleaxe | Ebony | Especially effective against dragons. |
-| 9E Histus Greatsword | Ebony | Especially effective against dragons. |
-| 9E Histus Spear | Ebony | Especially effective against dragons. Has spear in the name, but is classed as a battleaxe in your inventory. |
-| Aba-Kam | Steel | Armor penetration: 70%. Reload speed: -20%. |
+| Aba-Kam | Steel | Armor penetration: 70%, Reload speed: -20%. |
+| Anti-Jillian<sup>2</sup> Rifle | Ebony | Armor Penetration: 60%, Reload speed +30%. Especially effective against dragons.<sup>3</sup> |
 | Assassin Crossbow | Steel | Ignores 50% of armor, similar to vanilla enhanced Steel crossbows. |
-| Hunter Rifle Spear | Battleaxe | Spear | Trick: Fires an explosive (if equipped in right hand).<sup>9</sup>|
+| Hunter Rifle Spear | Steel | Trick: Fires an explosive (if equipped in right hand).<sup>1</sup>|
 | Witch Hunter Rifle | Steel | Armor penetration: 50%, Reload speed: +20%. |
 
 General notes:
 1. Description on this is misleading. It's a two-handed weapon so by definition, it will be wielded in _both_ hands. Adds a Lesser Power to your powers list that fires an explosive with it, but this only works if the weapon is actively wielded. Does not appear to consume ammo.|
+2. Probable reference to [Jills](https://en.uesp.net/wiki/Lore:Bestiary_J#Jill) in Elder Scrolls lore.
+3. Cannot be disenchanted.
+
 </details>
 
 ### Ammo

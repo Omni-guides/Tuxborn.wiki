@@ -1,5 +1,7 @@
 This page is the overview of everything you need to know about Legacy of the Dragonborn. There's a _lot_ to know, so we put major topics under expandable sections!
 
+What's covered here are general questions about LOTD. We also have subpages 
+
 ## General
 
 ### "I've never run Legacy of the Dragonborn before. What's this mod about?"

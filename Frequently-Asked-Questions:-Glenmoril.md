@@ -136,7 +136,7 @@ The table for one-handed weapons includes the one-handed guns in Glenmoril, gene
 | Bayonet | Sword | Iron | No special abilities or enchantments. |
 | Bayonet (Rusty) | Sword | Iron | No special abilities or enchantments. |
 | Beast Cutter | Mace | Steel | Especially effective against beasts. |
-| Beast Hunter Hatchet | Steel | Especially effective against beasts. Comes in two slightly different forms and weights. |
+| Beast Hunter Hatchet | Sword | Steel | Especially effective against beasts. Comes in two slightly different forms and weights. |
 | Brandt's War Axe | War Axe | Steel | No special abilities or enchantments. |
 | Hammer of Admonishment | Mace | Steel | No special abilities or enchantments. Very large for a one-handed weapon, and probably not plausible for most Dragonborns to lift, much less carry, unless you are a massive tank.<sup>2</sup>|
 | Piper Pear | Mace | Steel | No special abilities or enchantments. |

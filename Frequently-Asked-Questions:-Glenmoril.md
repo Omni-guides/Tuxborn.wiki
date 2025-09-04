@@ -112,7 +112,11 @@ General notes:
 
 ## "What weapons are available in Glenmoril?"
 
-There are a wide variety of weapons available in Glenmoril. Most notably, Glenmoril is one of two mods in Tuxborn that offers guns as potential weapons for the player. The guns come in one- and two-handed varieties, although how they are classed in your inventory depends on the specific gun. See below sections for more details.
+There are a wide variety of weapons available in Glenmoril. Most notably, Glenmoril is one of two mods in Tuxborn that offers guns as potential weapons for the player. The guns come in one- and two-handed varieties, although how they are classed in your inventory depends on the specific gun.
+
+In all tables, note that there are several cases where the material needed to improve an item is _not_ the same material you get back if you deconstruct it. Cases where this applies are marked with the format X/Y in the relevant table column.
+
+See below sections for more details.
 
 ### One-handed weapons
 
@@ -192,46 +196,42 @@ General notes:
 <summary><i>Details on two-handed weapons in Glenmoril...</i></summary>
 <br>
 
-| Weapon name | Weapon type | Material to improve | Notes |
+| Weapon name | Weapon type | Material to improve/deconstruct | Notes |
 | --- | --- | --- | --- |
-| 9E Histus Battleaxe | Ebony | Especially effective against dragons. |
-| 9E Histus Greatsword | Ebony | Especially effective against dragons. |
+| 9E Histus Battleaxe | Battleaxe | Ebony | Especially effective against dragons. |
+| 9E Histus Greatsword | Greatsword | Ebony | Especially effective against dragons. |
 | 9E Histus Spear | Battleaxe | Ebony | Especially effective against dragons. |
-| Alduin's Greatfang | Greatsword | Refined Moonstone | Target bleeds for 30 points.<sup>1</sup>|
+| Alduin's Greatfang | Greatsword | Dragon Scales/Dragon Bone | Target bleeds for 30 points. |
 | Ancient Nord Spear | Battleaxe | Steel | No special abilities or enchantments. |
 | Anequina Great Scimitar | Greatsword | Refined Moonstone | No special abilities or enchantments. |
 | Artur's Greatsword | Greatsword | Iron | No special abilities or enchantments. |
-| Bloodletter | Greatsword | Heart Stone | Does 25 points damage of Health and Stamina.<sup>9</sup> |
+| Bloodletter | Greatsword | Heart Stone/Iron | Does 25 points damage of Health and Stamina. |
 | Burial Scythe | Battleaxe | Steel | No special abilities or enchantments. |
-| Boom Hammer | Warhammer | Fire Salts | Burns the target for 30 points. Targets on fire take extra damage.<sup>2</sup> |
-| Burnt Pillar | Greatsword | Firewood | Deals 30 fire damage. Targets on fire take extra damage over time.<sup>7</sup> |
+| Boom Hammer | Warhammer | Fire Salts/Steel | Burns the target for 30 points. Targets on fire take extra damage. |
+| Burnt Pillar | Greatsword | Firewood | Deals 30 fire damage. Targets on fire take extra damage over time.<sup>4</sup> |
 | Chaplain Halberd | Battleaxe | Steel | No special abilities or enchantments. |
-| Dark Moonlight Greatsword of Lorkhaj | Greatsword | Blue Fat<sup>10</sup> | Ignores armor. Cannot be disenchanted. |
-| Distorted Greatsword | Greatsword | Ebony | No special abilities or enchantment. Blade has a very wavy design.<sup>11</sup> |
+| Dark Moonlight Greatsword of Lorkhaj | Greatsword | Blue Fat<sup>6</sup>/Ebony | Ignores armor. Cannot be disenchanted. |
+| Distorted Greatsword | Greatsword | Ebony/Steel | No special abilities or enchantment. Blade has a very wavy design. |
 | Elven Greatblade | Greatsword | Refined Moonstone | No special abilities or enchantments. |
-| Great Ignis | Warhammer | Fire Salts | Burns the target for 30 points. Targets on fire take extra damage.<sup>2</sup> |
-| Great Pruina | Warhammer | Frost Salts | Target takes 40 points of frost damage to Health and Stamina.<sup>4</sup> |
-| Great Tonitrus | Warhammer | Void Salts | Target takes 40 points of shock damage, and half as much Magicka damage.<sup>5</sup>|
+| Great Ignis | Warhammer | Fire Salts/Steel | Burns the target for 30 points. Targets on fire take extra damage. |
+| Great Pruina | Warhammer | Frost Salts/Steel | Target takes 40 points of frost damage to Health and Stamina.<sup>2</sup> |
+| Great Tonitrus | Warhammer | Void Salts/Steel | Target takes 40 points of shock damage, and half as much Magicka damage.<sup>3</sup>|
 | Great Whirligig Saw | Warhammer | No special abilities or enchantments. |
 | Greatsword of Admonishment | Greatsword | Steel | No special abilities or enchantments. |
-| Greatsword of Jhunal | Greatsword | Dragon Bone | Deals 30 Stamina damage per second for 0 seconds.<sup>8</sup>|
-| Gulakhan's Spear | Battleaxe | Ebony | No special abilities or enchantments.<sup>6</sup>|
+| Greatsword of Jhunal | Greatsword | Dragon Bone | Deals 30 Stamina damage per second for 0 seconds.<sup>5</sup>|
+| Gulakhan's Spear | Battleaxe | Ebony | No special abilities or enchantments. |
 | Piper Wheel | Warhammer | Steel | No special abilities or enchantments. |
-| Warhammer of Admonishment | Greatsword | Steel | No special abilities or enchantments. _Extremely_ large, and probably not plausible for most Dragonborns to lift, much less carry, unless you are a massive tank.<sup>3</sup> Large enough to potentially cause clipping problems with other items you might be wearing.|
+| Warhammer of Admonishment | Greatsword | Steel | No special abilities or enchantments. _Extremely_ large, and probably not plausible for most Dragonborns to lift, much less carry, unless you are a massive tank.<sup>1</sup> Large enough to potentially cause clipping problems with other items you might be wearing.|
 | Warpick of Admonishment | Battleaxe | Steel | No special abilities or enchantments. |
 | Witch Hunter Battleaxe | Battleaxe | Steel | No special abilities or enchantments. |
 
 General notes:
-1. Gives back Dragon Bone when deconstructed at a smelter, even though it requires Dragon Scales to improve.
-2. Has the same enchantment description as Ahzidal's Flame Bow, and may be disenchantable. Gives back steel if deconstructed at a smelter.
-3. That said, this warhammer does not have any carry weight restriction on it, so RP that as you will.
-4. _Not_ quite the same enchantment as Ahdizal's Frost Bow. May be disenchantable. Gives back steel if deconstructed at a smelter.
-5. _Not_ quite the same enchantment as Ahzidal's Shock Bow. May be disenchantable. Gives back steel if deconstructed at a smelter.
-6. Called a spear, but classed as battleaxe in inventory.
-7. This appears to be the standard Fire Damage enchantment. Object is disenchantable.
-8. This appears to be the Damage Stamina enchantment. Object is disenchantable.
-9. Requires Heart Stone to improve, but yields Iron when deconstructed at a smelter.
-10. Presumably an ingredient found while playing Glenmoril. Item yields Ebony if disenchanted at a smelter.
+1. That said, this warhammer does not have any carry weight restriction on it, so RP that as you will.
+2. _Not_ quite the same enchantment as Ahdizal's Frost Bow. May be disenchantable.
+3. _Not_ quite the same enchantment as Ahzidal's Shock Bow. May be disenchantable.
+4. This appears to be the standard Fire Damage enchantment. Object is disenchantable.
+5. This appears to be the Damage Stamina enchantment. Object is disenchantable.
+6. Presumably an ingredient found while playing Glenmoril. Item yields Ebony if disenchanted at a smelter.
 11. Requires Ebony to improve, but yields Steel if deconstructed at a smelter.
 </details>
 

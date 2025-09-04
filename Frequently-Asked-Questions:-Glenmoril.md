@@ -49,11 +49,16 @@ There are several custom armor sets available with this mod. None of them have a
 | Enlarged Head | Human Flesh | Ebony | Looks like a giant, goopy brain with a lot of eyeballs poking out of it. |
 | Falkreath Guard Vice-Captain | Steel | Steel | Variant on Falkreath-style guard armor, with chain mail. Has two variants of the helmet.|
 | Huntress | Leather | Leather Strips | As with above armor sets, includes hat, coat, gloves, and boots. This one is in shades of black and red with accents of brass, and the hat is a tricorne style. |
+| Institute Agent | Leather | Leather Strips | Looks like modified Thalmor mage robes. Head piece is a gas mask. |
+| Institute Officer | Leather | Leather Strips | Looks like slightly more ornate modified Thalmor mage robes. Head piece is a jagged skull mask. |
+| Mayor | Leather | Leather Strips | Only two pieces in this set, Mayor Garb and Mayor Hat, but the Garb covers the entire body. Very ornate, and not sure why this is classed as light armor instead of clothing, but sure roll with it. |
 | Overgrown Crimson Nirnroot | Crimson Nirnroot | Ebony | Your Magic Resistance is increased by 25%. Your Magicka Regeneration is increased by 50%. Your Magicka is increased by 150.<sup>5</sup>|
 | Overgrown Nirnroot | Nirnroot | Ebony | Your Magic Resistance is increased by 25%. Your Health Regeneration is increased by 50%. Your Health is increased by 150.<sup>5</sup>|
 | Pailune Musketeer | Leather | Leather Strips | Very ornate style. Includes hat/mask, coat, gloves, and boots. The hat and mask are a single piece, so you can't wear one without the other. The mask is a stylized bird face in ivory. |
+| Theologian | Leather | Leather Strips | Very loose-fitting religious-looking armor set in gray and white. Has a regular hood but also hood variants, with different colored masks. |
+| Undead Hunter | Bone Meal | Refined Moonstone | Very spiky, mostly steel and bone. Helmet is a skull on your head. |
 | Witch Hunter | Leather | Leather Strips | Understated in style compared to the other sets, close to Beast Hunter in look, with a long coat, two variants of hat, mask, gloves, and boots. Overall colors are dark gray and tan, with brown leather trim. The mask is another one that covers the lower half of the face. The hat variants are a tricorne and a top hat. |
-| Yelem School | Dwarven Metal Ingot | Dwarven Metal Ingot | Dwemer-ish light armor set, with metal parts mostly around the head and chest.|
+| Yelem School | Dwarven Metal | Dwarven Metal | Dwemer-ish light armor set, with metal parts mostly around the head and chest.|
 | Yellow | Leather | Leather Strips | Looks to be mostly made of bandages, in shades of bright yellow and purple. Does some _very_ strange distortion of your head. |
 
 General notes:
@@ -151,6 +156,9 @@ See below sections for more details.
 | Chief Assassin Dagger | Dagger | Corundum/Steel | Same design as Assassin Dagger, but slightly higher stats. |
 | Cursed Katana | Sword | Human Heart/Steel | Has a 50% chance to deal 30 Fire, Frost, or Shock damage.<sup>4</sup> |
 | Distorted Sword | Sword | Ebony/Steel | No special abilities or enchantments. |
+| Elegant Cane | Sword | Steel | No special abilities or enchantments. |
+| Elven Blade | Sword | Refined Moonstone | No special abilities or enchantments. |
+| Elven Bowblade | Sword | Refined Moonstone | No special abilities or enchantments. |
 | Hammer of Admonishment | Mace | Steel | No special abilities or enchantments. Very large for a one-handed weapon, and probably not plausible for most Dragonborns to lift, much less carry, unless you are a massive tank.<sup>1</sup>|
 | Piper Pear | Mace | Steel | No special abilities or enchantments. |
 
@@ -182,6 +190,8 @@ Unless otherwise specified, pistols classed as staves on this table cannot be im
 | Beast Hunter Pistol (Bronze) | None/Steel | Does 53 points of damage. Beasts on fire take extra damage.|
 | Beast Hunter Pistol (Silver) | None/Steel | Does 55 points of damage. Beasts on fire take extra damage.|
 | Door Knocker | None/Steel | Staggers powerfully and does 100 points of damage.|
+| Dwemer Cross Gatling Gun | None/Dwarven Metal | Does 40 points of damage to Health and Magicka per second. Very large and chonky for a one-handed weapon.|
+| Dwemer Portable Ballista | | Does 45 points of damage. Design is pretty much what it says on the name! |
 
 General notes:
 1. Name is probably a reference to [Jills](https://en.uesp.net/wiki/Lore:Bestiary_J#Jill) in Elder Scrolls lore.
@@ -248,8 +258,8 @@ General notes:
 | Anti-Jillian<sup>2</sup> Rifle | Ebony | Armor Penetration: 60%, Reload speed +30%. Especially effective against dragons.<sup>3</sup> |
 | Assassin Crossbow | Steel | Ignores 50% of armor, similar to vanilla enhanced Steel crossbows. |
 | Beast Hunter Rifle | Steel | Armor penetration: 50%, Reload speed: +15%. Especially effective against beasts. |
-| Beast Hunter Rifle (Bronze) | Dwarven Metal Ingot | Armor penetration: 50%, Reload speed: +20%. Especially effective against beasts.<sup>4</sup> |
-| Beast Hunter Rifle (Silver) | Quicksilver Ingot | Armor penetration: 50%, Reload speed: +20%. Especially effective against beasts.<sup>5</sup> |
+| Beast Hunter Rifle (Bronze) | Dwarven Metal | Armor penetration: 50%, Reload speed: +20%. Especially effective against beasts.<sup>4</sup> |
+| Beast Hunter Rifle (Silver) | Quicksilver | Armor penetration: 50%, Reload speed: +20%. Especially effective against beasts.<sup>5</sup> |
 | Hunter Rifle Spear | Steel | Trick: Fires an explosive (if equipped in right hand).<sup>1</sup>|
 | Witch Hunter Rifle | Steel | Armor penetration: 50%, Reload speed: +20%. |
 
@@ -257,7 +267,7 @@ General notes:
 1. Description on this is misleading. It's a two-handed weapon so by definition, it will be wielded in _both_ hands. Adds a Lesser Power to your powers list that fires an explosive with it, but this only works if the weapon is actively wielded. Does not appear to consume ammo.|
 2. Probable reference to [Jills](https://en.uesp.net/wiki/Lore:Bestiary_J#Jill) in Elder Scrolls lore.
 3. Cannot be disenchanted.
-4. Requires Dwarven Metal Ingot to improve, but yields Steel if deconstructed at a smelter.
+4. Requires Dwarven Metal to improve, but yields Steel if deconstructed at a smelter.
 5. Requires Quicksilver to improve, but yields Steel if deconstructed at a smelter.
 
 </details>

@@ -199,6 +199,7 @@ Unless otherwise specified, pistols classed as staves on this table cannot be im
 | Dwemer Cross Gatling Gun | None/Dwarven Metal | Does 40 points of damage to Health and Magicka per second. Very large and chonky for a one-handed weapon.|
 | Dwemer Portable Ballista | None/Dwarven Metal | Does 45 points of damage. Design is pretty much what it says on the name! |
 | Elven Gatling Gun | None/Refined Moonstone | Does 20 points of damage to Health and Magicka per second. Item cannot be disenchanted. |
+| M-ARM | None/Refined Moonstone | Target takes 50 points of Health and Magicka damage per second. Item cannot be disenchanted. |
 
 General notes:
 1. Name is probably a reference to [Jills](https://en.uesp.net/wiki/Lore:Bestiary_J#Jill) in Elder Scrolls lore.
@@ -230,13 +231,20 @@ General notes:
 | Distorted Greatsword | Greatsword | Ebony/Steel | No special abilities or enchantment. Blade has a very wavy design. |
 | Elven Greatblade | Greatsword | Refined Moonstone | No special abilities or enchantments. |
 | Fishman Spear | Greatsword | Blue Fat<sup>6</sup>/Ebony | No special abilities or enchantments. |
+| Fishman Warhammer | Warhammer | Blue Fat<sup>6</sup>/Ebony | No special abilities or enchantments. |
+| Gerhard's Greatsword | Greatsword | Iron | No special abilities or enchantments. |
+| Golden Runed Greatsword | Greatsword | Corundum/Refined Moonstone | Target is affected by wind and takes 40 points of magic damage. Item cannot be disenchanted. |
 | Great Ignis | Warhammer | Fire Salts/Steel | Burns the target for 30 points. Targets on fire take extra damage. |
 | Great Pruina | Warhammer | Frost Salts/Steel | Target takes 40 points of frost damage to Health and Stamina.<sup>2</sup> |
 | Great Tonitrus | Warhammer | Void Salts/Steel | Target takes 40 points of shock damage, and half as much Magicka damage.<sup>3</sup>|
 | Great Whirligig Saw | Warhammer | Steel | No special abilities or enchantments. |
 | Greatsword of Admonishment | Greatsword | Steel | No special abilities or enchantments. |
+| Greatsword of Aushahlaas | Greatsword | Dragon Bone | No special abilities or enchantments. Design has characters in the dragon language on the blade, so could be very suitable for any two-handed build. |
 | Greatsword of Jhunal | Greatsword | Dragon Bone | Deals 30 Stamina damage per second for 0 seconds.<sup>5</sup>|
 | Gulakhan's Spear | Battleaxe | Ebony | No special abilities or enchantments. |
+| Holy Moonlight Greatsword | Greatsword | Steel/Ebony | No special abilities or enchantments. Might suit a paladin character. |
+| Knight of Radiance Greatsword | Greatsword | Steel | No special abilities or enchantments. |
+| Piper Cradle | Warhammer | Steel | No special abilities or enchantments. | 
 | Piper Wheel | Warhammer | Steel | No special abilities or enchantments. |
 | Warhammer of Admonishment | Greatsword | Steel | No special abilities or enchantments. _Extremely_ large, and probably not plausible for most Dragonborns to lift, much less carry, unless you are a massive tank.<sup>1</sup> Large enough to potentially cause clipping problems with other items you might be wearing.|
 | Warpick of Admonishment | Battleaxe | Steel | No special abilities or enchantments. |

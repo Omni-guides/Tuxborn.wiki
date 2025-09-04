@@ -1,6 +1,10 @@
 This page is the overview of everything you need to know about Legacy of the Dragonborn. There's a _lot_ to know, so we put major topics under expandable sections!
 
-What's covered here are general questions about LOTD. We also have subpages 
+What's covered here are general questions about LOTD. We also have subpages on the following LOTD topics:
+
+* [[Museum displays in Legacy of the Dragonborn]]
+* [[Player homes in Legacy of the Dragonborn]]
+* [[Quests in Legacy of the Dragonborn]]
 
 ## General
 

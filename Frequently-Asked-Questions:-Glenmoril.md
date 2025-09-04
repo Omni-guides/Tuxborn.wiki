@@ -116,36 +116,45 @@ There are a wide variety of weapons available in Glenmoril. Most notably, Glenmo
 
 ### One-handed weapons
 
-The table for one-handed weapons includes the one-handed guns in Glenmoril, generally classed as staves, even though they have pistol in the name and are one-handed weapons.
-
 <details>
 <summary><i>Details on one-handed weapons in Glenmoril...</i></summary>
 <br>
 
-| Weapon name | Weapon type | Material to improve | Notes |
+| Weapon name | Weapon type | Material to improve/deconstruct | Notes |
 | --- | --- | --- | --- |
 | 9E Histus Sword | Sword | Ebony | Especially effective against dragons. |
 | 9E Histus War Axe | War Axe | Ebony | Especially effective against dragons. |
-| Ancient Nordic Sword | Sword | Steel | No special abilities or enchantments.<sup>3</sup>|
+| Ancient Nordic Sword | Sword | Steel | No special abilities or enchantments.<sup>2</sup>|
 | Anequina Scimitar | Sword | Refined Moonstone | No special abilities or enchantments. |
 | Assassin Blade | Sword | Steel | Slightly curved, pointed sword. Stats comparable to Glass swords. |
 | Assassin Dagger | Dagger | Steel | Very simple dagger. No special abilities or enchantments. |
-| Alduin's Claw | Dagger | Dragon Scales | Target bleeds for 20 points.<sup>1</sup> |
-| Alduin's Fang | Sword | Dragon Scales | Target bleeds for 25 points.<sup>1</sup> |
-| Ash Hopper Mace | Mace | Chitin Plate | No special abilities or enchantments. Looks like an Ash Hopper leg.<sup>4</sup> |
+| Alduin's Claw | Dagger | Dragon Scales/Dragon Bone | Target bleeds for 20 points. |
+| Alduin's Fang | Sword | Dragon Scales/Dragon Bone | Target bleeds for 25 points. |
+| Ash Hopper Mace | Mace | Chitin Plate/Iron | No special abilities or enchantments. Looks like an Ash Hopper leg. |
 | Bayonet | Sword | Iron | No special abilities or enchantments. |
 | Bayonet (Rusty) | Sword | Iron | No special abilities or enchantments. |
 | Beast Cutter | Mace | Steel | Especially effective against beasts. |
 | Beast Hunter Hatchet | Sword | Steel | Especially effective against beasts. Comes in two slightly different forms and weights. |
+| Beast Hunter Pickaxe | War Axe | Steel | Especially effective against beasts. |
+| Beast Hunter Sickle | Sword | Steel | Especially effective against beasts. |
+| Beast Hunter Twin Sickle | Sword | Steel | Especially effective against beasts. |
+| Blade of Mercy | Sword | Steel | No special abilities or enchantments. |
+| Blade of the Sleeping House | Sword | Refined Moonstone | Target takes 30 points of shock damage per second to Health, and half that to Magicka.<sup>3</sup>|
 | Brandt's War Axe | War Axe | Steel | No special abilities or enchantments. |
-| Hammer of Admonishment | Mace | Steel | No special abilities or enchantments. Very large for a one-handed weapon, and probably not plausible for most Dragonborns to lift, much less carry, unless you are a massive tank.<sup>2</sup>|
+| Burial Blade | Sword | Steel | No special abilities or enchantments. |
+| Butcher Knife | Dagger | Steel | No special abilities or enchantments. Very jagged in blade design. |
+| Chief Assassin Blade | Sword | Corundum/Steel | Same design as Assassin Blade, but slightly higher stats. |
+| Chief Assassin Dagger | Dagger | Corundum/Steel | Same design as Assassin Dagger, but slightly higher stats. |
+| Cursed Katana | Sword | Human Heart/Steel | Has a 50% chance to deal 30 Fire, Frost, or Shock damage.<sup>4</sup> |
+| Distorted Sword | Sword | Ebony/Steel | No special abilities or enchantments. |
+| Hammer of Admonishment | Mace | Steel | No special abilities or enchantments. Very large for a one-handed weapon, and probably not plausible for most Dragonborns to lift, much less carry, unless you are a massive tank.<sup>1</sup>|
 | Piper Pear | Mace | Steel | No special abilities or enchantments. |
 
 General notes:
-1. Gives back Dragon Bone when deconstructed at a smelter, even though it requires Dragon Scales to improve.
-2. That said, this mace does not have any carry weight restriction on it, so RP that as you will.
-3. Not to be confused with the vanilla Ancient Nord Sword. This has a different design.
-4. Requires Chitin Plate to improve, but gives back Iron if deconstructed at a smelter.
+1. That said, this mace does not have any carry weight restriction on it, so RP that as you will.
+2. Not to be confused with the vanilla Ancient Nord Sword. This has a different design.
+3. Cannot be disenchanted.
+4. Teaches standard Chaos Damage enchantment if disenchanted.
 </details>
 
 ### Staves and pistols
@@ -187,14 +196,18 @@ General notes:
 | --- | --- | --- | --- |
 | 9E Histus Battleaxe | Ebony | Especially effective against dragons. |
 | 9E Histus Greatsword | Ebony | Especially effective against dragons. |
-| 9E Histus Spear | Ebony | Especially effective against dragons. Has spear in the name, but is classed as a battleaxe in your inventory. |
+| 9E Histus Spear | Battleaxe | Ebony | Especially effective against dragons. |
 | Alduin's Greatfang | Greatsword | Refined Moonstone | Target bleeds for 30 points.<sup>1</sup>|
 | Ancient Nord Spear | Battleaxe | Steel | No special abilities or enchantments. |
 | Anequina Great Scimitar | Greatsword | Refined Moonstone | No special abilities or enchantments. |
 | Artur's Greatsword | Greatsword | Iron | No special abilities or enchantments. |
+| Bloodletter | Greatsword | Heart Stone | Does 25 points damage of Health and Stamina.<sup>9</sup> |
+| Burial Scythe | Battleaxe | Steel | No special abilities or enchantments. |
 | Boom Hammer | Warhammer | Fire Salts | Burns the target for 30 points. Targets on fire take extra damage.<sup>2</sup> |
 | Burnt Pillar | Greatsword | Firewood | Deals 30 fire damage. Targets on fire take extra damage over time.<sup>7</sup> |
 | Chaplain Halberd | Battleaxe | Steel | No special abilities or enchantments. |
+| Dark Moonlight Greatsword of Lorkhaj | Greatsword | Blue Fat<sup>10</sup> | Ignores armor. Cannot be disenchanted. |
+| Distorted Greatsword | Greatsword | Ebony | No special abilities or enchantment. Blade has a very wavy design.<sup>11</sup> |
 | Elven Greatblade | Greatsword | Refined Moonstone | No special abilities or enchantments. |
 | Great Ignis | Warhammer | Fire Salts | Burns the target for 30 points. Targets on fire take extra damage.<sup>2</sup> |
 | Great Pruina | Warhammer | Frost Salts | Target takes 40 points of frost damage to Health and Stamina.<sup>4</sup> |
@@ -217,6 +230,9 @@ General notes:
 6. Called a spear, but classed as battleaxe in inventory.
 7. This appears to be the standard Fire Damage enchantment. Object is disenchantable.
 8. This appears to be the Damage Stamina enchantment. Object is disenchantable.
+9. Requires Heart Stone to improve, but yields Iron when deconstructed at a smelter.
+10. Presumably an ingredient found while playing Glenmoril. Item yields Ebony if disenchanted at a smelter.
+11. Requires Ebony to improve, but yields Steel if deconstructed at a smelter.
 </details>
 
 ### Crossbows and rifles
@@ -232,6 +248,9 @@ General notes:
 | Aba-Kam | Steel | Armor penetration: 70%, Reload speed: -20%. |
 | Anti-Jillian<sup>2</sup> Rifle | Ebony | Armor Penetration: 60%, Reload speed +30%. Especially effective against dragons.<sup>3</sup> |
 | Assassin Crossbow | Steel | Ignores 50% of armor, similar to vanilla enhanced Steel crossbows. |
+| Beast Hunter Rifle | Steel | Armor penetration: 50%, Reload speed: +15%. Especially effective against beasts. |
+| Beast Hunter Rifle (Bronze) | Dwarven Metal Ingot | Armor penetration: 50%, Reload speed: +20%. Especially effective against beasts.<sup>4</sup> |
+| Beast Hunter Rifle (Silver) | Quicksilver Ingot | Armor penetration: 50%, Reload speed: +20%. Especially effective against beasts.<sup>5</sup> |
 | Hunter Rifle Spear | Steel | Trick: Fires an explosive (if equipped in right hand).<sup>1</sup>|
 | Witch Hunter Rifle | Steel | Armor penetration: 50%, Reload speed: +20%. |
 
@@ -239,6 +258,8 @@ General notes:
 1. Description on this is misleading. It's a two-handed weapon so by definition, it will be wielded in _both_ hands. Adds a Lesser Power to your powers list that fires an explosive with it, but this only works if the weapon is actively wielded. Does not appear to consume ammo.|
 2. Probable reference to [Jills](https://en.uesp.net/wiki/Lore:Bestiary_J#Jill) in Elder Scrolls lore.
 3. Cannot be disenchanted.
+4. Requires Dwarven Metal Ingot to improve, but yields Steel if deconstructed at a smelter.
+5. Requires Quicksilver to improve, but yields Steel if deconstructed at a smelter.
 
 </details>
 

@@ -165,28 +165,27 @@ General notes:
 
 Glenmoril appears to class its one-handed guns (generally, pistols) as "staves", so we're putting them into a separate table here. Along with any actual staves, as well as one-handed guns classed as other types of weapons.
 
-Unless otherwise specified, pistols classed as staves on this table cannot be improved, since the base game does not allow for tempering of staves. Most of them also cannot be deconstructed, although there are exceptions (see notes).
+Unless otherwise specified, pistols classed as staves on this table cannot be improved, since the base game does not allow for tempering of staves. Most of them also cannot be deconstructed, although there are exceptions (see the Material to improve/deconstruct column for specifics).
 
 <details>
 <summary><i>Details on staves and pistols in Glenmoril...</i></summary>
 <br>
 <p>&nbsp;</p>
 
-| Weapon name | Material to improve | Notes |
+| Weapon name | Material to improve/deconstruct | Notes |
 | --- | --- | --- |
 | Aetherium Beam Emitter | None | Target takes 60 points of shock damage per second to Health, and half that to Magicka. Looks like a chonky Dwemer metal pistol. |
-| Anti-Jillian<sup>2</sup> Pistol | None | Does 25 points of damage to Health and Magicka.<sup>1</sup>|
+| Anti-Jillian Pistol | None/Refined Moonstone | Does 25 points of damage to Health and Magicka.<sup>1</sup>|
 | Augur of Abyss | None | Sprays tentacles on the ground, poisoning and staggering incoming enemies. |
-| Beast Hunter Axegun | Steel | Trick: Launches a shotgun shell (if equipped in right hand).<sup>3</sup>|
-| Beast Hunter Pistol | None | Does 50 points of damage. Beasts on fire take extra damage.<sup>4</sup>|
-| Beast Hunter Pistol (Bronze) | None | Does 53 points of damage. Beasts on fire take extra damage.<sup>4</sup>|
-| Beast Hunter Pistol (Silver) | None | Does 55 points of damage. Beasts on fire take extra damage.<sup>4</sup>|
+| Beast Hunter Axegun | Steel | Trick: Launches a shotgun shell (if equipped in right hand).<sup>2</sup>|
+| Beast Hunter Pistol | None/Steel | Does 50 points of damage. Beasts on fire take extra damage.|
+| Beast Hunter Pistol (Bronze) | None/Steel | Does 53 points of damage. Beasts on fire take extra damage.|
+| Beast Hunter Pistol (Silver) | None/Steel | Does 55 points of damage. Beasts on fire take extra damage.|
+| Door Knocker | None/Steel | Staggers powerfully and does 100 points of damage.|
 
 General notes:
-1. This item cannot be tempered, although it yields Refined Moonstone if deconstructed at a smelter. Cannot be disenchanted either.
-2. Probable reference to [Jills](https://en.uesp.net/wiki/Lore:Bestiary_J#Jill) in Elder Scrolls lore.
-3. Adds the Trick: Shotshell power to your Powers list. Description is misleading, though, as the power becomes active if the weapon is equipped in either hand.
-4. Cannot be disenchanted. Cannot be tempered, but will yield Steel if deconstructed at a smelter.
+1. Name is probably a reference to [Jills](https://en.uesp.net/wiki/Lore:Bestiary_J#Jill) in Elder Scrolls lore.
+2. Adds the Trick: Shotshell power to your Powers list. Description is misleading, though, as the power becomes active if the weapon is equipped in either hand.
 
 </details>
 

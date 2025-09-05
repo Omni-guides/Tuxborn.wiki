@@ -46,6 +46,7 @@ These pages cover some topics of interest for once your playthrough has started.
 * [[Locations and quests to avoid as a low level character]]
 * [[Means of teleportation in Tuxborn]]
 * [[Mod player homes available in Tuxborn]]
+* [[Mods that impact vanilla Skyrim quests]]
 * [[Spells available in Tuxborn]]
 * [[Starting recommendations for character generation]]
 * [[Survival mode]]

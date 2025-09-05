@@ -17,8 +17,11 @@ This covers vanilla Skyrim side quests, including the ones for Daedric artifacts
 
 | Side quest | Mod | Impact |
 | --- | --- | --- |
+| Blood on the Ice | [Finding Susanna Alive](https://www.nexusmods.com/skyrimspecialedition/mods/32512) | This mod adjusts the trigger conditions controlling when Blood on the Ice, the murder mystery quest in Windhelm, launches. |
 | Boethian's Calling | [Boethiah's Calling - Alternate Questline](https://www.nexusmods.com/skyrimspecialedition/mods/121499) | Adds a new quest which ties into the main Boethiah quest, and gives you an alternate route by which you can acquire the Ebony Mail without having to sacrifice a loyal friend. |
 | Caught Red Handed | [Caught Red Handed - Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/65708) | Changes the side quest in Riften where you discover way too much information about how Haelga likes to spend her time, and allows for alternate outcomes. |
+| Discerning the Transmundane | [Harvest Your Blood For Septimus](https://www.nexusmods.com/skyrimspecialedition/mods/69861) | Tweaks the quest to allow you to harvest your own blood for Septimus, if you're playing an elf. |
+| A Good Death | [A Good Death - Old Orc Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/69861) | Expands the random world encounter where you find an old Orc who wants you to give him a good death. Gives him more dialogue to explain why he wants this. |
 | Infiltration | [Infiltration - Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/114054) | An expansion of the local quest you can run at Treva's Watch in the Rift. |
 | Laid to Rest | [Finding Helgi and Laelette - A Laid to Rest Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/28973) | Expands the quest in Morthal where you must investigate the cause of a house fire. |
 | Lights Out! | [Save the Icerunner - Lights Out Alternate Routes](https://www.nexusmods.com/skyrimspecialedition/mods/34681) | Expands the quest you get from Jaree-Ra in Solitude if you take him up on his job offer. |
@@ -64,6 +67,7 @@ The following mods impact Anniversary Edition content.
 | Legacy of the Dragonborn | LOTD has multiple impacts on AE content. See next table. |
 | [Morihaus' Refuge - Lord's Mail Reintegration](https://www.nexusmods.com/skyrimspecialedition/mods/68558) | Overhauls the quest to get the Lord's Mail, and moves acquiring it down to a location in Cyrodiil.<sup>1</sup> |
 | Multiple AE quests | We are running several mods that add voiced narration to various AE quests. |
+| Night Hunter | The crossbow mod [Thwack](https://www.nexusmods.com/skyrimspecialedition/mods/42653) ties the AE quest Night Hunter into the tail end of Sorine Jurard's crossbow schematics quests in Dawnguard. |
 | [On a Crimson Trail](https://www.nexusmods.com/skyrimspecialedition/mods/52647) | Provides a structured framing story for all of the Alternative Armors related to the Crimson Dirks. |
 | [Rebalancing Anniversary Edition](https://www.nexusmods.com/skyrimspecialedition/mods/61004) | Adjusts a lot of the requirements for a large number of the AE quests, including getting houses and Alternative Armor sets. |
 | [Skyrim Extended Cut - Saints and Seducers](https://www.nexusmods.com/skyrimspecialedition/mods/72772) | Significant overhaul of the Saints & Seducers Creation in the AE. |

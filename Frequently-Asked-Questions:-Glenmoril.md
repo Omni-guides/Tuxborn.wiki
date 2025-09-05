@@ -34,7 +34,6 @@ There are several custom armor sets available with this mod. None of them have a
 
 | Armor type | Material to improve | Material on deconstruct | Notes |
 | --- | --- | --- | --- |
-| 9E Histus Shield | TBD | TBD | No special abilities or enchantments. |
 | Assassin | Leather | Leather Strips | Close-fitting set in dark gray and ivory. Includes armor, mask, gauntlets, and boots. Main armor piece comes with a cape, so you may or may not want to wear a cloak with this. Possibly suitable for members of the Thieves Guild or Dark Brotherhood. |
 | Apostate | Leather | Leather Strips | Only seems to include a mask/hat, but it does count for light armor. |
 | Aradia's | Ebony | Yes | Also only seems to include a mask/hat, but again, light armor. Witch hat style with a skull mask. |
@@ -105,6 +104,16 @@ General notes:
 1. The mask piece is classed as a circlet in inventory, but still counts as Heavy Armor, so listing it on this table.
 
 </details>
+
+## "What shields are available in Glenmoril?"
+
+| Shield name | Material to improve/deconstruct | Notes
+| --- | --- | ---
+| 9E Histus Shield | TBD | No special abilities or enchantments. |
+| Sixth House Shield | Refined Moonstone | No special abilities or enchantments. |
+| Sixth House Round Shield | Refined Moonstone | No special abilities or enchantments. |
+| Wheel Shield | Steel | No special abilites or enchantments. |
+| Wooden Shield | Firewood/Iron | No special abilities or enchantments. |
 
 ## "What clothing and jewelry items are available in Glenmoril?"
 

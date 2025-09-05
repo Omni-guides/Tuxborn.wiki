@@ -48,14 +48,21 @@ There are several custom armor sets available with this mod. None of them have a
 | Copper Ardeo | Corundum | Refined Moonstone | Looks like a giant traffic cone when placed on your head. |
 | Enlarged Head | Human Flesh | Ebony | Looks like a giant, goopy brain with a lot of eyeballs poking out of it. |
 | Falkreath Guard Vice-Captain | Steel | Steel | Variant on Falkreath-style guard armor, with chain mail. Has two variants of the helmet.|
+| Gulakhan | Chitin Plate | None | Reminiscent of bonemold armor on Solstheim, but in darker colors. |
 | Gold Ardeo | Gold | Refined Moonstone | Gold version of the Copper Ardeo. |
+| Hamah's Iron Mask | Iron | Iron | Head piece that conceals the entire head. |
+| Hircine's Helmet | Briar Heart | None | Your Health Regeneration is increased by 30%. Your Stamina Regeneration is increased by 30%. Your Carry Weight is increased by 50.<sup>6</sup> <sup>7</sup>|
 | Huntress | Leather | Leather Strips | As with above armor sets, includes hat, coat, gloves, and boots. This one is in shades of black and red with accents of brass, and the hat is a tricorne style. |
 | Institute Agent | Leather | Leather Strips | Looks like modified Thalmor mage robes. Head piece is a gas mask. |
 | Institute Officer | Leather | Leather Strips | Looks like slightly more ornate modified Thalmor mage robes. Head piece is a jagged skull mask. |
+| Knight of Radiance | Steel | Steel | No special abilities or enchantments. |
+| Marionette | Steel | Steel | Eight total pieces. Armor comes in dark and white variants. Boots have heels if worn by females. The head piece has four varieties. | 
+| Mask of Hircine | Briar Heart | None | Your Magicka Regeneration is increased by 30%. Your Stamina Regeneration is increased by 30%. Your Carry Weight is increased by 50. <sup>6</sup> <sup>8</sup> |
 | Mayor | Leather | Leather Strips | Only two pieces in this set, Mayor Garb and Mayor Hat, but the Garb covers the entire body. Very ornate, and not sure why this is classed as light armor instead of clothing, but sure roll with it. |
 | Overgrown Crimson Nirnroot | Crimson Nirnroot | Ebony | Your Magic Resistance is increased by 25%. Your Magicka Regeneration is increased by 50%. Your Magicka is increased by 150.<sup>5</sup>|
 | Overgrown Nirnroot | Nirnroot | Ebony | Your Magic Resistance is increased by 25%. Your Health Regeneration is increased by 50%. Your Health is increased by 150.<sup>5</sup>|
 | Pailune Musketeer | Leather | Leather Strips | Very ornate style. Includes hat/mask, coat, gloves, and boots. The hat and mask are a single piece, so you can't wear one without the other. The mask is a stylized bird face in ivory. |
+| Silver Ardeo | Silver | Refined Moonstone | Silver version of the Copper Ardeo. |
 | Theologian | Leather | Leather Strips | Very loose-fitting religious-looking armor set in gray and white. Has a regular hood but also hood variants, with different colored masks. |
 | Undead Hunter | Bone Meal | Refined Moonstone | Very spiky, mostly steel and bone. Helmet is a skull on your head. |
 | Witch Hunter | Leather | Leather Strips | Understated in style compared to the other sets, close to Beast Hunter in look, with a long coat, two variants of hat, mask, gloves, and boots. Overall colors are dark gray and tan, with brown leather trim. The mask is another one that covers the lower half of the face. The hat variants are a tricorne and a top hat. |
@@ -68,6 +75,9 @@ General notes:
 3. Female Dragonborns may find that your chest is noticeably larger when trying these armor sets. Root cause of this appears to be the Glenmoril CBBE patch in our load order.
 4. Also, given what the chick traders actually are in Glenmoril (i.e., slavers), you may or may not want to wear an armor set named after them. Your call!
 5. Cannot be disenchanted or enchanted.
+6. Item cannot be deconstructed at a smelter.
+7. Item teaches the Hircine's Blessing enchantment when disenchanted. Which is recommended, as this is a very tasty enchantment.
+7. Item teaches the Blessing of Hircine enchantment when disenchanted. Which is recommended, as this is a very tasty enchantment.
 </details>
 
 ### Heavy armor
@@ -107,9 +117,18 @@ General notes:
 | Corrupted Amulet of Stendarr | No | Looks like an Amulet of Stendarr, only colored crimson.<sup>2</sup> |
 | Druidess Mask | Yes | Headpiece similar in style to the Helmet of the Old Gods, but with a large skull obscuring most of the face. |
 | Druidess Robe | Yes | Robe similar in style to the Armor of the Old Gods. |
+| Glenmoril Wreath | No | Damage taken from animals is reduced by 10%. Your Restoration spells cost 20% less. |
+| Hamah's Robe | Yes | Long gray sleeveless dress. Appears to have clipping problems when worn. |
+| Lalanoah's Hood | Yes | Comes in two varieties, lowered and raised. Raised version may cause clipping depending on your character's hairstyle. |
+| Lalanoah's Robe | Yes | Same robe worn by Lalanoah. |
+| Sweet Roll Costume | Yes | If you've ever wanted to wander around Skyrim dressed up like a sweet roll, well, now's your chance! |
 | Technologist Boots | Yes | Boots to go with the Technologist clothing. |
 | Technologist Clothing | Yes | A very simple outfit of shirt, vest, and trousers, which might appeal as an alternate to mage robes, if you're a mage. |
 | Technologist Glasses | No | Come in a gold version and a silver version, and occupy the circlet slot in your gear, so cannot be worn with circlets and helmets, but should be wearable with hoods.<sup>2</sup> |
+| Wise Woman Boots | Yes | Red boots. If worn by a female, they have heels and an open hole below the toes. |
+| Wise Woman Gloves | Yes | Long red gloves with brass-colored ribbons. |
+| Wise Woman Hat | Yes | Red turban-style hat with brass-colored buttons. |
+| Wise Woman Robe | Yes | Long red robe with brass accents. |
 
 General notes:
 1. You _could_ wear and/or enchant this, but the question arises, why _would_ you?
@@ -165,12 +184,51 @@ See below sections for more details.
 | Elven Frost Baton | Mace | Refined Moonstone | Target takes 30 points of frost damage to Health and Stamina. |
 | Elven Shock Baton | Mace | Refined Moonstone | Target takes 30 points of shock damage, and half as much Magicka damage. |
 | Fishman Mace | Mace | Blue Fat<sup>5</sup>/Ebony | No special abilities or enchantments.|
-| Fishman Shotel | Sword | Blue Fat<sup>5</sup>/Ebony | No special abilities or enchantments.|
+| Fishman [Shotel](https://en.wikipedia.org/wiki/Shotel) | Sword | Blue Fat<sup>5</sup>/Ebony | No special abilities or enchantments.|
 | Fishman Sword | Sword | Blue Fat<sup>5</sup>/Ebony | No special abilities or enchantments.|
 | Golden Runed Sword | Corundum/Refined Moonstone | Target is affected by wind and takes 30 points of magic damage.<sup>3</sup>|
 | Ignis | Mace | Fire Salts/Steel | Burns the target for 40 points. Targets on fire take extra damage. |
 | Knight of Radiance Sword | Sword | Steel | No special abilities or enchantments. |
+| Marionette Rapier | Sword | Steel | No special abilities or enchantments. |
+| Parasite of Ja'bal | Dagger | Blue Fat<sup>5</sup>/Ebony | Tentacles do 30 points of damage to Health and Magicka.<sup>3</sup> |
+| Pick of Admonishment | Sword | Steel | No special abilities or enchantments. |
+| Piper Hand Gilotine<sup>6</sup> | Mace | Steel | No special abilities or enchantments. |
+| Piper Long Pricker | Sword | Steel | No special abilities or enchantments. |
 | Piper Pear | Mace | Steel | No special abilities or enchantments. |
+| Piper Pricker | Dagger | Steel | No special abilities or enchantments. |
+| Pitchfork | Sword | Iron | Not to be confused with the standard Skyrim pitchfork. No special abilities or enchantments. |
+| Pruina | Mace | Frost Salts/Steel | Target takes 40 points of frost damage to Health and Stamina. |
+| Reiterpallasch | Sword | Steel | Trick: Fires a shotgun shell (if equipped in right hand).<sup>7</sup> |
+| Reiterpallash | Sword | Steel | Trick: Fires a quicksilver bullet (if equipped in right hand).<sup>8</sup> |
+| Runed Sword | Sword | Corundum/Steel | No special abilities or enchantments. |
+| Sacred Wheel | Mace | Mudcrab Chitin/Firewood | Target is affected by sacred power and takes 30 points of magic damage. Undead take extra damage. |
+| Shovel | Mace | Iron | Not to be confused with the standard Skyrim shovel. No special abilities or enchantments. |
+| Silver Candlestick | Mace | Silver | Not to be confused with standard Skyrim candlesticks. Comes in two varieties, but the difference between them is purely cosmetic. Burns the target for 5 points. Targets on fire take extra damage. |
+| Sixth House Blade | Sword | Refined Moonstone | No special abilities or enchantments. Comes in two varieties, but the difference between them is purely cosmetic. |
+| Sixth House Shotel | Sword | Refined Moonstone | No special abilities or enchantments. |
+| Soft Fist | Melee | Daedra Heart/Ebony | Does not appear to be a physical weapon, even though you wield it like a one-handed weapon. Creates an aura around the hand you use to wield it. May or may not be useful for unarmed builds? |
+| Sword of Admonishment | Sword | Steel | No special abilities or enchantments. |
+| Sword of Yelem School | Sword | Dwarven Metal | No special abilities or enchantments. |
+| Sword of Yelem School (Shock) | Sword | Dwarven Metal | Target takes 30 points of shock damage, and half as much Magicka damage. |
+| Threaded Beast Cutter | Mace | Steel | Does 25 points of Stamina damage. |
+| Threaded Beast Cutter (Fire) | Mace | Steel | Burns the target for 25 points. Targets on fire take extra damage. |
+| Threaded Beast Cutter (Frost) | Mace | Steel | Target takes 25 points of frost damage to Health and Stamina. |
+| Threaded Beast Cutter (Shock) | Mace | Steel | Target takes 25 points of shock damage, and half as much Magicka damage. |
+| Threaded Cane | Sword | Steel | Does 15 points of Stamina damage. |
+| Threaded Cane (Fire) | Sword | Steel | Burns the target for 15 points. Targets on fire take extra damage. |
+| Threaded Cane (Frost) | Sword | Steel | Target takes 15 points of frost damage to Health and Stamina. |
+| Threaded Cane (Shock) | Sword | Steel | Target takes 15 points of shock damage, and half as much Magicka damage. |
+| Tonitrus | Mace | Steel | Target takes 40 points of shock damage, and half as much Magicka damage. |
+| Type 66 Dark Moonlight | Sword | Refined Moonstone/Steel | Ignores armor.<sup>3</sup> |
+| Type 66 Moonlight | Sword | Refined Moonstone/Steel | Ignores armor.<sup>3</sup> |
+| Undead Hunter Blade | Sword | Bone Meal/Steel | Especially effective against undead. |
+| Whirligig Saw | Mace | Steel | No special abilities or enchantments. |
+| Witch Hunter Axe | Mace | Steel | No special abilities or enchantments. |
+| Witch Hunter Iron Fist | Mace | Iron | No special abilities or enchantments. |
+| Witch Hunter Saw Cleaver | War Axe | Steel | No special abilities or enchantments. |
+| Wraith Axe | War Axe | Steel | No special abilities or enchantments. |
+| Wraith Sword | Sword | Steel | No special abilities or enchantments. |
+| Yelem's Knife | Dagger | Steel | Does slow poison damage. |
 
 General notes:
 1. That said, this mace does not have any carry weight restriction on it, so RP that as you will.
@@ -178,6 +236,9 @@ General notes:
 3. Cannot be disenchanted.
 4. Teaches standard Chaos Damage enchantment if disenchanted.
 5. Presumably an ingredient only available in Glenmoril.
+6. Japanese spelling for guillotine? Anybody know?
+7. Description is misleading. The power "Trick: Shotshell" activates if you wield the weapon in either hand.
+8. Description is misleading. The power "Trick: Quicksilver Bullet" activates if you wield the weapon in either hand.
 </details>
 
 ### Staves and pistols
@@ -211,6 +272,21 @@ Unless otherwise specified, pistols classed as staves on this table cannot be im
 | Frostsprayer | None/Steel | Deals 10 Frost damage per second to Health and Stamina.<sup>3</sup> |
 | Histus Gravity Pistol | None/Refined Moonstone | Gravity Ball does 100 points of damage.<sup>3</sup>|
 | M-ARM | None/Refined Moonstone | Target takes 50 points of Health and Magicka damage per second.<sup>3</sup> |
+| Musketeer Pistol | None/Steel | Does 50 points of damage.<sup>3</sup> |
+| Musketeer Twin Pistol | None/Steel | Staggers and does 50 points of damage.<sup>3</sup> |
+| Mystic Warmth Pistol | None/Ebony | Absorb 30 points of Health from the target.<sup>3</sup> |
+| Netch Pistol | None/Iron | Does 8 points of damage for 5 seconds.<sup>3</sup>|
+| Piper Pipe | None | Does 20 shock damage to Health and Magicka. |
+| Piper Pipe | None | Creates a wall that does 20 Shock damage per second to Health and Magicka. |
+| Piper Red Pipe | None | Deals 60 Fire damage. Targets on fire take extra damage over time. |
+| Piper Red Pipe | None | Creates a wall that deals 20 Fire damage per second. Targets on fire take extra damage over time. |
+| Piper White Pipe | None | Deals 60 Frost damage to Health and Stamina. |
+| Piper White Pipe | None | Creates a wall that deals 20 frost damage per second to Health and Stamina. |
+| Witch Hunter Blunderbuss | None/Steel | Staggers and does 35 points of damage.<sup>3</sup> |
+| Witch Hunter Gatling Gun | None/Steel | Does 20 points of damage per second.<sup>3</sup> |
+| Witch Hunter Pistol | None/Steel | Does 25 points of damage.<sup>3</sup> |
+| Witch Hunter Proto-Pistol | None/Steel | A fiery explosion for 25 points of damage.<sup>3</sup> |
+| Yelem School Steam Pistol | None/Dwarven Metal | Does 80 points of damage to Health and Magicka. Comes in regular and scoped variants, but the difference between the two is purely cosmetic.<sup>3</sup> |
 
 General notes:
 1. Name is probably a reference to [Jills](https://en.uesp.net/wiki/Lore:Bestiary_J#Jill) in Elder Scrolls lore.
@@ -258,11 +334,27 @@ General notes:
 | Holy Moonlight Greatsword | Greatsword | Steel/Ebony | No special abilities or enchantments. Might suit a paladin character. |
 | Knight of Radiance Greatsword | Greatsword | Steel | No special abilities or enchantments. |
 | Marionette [Estoc](https://en.wikipedia.org/wiki/Estoc) | Greatsword | Steel | No special abilities or enchantments. |
+| Moonlight Greatsword of Lorkhaj | Greatsword | Blue Fat<sup>6</sup>/Ebony | Ignores armor. |
+| Pickaxe | Warhammer | Iron | Two-handed, longer version of a pickaxe. However, do not mistake this for the standard Skyrim pickaxe. You can't mine ore veins with this. No special abilities or enchantments. |
 | Piper Cradle | Warhammer | Steel | No special abilities or enchantments. | 
+| Piper Mancatcher | Battleaxe | Steel | No special abilities or enchantments. |
+| Piper Saw | Battleaxe | Steel | No special abilities or enchantments. |
 | Piper Wheel | Warhammer | Steel | No special abilities or enchantments. |
+| Runed Greatsword | Greatsword | Corundum/Steel | No special abilities or enchantments. |
+| Pitchfork | Battleaxe | Firewood | Not to be confused with the standard Skyrim pitchfork. No special abilities or enchantments. |
+| Shovel | Battleaxe | Iron | Not to be confused with the standard Skyrim shovel. No special abilities or enchantments. |
+| Sixth House Greatblade | Greatsword | Refined Moonstone | No special abilities or enchantments. |
+| Sixth House Spear | Battleaxe | Refined Moonstone | No special abilities or enchantments. |
+| Spear of Hircine | Battleaxe | Briar Heart/Ebony | Especially effective against animals. |
+| Staff of Marcotting | Battleaxe | Refined Moonstone | No special abilities or enchantments. |
+| Sunlight Greatsword of Merid-Nunda | Greatsword | Blue Fat<sup>6</sup>/Ebony | Ignores armor. |
+| Twin Hammer | Warhammer | Corundum/Ebony | No special abilities or enchantments. |
+| Undead Hunter Greatblade | Greatsword | Bone Meal/Steel | Especially effective against undead. |
 | Warhammer of Admonishment | Greatsword | Steel | No special abilities or enchantments. _Extremely_ large, and probably not plausible for most Dragonborns to lift, much less carry, unless you are a massive tank.<sup>1</sup> Large enough to potentially cause clipping problems with other items you might be wearing.|
 | Warpick of Admonishment | Battleaxe | Steel | No special abilities or enchantments. |
 | Witch Hunter Battleaxe | Battleaxe | Steel | No special abilities or enchantments. |
+| Wraith Battleaxe | Battleaxe | Steel | No special abilities or enchantments. |
+| Wraith Greatsword | Greatsword | Steel | No special abilities or enchantments. |
 
 General notes:
 1. That said, this warhammer does not have any carry weight restriction on it, so RP that as you will.
@@ -291,7 +383,15 @@ General notes:
 | Beast Hunter Rifle (Silver) | Quicksilver/Steel | Armor penetration: 50%, Reload speed: +20%. Especially effective against beasts. |
 | Elven Rifle | Refined Moonstone/Steel | Armor penetration: 50%, Reload speed: +10%.<sup>3</sup> |
 | Hunter Rifle Spear | Steel | Trick: Fires an explosive (if equipped in right hand).<sup>1</sup>|
-| Witch Hunter Rifle | Steel | Armor penetration: 50%, Reload speed: +20%. |
+| Mystic Warmth Rifle | Human Heart/Ebony | Armor Penetration: 60%, Reload speed: +30%.<sup>3</sup> |
+| Trumpet of Queen Ayrenn | Refined Moonstone/Steel | Armor Penetration: 55%, Reload Speed: -10%.<sup>3</sup> |
+| Witch Hunter Blunderbuss Rifle | Steel | Armor Penetration: 55%, Reload Speed: +10%.<sup>3</sup> |
+| Witch Hunter Cannon | Steel | Armor Penetration: 65%, Reload Speed: -30%.<sup>3</sup> |
+| Witch Hunter Piercing Rifle | Steel | TBD |
+| Witch Hunter Proto-Rifle | Steel | Armor Penetration: 50%, Reload speed: +20%.<sup>3</sup> |
+| Witch Hunter Rifle | Steel | Armor Penetration: 50%, Reload speed: +20%.<sup>3</sup> |
+| Yelem School Steam Rifle | Dwarven Metal/Steel | Armor Penetration: 65%, Reload speed: +5%.<sup>3</sup> |
+| Yelem School Steam Sniper Rifle | Dwarven Metal/Steel | Armor Penetration: 70%, Reload speed: +5%.<sup>3</sup> |
 
 General notes:
 1. Description on this is misleading. It's a two-handed weapon so by definition, it will be wielded in _both_ hands. Adds a Lesser Power to your powers list that fires an explosive with it, but this only works if the weapon is actively wielded. Does not appear to consume ammo.|
@@ -348,7 +448,11 @@ Items in Glenmoril are sold by a vendor, Nostos, who spawns at the [Roadside Rui
 
 Nostos sits in the center of the ruins, along with his dog. He sells a wide variety of items (possibly everything in the mod). All items listed further up the page are ones confirmed to be in Nostos' sale inventory. In addition to those things, he also sells the following:
 
-* An assortment of books, including four skill books for Alteration
+* An assortment of books, including:
+    * Black Book: Debug (contains some quest ID information)
+    * Black Book: KRMT, a Speech skill book
+    * Black Book: Manners of Communion (contains information on how to replay a completed Glenmoril quest)
+    * Four skill books for Alteration
 
 ## "If I skip running the mod, can I still get items from it?"
 

@@ -62,9 +62,10 @@ The following mods impact Anniversary Edition content.
 | [CC Farming](https://www.nexusmods.com/skyrimspecialedition/mods/69029) | Significantly changes Goldenglow Plantation, and the quest for acquiring it. See the Goldenglow section of the [[Vanilla player homes available in Tuxborn]] page for details.
 | [Knight of the North](https://www.nexusmods.com/skyrimspecialedition/mods/45869) | Overhauls the Relics of the Crusader quest in the AE. Can work in tandem with a similar quest in Legacy of the Dragonborn. |
 | Legacy of the Dragonborn | LOTD has multiple impacts on AE content. See next table. |
-| [Morihaus' Refuge - Lord's Mail Reintegration](https://www.nexusmods.com/skyrimspecialedition/mods/68558) | Overhauls the quest to get the Lord's Mail, and moves acquiring it down to a location in Cyrodiil.[1] |
+| [Morihaus' Refuge - Lord's Mail Reintegration](https://www.nexusmods.com/skyrimspecialedition/mods/68558) | Overhauls the quest to get the Lord's Mail, and moves acquiring it down to a location in Cyrodiil.<sup>1</sup> |
+| Multiple AE quests | We are running several mods that add voiced narration to various AE quests. |
 | [On a Crimson Trail](https://www.nexusmods.com/skyrimspecialedition/mods/52647) | Provides a structured framing story for all of the Alternative Armors related to the Crimson Dirks. |
-| [Rebalancing Anniversary Edition](https://www.nexusmods.com/skyrimspecialedition/mods/61004) | Adjusts a lot of the requirements for a large number of the AE quests, including getting houses and Alternative Armor sets |
+| [Rebalancing Anniversary Edition](https://www.nexusmods.com/skyrimspecialedition/mods/61004) | Adjusts a lot of the requirements for a large number of the AE quests, including getting houses and Alternative Armor sets. |
 | [Skyrim Extended Cut - Saints and Seducers](https://www.nexusmods.com/skyrimspecialedition/mods/72772) | Significant overhaul of the Saints & Seducers Creation in the AE. |
 
 ### Legacy of the Dragonborn AE changes

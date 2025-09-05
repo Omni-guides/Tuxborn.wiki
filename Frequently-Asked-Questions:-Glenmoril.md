@@ -34,6 +34,7 @@ There are several custom armor sets available with this mod. None of them have a
 
 | Armor type | Material to improve | Material on deconstruct | Notes |
 | --- | --- | --- | --- |
+| 9E Histus Shield | TBD | TBD | No special abilities or enchantments. |
 | Assassin | Leather | Leather Strips | Close-fitting set in dark gray and ivory. Includes armor, mask, gauntlets, and boots. Main armor piece comes with a cape, so you may or may not want to wear a cloak with this. Possibly suitable for members of the Thieves Guild or Dark Brotherhood. |
 | Apostate | Leather | Leather Strips | Only seems to include a mask/hat, but it does count for light armor. |
 | Aradia's | Ebony | Yes | Also only seems to include a mask/hat, but again, light armor. Witch hat style with a skull mask. |
@@ -62,6 +63,7 @@ There are several custom armor sets available with this mod. None of them have a
 | Overgrown Crimson Nirnroot | Crimson Nirnroot | Ebony | Your Magic Resistance is increased by 25%. Your Magicka Regeneration is increased by 50%. Your Magicka is increased by 150.<sup>5</sup>|
 | Overgrown Nirnroot | Nirnroot | Ebony | Your Magic Resistance is increased by 25%. Your Health Regeneration is increased by 50%. Your Health is increased by 150.<sup>5</sup>|
 | Pailune Musketeer | Leather | Leather Strips | Very ornate style. Includes hat/mask, coat, gloves, and boots. The hat and mask are a single piece, so you can't wear one without the other. The mask is a stylized bird face in ivory. |
+| Plague Doctor | Leather | Leather Strips | Close-fitting armor set in grays and browns. Hood keeps the face visible, while the mask is beak-shaped and fully hides the face. |
 | Silver Ardeo | Silver | Refined Moonstone | Silver version of the Copper Ardeo. |
 | Theologian | Leather | Leather Strips | Very loose-fitting religious-looking armor set in gray and white. Has a regular hood but also hood variants, with different colored masks. |
 | Undead Hunter | Bone Meal | Refined Moonstone | Very spiky, mostly steel and bone. Helmet is a skull on your head. |
@@ -94,6 +96,8 @@ General notes:
 | Champion of Anequina | Refined Moonstone | Refined Moonstone | Looks like an ebony armor variant, but required Refined Moonstone to improve, and yields Refined Moonstone if you smelt it down. |
 | Ghost Knight | Steel | Steel | Looks appropriate for religious characters/paladins to use. Armor comes with a regular and a red variant; other pieces are in shades of gray and brown. |
 | Nord Warrior | Orichalcum | Steel | In shades of green and brown. May be intended for forest-based camouflage? Helmet has a full face mask. |
+| Orcish Archer Helmet | Orichalcum | Orichalcum | No special abilities or enchantments. |
+| Orcish Chief Helmet | Orichalcum | Orichalcum | No special abilities or enchantments. |
 | Void Keeper | Ebony | Ebony | Skeletal-themed armor set in shades of black, gray, and very dark reddish-brown. Head piece is a skull mask. Chest piece looks like a rib cage.|
 | Wraith | Steel | Steel | Not a full armor set, just includes four variants on steel head pieces, all of which look like bloodied or rusted steel to varying degrees.<sup>1</sup>|
 
@@ -119,6 +123,7 @@ General notes:
 | Druidess Robe | Yes | Robe similar in style to the Armor of the Old Gods. |
 | Glenmoril Wreath | No | Damage taken from animals is reduced by 10%. Your Restoration spells cost 20% less. |
 | Hamah's Robe | Yes | Long gray sleeveless dress. Appears to have clipping problems when worn. |
+| Knight of Radiance Bell Amulet | Yes | No special abilities or enchantments. |
 | Lalanoah's Hood | Yes | Comes in two varieties, lowered and raised. Raised version may cause clipping depending on your character's hairstyle. |
 | Lalanoah's Robe | Yes | Same robe worn by Lalanoah. |
 | Sweet Roll Costume | Yes | If you've ever wanted to wander around Skyrim dressed up like a sweet roll, well, now's your chance! |
@@ -387,8 +392,8 @@ General notes:
 | Trumpet of Queen Ayrenn | Refined Moonstone/Steel | Armor Penetration: 55%, Reload Speed: -10%.<sup>3</sup> |
 | Witch Hunter Blunderbuss Rifle | Steel | Armor Penetration: 55%, Reload Speed: +10%.<sup>3</sup> |
 | Witch Hunter Cannon | Steel | Armor Penetration: 65%, Reload Speed: -30%.<sup>3</sup> |
-| Witch Hunter Piercing Rifle | Steel | TBD |
-| Witch Hunter Proto-Rifle | Steel | Armor Penetration: 50%, Reload speed: +20%.<sup>3</sup> |
+| Witch Hunter Piercing Rifle | Steel | Armor Penetration: 75%, Reload Speed: -10%.<sup>3</sup> |
+| Witch Hunter Proto-Rifle | Steel | Armor Penetration: 60%, Reload speed: 0%.<sup>3</sup> |
 | Witch Hunter Rifle | Steel | Armor Penetration: 50%, Reload speed: +20%.<sup>3</sup> |
 | Yelem School Steam Rifle | Dwarven Metal/Steel | Armor Penetration: 65%, Reload speed: +5%.<sup>3</sup> |
 | Yelem School Steam Sniper Rifle | Dwarven Metal/Steel | Armor Penetration: 70%, Reload speed: +5%.<sup>3</sup> |

@@ -111,13 +111,16 @@ General notes:
 <summary><i>Details on shields available in Glenmoril...</i></summary>
 <br>
 
-| Shield name | Material to improve/deconstruct | Notes
-| --- | --- | ---
-| 9E Histus Shield | TBD | No special abilities or enchantments. |
-| Sixth House Shield | Refined Moonstone | No special abilities or enchantments. |
-| Sixth House Round Shield | Refined Moonstone | No special abilities or enchantments. |
-| Wheel Shield | Steel | No special abilites or enchantments. |
-| Wooden Shield | Firewood/Iron | No special abilities or enchantments. |
+| Shield name | Material to improve/deconstruct | Weight |
+| --- | --- | --- |
+| 9E Histus Shield | TBD | TBD |
+| Sixth House Shield | Refined Moonstone | TBD |
+| Sixth House Round Shield | Refined Moonstone | TBD |
+| Undead hunter Shield | Steel | Heavy |
+| Wheel Shield | Steel | TBD |
+| Wooden Shield | Firewood/Iron | TBD |
+| Wraith Buckler | TBD | Heavy |
+| Wraith Shield | TBD | Heavy |
 </details>
 
 ## "What clothing and jewelry items are available in Glenmoril?"

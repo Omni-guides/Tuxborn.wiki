@@ -99,7 +99,7 @@ Followers in this list have commentary specific to various mods.
 These followers have commentary on your houses. This gets its own category just because certain followers have commentary on specific houses!
 
 <details>
-<summary>Guide to followers that comment on houses...</summary>
+<summary><i>Guide to followers that comment on houses...</i></summary>
 
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |
@@ -113,11 +113,11 @@ These followers have commentary on your houses. This gets its own category just 
 
 ## Commentary with other followers
 
+Several of our custom followers are set up to have varying degrees of commentary with _other_ custom followers. So if that appeals to you, use this table to guide your choices on who all you might want in your follower squad.
+
 <details>
 <summary><i>Guide to followers that talk with each other...</i></summary>
 <br>
-
-Several of our custom followers are set up to have varying degrees of commentary with _other_ custom followers. So if that appeals to you, use this table to guide your choices on who all you might want in your follower squad.
 
 | Follower | Follower they interact with | Notes |
 | --- | --- | --- |

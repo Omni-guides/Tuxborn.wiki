@@ -153,6 +153,7 @@ These followers have commentary on things not specifically related to quests, mo
 | --- | --- | --- |
 | Absorbing dragon souls | Inigo | Inigo has, shall we say, some _very_ strong opinions on your absorbing dragon souls. |
 |                        | Lucien | Lucien's reactions to your taking souls aren't as extensive as Inigo's, but he does have some entertaining lines about it, reflecting his scholarly bent. |
+|                        | Xelzaz | Like Lucien, Xelzaz is curious about whether dragon souls taste like anything in particular. |
 | Backstory | Gore | Gore has a lot of random comments about his backstory with the Ravens. |
 |           | Remiel | Remiel talks about a lot of her childhood and adolescence. |
 |           | Xelzaz | Xel will tell you some things about his background in House Telvanni. |
@@ -161,6 +162,7 @@ These followers have commentary on things not specifically related to quests, mo
 |         | Gorr | Gorr will frequently talk about killing bandits being one of his favorite pastimes. |
 |         | Lucien | Lucien reflects a lot about the life of bandits, while in a bandit lair or after fighting bandits with you. |
 |         | Lydia | Lydia has very strong opinions on bandits, and will urge you to leave none of them alive. |
+|         | Remiel | Remiel thinks bandits are pathetic, because there are much more elegant ways to rob people blind. |
 | Cities | Aviendha | As soon as you recruit her, Aviendha is a fan of Whiterun and will have random positive commentary about the city. She'll also interact a lot with Ysolda and Adrianne. |
 | | Gore | Gore has commentary about all cities in Skyrim. |
 |                     | Lucien | Lucien also has commentary about all cities in Skyrim. |
@@ -172,6 +174,7 @@ These followers have commentary on things not specifically related to quests, mo
 | Crafting | Gore | Gore will comment if you're working at an Alchemy or Enchanting station. |
 |          | Lucien | Lucien will also comment if you're working at an Alchemy or Enchanting station. |
 |          | Katana | Katana will react to your working at a forge. |
+|          | Xelzaz | Xelzaz will frequently give you tips while you're working at an alchemy table. If your Alchemy level is still pretty low, this may even bump you up a point. |
 | Daedric Princes | Gore | Gore is very clearly wigged out by Molag Bal. See above re: The House of Horrors. |
 |                 | Lydia | Lydia will react _very_ badly if she thinks you're following any of the more malevolent Daedra, up to the point of bailing on you as your follower, or even outright attacking you. |
 |                 | Xelzaz | Xel is not generally a fan of the Daedric Princes, and is known to snark heavily on both Meridia and Nocturnal. |
@@ -181,8 +184,10 @@ These followers have commentary on things not specifically related to quests, mo
 |              | Remiel | Remiel likewise has a lot of commentary about Dwemer ruins, especially given that taking her to some is part of her personal set of quests. |
 | Food | Gore | Gore has several comments about hunting, and about how horker meat is delicious. |
 | | Gorr | Food is Gorr's other favorite pastime, so he has a lot of commentary about what he likes to eat. He also has an amusing line about eating Alduin, once he knows you need to kill him. |
+| | Xelzaz | Xel has several lines about his favorite recipes. |
 | The Greybeards | Auri | If she's with you when you visit High Hrothgar, Auri may demand to know where the female Greybeards are, or wonder if the Greybeards can teach _her_ a Shout or two. |
 | Magic | Remiel | Remiel has commentary on what schools of magic she's good at. |
+|       | Xelzaz | Xel has some _opinions_ about the Empire outlawing levitation, and also about the foolishness of people who refuse to use magic. |
 | Mills | Auri | As a devout follower of the Green Pact, Auri is _really_ not a fan of being anywhere near a mill. |
 | Politics | Gore | Gore has remarks about Imperial and Thalmor politics if you're anywhere in Haafingar. He's also highly contemptuous of Ulfric Stormcloak, and of Siddgeir in Falkreath. |
 |          | Lydia | Lydia has critical commentary about court politics in Whiterun when you first meet her, about the war, and about how the Jarls are honoring merchants rather than the men and women fighting for Skyrim. She has supportive commentary about General Tullius, and some side-eying of Elisif. She's not necessarily directly hostile to Ulfric Stormcloak, but she worries about how the people of Eastmarch are managing under his rule. |

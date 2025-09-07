@@ -7,7 +7,7 @@ For a general overview of all followers, consult the [[Followers available in Tu
 Here's the breakdown on which followers can respond to content in the original Skyrim base game, including main quest, faction quests, and vanilla side quests.
 
 <details>
-<summary>Guide to followers that comment on vanilla Skyrim content...</summary>
+<summary><i>Guide to followers that comment on vanilla Skyrim content...</i></summary>
 
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ Here's the breakdown on which followers can respond to content in the original S
 These followers are known to have commentary related to Dawnguard, Dragonborn, and Hearthfire.
 
 <details>
-<summary>Guide to followers that comment on Skyrim DLCs...</summary>
+<summary><i>Guide to followers that comment on Skyrim DLCs...</i></summary>
 
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |
@@ -62,7 +62,7 @@ These followers are known to have commentary related to Dawnguard, Dragonborn, a
 These followers have known commentary to content specific to the Anniversary Edition. 
 
 <details>
-<summary>Guide to followers that comment on Anniversary Edition content...</summary>
+<summary><i>Guide to followers that comment on Anniversary Edition content...</i></summary>
 
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |
@@ -77,7 +77,7 @@ These followers have known commentary to content specific to the Anniversary Edi
 Followers in this list have commentary specific to various mods.
 
 <details>
-<summary>Guide to followers that comment on assorted mods in the Tuxborn load order...</summary>
+<summary><i>Guide to followers that comment on assorted mods in the Tuxborn load order...</i></summary>
 
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |
@@ -115,6 +115,8 @@ These followers have commentary on your houses. This gets its own category just 
 
 Several of our custom followers are set up to have varying degrees of commentary with _other_ custom followers. So if that appeals to you, use this table to guide your choices on who all you might want in your follower squad.
 
+We recommend that to get the most out of follower banter, try not to have too big of a squad at once. Otherwise you'll miss out on a lot of your followers' best lines as they talk over each other!
+
 <details>
 <summary><i>Guide to followers that talk with each other...</i></summary>
 <br>
@@ -137,7 +139,6 @@ Several of our custom followers are set up to have varying degrees of commentary
 | Remiel | Xelzaz | Remiel and Xelzaz are _very_ interactive, and will start conversing with each other as soon as you have both of them recruited. They converse on a wide variety of topics! And like Lucien and Inigo, these two _also_ riff on Ragnar the Red |
 | Xelzaz | Remiel | See above |
 
-We recommend that to get the most out of follower banter, try not to have too big of a squad at once. Otherwise you'll miss out on a lot of your followers' best lines as they talk over each other!
 </details>
 
 ## Miscellaneous

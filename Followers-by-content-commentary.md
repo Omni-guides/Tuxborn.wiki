@@ -113,6 +113,10 @@ These followers have commentary on your houses. This gets its own category just 
 
 ## Commentary with other followers
 
+<details>
+<summary><i>Guide to followers that talk with each other...</i></summary>
+<br>
+
 Several of our custom followers are set up to have varying degrees of commentary with _other_ custom followers. So if that appeals to you, use this table to guide your choices on who all you might want in your follower squad.
 
 | Follower | Follower they interact with | Notes |
@@ -133,12 +137,16 @@ Several of our custom followers are set up to have varying degrees of commentary
 | Remiel | Xelzaz | Remiel and Xelzaz are _very_ interactive, and will start conversing with each other as soon as you have both of them recruited. They converse on a wide variety of topics! And like Lucien and Inigo, these two _also_ riff on Ragnar the Red |
 | Xelzaz | Remiel | See above |
 
+We recommend that to get the most out of follower banter, try not to have too big of a squad at once. Otherwise you'll miss out on a lot of your followers' best lines as they talk over each other!
+</details>
+
 ## Miscellaneous
 
 These followers have commentary on things not specifically related to quests, mod, or faction content.
 
 <details>
-<summary>Guide to followers that comment on miscellaneous topics...</summary>
+<summary><i>Guide to followers that comment on miscellaneous topics...</i></summary>
+<br>
 
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |

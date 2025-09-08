@@ -159,6 +159,7 @@ These followers have commentary on things not specifically related to quests, mo
 |         | Lucien | Lucien reflects a lot about the life of bandits, while in a bandit lair or after fighting bandits with you. |
 |         | Lydia | Lydia has very strong opinions on bandits, and will urge you to leave none of them alive. |
 |         | Remiel | Remiel thinks bandits are pathetic, because there are much more elegant ways to rob people blind. |
+| Calcelmo | Remiel | Remiel _really_ doesn't like Calcelmo. This will manifest not only as part of running Remiel's intro quest, but also in Remiel's reactions to the launch of Much Ado About Snow Elves in Legacy of the Dragonborn. She has some very hostile exchanges with him, too. |
 | Cities | Aviendha | As soon as you recruit her, Aviendha is a fan of Whiterun and will have random positive commentary about the city. She'll also interact a lot with Ysolda and Adrianne. |
 | | Gore | Gore has commentary about all cities in Skyrim. |
 |                     | Lucien | Lucien also has commentary about all cities in Skyrim. |

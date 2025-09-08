@@ -213,4 +213,4 @@ These followers have commentary on things not specifically related to quests, mo
 Many thanks to the following players from the #txbn-general who contributed to this page:
 
 * Kok0, whose detailed checklist spreadsheet for Tuxborn provided several items for the tables on this page
-* Arlemy, who provided some details about how Auri and Inigo interact, and pointed out that Xelzaz has lines when he sings to himself
+* Arlemy, who provided some details about how Auri and Inigo interact; pointed out that Xelzaz has lines when he sings to himself; and pointed out Remiel's antagonism to Calcelmo

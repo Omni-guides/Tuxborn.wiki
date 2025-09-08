@@ -34,7 +34,7 @@ The aforementioned tar area, if you have trouble with jumping, may also possibly
 1. Whirlwind Sprint Shout. You can probably get away with having just two words of it. If you have all three words, be careful how many of them you invoke, lest you overshoot where you're aiming for.
 2. The Wind Running Master-level Alteration spell, available via Apocalypse.
 
-If you're running Survival Mode, you should also bring enough food to last you for however long it takes you to run the mod. Or at the very least, have food easily accessible via the Stash Supplies spell, or Rains' Shelter. Speaking of which, you should probably also have Rains' Shelter with you just so you'll have a place to sleep.
+If you're running Survival Mode, you should also bring enough food to last you for however long it takes you to run the mod. Or at the very least, have food easily accessible via the Stash Supplies spell, or Rains' Shelter. Speaking of which, Survival Mode players should definitely have Rains' Shelter, as a guaranteed place to sleep, if you wind up taking more than one game day to play through the mod.
 
 ## "Does Gravewind have any displayable LOTD artifacts?"
 

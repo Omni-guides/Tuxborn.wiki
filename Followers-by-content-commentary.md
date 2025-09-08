@@ -127,17 +127,11 @@ We recommend that to get the most out of follower banter, try not to have too bi
 | Auri | Inigo | Inigo is nervous about Auri eating him, although Auri seems to take it in good fun. He'll also ask her to tell his fleas to take a day off. |
 | Auri | Lucien | Not as much interaction as with other pairs, but there's a notable conversation where Lucien gets a little too interested in what Auri sings, and one where Auri gets to fluster Lucien _considerably_ |
 | Auri | Remiel | Lots of conversation between these two, pertaining to Bosmer culture, differences in Bosmer and Breton religious beliefs, and Remiel's pet automaton Scrap |
-| Gore | Auri | See above |
 | Gore | Remiel | An entire subplot involving Remiel teaching Gore how to read, a conversation that triggers if you bring both of them into a shop (at which point they both get rather rude to the shopkeeper), a considerable amount of teasing, and at least one conversation where Remiel's lines don't seem to actually have voiced audio (but you can see her lines if you play with subtitles on) |
 | Inigo | Lucien | A bunch of riffing on Ragnar the Red, in-depth analysis of Inigo dreaming about sweet rolls, and more |
 | Inigo | Lydia | Some minor exchanges, but note that they will be in Lydia's original voice, since the patch we have doesn't account for the modded version of Lydia we're running |
-| Lucien | Auri | See above |
-| Lucien | Inigo | See above |
 | Lucien | Lydia | As with Inigo, a small amount of interaction between these two, but it'll be in Lydia's original voice, so you may or may not find this distracting |
-| Remiel | Auri | See above |
-| Remiel | Gore | See above |
 | Remiel | Xelzaz | Remiel and Xelzaz are _very_ interactive, and will start conversing with each other as soon as you have both of them recruited. They converse on a wide variety of topics! And like Lucien and Inigo, these two _also_ riff on Ragnar the Red |
-| Xelzaz | Remiel | See above |
 
 </details>
 

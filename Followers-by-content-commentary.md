@@ -195,6 +195,7 @@ These followers have commentary on things not specifically related to quests, mo
 |         | Inigo | If you're running him along with Lucien, they will riff quite a bit on "Ragnar the Red".
 |         | Jesper | Jesper has a few different songs he'll sing bits of at random, including a riff on "Toss a Coin to Your Witcher."
 |         | Lucien | Lucien also has a few different songs he'll periodically sing bits of, including another riff on "Toss a Coin to Your Witcher". He will also riff a lot on "Ragnar the Red", _especially_ if you're also running Inigo. Sometimes though Lucien will just legit sing the first bits of "Ragnar the Red" or "The Dragonborn Comes". |
+|         | Xelzaz | Xel will often speak-sing to himself, and has interesting commentary about why, if you ask him about it. |
 | Sneaking | Gore | Gore may complain that crouching hurts his back. He may also urge you to get some drinking money, as he's working up a thirst! |
 |       | Lucien | Lucien has a few amusing different lines reacting to sneaking with you. |
 | Slavery | Xelzaz | Xel has some things to say about slavery, how House Telvanni has handled the transition away from slavery in Morrowind, and the status of what few slaves remain there. |
@@ -211,4 +212,4 @@ These followers have commentary on things not specifically related to quests, mo
 Many thanks to the following players from the #txbn-general who contributed to this page:
 
 * Kok0, whose detailed checklist spreadsheet for Tuxborn provided several items for the tables on this page
-* Arlemy, who provided some details about how Auri and Inigo interact
+* Arlemy, who provided some details about how Auri and Inigo interact, and pointed out that Xelzaz has lines when he sings to himself

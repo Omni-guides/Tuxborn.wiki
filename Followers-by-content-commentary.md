@@ -117,6 +117,8 @@ Several of our custom followers are set up to have varying degrees of commentary
 
 We recommend that to get the most out of follower banter, try not to have too big of a squad at once. Otherwise you'll miss out on a lot of your followers' best lines as they talk over each other!
 
+You may assume that in this table, all interactions listed are two-way, and we're not duplicating entries just for the sake of brevity. So we have an entry for Auri - Gore, but not one for Gore - Auri, just because the Auri - Gore entry already covers them. Entries listed are based on alphabetical order of follower names.
+
 <details>
 <summary><i>Guide to followers that talk with each other...</i></summary>
 <br>

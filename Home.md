@@ -63,21 +63,16 @@ These pages cover some topics of interest for once your playthrough has started.
 
 What it says on the tin. These links all complement the previous section, but will feature a bunch of questions that regularly or semi-regularly come up on #txbn-general on the Discord.
 
-* [[Frequently Asked Questions: Carved Brink]]
 * [[Frequently Asked Questions: Character respec]]
 * [[Frequently Asked Questions: Content and quests]]
 * [[Frequently Asked Questions: Crafting]]
 * [[Frequently Asked Questions: Dawnguard]]
 * [[Frequently Asked Questions: Dragonborn]]
 * [[Frequently Asked Questions: General game functionality]]
-* [[Frequently Asked Questions: Glenmoril]]
 * [[Frequently Asked Questions: Horses and other mounts]]
 * [[Frequently Asked Questions: Main quest]]
 * [[Frequently Asked Questions: Shades of Mortality]]
 * [[Frequently Asked Questions: Taking screenshots and Photo Mode]]
-* [[Frequently Asked Questions: Tools of Kagrenac]]
-* [[Frequently Asked Questions: Wheels of Lull]]
-* [[Frequently Asked Questions: Wyrmstooth]]
 
 ## Legacy of the Dragonborn
 
@@ -87,6 +82,15 @@ As a core feature of our modpack, Legacy of the Dragonborn has several pages spe
 * [[Museum displays in Legacy of the Dragonborn]]
 * [[Player homes in Legacy of the Dragonborn]]
 * [[Quests in Legacy of the Dragonborn]]
+
+## Other quest mods
+
+* [[Frequently Asked Questions: Carved Brink]]
+* [[Frequently Asked Questions: Glenmoril]]
+* [[Frequently Asked Questions: Gravewind]]
+* [[Frequently Asked Questions: Tools of Kagrenac]]
+* [[Frequently Asked Questions: Wheels of Lull]]
+* [[Frequently Asked Questions: Wyrmstooth]]
 
 ## Additional links
 

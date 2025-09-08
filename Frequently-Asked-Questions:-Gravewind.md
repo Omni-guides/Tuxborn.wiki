@@ -36,6 +36,10 @@ The aforementioned tar area, if you have trouble with jumping, may also possibly
 
 If you're running Survival Mode, you should also bring enough food to last you for however long it takes you to run the mod. Or at the very least, have food easily accessible via the Stash Supplies spell, or Rains' Shelter. Speaking of which, you should probably also have Rains' Shelter with you just so you'll have a place to sleep.
 
+## "Does Gravewind have any displayable LOTD artifacts?"
+
+No.
+
 ## "What armor and weapons are available in Gravewind?"
 
 There is a set of armor you'll be able to get at the end, as well as the ability to make unenchanted versions.
@@ -47,3 +51,9 @@ Not exactly. Depending on how you choose to play the ending, you may or may not 
 ## "What custom spells are available in Gravewind?"
 
 There are several, again called out in spoilers on the mod's Nexus page, so we won't replicate details on them here.
+
+## "What are some recommendations for running Gravewind?"
+
+See above re: how to start it, and what to bring. This is definitely a mod you don't want to start unawares and unprepared.
+
+This is also a mod that avoids relying on quest markers. So if you have trouble figuring out how to proceed through it, the mod's Nexus page does have a walkthrough behind spoiler tags.

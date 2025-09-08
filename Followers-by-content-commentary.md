@@ -124,7 +124,7 @@ We recommend that to get the most out of follower banter, try not to have too bi
 | Follower | Follower they interact with | Notes |
 | --- | --- | --- |
 | Auri | Gore | A few conversations about Bosmer culture, including what they drink in Valenwood, and how Bosmer mothers treat their children |
-| Auri | Inigo | TBD |
+| Auri | Inigo | Inigo is nervous about Auri eating him, although Auri seems to take it in good fun. He'll also ask her to tell his fleas to take a day off. |
 | Auri | Lucien | Not as much interaction as with other pairs, but there's a notable conversation where Lucien gets a little too interested in what Auri sings, and one where Auri gets to fluster Lucien _considerably_ |
 | Auri | Remiel | Lots of conversation between these two, pertaining to Bosmer culture, differences in Bosmer and Breton religious beliefs, and Remiel's pet automaton Scrap |
 | Gore | Auri | See above |
@@ -215,3 +215,4 @@ These followers have commentary on things not specifically related to quests, mo
 Many thanks to the following players from the #txbn-general who contributed to this page:
 
 * Kok0, whose detailed checklist spreadsheet for Tuxborn provided several items for the tables on this page
+* Arlemy, who provided some details about how Auri and Inigo interact

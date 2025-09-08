@@ -26,7 +26,7 @@ Level 30 or higher would put you in a good position to take on Moon and Star's f
 
 Our load order contains the patch that makes kicking off Project AHO a thing you can do at your own pace, by talking to the innkeeper in Kynesgrove.
 
-However, doing so under level 20 or so is still not recommended. Project AHO will lock you into it for most of its duration, although you will eventually reach a point where you'll be able to exit its worldspace and recover followers if you need to, before you finish the plot.
+Project AHO requires you to be at least level 15 to launch it. However, doing so under level 20 or so is still not recommended. Project AHO will lock you into it for most of its duration, although you will eventually reach a point where you'll be able to exit its worldspace and recover followers if you need to, before you finish the plot.
 
 The major area you'll explore at the height of AHO's plot, however, will be extremely challenging for lower level characters. At least level 20 is recommended, if not higher.
 

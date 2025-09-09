@@ -110,6 +110,19 @@ The Pilgrim mod turns one priest or priestess in each of the five major cities i
 
 * Danica Pure-Spring in Whiterun
 
+## Spells in Anniversary Edition content
+
+The following Creations that are part of the Anniversary Edition include spells.
+
+* [Arcane Accessories](https://en.uesp.net/wiki/Skyrim:Arcane_Accessories): Adds a chest halfway through Hob's Fall Keep that contains several additional spells
+* [Arcane Archer Pack](https://en.uesp.net/wiki/Skyrim:Arcane_Archer_Pack): Adds Bound Quiver and Telekinesis Arrow spells
+* [Forgotten Seasons](https://en.uesp.net/wiki/Skyrim:Forgotten_Seasons): Adds Turn of the Seasons spell that has different effects based on weather
+* [Necromantic Grimoire](https://en.uesp.net/wiki/Skyrim:Necromantic_Grimoire): Adds several additional Conjuration spells that can be purchased from Phinis at the College of Winterhold
+* [Pets of Skyrim](https://en.uesp.net/wiki/Skyrim:Pets_of_Skyrim): Adds summon spells for any pets you adopt via this Creation
+* [Plague of the Dead](https://en.uesp.net/wiki/Skyrim:Plague_of_the_Dead): Adds four spells to conjure various types of zombie, which can either be found at the ritual site for the quest for this Creation, or purchased later from vendors
+* [Saints & Seducers](https://en.uesp.net/wiki/Skyrim:Saints_%26_Seducers): Assorted summon spells that cover the daedra types in this Creation, including a spell to summon Staada
+* [The Cause](https://en.uesp.net/wiki/Skyrim:The_Cause): Includes a spell to summon a Daedric Horse (renamed to Nightmare Courser in our load order)
+
 ## Other means of acquiring spells
 
 * A unique sword and spell tome are added to Halldir's Cairn by the Descration mod

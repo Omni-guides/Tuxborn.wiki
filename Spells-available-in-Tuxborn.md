@@ -127,7 +127,7 @@ The following Creations that are part of the Anniversary Edition include spells:
 
 * A unique sword and spell tome are added to Halldir's Cairn by the Descration mod
 * Running Project AHO will give you access to two different "Typewriter" machines you can use to create your own spell books, as long as you have enough soul gems and spell cubes for the machines. As with buying from vanilla vendors, this is known so far to work on spells from Apocalypse and Mysticism as well as the vanilla spells
-* Flames of Coldharbour adds additional spell tomes and staves are added to the Atronach Forge in the College of Winterhold
+* Flames of Coldharbour adds additional spell tomes and staves to the Atronach Forge in the College of Winterhold
 * Dareni spells may show up as loot when you slay hostile mages in combat
 * Running Wyrmstooth through the course of its normal play should let you find its various new spells as random loot
 * Running Depths of the Reach should give you access to various pieces of void, which you can use at smelters to create spell tomes

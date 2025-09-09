@@ -70,9 +70,17 @@ Vanilla vendors should be able to sell you not only the known vanilla spells, bu
     * Sybille Stentor at the Blue Palace in Solitude (sells Adept spells in Illusion)
     * Wuunferth the Unliving at the Palace of the Kings in Windhelm (sells Adept spells in Destruction)
     * Wylandriah at Mistveil Keep in Riften (sells Adept spells in Alteration)
+* General goods merchants:
+    * Arnleif and Sons (Markarth): Random Novice spell tomes
+    * Belethor's General Goods (Whiterun): Random Novice spell tomes
+    * Bits and Pieces (Solitude): Random Novice spell tomes
+    * Gray Pine Goods (Falkreath): Random Novice spell tomes
+    * Pawned Prawn (Riften): Random Novice spell tomes
+    * Sadri's Used Wares (Windhelm): Random Novice spell tomes
+    * Riverwood Trader: Clairvoyance, Frostbite, Fury, Lesser Ward, Oakflesh, Raise Zombie
 
 Additional notes:
-1. General good merchants will often have very low-level spells for sale as well, but this is mostly useful only in the early stages of a playthrough. It's worth checking the general good merchants, though, if you're in search of something basic like Candlelight or Oakflesh.
+1. Most, but not _all_, general good merchants will often have random Novice spells for sale as well, but this is mostly useful only in the early stages of a playthrough. It's worth checking the general good merchants, though, if you're in search of something basic like Candlelight or Oakflesh. See above list for which specific general goods merchants have spells.
 2. The court mages and the College of Winterhold trainers have a wider variety of spells available thanks to Apocalypse and Mysticism. But the court mages have a less comprehensive assortment than the College of Winterhold trainers do. Court wizards will generally have a complete set of Novice and Apprentice spells, plus Adept spells in whatever school of magic they're proficient in (see names above for what schools they specialize in). The Adept spells however will be present in their lists _only_ if you're leveled up high enough in that specific skill. Also, not all schools of magic are represented by the court mages. So for best variety, and for access to higher-level spells, go buy spells from the College trainers.
 3. College of Winterhold trainers will have _leveled_ lists, so you will only see them sell higher tier spells once you have leveled up the relevant school of magic enough to use the spells in question. So if you really want a higher level spell earlier, you may need to take alternate steps to get access to that spell, such as running Project AHO so that you can get access to the Typewriter.   
 

@@ -112,7 +112,7 @@ The Pilgrim mod turns one priest or priestess in each of the five major cities i
 
 ## Spells in Anniversary Edition content
 
-The following Creations that are part of the Anniversary Edition include spells.
+The following Creations that are part of the Anniversary Edition include spells:
 
 * [Arcane Accessories](https://en.uesp.net/wiki/Skyrim:Arcane_Accessories): Adds a chest halfway through Hob's Fall Keep that contains several additional spells
 * [Arcane Archer Pack](https://en.uesp.net/wiki/Skyrim:Arcane_Archer_Pack): Adds Bound Quiver and Telekinesis Arrow spells

@@ -1,4 +1,4 @@
-## Questions about saving your game
+## Game save questions
 
 ### "I made a new character and saved my game! Why is Tuxborn not finding my save file?"
 
@@ -58,6 +58,32 @@ But if you would like to consider options to let you do this automatically rathe
 * [HOWTO: Use Syncthing to sync between devices](https://skyrim.annathepiper.org/2025/05/21/howto-use-syncthing-to-sync-between-devices/)
 
 (DISCLAIMER: These two links are _not_ officially supported Tuxborn content, they are Anna-supported content. So if you have questions about the links, please talk to Annathepiper on the Discord, or drop comments on her blog.)
+</details>
+
+## General game UI questions
+
+### "All of a sudden I can't activate anything! Can I fix this?"
+
+<details>
+<summary><i>This can be fixed, details on what to do...</i></summary>
+<br>
+
+This is a known issue, and can basically happen with anything you'd normally interact with by activating it: crafting stations, forges, carriages, etc. It appears to be an issue related to animations.
+
+Fortunately, there is an easy workaround. Unsheathe your spells/weapons (whatever you have wielded), and then sheathe again. You may need to do this a couple of times, and you may find it works better if you temporarily look away from whatever you were trying to interact with.
+
+If simply unsheathing and then sheathing doesn't work for you, you may need to try to swinging your melee weapon either through the air, _or_ at the thing you're trying to interact with. (We do not, however, recommend hitting a carriage driver.)
+</details>
+
+### "How can I change between first and third person view?"
+
+<details>
+<summary><i>How to change between first and third person view...</i></summary>
+<br>
+
+If you are playing on a non-BFCO profile, standard Skyrim functionality should work for this. If you are playing on a PC and using a keyboard and mouse, that means your F key. If you play with a controller on PC, or are playing on a Steam Deck or any other handheld device, click your right thumbstick.
+
+If you are playing on a BFCO profile, the same methods should work, but you have to hold down on the key or thumbstick, rather than just clicking them. A short press will lock onto a target, a longer press will change your camera view.
 </details>
 
 ## Quest Journal questions
@@ -151,20 +177,6 @@ Players who want to try this, we again emphasize that this is _experimental_, so
 
 Reference link: [Reddit post that mentioned the fix for SSEDisplayTweaks.ini](https://www.reddit.com/r/skyrimmods/comments/1jm2ghh/getting_a_black_screen_when_using_community/)
 </details>
-
-## "All of a sudden I can't activate anything! Can I fix this?"
-
-This is a known issue, and can basically happen with anything you'd normally interact with by activating it: crafting stations, forges, carriages, etc. It appears to be an issue related to animations.
-
-Fortunately, there is an easy workaround. Unsheathe your spells/weapons (whatever you have wielded), and then sheathe again. You may need to do this a couple of times, and you may find it works better if you temporarily look away from whatever you were trying to interact with.
-
-If simply unsheathing and then sheathing doesn't work for you, you may need to try to swinging your melee weapon either through the air, _or_ at the thing you're trying to interact with. (We do not, however, recommend hitting a carriage driver.)
-
-## "How can I change between first and third person view?"
-
-If you are playing on a non-BFCO profile, standard Skyrim functionality should work for this. If you are playing on a PC and using a keyboard and mouse, that means your F key. If you play with a controller on PC, or are playing on a Steam Deck or any other handheld device, click your right thumbstick.
-
-If you are playing on a BFCO profile, the same methods should work, but you have to hold down on the key or thumbstick, rather than just clicking them. A short press will lock onto a target, a longer press will change your camera view.
 
 ## "Is there a way in Tuxborn to keep smaller sized souls from filling larger sized soul gems?"
 

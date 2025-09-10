@@ -2,13 +2,15 @@
 
 Up to you! Some players may prefer to go everywhere on foot, or use transport methods such as the carriages, ferries, the Dev Aveza, or the AHO. And some players may just not care about acquiring a horse, in which case, feel free to skip this entire page.
 
-If you're accustomed to horses being fairly useless in Skyrim, though, consider: the AE Wild Horses content provides you options for horses set Essential, so they _cannot_ be killed. Which makes them a lot more useful, because they can stay around for your entire playthrough.
+If you're accustomed to horses being fairly useless in Skyrim, though, consider: all mounts provided via the AE Wild Horses content are set Essential, so they _cannot_ be killed. Which makes them a lot more useful, because they can stay around for your entire playthrough.
 
-A horse can help you in combat, which could be critical for the early game. You can move a lot faster on horseback than you can on foot, too. Which can also be critical in the early game, if you need to retreat quickly from something that's about to kill you.
+A horse can help you in combat. You can move a lot faster on horseback than you can on foot, too. Both of these can be critical in the early game, if you need to retreat quickly from something that's about to kill you.
 
 And if you happen to be a loot goblin, and prone to coming out of dungeons heavily overloaded, being able to mount up on a horse and fast travel wherever you need to get to rather than trudging slowly to your destination is very helpful. You will also be able to load your horse up with some of your stuff, if you need to offload things to get back down under your carry weight limit.
 
 Some followers will mount up on their own custom mounts if they see you get on a horse. Auri and Katana are both known to do this, so if you want to see what their mounts look like, you'll need to have one of your own! And if you play either of them long enough, both Lucien and Gore have RP options that will eventually lead to them getting horses of their own.
+
+Note that while you only need _one_ horse, if you're running Legacy of the Dragonborn, you will get an additional display in your museum for each Wild Horse you tame. And the Wild Horses map is itself a displayable artifact, as well!
 
 ## "How can I get a horse?"
 
@@ -28,9 +30,7 @@ Some tips on how to find the Wild Horses:
 | Red | Whiterun | Just west of Whiterun, a short walk from where the Khajiit caravan sets up |
 | White Spotted | Eastmarch | Directly west of Stony Creek Cave |
 
-Look on the [UESP page for Wild Horses](https://en.uesp.net/wiki/Skyrim:Wild_Horse) for further info if you need it. As that page recommends, consider using the Detect Life spell or the Aura Whisper Shout as aids to help you track down those horses.
-
-Note that while you only need _one_ horse, if you're running Legacy of the Dragonborn, you will get an additional display in your museum for each Wild Horse you tame. And the Wild Horses map is itself a displayable artifact, as well!
+Look on the [UESP page for Wild Horses](https://en.uesp.net/wiki/Skyrim:Wild_Horse) for further info if you need it. As that page recommends, consider using the Detect Life spell or the Aura Whisper Shout as aids to help you track down those horses. If you want to get a horse quickly, choose whichever one on this table is most easily accessible to whatever location you started your playthrough in.
 
 It will cost you a bit of additional money if you want to put a saddle or armor on your horse. But these things are optional, and can wait until you get enough extra coin.
 

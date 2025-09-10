@@ -132,7 +132,7 @@ If you make it to level 81 and are still going strong in your playthrough, and f
 If you play on a handheld, or if you play on PC with a controller, you will probably trigger a known issue in PC builds of Skyrim involving not being able to make a skill Legendary with controller buttons. Even though the UI will ask you to hit a button, that button will not work. The underlying code appears to expect you to use the keyboard, regardless of what the UI says. So the workaround for this is to use the spacebar instead, which still works. Handheld players should solve this problem by either of these two options:
 
 * Having a Bluetooth keyboard handy to connect with your device, via USB or Bluetooth
-* Mapping the spacebar to an available button or radial menu
+* Mapping the spacebar to an available button (or menu option, if you have a menu set up to launch off one of your controls)
 </details>
 
 ## Quest Journal questions

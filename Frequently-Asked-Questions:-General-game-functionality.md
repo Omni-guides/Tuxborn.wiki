@@ -214,7 +214,13 @@ Players who want to try this, we again emphasize that this is _experimental_, so
 Reference link: [Reddit post that mentioned the fix for SSEDisplayTweaks.ini](https://www.reddit.com/r/skyrimmods/comments/1jm2ghh/getting_a_black_screen_when_using_community/)
 </details>
 
-## "Is there a way in Tuxborn to keep smaller sized souls from filling larger sized soul gems?"
+## Miscellaneous other questions
+
+### "Is there a way in Tuxborn to keep smaller sized souls from filling larger sized soul gems?"
+
+<details>
+<summary><i>Not really, but you have some options for what to do about this...</i></summary>
+<br>
 
 This is standard Skyrim functionality, and not something Tuxborn is doing on its own. We don't currently have anything in our load order that would prevent a smaller sized soul from filling a larger sized soul gem, unfortunately.
 
@@ -223,14 +229,24 @@ Within Tuxborn's current selection of mods, you have three options for dealing w
 1. Be selective about when you soul trap. This would require you to pay active attention to which size soul gems you're carrying. And you'd also need to only use a Soul Trap spell, or wield a weapon with a Soul Trap enchantment, when you're sure you have the necessary size soul gem to contain the soul of your target.
 2. If you're willing to run the Project AHO plot, there is a side quest involved with that content that can get you access to a Dwemer automaton that has a built-in ability to charge soul gems, including ones already filled with smaller souls, up to full capacity. Information about that specific side quest can be found on [the TES Mods wiki page for Crack'n'Chirp](https://tes-mods.fandom.com/wiki/Crack%27n%27Chirp), and [the TES Mods wiki page for Project AHO](https://tes-mods.fandom.com/wiki/Project_AHO).
 3. Vanilla Skyrim functionality allows you to simply drop a filled soul gem, which will cause it to empty. If you don't have Snippy (see previous option in this list), you can use this as an alternate method to clear out any soul gems that have the wrong size of soul in them.
+</details>
 
-## "I'm playing a female character in first person, and her hands look really blocky at the wrists when I unsheathe a weapon or spell! Can I fix this?"
+### "I'm playing a female character in first person, and her hands look really blocky at the wrists when I unsheathe a weapon or spell! Can I fix this?"
+
+<details>
+<summary><i>Not fixable but you can at least hide it...</i></summary>
+<br>
 
 Known issue, and not one we can easily fix, unfortunately. We've had reports of this on multiple races, so it's not limited to female characters of any specific race.
 
 Recommended way to deal with this is to get your character gloves, bracers, or gauntlets, which will at least hide the issue.
+</details>
 
-## "My health regen has stopped working! What's wrong?"
+### "My health regen has stopped working! What's wrong?"
+
+<details>
+<summary><i>What happened to my health regen...?</i></summary>
+<br>
 
 A couple of players have reported issues with their health regeneration working for no apparent reason (not in Survival Mode, not impacted by any diseases, etc.). We are aware of the issue, but a fix is not anticipated until Tuxborn's next version.
 
@@ -240,8 +256,13 @@ Until we have a new Tuxborn version, some workarounds you can use if this happen
 * If your Enchanting is suitably high, put a Fortify Health Regeneration enchantment onto any wearable item that can take that enchantment, such as jewelry or a cloak
 * You can get a Homecooked Meal from your spouse if you have one, but you can _also_ get one from Millie, the cook at the LOTD museum. This will buff all three attribute regenerations by 25 points for 600 seconds when consumed
 * Pay a bit more attention to cooking in general, and try to make yourself foods that will buff your Health regen when critical to do so. This will require you to buy recipes from vendors when you see them for sale
+</details>
 
-## "What does digits of coin mean in the Khajiit Standing Stone abilities?"
+### "What does digits of coin mean in the Khajiit Standing Stone abilities?"
+
+<details>
+<summary><i>Clarification on what this means...</i></summary>
+<br>
 
 The Mage, Thief, and Warrior Standing Stone abilities provided to Khajiit courtesy of the [Freyr](https://www.nexusmods.com/skyrimspecialedition/mods/88043) mod are scaled off of "each digit of gold carried". (This only impacts the Mage, Thief, and Warrior Stones, the ones near Riverwood; it's not a question on any other Standing Stone in the game. See the Freyr link for full descriptions of what the various Standing Stones do for all races.)
 
@@ -252,6 +273,7 @@ This is basically referring to how many numbers long the total value of gold in 
 * 10000 ... 99999 - 5 digits 
 
 And so on.
+</details>
 
 ## Credits
 

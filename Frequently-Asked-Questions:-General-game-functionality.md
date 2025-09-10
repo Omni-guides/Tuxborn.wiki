@@ -97,6 +97,31 @@ Yes. In the Optionals section of MO2, you should see "Main Menu" listed as the f
 Turning that mod off will revert to the vanilla Skyrim menu on startup.
 </details>
 
+### "I have subtitles turned off in the game. Why am I still seeing subtitles?"
+
+<details>
+<summary><i>Subtitles can still show up sometimes, details on when...</i></summary>
+<br>
+
+We're running the [Subtitles](https://www.nexusmods.com/skyrimspecialedition/mods/113214) mod, which still shows subtitles in situations where multiple people are speaking at the same time. For example, you might see subtitles pop up if you're walking through a city market and all the vendors are calling out their pitches for their wares. Or, if you're running multiple followers and they fire off their random chat lines at the same time.
+
+If you have subtitles otherwise off, however, they should stay off outside of those specific types of situations. If you do see subtitles in other situations, do please report it to #txbn-support so we can have a look at the problem.
+</details>
+
+### "Can I still make a skill Legendary in Tuxborn? _Should_ I make a skill Legendary?"
+
+<details>
+<summary><i>Yes to first, maybe not so much to second...</i></summary>
+<br>
+
+Yes. However, note that given how the Experience and Static Skill Leveling mods work, the ability to make a skill Legendary is less useful in Tuxborn than it is in regular Skyrim.
+
+Also note if you play on a handheld, or if you play on PC with a controller, you will probably trigger a known issue in PC builds of Skyrim involving not being able to make a skill Legendary with controller buttons. Even though the UI will ask you to hit a button, that button will not work. The underlying code appears to expect you to use the keyboard, regardless of what the UI says. So the workaround for this is to use the spacebar instead, which still works. Handheld players should solve this problem by either of these two options:
+
+* Having a Bluetooth keyboard handy to connect with your device, via USB or Bluetooth
+* Mapping the spacebar to an available button or radial menu
+</details>
+
 ## Quest Journal questions
 
 ### "I get a mangled quest journal when I try to open the journal with the J key! What's happening?"
@@ -204,21 +229,6 @@ Within Tuxborn's current selection of mods, you have three options for dealing w
 Known issue, and not one we can easily fix, unfortunately. We've had reports of this on multiple races, so it's not limited to female characters of any specific race.
 
 Recommended way to deal with this is to get your character gloves, bracers, or gauntlets, which will at least hide the issue.
-
-## "I have subtitles turned off in the game. Why am I still seeing subtitles?"
-
-We're running the [Subtitles](https://www.nexusmods.com/skyrimspecialedition/mods/113214) mod, which still shows subtitles in situations where multiple people are speaking at the same time. For example, you might see subtitles pop up if you're walking through a city market and all the vendors are calling out their pitches for their wares. Or, if you're running multiple followers and they fire off their random chat lines at the same time.
-
-If you have subtitles otherwise off, however, they should stay off outside of those specific types of situations. If you do see subtitles in other situations, do please report it to #txbn-support so we can have a look at the problem.
-
-## "Can I still make a skill Legendary in Tuxborn?"
-
-Yes. However, note that given how the Experience and Static Skill Leveling mods work, the ability to make a skill Legendary is less useful in Tuxborn than it is in regular Skyrim.
-
-Also note if you play on a handheld, or if you play on PC with a controller, you will probably trigger a known issue in PC builds of Skyrim involving not being able to make a skill Legendary with controller buttons. Even though the UI will ask you to hit a button, that button will not work. The underlying code appears to expect you to use the keyboard, regardless of what the UI says. So the workaround for this is to use the spacebar instead, which still works. Handheld players should solve this problem by either of these two options:
-
-* Having a Bluetooth keyboard handy to connect with your device, via USB or Bluetooth
-* Mapping the spacebar to an available button or radial menu
 
 ## "My health regen has stopped working! What's wrong?"
 

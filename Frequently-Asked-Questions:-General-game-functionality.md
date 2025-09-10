@@ -1,3 +1,40 @@
+## Questions about saving your game
+
+### "I made a new character and saved my game! Why is Tuxborn not finding my save file?"
+
+<details>
+<summary><i>Where did my save files go...?</i><summary>
+<br>
+
+We have a known issue where Tuxborn gets a little confused on initial launch and puts saves in the default Skyrim location, rather than in the directory it's supposed to normally use. At this time, this issue is known to be specific to Tuxborn setup on Proton, which would mean only Steam Deck players should be impacted, or PC players if and _only_ if you are running Linux.
+
+So the save you made isn't gone, it's just in the wrong place. And the good news is, you can copy save files out of that default Skyrim location and put them into Tuxborn's location. Once you do that one time, you should be clear to proceed normally.
+
+Players impacted by this issue should do two things.
+
+Steam Deck players: in Desktop mode, open your Konsole app and enter this command:
+
+`protontricks -l`
+
+Look for the line in its output that corresponds to your Tuxborn install, and make a note of the ID it gives.
+
+Linux players on PC: you'll want to use the same command in your terminal.
+
+Then once you have that ID, you can plug that into the following location to find your wandering save files:
+
+`/home/deck/.steam/steam/steamapps/compatdata/YOUR TUXBORN ID GOES HERE/pfx/drive_c/users/steamuser/Documents/My Games/Skyrim Special Edition/Saves`
+
+Copy or move everything you see in that directory into the correct saves location for whatever profile you're playing on. That would be the "saves" subdirectory, underneath your chosen profile's directory. If you don't already see a "saves" directory there, make one, and copy or move your misplaced files into it. Then you should be good to go.
+
+Until we're able to find a solid fix for this issue, we recommend that all Steam Deck players or PC Linux players do the following:
+
+1. Spend your first session just doing your character setup
+2. Do your first manual save either right after the museum lists finish building, or just after you enter the world
+3. Close down that session
+4. Go to the default save location described above _immediately_, and move or copy everything in it, as described
+5. Then you should be ready to launch your second session and start playing, whenever you like
+</details>
+
 ## Quest Journal questions
 
 ### "I get a mangled quest journal when I try to open the journal with the J key! What's happening?"
@@ -32,36 +69,6 @@ What we know about the issue so far is:
 
 We will update this entry with a workaround if we identify one.
 </details>
-
-## "I made a new character and saved my game! Why is Tuxborn not finding my save file?"
-
-We have a known issue where Tuxborn gets a little confused on initial launch and puts saves in the default Skyrim location, rather than in the directory it's supposed to normally use. At this time, this issue is known to be specific to Tuxborn setup on Proton, which would mean only Steam Deck players should be impacted, or PC players if and _only_ if you are running Linux.
-
-So the save you made isn't gone, it's just in the wrong place. And the good news is, you can copy save files out of that default Skyrim location and put them into Tuxborn's location. Once you do that one time, you should be clear to proceed normally.
-
-Players impacted by this issue should do two things.
-
-Steam Deck players: in Desktop mode, open your Konsole app and enter this command:
-
-`protontricks -l`
-
-Look for the line in its output that corresponds to your Tuxborn install, and make a note of the ID it gives.
-
-Linux players on PC: you'll want to use the same command in your terminal.
-
-Then once you have that ID, you can plug that into the following location to find your wandering save files:
-
-`/home/deck/.steam/steam/steamapps/compatdata/YOUR TUXBORN ID GOES HERE/pfx/drive_c/users/steamuser/Documents/My Games/Skyrim Special Edition/Saves`
-
-Copy or move everything you see in that directory into the correct saves location for whatever profile you're playing on. That would be the "saves" subdirectory, underneath your chosen profile's directory. If you don't already see a "saves" directory there, make one, and copy or move your misplaced files into it. Then you should be good to go.
-
-Until we're able to find a solid fix for this issue, we recommend that all Steam Deck players or PC Linux players do the following:
-
-1. Spend your first session just doing your character setup
-2. Do your first manual save either right after the museum lists finish building, or just after you enter the world
-3. Close down that session
-4. Go to the default save location described above _immediately_, and move or copy everything in it, as described
-5. Then you should be ready to launch your second session and start playing, whenever you like
 
 ## "My game keeps crashing every time I use the console on the Steam Deck! What can I do about this?"
 

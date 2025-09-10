@@ -13,6 +13,25 @@ This issue is most likely to reproduce for PC players who are playing with a con
 Since this is reported on the mod's own bugs page, it's not a Tuxborn-specific issue. Until the mod delivers a fix, we recommend that all Tuxborn players who play on PC with a controller, or who play on handhelds with a keyboard available for use when needed, avoid using the J key to launch the journal. Use your available controller buttons instead.
 </details>
 
+### "My quest journal keeps marking everything in it as new!"
+
+<details>
+<summary><i>Quest Journal keeps marking all quests as new...</i></summary>
+<br>
+
+This appears to be another issue with Quest Journal Overhaul, and not Tuxborn-specific, as it is reported as a bug on the mod's page on Nexus.
+
+We're investigating the issue further. So far it does not seem to impact your ability to finish quests, or get new ones. Also, it does not seem to reproduce for all players. Confirmed repros for this issue are so far on Steam Deck. But if you can reproduce this issue on other platforms (such as ROG Ally, or on PC with a controller), please inform Annathepiper.
+
+What we know about the issue so far is:
+
+1. Does not seem to reproduce on a brand new character
+2. Cannot be fixed even if a Steam Deck player temporarily uses a Bluetooth keyboard to navigate through the quest journal UI
+3. Is not fixed by running Quest Journal Limit Fixer via its MCM
+4. At least one PC player who plays on keyboard reports _not_ seeing this issue
+
+We will update this entry with a workaround if we identify one.
+</details>
 
 ## "I made a new character and saved my game! Why is Tuxborn not finding my save file?"
 

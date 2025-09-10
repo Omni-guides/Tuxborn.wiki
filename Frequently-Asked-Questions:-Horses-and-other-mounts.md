@@ -16,9 +16,19 @@ The best and fastest way to get a horse quickly in the early game is to go buy a
 
 To tame any of the Wild Horses, you simply need to try to ride them. This will usually take 2-3 tries, during which the horse will throw you off its back. Expect to see animations of your Dragonborn landing in various uncomfortable ways! Eventually, though, the horse will accept you as its rider.
 
-The two easiest ones to find are the Red Horse just west of Whiterun, and the Dappled Brown Horse, a little ways northwest-ish from Meeko's Shack, south of Solitude. If you do a close to vanilla start, look for the Red Horse. If you do a Solitude-based start, look for the Dappled Brown Horse.
+Some tips on how to find the Wild Horses:
 
-Look on the [UESP page for Wild Horses](https://en.uesp.net/wiki/Skyrim:Wild_Horse) for further info on how to find the rest of them. As that page recommends, consider using the Detect Life spell or the Aura Whisper Shout as aids to help you track down those horses.
+| Horse | Location |
+| --- | --- |
+| Black | Very short distance from Auri's Pod. If Auri's Pod is not on your map, go northwest-ish from the Roadside Ruins, or south from Evergreen Grove |
+| Chestnut | Just east of Helgen, right near the path up to South Skybound Watch. Easy horse to find if you're running the early LOTD quest to find the three locations to activate for Malrus' Codex |
+| Dappled Brown | A little ways northwest-ish from Meeko's Shack, south of Solitude |
+| Gray Spotted | Just north up the hill from Salvius Farm |
+| Pale Mare | Just south of Yngol Barrow |
+| Red | Just west of Whiterun, a short walk from where the Khajiit caravan sets up |
+| White Spotted | Directly west of Stony Creek Cave |
+
+Look on the [UESP page for Wild Horses](https://en.uesp.net/wiki/Skyrim:Wild_Horse) for further info if you need it. As that page recommends, consider using the Detect Life spell or the Aura Whisper Shout as aids to help you track down those horses.
 
 Note that while you only need _one_ horse, if you're running Legacy of the Dragonborn, you will get an additional display in your museum for each Wild Horse you tame. And the Wild Horses map is itself a displayable artifact, as well!
 

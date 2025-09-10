@@ -3,7 +3,7 @@
 ### "I made a new character and saved my game! Why is Tuxborn not finding my save file?"
 
 <details>
-<summary><i>Where did my save files go...?</i><summary>
+<summary><i>Where did my save files go...?</i></summary>
 <br>
 
 We have a known issue where Tuxborn gets a little confused on initial launch and puts saves in the default Skyrim location, rather than in the directory it's supposed to normally use. At this time, this issue is known to be specific to Tuxborn setup on Proton, which would mean only Steam Deck players should be impacted, or PC players if and _only_ if you are running Linux.

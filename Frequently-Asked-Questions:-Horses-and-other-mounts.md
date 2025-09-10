@@ -12,7 +12,7 @@ Some followers will mount up on their own custom mounts if they see you get on a
 
 ## "How can I get a horse?"
 
-The best and fastest way to get a horse quickly in the early game is to go buy a Wild Horses map from any stable master. This will cost you 250 gold. Once you have that map, then you'll get seven miscellaneous objectives to find and tame seven Wild Horses. Getting one of these is definitely better than just buying a horse directly from a stable, because all the Wild Horses are set Essential and cannot be killed.
+The best and fastest way to get a horse in the early game is to go buy a Wild Horses map from any stable master. This will cost you 250 gold. Once you have that map, then you'll get seven miscellaneous objectives to find and tame seven Wild Horses. Getting one of these is definitely better than just buying a horse directly from a stable, because all the Wild Horses are set Essential and cannot be killed.
 
 To tame any of the Wild Horses, you simply need to try to ride them. This will usually take 2-3 tries, during which the horse will throw you off its back. Expect to see animations of your Dragonborn landing in various uncomfortable ways! Eventually, though, the horse will accept you as its rider.
 

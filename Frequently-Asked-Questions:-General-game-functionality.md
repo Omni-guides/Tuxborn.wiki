@@ -114,7 +114,7 @@ If you have subtitles otherwise off, however, they should stay off outside of th
 <summary><i>Yes to first, maybe not so much to second...</i></summary>
 <br>
 
-Yes. However, note that given how the Experience and Static Skill Leveling mods work, the ability to make a skill Legendary is less useful in Tuxborn than it is in regular Skyrim.
+Yes, you can still set a skill as Legendary. However, note that given how the Experience and Static Skill Leveling mods work, the ability to do this is less useful in Tuxborn than it is in regular Skyrim.
 
 Also note if you play on a handheld, or if you play on PC with a controller, you will probably trigger a known issue in PC builds of Skyrim involving not being able to make a skill Legendary with controller buttons. Even though the UI will ask you to hit a button, that button will not work. The underlying code appears to expect you to use the keyboard, regardless of what the UI says. So the workaround for this is to use the spacebar instead, which still works. Handheld players should solve this problem by either of these two options:
 

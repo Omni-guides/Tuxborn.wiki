@@ -86,6 +86,17 @@ If you are playing on a non-BFCO profile, standard Skyrim functionality should w
 If you are playing on a BFCO profile, the same methods should work, but you have to hold down on the key or thumbstick, rather than just clicking them. A short press will lock onto a target, a longer press will change your camera view.
 </details>
 
+### "I prefer the vanilla Skyrim menu. Is there any way I can get it back?"
+
+<details>
+<summary><i>Details on how to do this...</i></summary>
+<br>
+
+Yes. In the Optionals section of MO2, you should see "Main Menu" listed as the first mod there. Since it is classed as an optional mod in the load order, that means it's okay to turn it off if you so choose. Doing so will not invoke Rule 11 and void your access to Tuxborn support.
+
+Turning that mod off will revert to the vanilla Skyrim menu on startup.
+</details>
+
 ## Quest Journal questions
 
 ### "I get a mangled quest journal when I try to open the journal with the J key! What's happening?"
@@ -187,12 +198,6 @@ Within Tuxborn's current selection of mods, you have three options for dealing w
 1. Be selective about when you soul trap. This would require you to pay active attention to which size soul gems you're carrying. And you'd also need to only use a Soul Trap spell, or wield a weapon with a Soul Trap enchantment, when you're sure you have the necessary size soul gem to contain the soul of your target.
 2. If you're willing to run the Project AHO plot, there is a side quest involved with that content that can get you access to a Dwemer automaton that has a built-in ability to charge soul gems, including ones already filled with smaller souls, up to full capacity. Information about that specific side quest can be found on [the TES Mods wiki page for Crack'n'Chirp](https://tes-mods.fandom.com/wiki/Crack%27n%27Chirp), and [the TES Mods wiki page for Project AHO](https://tes-mods.fandom.com/wiki/Project_AHO).
 3. Vanilla Skyrim functionality allows you to simply drop a filled soul gem, which will cause it to empty. If you don't have Snippy (see previous option in this list), you can use this as an alternate method to clear out any soul gems that have the wrong size of soul in them.
-
-## "I prefer the vanilla Skyrim menu. Is there any way I can get it back?"
-
-Yes. In the Optionals section of MO2, you should see "Main Menu" listed as the first mod there. Since it is classed as an optional mod in the load order, that means it's okay to turn it off if you so choose. Doing so will not invoke Rule 11 and void your access to Tuxborn support.
-
-Turning that mod off will revert to the vanilla Skyrim menu on startup.
 
 ## "I'm playing a female character in first person, and her hands look really blocky at the wrists when I unsheathe a weapon or spell! Can I fix this?"
 

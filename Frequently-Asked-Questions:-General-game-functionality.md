@@ -118,7 +118,7 @@ If you have subtitles otherwise off, however, they should stay off outside of th
 <summary><i>Yes to first, maybe not so much to second...</i></summary>
 <br>
 
-Yes, you can still set a skill as Legendary. However, note that given how the Experience and Static Skill Leveling mods work, the ability to do this is less useful in Tuxborn than it is in regular Skyrim. Since we have several additional ways of getting perk points (see [[Frequently Asked Questions: Character respec]], it's not as vital for you to rearrange your perk points via setting a skill Legendary.
+Yes, you can still set a skill as Legendary. However, note that given how the Experience and Static Skill Leveling mods work, the ability to do this is less useful in Tuxborn than it is in regular Skyrim. Since we have several additional ways of getting perk points (see [[Frequently Asked Questions: Character respec]]), it's not as vital for you to rearrange your perk points via setting a skill Legendary.
 
 If you make it to level 81 and are still going strong in your playthrough, and find you're having trouble leveling any further, _then_ you might still want to set a skill Legendary. But by then, you may also not actually have any open skills to spend perk points on!
 </details>

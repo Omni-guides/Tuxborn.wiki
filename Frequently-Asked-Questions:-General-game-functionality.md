@@ -118,6 +118,40 @@ If you're going to mod at all on a Deck, having an actual keyboard will make it 
 Talk to Annathepiper if you'd like recommendations for a keyboard to look for.
 </details>
 
+### "Can I run FrameGen on the Steam Deck?"
+
+<details>
+<summary><i>Very tentative yes, but with caveats...</i></summary>
+<br>
+
+We have labeled FrameGen as currently broken on the Steam Deck in MO2, but Tuxborn devs and a small number of players have been conducting additional testing and can now report that Steam Deck players who take certain steps can get FrameGen working. These steps should be considered experimental, which is why FrameGen will remain off by default in Tuxborn until further notice. If you want to try it, please do the following:
+
+1. Open up SSEDisplayTweaks.ini in Tuxborn - Settings
+2. Find the line that reads: `DisableBufferResizing = false`
+3. Change false to true so it should look like this: `DisableBufferResizing = true`
+4. In the Optionals section in MO2, find Frame Generation and turn on the checkbox next to it
+5. Before you launch the game, if you don't have a physical keyboard available and you haven't already done this, adjust Tuxborn's controller settings and do one of the following to give yourself the ability to launch Community Shaders:
+    * Map the End key to a back button
+    * If you have a radial menu set up, add the End key as an option to that
+6. Launch the game as normal
+7. Once you make it to the main menu, launch Community Shaders via whichever means you gave yourself to do so in Step 5
+8. Click on Display in the Community Shaders settings and scroll down to the Frame Generation section
+9. Make sure all three settings there are set to Enabled
+10. Now restart the game again
+11. This time you should be able to load your save and play
+
+Additionally:
+
+1. Capping Tuxborn's FPS at 60 FPS is recommended. If you set a higher cap than that, or leave FPS completely uncapped (which will put the Steam Deck at 90 FPS), you will likely see a wider range of FPS results. Capping at 60 seems to provide a much more focused, stable experience. You can set your FPS cap on the Deck by using the built-in Performance settings, available when you hit the three-dot button underneath the right trackpad.
+2. You may periodically boot into a black screen and never make it to the main menu. So far in testing, this has been resolved by either exiting completely out of MO2, or by restarting the Deck.
+3. You may periodically observe slight jitteriness of quest markers, or when scrolling along the in-game map. This is a known issue with FrameGen that we can't fix, and results from the created frames not being entirely a match for the real frames.
+4. These tests have given best results on the most recent build of Tuxborn, 1.0 or 1.0.1 may not be able to handle them as well.
+
+Players who want to try this, we again emphasize that this is _experimental_, so we cannot guarantee the ability to fix any issues that arise. If you do try these steps, let the devs know your findings, either positive or negative, as this will help us decide whether to activate this functionality by default in the future. We have an open research ticket for this on #txbn-support, subject line "Research post for testing FrameGen on SteamDeck". Thank you!
+
+Reference link: [Reddit post that mentioned the fix for SSEDisplayTweaks.ini](https://www.reddit.com/r/skyrimmods/comments/1jm2ghh/getting_a_black_screen_when_using_community/)
+</details>
+
 ## "All of a sudden I can't activate anything! Can I fix this?"
 
 This is a known issue, and can basically happen with anything you'd normally interact with by activating it: crafting stations, forges, carriages, etc. It appears to be an issue related to animations.
@@ -153,35 +187,6 @@ Turning that mod off will revert to the vanilla Skyrim menu on startup.
 Known issue, and not one we can easily fix, unfortunately. We've had reports of this on multiple races, so it's not limited to female characters of any specific race.
 
 Recommended way to deal with this is to get your character gloves, bracers, or gauntlets, which will at least hide the issue.
-
-## "Can I run FrameGen on the Steam Deck?"
-
-We have labeled FrameGen as currently broken on the Steam Deck in MO2, but Tuxborn devs and a small number of players have been conducting additional testing and can now report that Steam Deck players who take certain steps can get FrameGen working. These steps should be considered experimental, which is why FrameGen will remain off by default in Tuxborn until further notice. If you want to try it, please do the following:
-
-1. Open up SSEDisplayTweaks.ini in Tuxborn - Settings
-2. Find the line that reads: `DisableBufferResizing = false`
-3. Change false to true so it should look like this: `DisableBufferResizing = true`
-4. In the Optionals section in MO2, find Frame Generation and turn on the checkbox next to it
-5. Before you launch the game, if you don't have a physical keyboard available and you haven't already done this, adjust Tuxborn's controller settings and do one of the following to give yourself the ability to launch Community Shaders:
-    * Map the End key to a back button
-    * If you have a radial menu set up, add the End key as an option to that
-6. Launch the game as normal
-7. Once you make it to the main menu, launch Community Shaders via whichever means you gave yourself to do so in Step 5
-8. Click on Display in the Community Shaders settings and scroll down to the Frame Generation section
-9. Make sure all three settings there are set to Enabled
-10. Now restart the game again
-11. This time you should be able to load your save and play
-
-Additionally:
-
-1. Capping Tuxborn's FPS at 60 FPS is recommended. If you set a higher cap than that, or leave FPS completely uncapped (which will put the Steam Deck at 90 FPS), you will likely see a wider range of FPS results. Capping at 60 seems to provide a much more focused, stable experience. You can set your FPS cap on the Deck by using the built-in Performance settings, available when you hit the three-dot button underneath the right trackpad.
-2. You may periodically boot into a black screen and never make it to the main menu. So far in testing, this has been resolved by either exiting completely out of MO2, or by restarting the Deck.
-3. You may periodically observe slight jitteriness of quest markers, or when scrolling along the in-game map. This is a known issue with FrameGen that we can't fix, and results from the created frames not being entirely a match for the real frames.
-4. These tests have given best results on the most recent build of Tuxborn, 1.0 or 1.0.1 may not be able to handle them as well.
-
-Players who want to try this, we again emphasize that this is _experimental_, so we cannot guarantee the ability to fix any issues that arise. If you do try these steps, let the devs know your findings, either positive or negative, as this will help us decide whether to activate this functionality by default in the future. We have an open research ticket for this on #txbn-support, subject line "Research post for testing FrameGen on SteamDeck". Thank you!
-
-Reference link: [Reddit post that mentioned the fix for SSEDisplayTweaks.ini](https://www.reddit.com/r/skyrimmods/comments/1jm2ghh/getting_a_black_screen_when_using_community/)
 
 ## "I have subtitles turned off in the game. Why am I still seeing subtitles?"
 

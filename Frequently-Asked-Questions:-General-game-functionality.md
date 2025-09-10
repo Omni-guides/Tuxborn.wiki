@@ -1,3 +1,19 @@
+## Quest Journal questions
+
+### "I get a mangled quest journal when I try to open the journal with the J key! What's happening?"
+
+<details>
+<summary><i>Mangled quest journal with J key...</i></summary>
+<br>
+
+We use the [Quest Journal Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/141295) mod, which has a known issue with the vanilla journal trying to load if you use the J key while _also_ playing with a controller. This is called out as a New Issue on that mod's [bugs page](https://www.nexusmods.com/skyrimspecialedition/mods/141295?tab=bugs). Look for the issue reported on March 29th 2025, subject line "can't go back to the other tabs when pressing Rt (gamepad) and it is completly bugged when opening the journal by pressing J".
+
+This issue is most likely to reproduce for PC players who are playing with a controller, since that set of players is most likely to also periodically hit keyboard keys. Handheld devices players are not likely to see this issue, unless you have a Bluetooth keyboard available and decide to hit J to load your journal. Or, in the case of the Steam Deck, if you map J to one of your back buttons. In which case, you can in fact reproduce the bug.
+
+Since this is reported on the mod's own bugs page, it's not a Tuxborn-specific issue. Until the mod delivers a fix, we recommend that all Tuxborn players who play on PC with a controller, or who play on handhelds with a keyboard available for use when needed, avoid using the J key to launch the journal. Use your available controller buttons instead.
+</details>
+
+
 ## "I made a new character and saved my game! Why is Tuxborn not finding my save file?"
 
 We have a known issue where Tuxborn gets a little confused on initial launch and puts saves in the default Skyrim location, rather than in the directory it's supposed to normally use. At this time, this issue is known to be specific to Tuxborn setup on Proton, which would mean only Steam Deck players should be impacted, or PC players if and _only_ if you are running Linux.
@@ -27,14 +43,6 @@ Until we're able to find a solid fix for this issue, we recommend that all Steam
 3. Close down that session
 4. Go to the default save location described above _immediately_, and move or copy everything in it, as described
 5. Then you should be ready to launch your second session and start playing, whenever you like
-
-## "I get a mangled quest journal when I try to open the journal with the J key! What's happening?"
-
-We use the [Quest Journal Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/141295) mod, which has a known issue with the vanilla journal trying to load if you use the J key while _also_ playing with a controller. This is called out as a New Issue on that mod's [bugs page](https://www.nexusmods.com/skyrimspecialedition/mods/141295?tab=bugs). Look for the issue reported on March 29th 2025, subject line "can't go back to the other tabs when pressing Rt (gamepad) and it is completly bugged when opening the journal by pressing J".
-
-This issue is most likely to reproduce for PC players who are playing with a controller, since that set of players is most likely to also periodically hit keyboard keys. Handheld devices players are not likely to see this issue, unless you have a Bluetooth keyboard available and decide to hit J to load your journal. Or, in the case of the Steam Deck, if you map J to one of your back buttons. In which case, you can in fact reproduce the bug.
-
-Since this is reported on the mod's own bugs page, it's not a Tuxborn-specific issue. Until the mod delivers a fix, we recommend that all Tuxborn players who play on PC with a controller, or who play on handhelds with a keyboard available for use when needed, avoid using the J key to launch the journal. Use your available controller buttons instead.
 
 ## "My game keeps crashing every time I use the console on the Steam Deck! What can I do about this?"
 

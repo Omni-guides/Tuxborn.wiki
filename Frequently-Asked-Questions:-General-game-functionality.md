@@ -95,7 +95,13 @@ What we know about the issue so far is:
 We will update this entry with a workaround if we identify one.
 </details>
 
-## "My game keeps crashing every time I use the console on the Steam Deck! What can I do about this?"
+## Steam Deck questions
+
+### "My game keeps crashing every time I use the console on the Steam Deck! What can I do about this?"
+
+<details>
+<summary><i>Console is a major problem on the Steam Deck...</i></summary>
+<br>
 
 Unfortunately, this is a known issue with Skyrim in general on the Deck, and is not specific to Tuxborn. This is a thing that Bethesda will have to fix, there is very little Tuxborn can do about this.
 
@@ -109,7 +115,8 @@ But honestly, your best solution for this as of this time is going to be to get 
 
 If you're going to mod at all on a Deck, having an actual keyboard will make it much easier. Even if the console doesn't crash your game, it's really awkward to try to type things into it with the on-screen keyboard taking up half the screen. And never mind trying to use the additional console features to scroll back through long command output! If you have a physical keyboard, that will free up your entire screen for your review when doing console work.
 
-Talk to Annathepiper if you'd like a recommendation for a keyboard to look for.
+Talk to Annathepiper if you'd like recommendations for a keyboard to look for.
+</details>
 
 ## "All of a sudden I can't activate anything! Can I fix this?"
 

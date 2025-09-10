@@ -18,15 +18,15 @@ To tame any of the Wild Horses, you simply need to try to ride them. This will u
 
 Some tips on how to find the Wild Horses:
 
-| Horse | Location |
-| --- | --- |
-| Black | Very short distance from Auri's Pod. If Auri's Pod is not on your map, go northwest-ish from the Roadside Ruins, or south from Evergreen Grove |
-| Chestnut | Just east of Helgen, right near the path up to South Skybound Watch. Easy horse to find if you're running the early LOTD quest to find the three locations to activate for Malrus' Codex |
-| Dappled Brown | A little ways northwest-ish from Meeko's Shack, south of Solitude |
-| Gray Spotted | Just north up the hill from Salvius Farm |
-| Pale Mare | Just south of Yngol Barrow |
-| Red | Just west of Whiterun, a short walk from where the Khajiit caravan sets up |
-| White Spotted | Directly west of Stony Creek Cave |
+| Horse | General area | Location |
+| --- | --- | --- |
+| Black | Falkreath | Very short distance from Auri's Pod. If Auri's Pod is not on your map, go northwest-ish from the Roadside Ruins, or south from Evergreen Grove |
+| Chestnut | Falkreath | Just east of Helgen, right near the path up to South Skybound Watch. Easy horse to find if you're running the early LOTD quest to find the three locations to activate for Malrus' Codex |
+| Dappled Brown | Hjaalmarch | A little ways northwest-ish from Meeko's Shack, south of Solitude |
+| Gray Spotted | The Reach | Just north up the hill from Salvius Farm |
+| Pale Mare | Eastmarch | Just south of Yngol Barrow |
+| Red | Whiterun | Just west of Whiterun, a short walk from where the Khajiit caravan sets up |
+| White Spotted | Eastmarch | Directly west of Stony Creek Cave |
 
 Look on the [UESP page for Wild Horses](https://en.uesp.net/wiki/Skyrim:Wild_Horse) for further info if you need it. As that page recommends, consider using the Detect Life spell or the Aura Whisper Shout as aids to help you track down those horses.
 

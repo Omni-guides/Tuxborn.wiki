@@ -118,9 +118,18 @@ If you have subtitles otherwise off, however, they should stay off outside of th
 <summary><i>Yes to first, maybe not so much to second...</i></summary>
 <br>
 
-Yes, you can still set a skill as Legendary. However, note that given how the Experience and Static Skill Leveling mods work, the ability to do this is less useful in Tuxborn than it is in regular Skyrim.
+Yes, you can still set a skill as Legendary. However, note that given how the Experience and Static Skill Leveling mods work, the ability to do this is less useful in Tuxborn than it is in regular Skyrim. Since we have several additional ways of getting perk points (see [[Frequently Asked Questions: Character respec]], it's not as vital for you to rearrange your perk points via setting a skill Legendary.
 
-Also note if you play on a handheld, or if you play on PC with a controller, you will probably trigger a known issue in PC builds of Skyrim involving not being able to make a skill Legendary with controller buttons. Even though the UI will ask you to hit a button, that button will not work. The underlying code appears to expect you to use the keyboard, regardless of what the UI says. So the workaround for this is to use the spacebar instead, which still works. Handheld players should solve this problem by either of these two options:
+If you make it to level 81 and are still going strong in your playthrough, and find you're having trouble leveling any further, _then_ you might still want to set a skill Legendary. But by then, you may also not actually have any open skills to spend perk points on!
+</details>
+
+### "The Y button isn't setting a skill Legendary!"
+
+<details>
+<summary><i>Y button is known to be broken doing this, here are some workarounds...</i></summary>
+<br>
+
+If you play on a handheld, or if you play on PC with a controller, you will probably trigger a known issue in PC builds of Skyrim involving not being able to make a skill Legendary with controller buttons. Even though the UI will ask you to hit a button, that button will not work. The underlying code appears to expect you to use the keyboard, regardless of what the UI says. So the workaround for this is to use the spacebar instead, which still works. Handheld players should solve this problem by either of these two options:
 
 * Having a Bluetooth keyboard handy to connect with your device, via USB or Bluetooth
 * Mapping the spacebar to an available button or radial menu

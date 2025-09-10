@@ -34,6 +34,7 @@ These pages cover general help topics, for known issues in Tuxborn as well as qu
 * [[Modding Tuxborn and You]]
 * [[Making your own NPC Merge]]
 * [[Replacing CS with ENB]]
+* [[Tuxborn in ultra‐wide]]
 * [[Upgrading Tuxborn]]
 
 ## Content and quests

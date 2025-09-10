@@ -1,3 +1,7 @@
+This page is for frequently asked questions about Tuxborn that don't classify under any other FAQ pages, and which pertain to general functionality of the game.
+
+Click on any of the expandable controls below to see the answers to the questions listed here.
+
 ## Game save questions
 
 ### "I made a new character and saved my game! Why is Tuxborn not finding my save file?"

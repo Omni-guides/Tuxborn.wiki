@@ -10,7 +10,7 @@
 * [[Modding Tuxborn and You]]
 * [[Making your own NPC Merge]]
 * [[Replacing CS with ENB]]
-* [[Tuxborn in ultra–wide]]
+* [[Tuxborn in ultra‐wide]]
 * [[Upgrading Tuxborn]]
 
 ## Content and quests

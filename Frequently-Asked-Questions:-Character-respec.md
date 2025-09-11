@@ -30,7 +30,7 @@ There are three known ways to change your assigned perks on your skill trees in 
 2. Running Legacy of the Dragonborn in far enough will eventually get you to a point where you are asked to help build a planetarium in the museum. Once you get far enough in LOTD's plotline, you can acquire a control cube for this planetarium, which will give you access to your skill trees as well. Disadvantage: you do have to get fairly far in on LOTD's plotline before you can do this. Advantage: does not require you to be on Solstheim to work. You just have to visit your museum.
 3. Depending on your plot choices in Vigilant, you may also trigger a third way to respec your character. We will _not_ go into detail on this, because spoilers. Suffice to say that since this depends upon your plot choices, it is not a guaranteed means to respec.
 
-## Ways to get additional skill points
+## "Are there ways I can get extra skill points in Tuxborn besides the ones awarded on level up?"
 
 You have several options if you want to get additional skill points to spend.
 
@@ -44,7 +44,7 @@ You have several options if you want to get additional skill points to spend.
 
 Last but not least, note that while the combo of the Experience and Static Skill Leveling mods in Tuxborn turns off skills leveling as you use them by default, Static Skill Leveling does include an option in the MCM to turn that back on if you prefer. It is the very last option in the Static Skill Leveling MCM, called simply "Toggle skill leveling". By default this option is on, and it means that skills will not level as you use them. Turn the toggle off to let skills level as you use them.
 
-## Ways to get additional perk points
+## "How can I get additional perk points in Tuxborn besides the one awarded on each level up?"
 
 Tuxborn does not at this time include any standalone mod that allows you to gain extra perk points regularly, such as by trading in dragon souls. 
 

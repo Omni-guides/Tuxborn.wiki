@@ -110,11 +110,13 @@ Requirements to build these outposts are:
 <br>
 <p>This is a player home only in the very loosest sense of the term, because it's not actually a house, it's a tent. But it's a tent that comes very well equipped--and it does hook into Safehouse storage.</p>
 
-You can acquire this tent as part of running the Legacy of the Dragonborn quest Tools of the Trade. (See further down the page for more on this quest.) Acquiring the shelter ASAP is highly recommended, as the Tuxborn load order does not include a camping mod, and Rains' Shelter is definitely superior to the Camping functionality included in the AE. Since Rains' Shelter is its own tiny worldspace you port into when you use the Shelter from your inventory, you can use it anywhere. Including places you can't put AE campsites!
+You can acquire this tent as part of running the Legacy of the Dragonborn quest Tools of the Trade. (See [[Quests in Legacy of the Dragonborn]] for more on this quest.) Acquiring the shelter ASAP is highly recommended, as the Tuxborn load order does not include a camping mod, and Rains' Shelter is definitely superior to the Camping functionality included in the AE. Since Rains' Shelter is its own tiny worldspace you port into when you use the Shelter from your inventory, you can use it anywhere. Including places you can't put AE campsites!
 
 ### ‼️ Cautionary notes about Rains' Shelter ‼️
 
 Rains' Shelter exists in the world even prior to you signing on with the museum, so if you know where to look, it's possible to pick it up and use it even before you begin Legacy of the Dragonborn. However, for RP purposes, this is counter to the intention of the Tools of the Trade quest, a scavenger hunt to find various useful items that are all dedicated to contributors to Legacy of the Dragonborn. So players should decide for themselves if it's more important to get the shelter ASAP, or to preserve the RP of the scavenger hunt. With that in mind, we will not document its location here, in the name of preserving a bit of a sense of surprise and exploration, and to avoid spoilers. We will, however, note that if you don't know where to look, Kamahl's Map will give you quest markers.
+
+And if you really want to look up where the item is, you can do so on [Rains' Shelter page](https://legacy-of-the-dragonborn.fandom.com/wiki/Rains'_Shelter) on the LOTD wiki.
 
 Also, similarly to turning on the Stash Supplies spell in the LOTD settings, Rains' Shelter gives you access to the Safehouse storage even if you don't have the Safehouse yet. Players should be cautious in taking advantage of this. Any weapons, armor, jewelry, or clothing you stash this way will not be available to you until you actually acquire the Safehouse. So if you have an item in any of these categories that you wish to sell, temper, or enchant so that you can use it, do not stash it until you do so.
 </details>

@@ -1,8 +1,8 @@
 This page covers the known ways to respec your character in Tuxborn.
 
-## Ways to change your character's appearance
+## "How can I change my character's appearance in Tuxborn?"
 
-As of release 1.2 these methods of changing your appearance exist:
+As of release 1.1.3 these methods of changing your appearance exist:
 
 1. The Face Sculptor in the Ragged Flagon, in Riften, which will cost you gold. She is vanilla content, although we are running a mod that alters her a bit and lets you buy two tiers of overhaul from her.
 2. There is a machine on board the AHO, the Dwemer airship you can get as a reward for running the Project AHO plot. This machine functions very similarly to the Face Sculptor, but would require you to run that plot to get it. On the upside, it's free.
@@ -10,13 +10,11 @@ As of release 1.2 these methods of changing your appearance exist:
 
 Lastly, note that using any of these methods to alter your character's appearance will _also_ re-launch the Pronouns mod, which normally only launches at character creation. Since Pronouns does allow you to change your pronouns mid-game in the MCM, doing so again here should _in theory_ not cause any issues. However, if you do change your pronouns at this point, please report any subsequent issues you see in #txbn-support.
 
-### ‼️ IMPORTANT WARNING RE: CHANGING YOUR CHARACTER'S APPEARANCE VIA ANY KNOWN MEANS ‼️
+## "Can I change my character's race in Tuxborn?"
 
-The Abamath Residential District in the mod Carved Brink includes a Magic Mirror, which also functions very similarly to the Face Sculptor. In releases 1.0.1, 1.1, and 1.1.1, it is disabled. We'll be restoring the Mirror in a future Tuxborn release.
+Technically, yes. But you really, _really_ should not do so.
 
-The reason the Magic Mirror was disabled is because we discovered a bug that we thought _at first_ to be specific to that mod. We later discovered the same bug reproduces on board the AHO, and even with the Face Sculptor. So the bug actually rests with the UI of RaceMenu itself.
-
-The bug is that even though the Race menu is _supposed_ to be disabled when you change your character's appearance at any time after game start, you can still see it when you cycle through the available tabs in the UI. Specifically, you will not see the Race tab header along the top of the UI; there will be a bit of a space where it normally appears during chargen on startup. But the actual menu is still accessible, and you can see it if you just tab through the various options in the UI!
+The RaceMenu UI, if invoked via any of the listed means in the previous quest, is _supposed_ to not show you the Race selector. However, it still does. You can still see it when you cycle through the available tabs in the UI. Specifically, you will not see the Race tab header along the top of the UI; there will be a bit of a space where it normally appears during chargen on startup. But the actual menu is still accessible, and you can see it if you just tab through the various options in the UI!
 
 We cannot state this strongly enough:
 
@@ -24,7 +22,7 @@ We cannot state this strongly enough:
 
 We cannot fix your game for you if you try to set your race to something else, and anything goes haywire as a result. So _do not do this_.
 
-## Ways to change your character's skills
+## "How can I change my character's skills in Tuxborn?"
 
 There are three known ways to change your assigned perks on your skill trees in Tuxborn:
 

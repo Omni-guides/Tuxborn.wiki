@@ -246,7 +246,7 @@ There are two known ways to get gun-like weaponry in our load order:
 
 Wheels of Lull includes a weapon called a harqebus in its content. This weapon is rifle-like, and comes in six different forms, all of which are displayable in the LOTD museum. More information about these weapons can be found on the [[Frequently Asked Questions: Wheels of Lull]] page.
 
-Glenmoril's weapons are available only once you run that mod. The ammo for its weapons should be the various types of shot you can see as options to craft at any forge. Look at [[Frequently Asked Questions: Glenmoril]] for further info.
+Glenmoril's weapons are available only once you level up enough that you could run the mod, at which point the vendor that sells Glenmoril items will spawn at the Roadside Ruins. You do _not_ have to launch Glenmoril to get access to him, and by extension, to use Glenmoril's guns if you want them. The ammo for its weapons should be the various types of shot you can see as options to craft at any forge. Look at [[Frequently Asked Questions: Glenmoril]] for further info.
 </details>
 
 ## Followers

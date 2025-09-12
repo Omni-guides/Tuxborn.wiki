@@ -64,3 +64,9 @@ Some examples where this kind of replacement could be particularly chancy includ
 * Replacing Freyr with Andromeda (or any other Standing Stones mod)
 
 Generally speaking, the larger a mod is, or the greater impact it has on Skyrim functionality, the more likely it is that it'll be problematic for you to try to replace with something else. So attempt this _with care_.
+
+## "Where should I ask questions if I run into trouble?"
+
+The main #txbn-general channel should be used only for questions and discussion about unmodified Tuxborn playthroughs. If you want to modify the Tuxborn load order in any way, the correct channel to use on the server is #modlist-modifications. Tag your post with the Tuxborn tag there.
+
+We do try to keep an eye on posts there, and some other Tuxborn players do as well. So we'll try to help you out as best we can. Use this page as a starting point, and let us known on that channel if you have further questions.

@@ -20,10 +20,12 @@ If you're having trouble hitting the right activator, you have a few options to 
 1. If looking directly at the statue is not getting you the correct activator, try looking to the statue's left (player's right). There is a separate activator area that runs roughly from Vile's lifted left hand down to his feet.
 2. You can also try looking at the statue's feet. This particular option may work better for Steam Deck players.
 3. If neither option 1 nor option 2 works for you, try this:
+
     a. Open your console and use the `tcl` command to turn off collision
     b. Carefully move yourself forward to clip into the statue until you see the activator change to the one you need
     c. Use the activator and proceed with the conversation as your quest requires
     d. Move yourself back out and use the `tcl` console command again to turn collision back on
+
 4. Worst case scenario, you may need to use the `setstage` console command to advance your quest past whatever stage you're blocked at
     a. Quest stages for A Daedra's Best Friend can be found on [that quest page](https://en.uesp.net/wiki/Skyrim:A_Daedra%27s_Best_Friend) on the UESP
 

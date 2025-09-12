@@ -99,7 +99,7 @@ However, you may run into an issue with Kragrash's Letter not spawning correctly
 
 `setstage ccBGSSSE043_VampireHunterQuest 20`
 
-So far this is confirmed to reproduce only in 0.5.2, so this is not a high priority issue. But if any player confirms a repro of this in Tuxborn 1.1.2, please report it and we'll update this wiki entry appropriately.
+So far this is confirmed to reproduce only in 0.5.2, so this is not a high priority issue. But if any player confirms a repro of this in Tuxborn 1.1.3, please report it and we'll update this wiki entry appropriately.
 
 ### Gunmar's radiant quest for killing a master vampire breaks if it sends you to Movarth's Lair
 

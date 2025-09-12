@@ -23,11 +23,12 @@ Here's the breakdown on which followers can respond to content in the original S
 |                                                    | Remiel | Remiel will enter the mine with you, and react to the situation. She will not deal well with being underground. |
 | In My Time of Need | Lydia | Lydia has differing reactions to this quest, depending on how you play it. |
 | Laid to Rest | Lydia | As soon as you enter Morthal for the first time, Lydia will comment about whether you and she should investigate the burned down house situation. (Which raises the question of how, exactly, she knew about it before you got there.) |
-| Main quest | Auri | Not as much commentary as others, but will react to your fighting Mirmulnir at the watchtower, and also has opinions about the Greybeards. |
+| Main quest | Auri | Not as much commentary as others, but will react to your fighting Mirmulnir at the watchtower, and also has opinions about the Greybeards and about Delphine. |
 |            | Gore | Gore has main quest commentary, but not usually thrown off as random remarks. You'll need to talk to him directly for him to give those comments. |
 |            | Katana | Does not call you Dragonborn at any point, but she does react to main quest events, and remarks upon your impact and your power. |
 |            | Lucien | Highly reactive to main quest events, including your becoming thane in Whiterun, as well as your first few dragon fights with him as your follower. He also has very strong reactions once you get to the point of meeting Paarthurnax, and acquiring the Elder Scroll. |
 |            | Lydia | Will have critical reactions to all checkpoints of the main quest, as this version of Lydia is scripted to respond to all of them, and your interactions with her will progress as a result. |
+|            | Remiel | Will generally have something to say about all stages of the main quest. |
 |            | Xelzaz | Highly reactive to main quest, and very interested in your progression as Dragonborn. |
 | Meeko | Remiel | If you get Meeko, and Remiel is your follower, she will have several charming Meeko-specific lines. |
 | The Blessings of Nature | Lucien | Lucien will have different reactions to the ending of this quest, depending on how you choose to play it. |

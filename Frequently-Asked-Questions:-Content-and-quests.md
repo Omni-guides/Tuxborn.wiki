@@ -61,10 +61,10 @@ We have the 10th anniversary edition of the Gray Cowl of Nocturnal mod, and patc
 Tuxborn's current version is 1.1.3. If you last played Tuxborn on version 0.5.2, here's an overview of the content changes between the two versions.
 
 <details>
-<summary>Overview of changes between the two major public versions of Tuxborn...</summary>
+<summary><i>Overview of changes between the two major public versions of Tuxborn...</i></summary>
 <h3>Restructuring of the available setup profiles</h3>
 
-Tuxborn 1.1.1 has a different arrangement of profiles available for players to choose from. There are still two major groups, one for the BFCO combat system and the other that uses Blade and Blunt. However, inside each of those groups, the previous CS profiles have been removed. Instead of a separate CS profile, the two groups now include a Desktop, a Handheld, and a Deck profile.
+Tuxborn 1.1.3 has a different arrangement of profiles available for players to choose from. There are still two major groups, one for the BFCO combat system and the other that uses Blade and Blunt. However, inside each of those groups, the previous CS profiles have been removed. Instead of a separate CS profile, the two groups now include a Desktop, a Handheld, and a Deck profile.
 
 All profiles have Community Shaders.
 
@@ -166,16 +166,20 @@ This corrected a version mismatch for Resurrection API, used by Shades of Mortal
 
 ## General questions on mods
 <details>
-<summary>Frequently Asked Questions about mods...</summary>
+<summary><i>Frequently Asked Questions about mods...</i></summary>
 <h3>"I don't see my favorite mod that does (fill in the blank) in your load order. Can I add it?"</h3>
 
 Please be aware that if you make any of your own changes to the modpack, our devs' policy is that this will void your access to official support from them if you run into any trouble. Players who wish to make any of their own changes to the Tuxborn modpack are therefore asked to direct any questions about that to the #modlist-modifications channel on our Discord.
 
 If you're okay with this, then sure, add whatever you like. This is not recommended, however, for players new to modding in general, or new to using Wabbajack and Mod Organizer 2 in particular.
 
+See Ouroboros' page [[Modding Tuxborn and You]] for additional points you should review.
+
 ### "What quest mods do you have in your load order?"
 
-Quite a few. Legacy of the Dragonborn is our centerpiece, but we include several other quest mods both large and small. Our [Load Order Library](https://loadorderlibrary.com/lists/tuxborn) has not yet been fully updated to match our release version, but in terms of the large and small quest content mods, it is essentially accurate. Bookmark that page for later, so you'll see when it's updated to match our release build.
+Quite a few. Legacy of the Dragonborn is our centerpiece, but we include several other quest mods both large and small. 
+
+Check the Load Order Library links given further up the page for the quest mods we have.
 
 ### "I want to play Moonpath to Elsweyr, but I don't see it in your load order...?"
 
@@ -219,7 +223,7 @@ Mods known to be in this category are:
 
 ## Armor and weapons
 <details>
-<summary>Frequently Asked Questions on armor and weapons...</summary>
+<summary><i>Frequently Asked Questions on armor and weapons...</i></summary>
 
 <h3>"What custom armor and weapons are available in Tuxborn?"</h3>
 
@@ -242,13 +246,12 @@ There are two known ways to get gun-like weaponry in our load order:
 
 Wheels of Lull includes a weapon called a harqebus in its content. This weapon is rifle-like, and comes in six different forms, all of which are displayable in the LOTD museum. More information about these weapons can be found on the [[Frequently Asked Questions: Wheels of Lull]] page.
 
-Glenmoril's weapons are available only once you run that mod. The ammo for its weapons should be the various types of shot you can see as options to craft at any forge.
+Glenmoril's weapons are available only once you run that mod. The ammo for its weapons should be the various types of shot you can see as options to craft at any forge. Look at [[Frequently Asked Questions: Glenmoril]] for further info.
 </details>
 
 ## Followers
 <details>
-<summary>Frequently Asked Questions on followers...</summary>
-
+<summary><i>Frequently Asked Questions on followers...</i></summary>
 <h3>"What custom followers are available in Tuxborn?"</h3>
 
 We have an overview of followers on the [[Followers available in Tuxborn]] page.
@@ -260,11 +263,11 @@ Our load order means that the marker for her pod will not be auto-discovered. Fo
 
 ## Player homes
 <details>
-<summary>Frequently Asked Questions on player homes...</summary>
+<summary><i>Frequently Asked Questions on player homes...</i></summary>
 
 <h3>"What player homes are available in Tuxborn?"</h3>
 
-We have a running list on the [[Player homes available in Tuxborn]] page.
+Check the [[Vanilla player homes available in Tuxborn]] and [[Mod player homes available in Tuxborn]] pages for details on both types of player homes.
 </details>
 
 ## Credits

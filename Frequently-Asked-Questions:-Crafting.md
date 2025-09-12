@@ -23,6 +23,7 @@ Additionally, there's an extra means available via Legacy of the Dragonborn, but
 
 <details>
 <summary><i>A tasty way to get enchantment buffs at the tail end of a Legacy of the Dragonborn quest...</i></summary>
+<br>
 
 <p>If you finish the quest Shattered Legacy, you will get access to a set of gear called Visage of the Dragonborn. And if you have every single piece of this gear equipped, including the Sword of Ancient Tongues which Auryen will give you when you have 550 displays in your museum, you will get the following very tasty bonuses to enchanting:</p>
 
@@ -42,6 +43,7 @@ This information can be considered spoilers. But for players who'd like the help
 
 <details>
 <summary><i>Known replacements of vanilla potion types for Tuxborn types, and how to make them...</i></summary>
+<br>
 
 <p>This is a table of what vanilla potions have been dropped, and what Tuxborn potions replace them. Please note the following about this table:</p>
 

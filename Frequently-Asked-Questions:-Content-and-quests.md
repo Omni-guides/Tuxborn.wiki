@@ -56,9 +56,9 @@ More information on this can be found on the [[Frequently Asked Questions: Tools
 We have the 10th anniversary edition of the Gray Cowl of Nocturnal mod, and patches that make that version of the Gray Cowl take precedence over the one that appears at the end of the AE plot. Run the mod plot to get the Gray Cowl.
 </details>
 
-## Tuxborn content changes between 0.5.2 and 1.1.1
+## Tuxborn content changes between 0.5.2 and 1.1.3
 
-Tuxborn's current version is 1.1.1. If you last played Tuxborn on version 0.5.2, here's an overview of the content changes between the two versions.
+Tuxborn's current version is 1.1.3. If you last played Tuxborn on version 0.5.2, here's an overview of the content changes between the two versions.
 
 <details>
 <summary>Overview of changes between the two major public versions of Tuxborn...</summary>
@@ -100,7 +100,7 @@ These followers were removed due to their mods being removed from Nexus:
 
 ### Update of mod versions
 
-All previously existing mods that were in 0.5.2 and have carried over to 1.1.1 should be updated to most recent versions.
+All previously existing mods that were in 0.5.2 and have carried over to 1.1.3 should be updated to most recent versions.
 
 ### Changes in mods that alter Skyrim mechanics
 
@@ -131,7 +131,7 @@ So basically you either a) need to have subtitles on, at least long enough to ge
 
 ### Wintersun replaced by Pilgrim
 
-Tuxborn 0.5.2 and the first of the two public 1.0 test builds had Wintersun. However, we swapped to Pilgrim for the 1.0 release, and Pilgrim has been maintained up to 1.1.1. So we're swapping from Enarim's religions mod over to Simonrim's, instead.
+Tuxborn 0.5.2 and the first of the two public 1.0 test builds had Wintersun. However, we swapped to Pilgrim for the 1.0 release, and Pilgrim has been maintained up to 1.1.3. So we're swapping from Enarim's religions mod over to Simonrim's, instead.
 
 The first main difference between Wintersun and Pilgrim is that Pilgrim doesn't require you to regularly pray in order to maintain favor with your god. Nor do you have to commit to following a specific god. Instead, blessings from shrines are powered by the Pilgrim perk in Restoration, or the Cultist perk in Conjuration. Choose wisely. Prayer _does_ still exist, but instead of bumping favor with a specific god, it refreshes the blessing you got from the last shrine you prayed at.
 
@@ -141,7 +141,7 @@ Anyone playing LOTD in this load order, take note that the switch to Pilgrim mea
 
 ### QuickLoot
 
-1.1.1's load order includes a mod called QuickLoot, which lets you, as you might expect from the name, loot stuff more quickly. This includes chests and other containers, as well as corpses. If you roll your crosshair over something lootable, you should see a little popup appear showing you all the various things you can loot. Note that if a chest is locked, you won't see this popup until you unlock the chest.
+1.1.3's load order includes a mod called QuickLoot, which lets you, as you might expect from the name, loot stuff more quickly. This includes chests and other containers, as well as corpses. If you roll your crosshair over something lootable, you should see a little popup appear showing you all the various things you can loot. Note that if a chest is locked, you won't see this popup until you unlock the chest.
 
 Steam Deck players or PC players who use a controller, you can use your DPad buttons to navigate up and down the list in the popup if you don't want to just take everything.
 

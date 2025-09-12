@@ -31,6 +31,7 @@ Here's the breakdown on which followers can respond to content in the original S
 |            | Remiel | Will generally have something to say about all stages of the main quest. |
 |            | Xelzaz | Highly reactive to main quest, and very interested in your progression as Dragonborn. |
 | Meeko | Remiel | If you get Meeko, and Remiel is your follower, she will have several charming Meeko-specific lines. |
+| Rise in the East | Xelzaz | Xelzaz has a side quest that gives you a hook to run this quest. So if you're running Xel as a follower, run his Miscellaneous quest to find someone to improve his armor, and that will give you a hook to go run Rise in the East. Also, Xel will port to Japhet's Folly along with you, and he has regular running commentary about the situation. |
 | The Blessings of Nature | Lucien | Lucien will have different reactions to the ending of this quest, depending on how you choose to play it. |
 |                         | Lydia | Lydia will likewise have different reactions to this quest's end, depending on how you play it. |
 | The House of Horrors | Gore | Gore will actively freak out at you about Molag Bal, if he's with you when you run this quest. |

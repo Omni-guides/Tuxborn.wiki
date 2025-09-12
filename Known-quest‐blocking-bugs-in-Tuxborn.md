@@ -6,6 +6,29 @@ Here's the running list of issues we know about so far.
 
 ## Vanilla and AE content
 
+### Can't talk to Clavicus Vile's statue in Haemar's Shame
+
+Clavicus Vile's statue in Haemar's Shame is vanilla content, but in Tuxborn, we've got a known issue with the statue being impacted by the There Is No Umbra mod. The issue occurs when the player is not able to initiate conversation with Clavicus Vile, just pray at the shrine. And this can block two different quests: A Daedra's Best Friend (vanilla), and There Is No Umbra.
+
+Root cause appears to be that There Is No Umbra is adding an overlapping, invisible NPC into the same space that the original statue occupies. Umbra adds additional lines for Vile, and the mod needed to add in the invisible NPC to implement that. Unfortunately, the original statue and the invisible NPC have overlapping hitboxes, and differently named activators:
+
+* Original statue: Shrine of Clavicus Vile. You need this activator if you're running A Daedra's Best Friend.
+* Invisible NPC added by Umbra mod: Shrine to Clavicus Vile. You need this activator if you're running There is No Umbra.
+
+If you're having trouble hitting the right activator, you have a few options to try for fixing this:
+
+1. If looking directly at the statue is not getting you the correct activator, try looking to the statue's left (player's right). There is a separate activator area that runs roughly from Vile's lifted left hand down to his feet.
+2. You can also try looking at the statue's feet. This particular option may work better for Steam Deck players.
+3. If neither option 1 nor option 2 works for you, try this:
+    a. Open your console and use the `tcl` command to turn off collision
+    b. Carefully move yourself forward to clip into the statue until you see the activator change to the one you need
+    c. Use the activator and proceed with the conversation as your quest requires
+    d. Move yourself back out and use the `tcl` console command again to turn collision back on
+4. Worst case scenario, you may need to use the `setstage` console command to advance your quest past whatever stage you're blocked at
+    a. Quest stages for A Daedra's Best Friend can be found on [that quest page](https://en.uesp.net/wiki/Skyrim:A_Daedra%27s_Best_Friend) on the UESP
+
+We are investigating a potential patch to address this problem, but any such patch would be applied in Tuxborn's next release. So for the time being, please try these workarounds and use whichever one works for you.
+
 ### Bjormund Wind-Strider's body doesn't spawn at the top of the tower at Arcwind Point
 
 This is a vanilla/AE bug, it can repro in Skyrim in general, not just in Tuxborn. The bug is what it says in the header: when you try to finish off Bones for a Crow and you get to the top of the tower at Arcwind Point, you may find that Bjormund Wind-Strider's body isn't actually there.

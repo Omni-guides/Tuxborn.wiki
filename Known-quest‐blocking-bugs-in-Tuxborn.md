@@ -29,8 +29,11 @@ If you're having trouble hitting the right activator, you have a few options to 
 
     d. Move yourself back out and use the `tcl` console command again to turn collision back on
 
-4. Worst case scenario, you may need to use the `setstage` console command to advance your quest past whatever stage you're blocked at
-    a. Quest stages for A Daedra's Best Friend can be found on [that quest page](https://en.uesp.net/wiki/Skyrim:A_Daedra%27s_Best_Friend) on the UESP
+4. Worst case scenario, try these:
+
+    a. Quest stages for A Daedra's Best Friend can be found on [that quest page](https://en.uesp.net/wiki/Skyrim:A_Daedra%27s_Best_Friend) on the UESP. Use those quest stages in the `setstage` console command to advance the quest as required.
+
+    b. There is No Umbra has a [Walkthrough and Troubleshooting article](https://www.nexusmods.com/skyrimspecialedition/articles/5204) with suggestions on what to do when talking to Vile as part of that quest.
 
 We are investigating a potential patch to address this problem, but any such patch would be applied in Tuxborn's next release. So for the time being, please try these workarounds and use whichever one works for you.
 

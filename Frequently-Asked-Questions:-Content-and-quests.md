@@ -10,7 +10,7 @@ We also have a [search link](https://www.wabbajack.org/search/Tuxborn/Tuxborn) a
 
 ## Anniversary Edition content changes
 <details>
-<summary>Frequently Asked Questions about Anniversary Edition content...</summary>
+<summary><i>Frequently Asked Questions about Anniversary Edition content...</i></summary>
 <h3>"What mods are you running that change the Anniversary Edition/Creation Club content?"</h3>
 
 <p>We're running a few mods that have a lot of impact on various parts of the Anniversary Edition. The most significant one of these is Rebalancing Anniversary Edition, which changes the level requirements for a <i>lot</i> of the AE content, and in a couple of cases adds other requirements as well. Anything that the RAE mod impacts can generally be adjusted in its MCM, on the Mod Configuration menu in your game. The overall goal of this mod is to do exactly what it says on the tin: add a bit of balance to the AE content, and spread it out some so that you don't front-load your playthrough with a lot of high-level stuff.</p>

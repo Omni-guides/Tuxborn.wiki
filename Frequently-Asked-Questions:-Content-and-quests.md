@@ -1,8 +1,8 @@
 This page covers general Frequently Asked Questions not covered by other guides pages. A _lot_ of topics are covered on this page, so we've made the various sections collapsible to manage the length of the page. Scroll down the list of topics and click on the arrow by the one you're interested in to read more.
 
-## What's in the load order for Tuxborn 1.1.1
+## What's in the load order for Tuxborn 1.1.3
 
-Our pages on Load Order Library is now up to date for version 1.1.1 of the modpack. We have two: [this one](https://loadorderlibrary.com/lists/tuxborn) for the standard Tuxborn load order, and [this one](https://loadorderlibrary.com/lists/tuxborn-bfco) for the BFCO load order.
+Our pages on Load Order Library is now up to date for version 1.1.3 of the modpack. We have two: [this one](https://loadorderlibrary.com/lists/tuxborn) for the standard Tuxborn load order, and [this one](https://loadorderlibrary.com/lists/tuxborn-bfco) for the BFCO load order.
 
 Additionally, our [Changelog](https://github.com/Omni-guides/Tuxborn/blob/main/Changelog.md) provides a running history of how the load order has changed across Tuxborn's various updates.
 

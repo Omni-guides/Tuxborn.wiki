@@ -87,6 +87,7 @@ As a core feature of our modpack, Legacy of the Dragonborn has several pages spe
 ## Other quest mods
 
 * [[Frequently Asked Questions: Carved Brink]]
+* [[Frequently Asked Questions: Clockwork]]
 * [[Frequently Asked Questions: Glenmoril]]
 * [[Frequently Asked Questions: Gravewind]]
 * [[Frequently Asked Questions: Tools of Kagrenac]]

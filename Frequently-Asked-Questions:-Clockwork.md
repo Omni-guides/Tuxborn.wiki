@@ -65,6 +65,18 @@ Here's a rough guide to known behavior for how custom followers behave in Clockw
 | Remiel | Yes | Will not port into Clockwork with you, but will show up in Clockwork Castle once you finish the quest line |
 | Xelzaz | Yes, but only if you've acquired Roovi and his propylon | Will not port into Clockwork with you, but will show up in Clockwork Castle once you finish the quest line |
 
+## "What should I bring to run Clockwork?"
+
+If at all possible, progress your Smithing far enough along to unlock Journeyman Smithing. This will allow you to create Dwarven items at a forge, and this will make a particular part of Clockwork's quest line go a lot faster.
+
+Likewise, acquire the Clairvoyance spell. There are stretches of Clockwork's quest line that expect you to do a lot of running around in a large area, and that will go a lot faster if you have that spell to give you an idea of where you're going.
+
+Lastly, you should be geared up well enough to be able to reliably fight the Gilded. They are a custom type of Dwemer automaton, and while most of them will come at you with standard Dwarven weapons, some of them are mages. So decent support for Fire, Shock, and Magic resistance would be a good idea.
+
+## "Does Clockwork have any displayable LOTD artifacts?"
+
+There are a small number of items displayable in the LOTD museum. You can find details on those items on the [Clockwork Display section](https://legacy-of-the-dragonborn.fandom.com/wiki/Dragonborn_Hall_(SSE)#Clockwork_Display) of the Dragonborn Hall page on LOTD's wiki.
+
 ## "What armor and weapons are available in Clockwork?"
 
 Clockwork has no custom armor or weapons. But it's an excellent source of Dwarven gear if you want it.
@@ -77,15 +89,33 @@ It is a contender for an alternate home base, if you don't want to headquarter y
 
 The remote location is problematic RP-wise, but it also includes a fancy Dwemer machine that'll let you port into all Skyrim cities. And you also get a Recall spell to port back into it, once you complete the Clockwork quest line.
 
-## "What other custom content is available in Clockwork? Are there any items you can display in LOTD's museum?"
+## "What other custom content is available in Clockwork?"
 
 There are no additional Shouts you can learn as part of this mod, and the only custom spell available to you is the Recall spell that will let you return to the castle once you finish the quest.
 
-There are, however, a small number of items displayable in the LOTD museum. You can find details on those items on the [Clockwork Display section](https://legacy-of-the-dragonborn.fandom.com/wiki/Dragonborn_Hall_(SSE)#Clockwork_Display) of the Dragonborn Hall page on LOTD's wiki.
+## "What side quests are available in Clockwork?"
 
+Not much. There are a few side tasks you can do to clean up Clockwork Castle, though, and you can accomplish those by talking to Lahar.
 
+There is also a small quest that will kick off once you find the first of Ludwig's journals. You'll want to run this quest, as the four journals are all displayable in the LOTD museum.
+
+## "What are some recommendations for running Clockwork?"
 
 Be mindful that once you're in Clockwork's quest, you will not be able to return to the main Skyrim worldspace until you're done. Plan accordingly.
 
-Also, highly recommend you have Dwarven Smithing unlocked on your skills tree, if you're running the 0.5.2 build. Or, Journeyman Smithing if you're running any build after that. This will make a certain objective in the latter part of Clockwork's plot much less crazymaking.
+If you're running Survival Mode, bring adequate food, and possibly also Rains' Shelter. While Clockwork doesn't take too long to play through in real time, especially if you come in properly prepared, it will likely take you a few days game time. So you'll need enough food to last you until you get to the point where Lahar tells you he's laid out food for you. Also, Clockwork Castle does have a master bedroom you can use to sleep in. But before you get to that point, especially if it takes you more than one day to make it through the initial ruined tunnel, Rains' Shelter would be helpful to have as a guaranteed place to sleep.
 
+If you are _not_ running Survival Mode, Rains' Shelter would be helpful regardless, as it'll give you guaranteed access to Safehouse storage. And _that_ will be helpful if you have a stock of Dwarven Metal Ingots you want to draw on to help out with the middle part of the Clockwork quest. For similar reasons, if you haven't turned it on already, the LOTD Stash Supplies spell would be helpful.
+
+<details>
+<summary><i>Mild spoilers as to why you want Dwarven Smithing...</i></summary>
+<br>
+
+There is a point partway through Clockwork's quest where you need to repair the steam pipes that provide power to the house. This will require you to either find 10 disassembled pipe pieces, or _make_ some yourself.
+
+We definitely recommend making them rather than hunting for them, unless you specifically want to take the time to explore all of Nurndural. And there will only be one place you can make the items: the forge at the very bottom of Nurndural's Hall of Elements. So be prepared to fight your way down there past several of the Gilded.
+
+Also, be sure to make and/or acquire a total of 11 pipe pieces, even though the quest requires you to have only 10. You'll want an extra one to display in your LOTD museum.
+
+Once you have all the pipe pieces you need, then you can proceed to use those pieces to repair pipes. Be aware that you will _not_ initiall have quest markers for all of the spots that need repairing, although quest markers do eventually turn on. In general, the spots that need repair are all in the Hall of Elements, and you will be able to note them visually as spots where steam is leaking out from obviously broken pipes. At these spots, look for an activator to let you repair the damage.
+</details>

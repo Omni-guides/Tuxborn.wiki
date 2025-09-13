@@ -49,8 +49,22 @@ So the decision you'll need to make here is, do you want to uphold Clockwork's i
 | Stick to Clockwork's intention and play its story alone | Not bring any followers with you, and even if a follower can be summoned to you, avoid doing so for RP purposes. |
 | Bring a follower or followers that can auto-follow you, or be summoned | Come up with an RP reason why your follower(s) were able to catch up with you. For example, maybe they were able to dig through the collapsed tunnel to get to you, only to have it collapse again. |
 
+Since Clockwork's designed for you to play it alone, none of our followers are going to have reaction lines to it. So it won't make much RP difference who you bring.
 
+If you're running 1-3 base game followers or followers from Interesting NPCs, then you should be able to port them to you using the Check command in UMF.
 
+Just about all the custom followers have some means of summoning them to you, either a spell or an entry on your Powers menu, if you get separated from them. So if you're running a custom follower you're fond of, and you really want them with you while running Clockwork, just decide whether you want to try to summon them to you.
+
+### Known custom follower behavior in Clockwork
+
+Here's a rough guide to known behavior for how custom followers behave in Clockwork. We'll add more followers to this list as their behaviors are confirmed.
+
+| Follower | Summonable? | Behavior |
+| Auri | Yes | Will not port into Clockwork with you, but will show up in Clockwork Castle once you finish the quest line |
+| Remiel | Yes | Will not port into Clockwork with you, but will show up in Clockwork Castle once you finish the quest line |
+| Xelzaz | Yes, but only if you've acquired Roovi and his propylon | Will not port into Clockwork with you, but will show up in Clockwork Castle once you finish the quest line |
+
+ 
 Be mindful that once you're in Clockwork's quest, you will not be able to return to the main Skyrim worldspace until you're done. Plan accordingly.
 
 Also, highly recommend you have Dwarven Smithing unlocked on your skills tree, if you're running the 0.5.2 build. Or, Journeyman Smithing if you're running any build after that. This will make a certain objective in the latter part of Clockwork's plot much less crazymaking.

@@ -1,0 +1,57 @@
+Clockwork is one of the smaller quest mods available in Tuxborn. This page provides an overview of how it works in our load order.
+
+## "What is Clockwork about?"
+
+This mod will lead you to explore a remote mansion in the Velothi Mountains, and the Dwemer ruin beneath it. You'll need to uncover the secrets of a group of Dwemer automatons called the Gilded, to find a way to return to Skyrim.
+
+## "How do I start Clockwork?"
+
+When you reach level 5, a NPC named Isidor will run up to you and attack you for no apparent reason. The difference between him and the vanilla Skyrim NPCs that ALSO attack you for no apparent reason is, this guy will have a note on him from someone named Camilla. (Not to be confused with the Camilla in Riverwood.) Camilla will have told this guy to come find her in a particular ruin, and get the best possible gear he can get his hands on, even if he has to attack someone to do it.
+
+Reading her note will get you the initial quest pointer to go run Clockwork.
+
+Note: it is possible for Isidor's attack to be skipped, with the quest Foot of the Mountain automatically launching and immediately proceeding to the objective to search his body for clues. As per the mod's page on Nexus, this can sometimes happen if something intercepts and kills Isidor before he can reach you.
+
+It is also possible that being on a horse when he initially spawns may cause skipping to the objective to search his body.
+
+If you do skip straight to the objective to search his body, and you don't know where it actually is, activating the quest Foot of the Mountain in your journal should provide you a quest marker to locate it. Then you can loot Camilla's note off of him, and proceed with the quest normally from there.
+
+Alternately, finding Isidor's body is not critical to launch the quest. You can also proceed straight to the ruin you need to visit, and pick up the quest from there.
+
+<details>
+<summary><i>Minor spoiler for the location to visit to kick off the Clockwork quest directly...</i></summary>
+<br>
+
+To quote the official [Clockwork mod page](https://www.nexusmods.com/skyrimspecialedition/mods/4155) on Nexus:
+
+Q) Where do I go to start the Clockwork quest-line without having to wait for the random wilderness event to trigger? (MINOR SPOILER)
+A) There's a landslide just south-east from Cragwallow Slope in Eastmarch (south by south-east from Windhelm).
+</details>
+
+## "What level is recommended to begin Clockwork?"
+
+The mod does auto-start at level 5, as described above, but we do _not_ recommend you proceed straight to running the mod. Certain aspects of Clockwork will be easier for you if you take the time to better prepare.
+
+In general, you should do fairly well in Clockwork at level 15 or above. And see next section for the question of followers, which may impact when you want to start this quest.
+
+## "What followers are best to bring to Clockwork?"
+
+Clockwork's intention, as per [its mod page](https://www.nexusmods.com/skyrimspecialedition/mods/4155) on Nexus, is that you should play through its story alone. So at least as far as the mod is concerned, you shouldn't bring _anybody_. This is part of why we recommend you don't run it immediately at level 5. Because of the higher level of difficulty in Tuxborn in general, it's less likely you'll be able to make it through Clockwork on your own at that level.
+
+The mod will in fact block most followers from coming with you. You have to go through a ruined tunnel to make it to the mod's main play space, and you are in fact warned that you won't be able to bring any companions with you if you proceed.
+
+That said, several of Tuxborn's custom followers may well port in there with you anyway, once you get far enough ahead of them. And just about all of the custom followers have some means of summoning them to you, if you get separated.
+
+So the decision you'll need to make here is, do you want to uphold Clockwork's intention of you playing the story alone, or not?
+
+| If you want to... | Then you should... |
+| --- | --- |
+| Stick to Clockwork's intention and play its story alone | Not bring any followers with you, and even if a follower can be summoned to you, avoid doing so for RP purposes. |
+| Bring a follower or followers that can auto-follow you, or be summoned | Come up with an RP reason why your follower(s) were able to catch up with you. For example, maybe they were able to dig through the collapsed tunnel to get to you, only to have it collapse again. |
+
+
+
+Be mindful that once you're in Clockwork's quest, you will not be able to return to the main Skyrim worldspace until you're done. Plan accordingly.
+
+Also, highly recommend you have Dwarven Smithing unlocked on your skills tree, if you're running the 0.5.2 build. Or, Journeyman Smithing if you're running any build after that. This will make a certain objective in the latter part of Clockwork's plot much less crazymaking.
+

@@ -60,6 +60,7 @@ Just about all the custom followers have some means of summoning them to you, ei
 Here's a rough guide to known behavior for how custom followers behave in Clockwork. We'll add more followers to this list as their behaviors are confirmed.
 
 | Follower | Summonable? | Behavior |
+| --- | --- | --- |
 | Auri | Yes | Will not port into Clockwork with you, but will show up in Clockwork Castle once you finish the quest line |
 | Remiel | Yes | Will not port into Clockwork with you, but will show up in Clockwork Castle once you finish the quest line |
 | Xelzaz | Yes, but only if you've acquired Roovi and his propylon | Will not port into Clockwork with you, but will show up in Clockwork Castle once you finish the quest line |

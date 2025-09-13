@@ -63,31 +63,7 @@ Details on how to start this quest can be found on the [[Frequently Asked Questi
 
 ## Clockwork
 
-When you reach level 5, a NPC named Isidor will run up to you and attack you for no apparent reason. The difference between him and the vanilla Skyrim NPCs that ALSO attack you for no apparent reason is, this guy will have a note on him from someone named Camilla. (_Not_ to be confused with the Camilla in Riverwood.) Camilla will have told this guy to come find her in a particular ruin, and get the best possible gear he can get his hands on, even if he has to attack someone to do it.
-
-Reading her note will get you the initial quest pointer to go run Clockwork.
-
-Be mindful that once you're in Clockwork's quest, you will _not_ be able to return to the main Skyrim worldspace until you're done. Plan accordingly.
-
-Also, highly recommend you have Dwarven Smithing unlocked on your skills tree, if you're running the 0.5.2 build. Or, Journeyman Smithing if you're running any build after that. This will make a certain objective in the latter part of Clockwork's plot much less crazymaking.
-
-Note: it is possible for Isidor's attack to be skipped, with the quest Foot of the Mountain automatically launching and immediately proceeding to the objective to search his body for clues. As per the mod's page on Nexus, this can sometimes happen if something intercepts and kills Isidor before he can reach you.
-
-It is also possible that being on a horse when he initially spawns may cause skipping to the objective to search his body.
-
-If you do skip straight to the objective to search his body, and you don't know where it actually _is_, activating the quest Foot of the Mountain in your journal should provide you a quest marker to locate it. Then you can loot Camilla's note off of him, and proceed with the quest normally from there.
-
-Alternately, finding Isidor's body is not critical to launch the quest. You can also proceed straight to the ruin you need to visit, and pick up the quest from there.
-
-<details>
-<summary>Minor spoiler for the location to visit to kick off the Clockwork quest directly...</summary>
-<p>To quote the official <a href="https://www.nexusmods.com/skyrimspecialedition/mods/4155">Clockwork mod page</a> on Nexus:</p>
-
-<blockquote>
-Q) Where do I go to start the Clockwork quest-line without having to wait for the random wilderness event to trigger? (MINOR SPOILER)<br>
-A) There's a landslide just south-east from Cragwallow Slope in Eastmarch (south by south-east from Windhelm).
-</blockquote>
-</details>
+Details on how to start this quest can be found on the [[Frequently Asked Questions: Clockwork]] page.
 
 ## College of Winterhold
 

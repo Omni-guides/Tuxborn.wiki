@@ -95,11 +95,7 @@ The Arcane Grotto (not to be confused with the Abandoned Grotto) is down in the 
 
 ### Clockwork Castle
 
-Clockwork Castle is one of the contenders for an alternate home base, if you don't want to headquarter yourself in the Safehouse in LOTD. You do have to play through the whole Clockwork plot before you can take control of it, though, and that mod is not to everyone's tastes.
-
-It's large and _very_ well appointed, with a unique look to it, and some very nice custom storage systems. It's also upgradeable, with a few small quests you can run to clean up various problems with it.
-
-The remote location is problematic RP-wise, but it also includes a fancy Dwemer machine that'll let you port into all Skyrim cities. And you also get a Recall spell to port back into it.
+See the [[Frequently Asked Questions: Clockwork]] page for more information on Clockwork Castle.
 
 ### Fort Valus
 

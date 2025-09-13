@@ -65,7 +65,26 @@ Here's a rough guide to known behavior for how custom followers behave in Clockw
 | Remiel | Yes | Will not port into Clockwork with you, but will show up in Clockwork Castle once you finish the quest line |
 | Xelzaz | Yes, but only if you've acquired Roovi and his propylon | Will not port into Clockwork with you, but will show up in Clockwork Castle once you finish the quest line |
 
- 
+## "What armor and weapons are available in Clockwork?"
+
+Clockwork has no custom armor or weapons. But it's an excellent source of Dwarven gear if you want it.
+
+## "Does Clockwork have any player homes?"
+
+Clockwork Castle becomes yours as soon as you complete the quest, and you will be able to utilize parts of it even before the quest is completed.
+
+It is a contender for an alternate home base, if you don't want to headquarter yourself in the Safehouse in LOTD. It's large and very well appointed, with a unique look to it, and some very nice custom storage systems. It's also upgradeable, with a few small quests you can run to clean up various problems with it.
+
+The remote location is problematic RP-wise, but it also includes a fancy Dwemer machine that'll let you port into all Skyrim cities. And you also get a Recall spell to port back into it, once you complete the Clockwork quest line.
+
+## "What other custom content is available in Clockwork? Are there any items you can display in LOTD's museum?"
+
+There are no additional Shouts you can learn as part of this mod, and the only custom spell available to you is the Recall spell that will let you return to the castle once you finish the quest.
+
+There are, however, a small number of items displayable in the LOTD museum. You can find details on those items on the [Clockwork Display section](https://legacy-of-the-dragonborn.fandom.com/wiki/Dragonborn_Hall_(SSE)#Clockwork_Display) of the Dragonborn Hall page on LOTD's wiki.
+
+
+
 Be mindful that once you're in Clockwork's quest, you will not be able to return to the main Skyrim worldspace until you're done. Plan accordingly.
 
 Also, highly recommend you have Dwarven Smithing unlocked on your skills tree, if you're running the 0.5.2 build. Or, Journeyman Smithing if you're running any build after that. This will make a certain objective in the latter part of Clockwork's plot much less crazymaking.

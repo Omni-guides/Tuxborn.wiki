@@ -54,7 +54,7 @@ Yes. Here's a list of mods with an impact, either direct or indirect:
 | Adamant | Does not directly impact the Thieves Guild, but it's worth reviewing what changes it makes to Sneak, to make sure you're getting the most out of that skill line for your thieving Dragonborn. |
 | Environs - Riften Warehouse | Possibly relevant to Thieves Guild members if you plan to steal goods in Riften. Once you clear out the skooma dealers from the city, this warehouse will no longer be abandoned, so plan accordingly! | 
 | Face Sculptor Expanded | The Face Sculptor is technically Dawnguard content, but since she hangs out in the Ragged Flagon, you _will_ get a very good look at how she's changed. You may even see her plying her services to NPC citizens, or interacting with Thieves Guild NPCs. |
-| Hand to Hand - An Adamant Addon | Does not directly impact the Thieves Guild per se, but _does_ merge Pickpocket and Lockpicking into a single skill line, Security. Highly relevant to interests of aspiring thieves. |
+| Hand to Hand - An Adamant Addon | Does not directly impact the Thieves Guild per se, but _does_ merge Pickpocket and Lockpicking into a single skill line, Security. Highly relevant to the interests of aspiring thieves. |
 | Interesting NPCs | Adds a Khajiit called Gnives to the Ragged Flagon. He does not have any associated quests, but you can converse with him. |
 | Nightingale Armor and Weapons Retexture SE | Pretty much what the name says. |
 | Rebalancing Anniversary Edition - Quest Requirements | If you want to run the Anniversary Edition quest In the Shadows<sup>1</sup>, RAE sets a requirement of finishing the Thieves Guild quest line first. |

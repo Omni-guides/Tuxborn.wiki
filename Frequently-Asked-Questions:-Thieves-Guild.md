@@ -1,0 +1,40 @@
+This page provides an overview of Tuxborn's changes to the Thieves Guild.
+
+## "What changes does Tuxborn make to the Thieves Guild?"
+
+Tuxborn is running the mod [Thieves Guild Requirements](https://www.nexusmods.com/skyrimspecialedition/mods/33256), which has some notable impacts on how the Thieves Guild plotline operates. There are several major and minor changes this mod makes. The most notable ones include:
+
+* Changes the starting requirements to get Brynjolf to talk to you in Riften
+* Changes starting requirements for the quests Dampened Spirits and Scoundrel's Folly
+* Allows Unusual Gems to stack in your inventory, and also makes it possible to sell them to Ri'saad if you _aren't_ playing the Thieves Guild, and therefore have no intentions of talking to Vex
+
+## "What are the new starting requirements for joining the Guild?"
+
+You need to fulfill three criteria before Brynjolf will make his pitch to you in Riften:
+
+* Your Sneak must be at least 50
+* You must still at least 250 items
+* You must pick 25 pockets
+
+These are adjustable in the mod's MCM if you think these defaults are too strigent.
+
+## "What are the requirements for launching Dampened Spirits and Scoundrel's Folly?"
+
+You need to run at least 10 jobs for Delvin and/or Vex for Dampened Spirits, and 20 for Scoundrel's Folly.
+
+Both of these are also adjustable in the mod's MCM.
+
+## "What else does the Thieves Guild Requirements mod do?"
+
+See the mod's page for further details. Its MCM offers a lot of other settings you can use to tweak things like whether taking the Unusual Gems counts as stealing, randomize where the Unusual Gems are located, set whether or not you want them to have quest markers, how high a gold value you need to hit when running a Bedlam Job, how many jobs are required per city to restore Thieves Guild influence there, and more.
+
+## "Are there any other mods in the Tuxborn load order that impact Thieves Guild content?"
+
+| Mod | Notes |
+| --- | --- |
+| Adamant | Does not directly impact the Thieves Guild, but it's worth reviewing what changes it makes to Sneak, to make sure you're getting the most out of that skill line for your thieving Dragonborn. |
+| Hand to Hand - An Adamant Addon | Does not directly impact the Thieves Guild per se, but _does_ merge Pickpocket and Lockpicking into a single skill line, Security. Highly relevant to interests of aspiring thieves. |
+| Rebalancing Anniversary Edition - Quest Requirements | If you want to run the Anniversary Edition quest In the Shadows<sup>1</sup>, RAE sets a requirement of finishing the Thieves Guild quest line first. |
+
+### Notes
+1. The In the Shadows quest would normally give you the Bow of Shadows, but in our load order, you'll get the Bow of Obfuscation instead. RAE's requirement to finish the Thieves Guild quest first still applies, however, unless you turn that off in RAE's MCM.

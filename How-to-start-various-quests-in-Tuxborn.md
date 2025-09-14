@@ -154,9 +154,7 @@ You will eventually reach a point in AHO's plot when you will have the opportuni
 
 ## Thieves Guild
 
-Tuxborn is running a Thieves Guild Requirements mod which changes the conditions under which Brynjolf approaches you in Riften. In our load order, he will not talk to you until you've actually done some thieving on your own. So if you want to get Brynjolf's attention, start yourself a crime spree!
-
-There are requirements for how good your Sneak has to be, how many pockets you've picked, and how many items you've stolen. Check the MCM for the default settings, and adjust them as you prefer.
+See the [[Frequently Asked Questions: Thieves Guild]] page for further info on this.
 
 ## Tools of the Trade
 

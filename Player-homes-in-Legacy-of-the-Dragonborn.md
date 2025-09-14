@@ -33,8 +33,9 @@ That said, some of Tuxborn's custom followers _do_ have their own functionality 
 | --- | --- |
 | Katana | Can be invited to stay |
 | Lucien | Does not have code to allow him to live there, but if you ask him to wait there, he'll do so indefinitely and will also sandbox around the place, so that's almost as good |
-| Megara | Can be invited to stay |
+| Megara | Can be invited to stay, as she uses the same framework as Katana |
 | Remiel | Can be invited to stay, and even has lines about it |
+| Shale | Can be invited to stay, as he uses the same framework as Katana |
 | Xelzaz | Can be invited to stay |
 
 ### Settling a family at the Safehouse

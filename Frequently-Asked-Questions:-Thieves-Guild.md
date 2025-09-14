@@ -20,7 +20,7 @@ These are adjustable in the mod's MCM if you think these defaults are too string
 
 ## "What are the requirements for launching Dampened Spirits and Scoundrel's Folly?"
 
-You need to run at least 10 jobs for Delvin and/or Vex for Dampened Spirits, and 20 for Scoundrel's Folly.
+You need to run at least 6 jobs for Delvin and/or Vex for Dampened Spirits, and 12 for Scoundrel's Folly.
 
 Both of these are also adjustable in the mod's MCM.
 

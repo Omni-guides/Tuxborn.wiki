@@ -37,7 +37,7 @@ That said, some of Tuxborn's custom followers _do_ have their own functionality 
 | Remiel | Can be invited to stay, and even has lines about it |
 | Xelzaz | Can be invited to stay |
 
-## Settling a family at the Safehouse
+### Settling a family at the Safehouse
 
 Similarly to followers, the Safehouse does not automatically let you settle a family there. As per [the LOTD wiki page for the Safehouse](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Safehouse_(SSE)), if you want to do this, you need the Hearthfire Multiple Adoptions mod, and its "Bless Home" ability. And we do not have that mod in our load order.
 

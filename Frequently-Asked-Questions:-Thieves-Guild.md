@@ -28,6 +28,10 @@ Both of these are also adjustable in the mod's MCM.
 
 See the mod's page for further details. Its MCM offers a lot of other settings you can use to tweak things like whether taking the Unusual Gems counts as stealing, randomize where the Unusual Gems are located, set whether or not you want them to have quest markers, how high a gold value you need to hit when running a Bedlam Job, how many jobs are required per city to restore Thieves Guild influence there, and more.
 
+## "Does the Thieves Guild allow for any displayable LOTD items?"
+
+Yes, but you will need to get access to [the Hall of Secrets](https://legacy-of-the-dragonborn.fandom.com/wiki/Hall_of_Secrets_(SSE)) to take advantage of that. There is [a Thieves Guild display](https://legacy-of-the-dragonborn.fandom.com/wiki/Hall_of_Secrets_(SSE)#Thieves_Guild_display) in that hall, which can take Guild-related items.
+
 ## "Are there any other mods in the Tuxborn load order that impact Thieves Guild content?"
 
 | Mod | Notes |
@@ -35,6 +39,7 @@ See the mod's page for further details. Its MCM offers a lot of other settings y
 | Adamant | Does not directly impact the Thieves Guild, but it's worth reviewing what changes it makes to Sneak, to make sure you're getting the most out of that skill line for your thieving Dragonborn. |
 | Hand to Hand - An Adamant Addon | Does not directly impact the Thieves Guild per se, but _does_ merge Pickpocket and Lockpicking into a single skill line, Security. Highly relevant to interests of aspiring thieves. |
 | Rebalancing Anniversary Edition - Quest Requirements | If you want to run the Anniversary Edition quest In the Shadows<sup>1</sup>, RAE sets a requirement of finishing the Thieves Guild quest line first. |
+| Revealing Rune | Rune is an NPC you'll see in the Cistern once you join the Guild. His dialogue in vanilla hints at an interesting backstory--and this mod sets that backstory up for him, and lets you explore it. |
 
 ### Notes
 1. The In the Shadows quest would normally give you the Bow of Shadows, but in our load order, you'll get the Bow of Obfuscation instead. RAE's requirement to finish the Thieves Guild quest first still applies, however, unless you turn that off in RAE's MCM.

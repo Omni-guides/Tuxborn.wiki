@@ -55,11 +55,11 @@ This information can be considered spoilers. But for players who'd like the help
 | Vanilla Potion | Tuxborn Potion | Required Ingredients |
 | --- | --- | --- |
 | Cure Poison | Muffle | Bittergreen Petals, Roobrush |
-| Damage Magicka Regen | Damage Armor | Bear Claws, Blue Mountain Flower, Chaurus Hunter Antennae, Human Heart, Nightshade, Spriggan Sap |
+| Damage Magicka Regen | Damage Armor | Bear Claws, Blue Mountain Flower, Chaurus Hunter Antennae, Glow Dust, Human Heart, Nightshade, Spriggan Sap |
 | Damage Magicka Regen | Damage Weapon | Blue Butterfly Wing, Chicken's Egg, Chokeberry, Hanging Moss, Zahilisk Eyeball<sup>2</sup> |
 | **Damage Stamina** | Become Ethereal | Bone Meal, Giant's Toe, Rock Warbler Egg |
 | Damage Stamina Regen | Fortify Unarmed | Creep Cluster, Daedra Heart, Frost Mirriam, Juniper Berries |
-| Damage Stamina Regen | Fortify Shouts | Giant's Toe, Histcarp, Large Antlers Silverside Perch, Skeever Tail |
+| Damage Stamina Regen | Fortify Shouts | Giant's Toe, Histcarp, Large Antlers, Silverside Perch, Skeever Tail |
 | Fortify Enchanting<sup>1</sup> | Fortify Sneak Attacks | Blue Butterfly Wing, Chaurus Hunter Antennae, Hagraven Claw, Snowberries, Spawn Ash, Spriggan Sap |
 | Fortify Heavy Armor | Muffle | Ice Wraith Teeth, Redwort Flower, Sabre Cat Tooth, Thistle Branch, White Cap |
 | Fortify Heavy Armor | Fortify Shouts | Goldfish |

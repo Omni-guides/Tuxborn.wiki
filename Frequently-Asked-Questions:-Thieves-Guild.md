@@ -28,6 +28,19 @@ Both of these are also adjustable in the mod's MCM.
 
 See the mod's page for further details. Its MCM offers a lot of other settings you can use to tweak things like whether taking the Unusual Gems counts as stealing, randomize where the Unusual Gems are located, set whether or not you want them to have quest markers, how high a gold value you need to hit when running a Bedlam Job, how many jobs are required per city to restore Thieves Guild influence there, and more.
 
+## "What followers are good for running the Thieves Guild?"
+
+Here's some guidance on followers to consider if you want to join the Guild:
+
+| Follower | Notes |
+| --- | --- |
+| Auri | Actively friendly to thievery, and has reaction lines to joining the Guild; considers herself to join the Guild along with you |
+| Gore | Does not seem hostile to thievery, and makes a crack about stealing drinking money if he's sneaking along with you |
+| Lucien | Not hostile to your joining the Guild, and will sometimes joke about being your partner in crime |
+| Lydia | Actively hostile to your joining the Guild unless you turn off her faction reaction option in her MCM |
+| Remiel | Actively friendly to thievery, and has lines about it, both for herself and in combination with Auri |
+| Xelzaz | Generally neutral to the Guild, but will have some strong opinions on your association with Nocturnal |
+
 ## "Does the Thieves Guild allow for any displayable LOTD items?"
 
 Yes, but you will need to get access to [the Hall of Secrets](https://legacy-of-the-dragonborn.fandom.com/wiki/Hall_of_Secrets_(SSE)) to take advantage of that. There is [a Thieves Guild display](https://legacy-of-the-dragonborn.fandom.com/wiki/Hall_of_Secrets_(SSE)#Thieves_Guild_display) in that hall, which can take Guild-related items.

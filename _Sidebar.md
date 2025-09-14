@@ -45,6 +45,7 @@
 * [[Frequently Asked Questions: Main quest]]
 * [[Frequently Asked Questions: Shades of Mortality]]
 * [[Frequently Asked Questions: Taking screenshots and Photo Mode]]
+* [[Frequently Asked Questions: Thieves Guild]]
 
 ## Legacy of the Dragonborn
 

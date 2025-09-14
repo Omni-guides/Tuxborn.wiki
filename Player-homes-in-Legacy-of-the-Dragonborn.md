@@ -22,6 +22,21 @@ If you want the Safehouse right out of the gate, then you should choose the Reli
 If you take any other path through Alternate Start to set up your character, but you still plan to play Legacy of the Dragonborn, Auryen will give you access to the Safehouse as soon as you have 50 displays in the museum. He will do this by sending you a courier with a letter and a key, who will find you in the first city you enter after hitting the 50 display mark. (Note: if you're in Solitude when you reach 50 displays, the courier may not show. If he doesn't, go to any other city instead.)
 
 So if you go this route, you may wish to purchase Breezehome first or the land to start building Lakeview, just so you can have a starter home while you work on the museum.
+
+### Which followers you can have stay at the Safehouse
+
+Unfortunately, the Safehouse does not come with the functionality to let you have followers live there along with you. Some of the receipts you can buy to customize it _do_ have follower-themed furniture, but that is _not_ the same thing. (See the [Follower's Room A](https://legacy-of-the-dragonborn.fandom.com/wiki/Follower%27s_Room_A) and [Follower's Room B](https://legacy-of-the-dragonborn.fandom.com/wiki/Follower%27s_Room_B) pages on the LOTD wiki for more information about this.) As the LOTD wiki points out, you would need a follower framework like Nether's, or a mod like My Home is Your Home, to permit followers in general to live there.
+
+That said, some of Tuxborn's custom followers _do_ have their own functionality to let them live in places you specify. Here's what we know about how various followers handle this:
+
+| Follower | Behavior |
+| --- | --- |
+| Katana | Can be invited to stay |
+| Lucien | Does not have code to allow him to live there, but if you ask him to wait there, he'll do so indefinitely and will also sandbox around the place, so that's almost as good |
+| Megara | Can be invited to stay |
+| Remiel | Can be invited to stay, and even has lines about it |
+| Xelzaz | Can be invited to stay |
+
 </details>
 
 ## The Dev Aveza

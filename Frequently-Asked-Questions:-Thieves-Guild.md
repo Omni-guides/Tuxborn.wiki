@@ -13,10 +13,10 @@ Tuxborn is running the mod [Thieves Guild Requirements](https://www.nexusmods.co
 You need to fulfill three criteria before Brynjolf will make his pitch to you in Riften:
 
 * Your Sneak must be at least 50
-* You must still at least 250 items
+* You must steal at least 250 items
 * You must pick 25 pockets
 
-These are adjustable in the mod's MCM if you think these defaults are too strigent.
+These are adjustable in the mod's MCM if you think these defaults are too stringent.
 
 ## "What are the requirements for launching Dampened Spirits and Scoundrel's Folly?"
 

@@ -70,7 +70,7 @@ This information can be considered spoilers. But for players who'd like the help
 | Ravage Health | Calm | Cyrodilic Spadetail, Eye of Sabre Cat, Jazbay Grapes, Scathecraw, Silverside Perch, Skeever Tail |
 | Ravage Health | Fortify Unarmed | Gold Kanet |
 | Ravage Magicka | Silence | Frost Mirriam, Orange Dartwing, Lavender, Scathecraw, Spawn Ash, White Cap |
-| Ravage Stamina | Calm | Bone Meal, Jazbay Grapes, Scathecraw, Silverside Perch, Skeever Tail | 
+| Ravage Stamina | Calm | Bone Meal, Hypha Facia, Jazbay Grapes, Scathecraw, Silverside Perch, Skeever Tail | 
 | Ravage Stamina | Command | Bee, Berit's Ashes, Deathbell, Scathecraw, Spawn Ash, Thistle Branch |
 | **Resist Magic** | Fortify Armor Rating | TBD |
 | Slow | Burden | Bloodgrass, Large Antlers, River Betty, Salt, Trama Root |

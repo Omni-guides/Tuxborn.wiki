@@ -66,3 +66,18 @@ However, there are three things to be aware of when making Camping Supplies.
 Rains' Shelter is the superior choice for camping, with or without Survival Mode active. This is an item available via Legacy of the Dragonborn, and you don't even have to launch LOTD beforehand if you know where to look. 
 
 See [this section](https://github.com/Omni-guides/Tuxborn/wiki/Frequently-Asked-Questions:-Legacy-of-the-Dragonborn#rains-shelter) of the [[Frequently Asked Questions: Legacy of the Dragonborn]] page for details.
+
+## Food and hunger in Survival Mode
+
+Players familiar with vanilla Survival Mode will know that it has a Hunger mechanic, and that you need to eat food on a regular basis lest you get hit with an increasingly worse Stamina debuff.
+
+In our load order, this behavior has been altered by the combo of Starfrost and Gourmet. (See provided links to those mods' pages on Nexus, above.) Gourmet makes a lot of changes to food recipes, and brings in a greater variety of them, with a variety of useful buffs. Starfrost interacts with this, lessening the duration of the buffs provided by Gourmet foods. But you will not have an active penalty for _not_ eating. You will just miss out on the provided buffs
+
+If you want to take advantage of the Gourmet functionality, try to collect as many recipes as you can. Various merchants will sell them. And once you read them, you can make any of those items at a cooking fire or oven, as appropriate. Read up on the mod to get a sense of what buffs the various recipes can provide.
+
+If you don't want to bother to cook your own food but still want to take advantage of food buffs, some recommended other options for this include:
+
+* Get a Homecooked Meal. In Gourmet, this item will give you a different buff than it will in vanilla: it increases your Health, Magicka, and Stamina Regeneration by 50%. But as per vanilla, you can still only get one of these once per day. Options to get one are:
+    * Your spouse if you have one
+    * Millie in the LOTD museum will make you one on request as well
+* If you have [Xelzaz](https://www.nexusmods.com/skyrimspecialedition/mods/62893) as a follower, he can cook for you twice per day

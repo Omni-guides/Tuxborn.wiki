@@ -5,8 +5,10 @@ This page is a quick overview of what's known about recommended starting levels 
 | Content | Required starting level | Recommended starting level | Notes |
 | --- | --- | --- | --- |
 | Dawnguard | None | 15+ | It is up to the player as to when to launch Dawnguard. You won't get Durak looking for you to invite you to speak to Isran until level 10, but you _can_ start Dawnguard earlier if you wish. We suggest not starting it too quickly, though, just to give yourself time to level up enough to be able to fight vampires. |
+| Dragonborn | 25+ | 30+ | In our load order, you will not get the initial cultist attack that will launch Dragonborn until you're level 25 and enter any town. You can start Dragonborn at that point if you wish. The UESP suggests level 30, though. |
 | Main quest | None | 8-10 | We suggest kicking off the main quest somewhere in the 8-10 level range, to make sure you're able to kill Mirmulnir at the watchtower. Adjust this down if you have multiple followers, or adjust up if you're playing on higher difficulty levels. |
 
+## Mod content
 
 | Mod | Required starting level | Recommended starting level | Notes |
 | --- | --- | --- | --- |

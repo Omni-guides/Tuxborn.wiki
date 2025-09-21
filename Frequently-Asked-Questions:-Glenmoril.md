@@ -316,6 +316,11 @@ General notes:
 3. Item cannot be disenchanted.
 4. ESO players know who this is: [the leader of the Aldmeri Dominion](https://en.uesp.net/wiki/Lore:Ayrenn) in the Second Era, as portrayed on ESO.
 
+#### Improving pistols
+
+Pistols cannot be improved at a grindstone, as most weapons in Skyrim can. However, certain pistols can be improved at a forge, if you have one of them in your inventory as well as any other required materials. So far, this is confirmed to work for Witch Hunter Pistols, which can be improved a total of four times at a forge to increase how much damage they do.
+
+We'll update this note appropriately as this is confirmed for other pistol types.
 </details>
 
 ### Two-handed weapons
@@ -420,6 +425,9 @@ General notes:
 2. Probable reference to [Jills](https://en.uesp.net/wiki/Lore:Bestiary_J#Jill) in Elder Scrolls lore.
 3. Cannot be disenchanted.
 
+#### Improving rifles
+
+Unlike the one-handed pistols, rifles from Glenmoril _can_ be improved at a grindstone as long as you have appropriate materials.
 </details>
 
 ### Ammo

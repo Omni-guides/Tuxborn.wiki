@@ -31,6 +31,7 @@ In this section, we're covering most of the larger mods in our load order, with 
 | Beyond Reach | 25 | 25+ | No known level suggestions at this time. |
 | Forgotten City | 25 | 30+ | Forgotten City's story wants you to run this alone, and we recommend this even if you have followers that can auto-port to catch up with you. Depending on what level of difficulty you're running, we suggest 30+. |
 | Gravewind | 25+ | 30+ | Do not, repeat, DO NOT start this mod unless you are equipped to run it in its entirety. You'll be stuck in the mod space until you finish it. So gear up and plan accordingly. | 
+| Warden of the Coast | 25+ | 25+ | The mod page on Nexus says it's balanced for levels between 5-50, so you should be fine starting this at any point after level 25. |
 
 ## Mods considered end game content
 

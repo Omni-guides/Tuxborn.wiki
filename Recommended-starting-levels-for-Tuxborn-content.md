@@ -29,6 +29,7 @@ In this section, we're covering most of the larger mods in our load order, with 
 | Wheels of Lull | 20 | 20 | This mod has leveled requirements for the various stages of its main quest, so you could launch it but then do other things in between running its quest stages if you so wish. See [[Frequently Asked Questions: Wheels of Lull]] for more details on the level requirements for the quest stages. |
 | Beyond Reach | 25 | 25+ | No known level suggestions at this time. |
 | Forgotten City | 25 | 30+ | Forgotten City's story wants you to run this alone, and we recommend this even if you have followers that can auto-port to catch up with you. Depending on what level of difficulty you're running, we suggest 30+. |
+| Gravewind | 25+ | 30+ | Do not, repeat, DO NOT start this mod unless you are equipped to run it in its entirety. You'll be stuck in the mod space until you finish it. So gear up and plan accordingly. | 
 
 ## Mods considered end game content
 

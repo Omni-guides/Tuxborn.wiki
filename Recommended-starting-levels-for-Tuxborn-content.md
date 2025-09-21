@@ -16,10 +16,12 @@ The Anniversary Edition of Skyrim brings in a bunch of extra quests. But the Reb
 
 | Mod | Required starting level | Recommended starting level | Notes |
 | --- | --- | --- | --- |
+| Beyond Reach | 25 | 25+ | No known level suggestions at this time. |
 | Carved Brink | None | 15-20 | May be challenging for players under level 10, unless you have a squad of followers. Aim for 15-20 if you're running solo or with only one follower. |
 | Clockwork | 5 | 15+ | Clockwork auto-starts at 5, but we recommend 15 or above, to give yourself time to get Journeyman Smithing unlocked (you'll want that for plot purposes), and to gear up appropriately to handle hostiles on your own, since Clockwork's narrative wants you to run it alone. |
 | Forgotten City | 25 | 30+ | Forgotten City's story wants you to run this alone, and we recommend this even if you have followers that can auto-port to catch up with you. Depending on what level of difficulty you're running, we suggest 30+. |
 | Glenmoril | 30 | After Vigilant | Glenmoril will auto-start at level 30. You may wish to hold off on starting it, though, until after you run Vigilant, as that is the recommended narrative order. |
+| Helgen Reborn | 20 | 20+ | Helgen Reborn is a multi-stage quest line, so no reason to avoid kicking it off when you have the chance. You can work your way through its content all across your playthrough. |
 | Legacy of the Dragonborn | None | ASAP | LOTD has no level requirement, and can be started immediately if you take the Relic Hunter start for your character. It also provides multiple other ways to start it quickly. See [[Quests in Legacy of the Dragonborn]] for details. We do recommend starting it ASAP just to let you start filling the museum displays, and also to get you to the point of being able to run its various quests. |
 | Moonpath to Elsweyr | 18 | 18+ | Moonpath's main interest is getting you the Dev Aveza. So if you want the airship, it's best to run this as soon as you can. |
 | Project AHO | 15 | 25+ | There are large mobs of Dwemer automatons you'll fight later in this mod's plot, as well as crunchy boss-tier automatons. So better to be level 25+ on this. |

@@ -14,6 +14,8 @@ All tables are sorted by required starting level, and then alphabetically after 
 
 The Anniversary Edition of Skyrim brings in a bunch of extra quests. But the Rebalancing Anniversary Edition mod we're running adjusts a lot of the level requirements for AE content, with the intent of making it a lot more balanced. You can see what the requirements are set to in RAE's MCM in your game. We recommend sticking to those settings, especially for the higher-tier plotline The Cause.
 
+Also, the Goldenhills Plantation plot is separately impacted, by the CC Farming mod. You must be at least level 15 to start it, and additionally, speak to the innkeeper in either Whiterun or Rorikstead. See [[How to start various quests in Tuxborn]] for more details.
+
 ## Mod content
 
 In this section, we're covering most of the larger mods in our load order, with the exception of those that are considered end game content. (See next section for those.)

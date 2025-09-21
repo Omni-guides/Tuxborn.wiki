@@ -4,9 +4,9 @@ This page is a quick overview of what's known about recommended starting levels 
 
 | Content | Required starting level | Recommended starting level | Notes |
 | --- | --- | --- | --- |
+| Main quest | None | 8-10 | We suggest kicking off the main quest somewhere in the 8-10 level range, to make sure you're able to kill Mirmulnir at the watchtower. Adjust this down if you have multiple followers, or adjust up if you're playing on higher difficulty levels. |
 | Dawnguard | None | 15+ | It is up to the player as to when to launch Dawnguard. You won't get Durak looking for you to invite you to speak to Isran until level 10, but you _can_ start Dawnguard earlier if you wish. We suggest not starting it too quickly, though, just to give yourself time to level up enough to be able to fight vampires. |
 | Dragonborn | 25+ | 30+ | In our load order, you will not get the initial cultist attack that will launch Dragonborn until you're level 25 and enter any town. You can start Dragonborn at that point if you wish. The UESP suggests level 30, though. |
-| Main quest | None | 8-10 | We suggest kicking off the main quest somewhere in the 8-10 level range, to make sure you're able to kill Mirmulnir at the watchtower. Adjust this down if you have multiple followers, or adjust up if you're playing on higher difficulty levels. |
 
 ## Anniversary Edition content
 
@@ -16,16 +16,15 @@ The Anniversary Edition of Skyrim brings in a bunch of extra quests. But the Reb
 
 | Mod | Required starting level | Recommended starting level | Notes |
 | --- | --- | --- | --- |
-| Beyond Reach | 25 | 25+ | No known level suggestions at this time. |
-| Carved Brink | None | 15-20 | May be challenging for players under level 10, unless you have a squad of followers. Aim for 15-20 if you're running solo or with only one follower. |
-| Clockwork | 5 | 15+ | Clockwork auto-starts at 5, but we recommend 15 or above, to give yourself time to get Journeyman Smithing unlocked (you'll want that for plot purposes), and to gear up appropriately to handle hostiles on your own, since Clockwork's narrative wants you to run it alone. |
-| Forgotten City | 25 | 30+ | Forgotten City's story wants you to run this alone, and we recommend this even if you have followers that can auto-port to catch up with you. Depending on what level of difficulty you're running, we suggest 30+. |
-| Glenmoril | 30 | After Vigilant | Glenmoril will auto-start at level 30. You may wish to hold off on starting it, though, until after you run Vigilant, as that is the recommended narrative order. |
-| Helgen Reborn | 20 | 20+ | Helgen Reborn is a multi-stage quest line, so no reason to avoid kicking it off when you have the chance. You can work your way through its content all across your playthrough. |
 | Legacy of the Dragonborn | None | ASAP | LOTD has no level requirement, and can be started immediately if you take the Relic Hunter start for your character. It also provides multiple other ways to start it quickly. See [[Quests in Legacy of the Dragonborn]] for details. We do recommend starting it ASAP just to let you start filling the museum displays, and also to get you to the point of being able to run its various quests. |
-| Moonpath to Elsweyr | 18 | 18+ | Moonpath's main interest is getting you the Dev Aveza. So if you want the airship, it's best to run this as soon as you can. |
+| Carved Brink | None | 15-20 | May be challenging for players under level 10, unless you have a squad of followers. Aim for 15-20 if you're running solo or with only one follower. |
+| Wyrmstooth | 10 | 25+ | Requires you to have run The Way of the Voice before it will start. We recommend level 25 or above just because Wyrmstooth's main quest will involve large mobs of hostiles. You'll have four extra followers to offset that, as well as what other followers you might be running anyway, so you may or may not want to adjust when you start depending on your follower count and what gear you have. || Clockwork | 5 | 15+ | Clockwork auto-starts at 5, but we recommend 15 or above, to give yourself time to get Journeyman Smithing unlocked (you'll want that for plot purposes), and to gear up appropriately to handle hostiles on your own, since Clockwork's narrative wants you to run it alone. |
 | Project AHO | 15 | 25+ | There are large mobs of Dwemer automatons you'll fight later in this mod's plot, as well as crunchy boss-tier automatons. So better to be level 25+ on this. |
-| Unslaad | 40 | After Vigilant and Glenmoril | Like Vigilant and Glenmoril, this is considered end game content, so later in your playthrough is best. |
-| Vigilant | 25 | 45+ | First couple of quests in Vigilant are okay at 25+, but the mod as a whole is considered end game content. So suggest holding off on this until after you run the main quest, Dawnguard, and Dragonborn. |
+| Moonpath to Elsweyr | 18 | 18+ | Moonpath's main interest is getting you the Dev Aveza. So if you want the airship, it's best to run this as soon as you can. |
+| Helgen Reborn | 20 | 20+ | Helgen Reborn is a multi-stage quest line, so no reason to avoid kicking it off when you have the chance. You can work your way through its content all across your playthrough. |
 | Wheels of Lull | 20 | 20 | This mod has leveled requirements for the various stages of its main quest, so you could launch it but then do other things in between running its quest stages if you so wish. See [[Frequently Asked Questions: Wheels of Lull]] for more details on the level requirements for the quest stages. |
-| Wyrmstooth | 10 | 25+ | Requires you to have run The Way of the Voice before it will start. We recommend level 25 or above just because Wyrmstooth's main quest will involve large mobs of hostiles. You'll have four extra followers to offset that, as well as what other followers you might be running anyway, so you may or may not want to adjust when you start depending on your follower count and what gear you have. |
+| Beyond Reach | 25 | 25+ | No known level suggestions at this time. |
+| Forgotten City | 25 | 30+ | Forgotten City's story wants you to run this alone, and we recommend this even if you have followers that can auto-port to catch up with you. Depending on what level of difficulty you're running, we suggest 30+. |
+| Vigilant | 25 | 45+ | First couple of quests in Vigilant are okay at 25+, but the mod as a whole is considered end game content. So suggest holding off on this until after you run the main quest, Dawnguard, and Dragonborn. |
+| Glenmoril | 30 | After Vigilant | Glenmoril will auto-start at level 30. You may wish to hold off on starting it, though, until after you run Vigilant, as that is the recommended narrative order. |
+| Unslaad | 40 | After Vigilant and Glenmoril | Like Vigilant and Glenmoril, this is considered end game content, so later in your playthrough is best. |

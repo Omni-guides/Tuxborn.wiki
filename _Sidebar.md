@@ -23,6 +23,7 @@
 * [[Mod player homes available in Tuxborn]]
 * [[Mods that impact vanilla Skyrim quests]]
 * [[Spells available in Tuxborn]]
+* [[Recommended starting levels for Tuxborn content]]
 * [[Starting recommendations for character generation]]
 * [[Survival mode]]
 * [[Vanilla player homes available in Tuxborn]]

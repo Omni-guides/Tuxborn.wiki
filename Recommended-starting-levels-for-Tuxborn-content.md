@@ -1,4 +1,4 @@
-This page is a quick overview of what's known about recommended starting levels for various quest mods in the Tuxborn load order. This information is also available on the specific pages for those quest mods that we have available so far on this wiki. But we're providing it here as well for convenience and quick lookup purposes, to help players plan their playthroughs.
+This page is a quick overview of what's known about recommended starting levels for various quests in the Tuxborn load order. We'll cover base game and AE content here, as well as DLC-sized mods.
 
 ## Skyrim base game content 
 
@@ -7,6 +7,10 @@ This page is a quick overview of what's known about recommended starting levels 
 | Dawnguard | None | 15+ | It is up to the player as to when to launch Dawnguard. You won't get Durak looking for you to invite you to speak to Isran until level 10, but you _can_ start Dawnguard earlier if you wish. We suggest not starting it too quickly, though, just to give yourself time to level up enough to be able to fight vampires. |
 | Dragonborn | 25+ | 30+ | In our load order, you will not get the initial cultist attack that will launch Dragonborn until you're level 25 and enter any town. You can start Dragonborn at that point if you wish. The UESP suggests level 30, though. |
 | Main quest | None | 8-10 | We suggest kicking off the main quest somewhere in the 8-10 level range, to make sure you're able to kill Mirmulnir at the watchtower. Adjust this down if you have multiple followers, or adjust up if you're playing on higher difficulty levels. |
+
+## Anniversary Edition content
+
+The Anniversary Edition of Skyrim brings in a bunch of extra quests. But the Rebalancing Anniversary Edition mod we're running adjusts a lot of the level requirements for AE content, with the intent of making it a lot more balanced. You can see what the requirements are set to in RAE's MCM in your game. We recommend sticking to those settings, especially for the higher-tier plotline The Cause.
 
 ## Mod content
 

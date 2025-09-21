@@ -1,5 +1,7 @@
 This page is a quick overview of what's known about recommended starting levels for various quests in the Tuxborn load order. We'll cover base game and AE content here, as well as DLC-sized mods.
 
+All tables are sorted by required starting level, and then alphabetically after that.
+
 ## Skyrim base game content 
 
 | Content | Required starting level | Recommended starting level | Notes |
@@ -14,6 +16,8 @@ The Anniversary Edition of Skyrim brings in a bunch of extra quests. But the Reb
 
 ## Mod content
 
+In this section, we're covering most of the larger mods in our load order, with the exception of those that are considered end game content. (See next section for those.)
+
 | Mod | Required starting level | Recommended starting level | Notes |
 | --- | --- | --- | --- |
 | Legacy of the Dragonborn | None | ASAP | LOTD has no level requirement, and can be started immediately if you take the Relic Hunter start for your character. It also provides multiple other ways to start it quickly. See [[Quests in Legacy of the Dragonborn]] for details. We do recommend starting it ASAP just to let you start filling the museum displays, and also to get you to the point of being able to run its various quests. |
@@ -25,6 +29,13 @@ The Anniversary Edition of Skyrim brings in a bunch of extra quests. But the Reb
 | Wheels of Lull | 20 | 20 | This mod has leveled requirements for the various stages of its main quest, so you could launch it but then do other things in between running its quest stages if you so wish. See [[Frequently Asked Questions: Wheels of Lull]] for more details on the level requirements for the quest stages. |
 | Beyond Reach | 25 | 25+ | No known level suggestions at this time. |
 | Forgotten City | 25 | 30+ | Forgotten City's story wants you to run this alone, and we recommend this even if you have followers that can auto-port to catch up with you. Depending on what level of difficulty you're running, we suggest 30+. |
-| Vigilant | 25 | 45+ | First couple of quests in Vigilant are okay at 25+, but the mod as a whole is considered end game content. So suggest holding off on this until after you run the main quest, Dawnguard, and Dragonborn. |
+
+## Mods considered end game content
+
+The Vicn trilogy is called out here in a separate section. Our load order does not have end game level requirements for these mods, you can start them as early as the listed required levels here. However, common wisdom in the Skyrim modding community is that these are considered end game content. So we suggest holding off on these until after you run the main quest, Dawnguard, and Dragonborn. Some players even plan these mods as the last things to do in a playthrough.
+
+| Mod | Required starting level | Recommended starting level | Notes |
+| --- | --- | --- | --- |
+| Vigilant | 25 | 45+ | First couple of quests in Vigilant are okay at 25+, but the first boss you encounter will be very challenging at that level, so we recommend 45+. Ideally, 50+. |
 | Glenmoril | 30 | After Vigilant | Glenmoril will auto-start at level 30. You may wish to hold off on starting it, though, until after you run Vigilant, as that is the recommended narrative order. |
 | Unslaad | 40 | After Vigilant and Glenmoril | Like Vigilant and Glenmoril, this is considered end game content, so later in your playthrough is best. |

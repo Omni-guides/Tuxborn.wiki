@@ -48,6 +48,7 @@ These pages cover some topics of interest for once your playthrough has started.
 * [[Means of teleportation in Tuxborn]]
 * [[Mod player homes available in Tuxborn]]
 * [[Mods that impact vanilla Skyrim quests]]
+* [[Recommended starting levels for Tuxborn content]]
 * [[Spells available in Tuxborn]]
 * [[Starting recommendations for character generation]]
 * [[Survival mode]]

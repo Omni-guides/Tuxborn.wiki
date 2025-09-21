@@ -39,6 +39,7 @@ In this section, we're covering most of the larger mods in our load order, with 
 | Forgotten City | 25 | 30+ | Forgotten City's story wants you to run this alone, and we recommend this even if you have followers that can auto-port to catch up with you. You should probably dismiss any custom followers you have prior to starting this, or at least tell them to wait somewhere. Depending on what level of difficulty you're running, we suggest 30+. |
 | Gravewind | 25+ | 30+ | Do not, repeat, DO NOT start this mod unless you are equipped to run it in its entirety. You'll be stuck in the mod space until you finish it. So gear up and plan accordingly. Custom followers will port in with you, but there's a part of this mod where they will get stuck, so you may not want to bring in any followers unless you have a guaranteed means to summon them to you once they get stuck. | 
 | Warden of the Coast | 25+ | 25+ | The mod page on Nexus says it's balanced for levels between 5-50, so you should be fine starting this at any point after level 25. Mod creator recommends you _not_ bring followers, since its storyline will give you followers as it plays out. |
+| Depths of the Reach | 30 | 30+ | Mod page for this on Nexus says required starting level is 30. Recommend maybe aiming for 35-40, as the final boss may be a bit crunchy until you get to that point, unless you have a large follower squad or _very_ good gear. |
 
 ## Mods considered end game content
 

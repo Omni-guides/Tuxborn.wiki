@@ -1,0 +1,9 @@
+This page is a quick overview of what's known about recommended starting levels for various quest mods in the Tuxborn load order. This information is also available on the specific pages for those quest mods that we have available so far on this wiki. But we're providing it here as well for convenience and quick lookup purposes, to help players plan their playthroughs.
+
+| Mod | Required starting level | Recommended starting level | Notes |
+| --- | --- | --- | --- |
+| Carved Brink | None | 15-20 | May be challenging for players under level 10, unless you have a squad of followers. Aim for 15-20 if you're running solo or with only one follower. |
+| Legacy of the Dragonborn | None | ASAP | LOTD has no level requirement, and can be started immediately if you take the Relic Hunter start for your character. It also provides multiple other ways to start it quickly. See [[Quests in Legacy of the Dragonborn]] for details. We do recommend starting it ASAP just to let you start filling the museum displays, and also to get you to the point of being able to run its various quests. |
+| Main quest | None | 8-10 | We suggest kicking off the main quest somewhere in the 8-10 level range, to make sure you're able to kill Mirmulnir at the watchtower. Adjust this down if you have multiple followers, or adjust up if you're playing on higher difficulty levels. |
+| Moonpath to Elsweyr | 18 | 18+ | Moonpath's main interest is getting you the Dev Aveza. So if you want the airship, it's best to run this as soon as you can. |
+| Project AHO | 15 | 25+ | There are large mobs of Dwemer automatons you'll fight later in this mod's plot, as well as crunchy boss-tier automatons. So better to be level 25+ on this. |

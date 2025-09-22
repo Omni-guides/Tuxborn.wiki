@@ -114,6 +114,15 @@ There are a few reasons to run the College just because of Legacy of the Dragonb
 2. The Gauldur amulet, which you cannot finish without clearing Saarthal, is also a displayable artifact
 3. Finishing the College questline and assembling the Gauldur amulet are two of the three requirements to build outposts for your Explorers Society in LOTD
 
+### Other content that requires you to get access to the College
+
+Aside from the main quest, the Forbidden Legend quest, and Legacy of the Dragonborn, the following content in Tuxborn will also expect you to access the College to finish it:
+
+* [Creature of Legend](https://en.uesp.net/wiki/Skyrim:Creature_of_Legend), the AE quest that lets you tame a Unicorn
+* [Forgotten Vale Books Quest](https://en.uesp.net/wiki/Skyrim:Forgotten_Vale_Books_Quest), the side quest you can run as part of Dawnguard
+* [No Stone Unturned](https://en.uesp.net/wiki/Skyrim:No_Stone_Unturned), the quest to gather all 24 of the Stones of Barenziah (one of them is in the Arch-Mage's quarters, unless you use the Thieves Guild Requirements MCM to randomize their locations)
+* [Swift As an Arrow](https://en.uesp.net/wiki/Skyrim:Swift_as_an_Arrow), the AE quest that lets you learn how to craft Telekinesis Arrows
+
 ## "What displayable LOTD artifacts are involved with the College of Winterhold?"
 
 There are quite a few, some of which you'll get as part of the main College questline, some of which are from side quests, and some of which are things you can discover in parallel with running College content:
@@ -132,6 +141,7 @@ There are quite a few, some of which you'll get as part of the main College ques
 * [Savos Aren's Amulet](https://legacy-of-the-dragonborn.fandom.com/wiki/Savos_Aren%27s_Amulet)
 * [Shalidor's Stone](https://legacy-of-the-dragonborn.fandom.com/wiki/Shalidor%27s_Stone) (not directly involved with the College, but findable if you run Shalidor's Maze in Labyrinthian)
 * [Sigil Stone](https://legacy-of-the-dragonborn.fandom.com/wiki/Sigil_Stone) (from Phinis' Conjuration Ritual spell quest)
+* [Spell Tome: Telekinesis Arrows](https://legacy-of-the-dragonborn.fandom.com/wiki/Spell_Tome:_Telekinesis_Arrows) (not directly related to the College, but only available in the Arcaeneum, so you have to access the college to get it)
 * [Staff of Magnus](https://legacy-of-the-dragonborn.fandom.com/wiki/Staff_of_Magnus)
 * [Tolfdir's Alembic](https://legacy-of-the-dragonborn.fandom.com/wiki/Tolfdir%27s_Alembic) (from Tolfdir's side quest for that)
 * [Torc of Labyrinthian](https://legacy-of-the-dragonborn.fandom.com/wiki/Torc_of_Labyrinthian)

@@ -153,8 +153,11 @@ Not really. We are running [Spaghetti's Faction Halls - College of Winterhold](h
 There are several, some of which you'll get as part of the main college questline, some of which are things you can discover separately:
 
 * All three books you get from the Caller when you run Fellglow Keep: [Fragment: On Artaeum](https://legacy-of-the-dragonborn.fandom.com/wiki/Fragment:_On_Artaeum), [Night of Tears](https://legacy-of-the-dragonborn.fandom.com/wiki/Night_of_Tears), and [The Last King of the Ayleids](https://legacy-of-the-dragonborn.fandom.com/wiki/Last_King_of_the_Ayleids)
+* All items carried by the dragon priest Morokei in Labyrinthian: [Morokei](https://legacy-of-the-dragonborn.fandom.com/wiki/Morokei) (the mask), [Morokei's Robes](https://legacy-of-the-dragonborn.fandom.com/wiki/Morokei's_Robes), [Morokei's Gloves](https://legacy-of-the-dragonborn.fandom.com/wiki/Morokei's_Gloves), and [Morokei's Greaves](https://legacy-of-the-dragonborn.fandom.com/wiki/Morokei%27s_Greaves)
 * The [Focusing Crystal](https://legacy-of-the-dragonborn.fandom.com/wiki/Focusing_Crystal) you find at the end of running Mzulft
+* [Mage's Circlet](https://legacy-of-the-dragonborn.fandom.com/wiki/Mage's_Circlet)
 * [Saarthal Amulet](https://legacy-of-the-dragonborn.fandom.com/wiki/Saarthal_Amulet)
+* [Savos Aren's Amulet](https://legacy-of-the-dragonborn.fandom.com/wiki/Savos_Aren%27s_Amulet)
 * [Shalidor's Stone](https://legacy-of-the-dragonborn.fandom.com/wiki/Shalidor%27s_Stone)
 * [Staff of Magnus](https://legacy-of-the-dragonborn.fandom.com/wiki/Staff_of_Magnus)
 * [Arch-Mage's Robes](https://legacy-of-the-dragonborn.fandom.com/wiki/Archmage%27s_Robes)

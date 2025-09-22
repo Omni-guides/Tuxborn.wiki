@@ -139,3 +139,7 @@ The college does not, however, have any known new followers in Tuxborn's load or
 ## "Does Tuxborn add any new player home space to the College of Winterhold?"
 
 Yes, the Arcane Grotto. See [[Mod player homes available in Tuxborn]] for details.
+
+## "What other mods impact College of Winterhold content?"
+
+These are summarized on the Factions section of the [[Mods that impact vanilla Skyrim content]] page.

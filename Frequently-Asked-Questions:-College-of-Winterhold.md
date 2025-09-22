@@ -1,14 +1,14 @@
 This page is an overview of what changes Tuxborn makes to the College of Winterhold.
 
-## Change to the beginning of the College questline
+## "What changes does Tuxborn make to the College of Winterhold questline?"
 
 Tuxborn's load order still expects you to talk to Faralda on the bridge up to the college, to gain permission to enter and join as an apprentice. Play through that as you would in vanilla, up through Mirabelle giving you the tour and then taking you to Tolfdir's class on wards. Finish that class.
 
-At that point, the mod [College of Winterhold - Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/66666) begins. This mod will require you to finish seven basic lessons with trainers around the college before you'll progress to the dig at Saarthal, and the rest of the College plot. See next section.
+At that point, the mod [College of Winterhold - Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/66666) begins. This mod will require you to finish seven basic lessons with trainers around the college before you'll progress to the dig at Saarthal, and the rest of the College plot. (See next section for more on this.) After that point, the College questline proceeds as in vanilla Skyrim.
 
-## More about the quest expansion mod
+## "How does the quest expansion mod work?"
 
-In addition to the five usual spell trainers at the college, you'll also need to speak to Sergius (the trainer for Enchanting), and Urag (the keeper of the Arcaeneum). All seven will have a short quest for you to fulfill.
+Once you have the initial lesson with Tolfdir, you'll need to speak to him to arrange further lessons. In addition to the five usual spell trainers at the college, you'll also need to speak to Sergius (the trainer for Enchanting), and Urag (the keeper of the Arcaeneum). All seven will have a short quest for you to fulfill. Tolfdir will start you off first with teaching you the Waterbreathing spell if you don't know it already, and asking you to find and speak to Arniel Gane.
 
 Each of these quests can be skipped with the provided dialogue option with the NPCs, and you may wish to do that route if you're already familiar with this mod and don't want to play through the lessons again.
 
@@ -16,7 +16,7 @@ However, if you _do_ play through them, be advised that some of the quests are a
 
 ### Alteration quest
 
-This one will require you to go find Arniel Gane and offer him your help. He'll lead you out just north of the college, and ask you to go diving to recover a gem he's looking for, in a sunken chest.
+As noted above, this one will require you to go find Arniel Gane and offer him your help. He'll lead you out just north of the college, and ask you to go diving to recover a gem he's looking for, in a sunken chest.
 
 Some important things about this:
 

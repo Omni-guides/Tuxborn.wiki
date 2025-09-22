@@ -142,7 +142,10 @@ Yes, the Arcane Grotto. See [[Mod player homes available in Tuxborn]] for detail
 
 ## "What other mods impact College of Winterhold quest content?"
 
-These are summarized on the Factions section of the [[Mods that impact vanilla Skyrim quests]] page.
+There are two you'll want to know about:
+
+1. [Finding Velehk Sain](https://www.nexusmods.com/skyrimspecialedition/mods/19815) overhauls the side quest where you need to acquire four rings to place onto the mysterious gauntlet in the Midden. It ties that quest in with the missing apprentices you hear about from Phinis, and as part of that, moves the four rings out of the Arcaeneum and places them at the four unmarked sites where the missing apprentices died.
+2. [The Tools of Kagrenac](https://www.nexusmods.com/skyrimspecialedition/mods/14168) impacts the side quest [Arniel's Endeavor](https://en.uesp.net/wiki/Skyrim:Arniel%27s_Endeavor). You'll still need to run that quest, but the final forms of Sunder, Keening, and Wraithguard will be achieved by running The Tools of Kagrenac.
 
 ## "Does Tuxborn alter the overall layout of the college?"
 
@@ -157,6 +160,7 @@ There are several, some of which you'll get as part of the main college questlin
 * All items carried by the dragon priest Morokei in Labyrinthian: [Morokei](https://legacy-of-the-dragonborn.fandom.com/wiki/Morokei) (the mask), [Morokei's Robes](https://legacy-of-the-dragonborn.fandom.com/wiki/Morokei's_Robes), [Morokei's Gloves](https://legacy-of-the-dragonborn.fandom.com/wiki/Morokei's_Gloves), and [Morokei's Greaves](https://legacy-of-the-dragonborn.fandom.com/wiki/Morokei%27s_Greaves)<sup>2</sup>
 * [Arch-Mage's Robes](https://legacy-of-the-dragonborn.fandom.com/wiki/Archmage%27s_Robes)
 * The [Focusing Crystal](https://legacy-of-the-dragonborn.fandom.com/wiki/Focusing_Crystal) you find at the end of running Mzulft
+* [Keening](https://legacy-of-the-dragonborn.fandom.com/wiki/Keening_(Tools_of_Kagrenac))
 * [Korthor](https://legacy-of-the-dragonborn.fandom.com/wiki/Korthor), a dragon priest mask you can find on the college grounds
 * [Mage's Circlet](https://legacy-of-the-dragonborn.fandom.com/wiki/Mage's_Circlet)
 * [Saarthal Amulet](https://legacy-of-the-dragonborn.fandom.com/wiki/Saarthal_Amulet)

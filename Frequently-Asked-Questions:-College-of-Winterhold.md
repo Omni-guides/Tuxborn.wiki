@@ -164,14 +164,16 @@ The Anniversary Edition brings in several options for robes for you to consider:
 * [Fishing](https://en.uesp.net/wiki/Skyrim:Fishing) (includes some Vagrant robes, hoods, and boots, both in unenchanted and enchanted forms, in a black and gold color scheme)
 * [Necromantic Grimoire](https://en.uesp.net/wiki/Skyrim:Necromantic_Grimoire) (includes several types of necromancer robes)
 
-And these mods are known to have robes available:
+And these mods are known to have robes (or robe-like Light Armor) available:
 
 * [Beyond Skyrim: Bruma](https://en.uesp.net/wiki/Beyond_Skyrim:Cyrodiil/Clothing) (Nibenese mage attire)
 * Carved Brink has the Ancient Falmer gear that looks like robes, see [[Frequently Asked Questions: Carved Brink]] for more info<sup>3</sup>
 * Glenmoril has a number of clothing items that might be of interest as alternates to mage robes, see [[Frequently Asked Questions: Glenmoril]] for more info
-* Project AHO and its [Ancient Dwemer Robe](https://legacy-of-the-dragonborn.fandom.com/wiki/Ancient_Dwemer_Robe)
+* Project AHO and its [Ancient Dwemer Robe](https://legacy-of-the-dragonborn.fandom.com/wiki/Ancient_Dwemer_Robe), or its [Telvanni Hybrid Armor](https://legacy-of-the-dragonborn.fandom.com/wiki/Telvanni_Hybrid_Armor)<sup>3</sup>
 * Legacy of the Dragonborn's [Visage of the Dragonborn](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Visage_of_the_Dragonborn_(SSE)) set can come in robe form for mages
 * Wheels of Lull has Chronographer gear that looks like robes, see [[Frequently Asked Questions: Wheels of Lull]] for more info<sup>3</sup>
+
+Lastly, we note that if you like the look of Telvanni robes, these are a bit more common in our load order than they are in vanilla Skyrim. If you meet a mage wearing these robes in combat, you may be able to acquire them as loot. They may also spawn as random chest loot.
 
 ## "Are there custom staves available for mages in Tuxborn?"
 

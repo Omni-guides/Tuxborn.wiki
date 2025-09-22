@@ -153,6 +153,7 @@ Not really. We are running [Spaghetti's Faction Halls - College of Winterhold](h
 There are several, some of which you'll get as part of the main college questline, some of which are things you can discover separately:
 
 * All three books you get from the Caller when you run Fellglow Keep: [Fragment: On Artaeum](https://legacy-of-the-dragonborn.fandom.com/wiki/Fragment:_On_Artaeum), [Night of Tears](https://legacy-of-the-dragonborn.fandom.com/wiki/Night_of_Tears), and [The Last King of the Ayleids](https://legacy-of-the-dragonborn.fandom.com/wiki/Last_King_of_the_Ayleids)
+* The [Focusing Crystal](https://legacy-of-the-dragonborn.fandom.com/wiki/Focusing_Crystal) you find at the end of running Mzulft
 * [Saarthal Amulet](https://legacy-of-the-dragonborn.fandom.com/wiki/Saarthal_Amulet)
 * [Shalidor's Stone](https://legacy-of-the-dragonborn.fandom.com/wiki/Shalidor%27s_Stone)
 * [Staff of Magnus](https://legacy-of-the-dragonborn.fandom.com/wiki/Staff_of_Magnus)

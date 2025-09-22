@@ -94,7 +94,7 @@ This one is super easy. Urag will give you a book and then quiz you on it. All o
 
 If you have trouble reading the actual book in your inventory (for example if you are playing on a handheld and it's hard for you to read), you can find the full text of the book on the UESP at the [Olaf and the Dragon page](https://en.uesp.net/wiki/Skyrim:Olaf_and_the_Dragon).
 
-## "I don't actually want to play my character as a mage. Do I _have_ to join the College of Winterhold?"
+## "I don't want to play my character as a mage. Do I _have_ to join the College of Winterhold?"
 
 Joining the College of Winterhold is a vanilla Skyrim requirement. You _do_ have to get access to the college to fulfill the part of the main quest where you have to find the Elder Scroll, and you can't get into the college without joining it.
 
@@ -110,7 +110,7 @@ You could also just do the bare minimum of action at the college, but keep in mi
 
 Likewise, Tuxborn does not have anything in its load order to let you bail on being Arch-Mage, and we have no plans to add such a mod. So yes, you'll need to accept that position. If you're not trying to play a mage, as suggested above, we recommend RPing that this ties into your position as Thane of Winterhold, and just generally defending the place as Dragonborn.
 
-## "I definitely want to play a mage, so does Tuxborn add any custom spells to the game?"
+## "I _do_ want to play a mage, so does Tuxborn add any custom spells to the game?"
 
 Yes, a bunch. See the [[Spells available in Tuxborn]] page for details.
 

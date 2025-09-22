@@ -156,6 +156,21 @@ Likewise, Tuxborn does not have anything in its load order to let you bail on be
 
 Yes, a bunch. See the [[Spells available in Tuxborn]] page for details.
 
+## "Are there custom robes available for mages in Tuxborn?"
+
+The Anniversary Edition brings in several options for robes for you to consider:
+
+* [Arcane Accessories](https://en.uesp.net/wiki/Skyrim:Arcane_Accessories)
+* [Fishing](https://en.uesp.net/wiki/Skyrim:Fishing) (includes some Vagrant robes, hoods, and boots, both in unenchanted and enchanted forms, in a black and gold color scheme)
+* [Necromantic Grimoire](https://en.uesp.net/wiki/Skyrim:Necromantic_Grimoire) (includes several types of necromancer robes)
+
+And these mods are known to have robes available:
+
+* [Beyond Skyrim: Bruma](https://en.uesp.net/wiki/Beyond_Skyrim:Cyrodiil/Clothing) (Nibenese mage attire)
+* Glenmoril has a number of clothing items that might be of interest as alternates to mage robes, see [[Frequently Asked Questions: Glenmoril]] for more info
+* Project AHO and its [Ancient Dwemer Robe](https://legacy-of-the-dragonborn.fandom.com/wiki/Ancient_Dwemer_Robe)
+* Legacy of the Dragonborn's [Visage of the Dragonborn](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Visage_of_the_Dragonborn_(SSE)) set can come in robe form for mages
+
 ## "Are there custom staves available for mages in Tuxborn?"
 
 There are five different Creations included in the Anniversary Edition that may be of interest to mages who want to fight with staves:

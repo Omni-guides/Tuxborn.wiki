@@ -43,3 +43,16 @@ For this one, you'll need to speak to Phinis. He'll ask you to demonstrate your 
 
 Tuxborn's load order changes the name of the Conjure Familiar spell. In our load order, it's called Conjure Spectral Wolf. And you want _that_ specific spell, even if you're already capable of summoning higher level familiars or atronachs. Once you summon your familiar, Phinis will summon a frost atronach that will proceed to fight and defeat your familiar. Phinis will have a few more lines of dialogue, and that will conclude the quest.
 </details>
+
+## Illusion quest
+
+You'll need to speak to Drevis for this one. He'll send you just outside the college, to where some skeevers have dug themselves a nest and are making a nuisance of themselves. Drevis tasks you with getting rid of the skeevers.
+
+<details>
+<summary><i>Tips on how to do this...</i></summary>
+<br>
+
+Drevis' dialogue with you drops a hint about what he expects you to do: use the Fear spell. If you don't actually know that spell, but you do know higher-level Illusion spells that do the same thing, such as Panic, those won't work to satisfy the quest. It needs to be the Fear spell specifically.
+
+However, you can still satisfy the quest if you and/or your follower(s) kill the skeevers, regardless. Drevis will accept this as sufficient to finish the lesson.
+</details>

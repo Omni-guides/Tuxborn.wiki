@@ -167,9 +167,11 @@ The Anniversary Edition brings in several options for robes for you to consider:
 And these mods are known to have robes available:
 
 * [Beyond Skyrim: Bruma](https://en.uesp.net/wiki/Beyond_Skyrim:Cyrodiil/Clothing) (Nibenese mage attire)
+* Carved Brink has the Ancient Falmer gear that looks like robes, see [[Frequently Asked Questions: Carved Brink]] for more info<sup>3</sup>
 * Glenmoril has a number of clothing items that might be of interest as alternates to mage robes, see [[Frequently Asked Questions: Glenmoril]] for more info
 * Project AHO and its [Ancient Dwemer Robe](https://legacy-of-the-dragonborn.fandom.com/wiki/Ancient_Dwemer_Robe)
 * Legacy of the Dragonborn's [Visage of the Dragonborn](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Visage_of_the_Dragonborn_(SSE)) set can come in robe form for mages
+* Wheels of Lull has Chronographer gear that looks like robes, see [[Frequently Asked Questions: Wheels of Lull]] for more info<sup>3</sup>
 
 ## "Are there custom staves available for mages in Tuxborn?"
 
@@ -212,3 +214,4 @@ Not really. We are running [Spaghetti's Faction Halls - College of Winterhold](h
 
 1. This is the part where, if you're playing an Argonian, you can go "LOL waterbreathing spell", and just _dive_.
 2. In order for the gloves, greaves, and robe to be displayable, you will need to uncurse them. You can do so by creating a Scroll of Abjuration, which requires Dragon Priest Ashes and a piece of dragonhide. You'll probably get ashes directly off of Morokei when you kill him. And you can make the dragonhide at any tanning rack, using dragon scales. See the mod [Konahrik's Accoutrements](https://www.nexusmods.com/skyrimspecialedition/mods/22206) for more info.
+3. Gear for these mods looks like robes, but is actually classed as Light Armor, not clothing. So this may not be as interesting to pure mage builds. If you're running a spellsword build, though, these are options to consider.

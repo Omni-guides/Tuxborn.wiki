@@ -108,3 +108,6 @@ If you specifically don't want to be a mage, we suggest that you do the bare min
 
 Likewise, Tuxborn does not currently have anything in its load order to let you bail on being Arch-Mage. So for now, yes, you'll need to accept that position.
 
+## "I definitely want to play a mage, so does Tuxborn add any custom spells to the game?"
+
+Yes, a bunch. See the [[Spells available in Tuxborn]] page for details.

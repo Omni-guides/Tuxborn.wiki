@@ -8,7 +8,7 @@ At that point, the mod [College of Winterhold - Quest Expansion](https://www.nex
 
 ## "How does the quest expansion mod work?"
 
-Once you have the initial lesson with Tolfdir, you'll need to speak to him to arrange further lessons. In addition to the five usual spell trainers at the college, you'll also need to speak to Sergius (the trainer for Enchanting), and Urag (the keeper of the Arcaeneum). All seven will have a short quest for you to fulfill. Tolfdir will start you off first with teaching you the Waterbreathing spell if you don't know it already, and asking you to find and speak to Arniel Gane.
+Once you have the initial lesson with Tolfdir, you'll need to speak to him to arrange further lessons. In addition to the five usual spell trainers at the college, you'll also need to speak to Sergius (the trainer for Enchanting), and Urag (the keeper of the Arcaeneum). All seven will have a short quest for you to fulfill. Tolfdir will start you off first with teaching you the Waterbreathing spell if you don't know it already, and asking you to find and speak to Arniel Gane. You can also take an extra dialogue option with him to get quest markers, if you have trouble locating all the trainers.
 
 Each of these quests can be skipped with the provided dialogue option with the NPCs, and you may wish to do that route if you're already familiar with this mod and don't want to play through the lessons again.
 
@@ -31,4 +31,15 @@ Some important things about this:
 <br>
 
 The quest marker is not precise, but it _does_ put you near the target. Swim carefully north of the quest marker location. You should find the chest you need a short distance north of where the quest marker points.
+</details>
+
+## Conjuration quest
+
+For this one, you'll need to speak to Phinis. He'll ask you to demonstrate your Conjuration ability by taking you out into the courtyard, and asking you to summon a familiar.
+
+<details>
+<summary><i>Tip on how to satisfy this quest...</i></summary>
+<br>
+
+Tuxborn's load order changes the name of the Conjure Familiar spell. In our load order, it's called Conjure Spectral Wolf. And you want _that_ specific spell, even if you're already capable of summoning higher level familiars or atronachs. Once you summon your familiar, Phinis will summon a frost atronach that will proceed to fight and defeat your familiar. Phinis will have a few more lines of dialogue, and that will conclude the quest.
 </details>

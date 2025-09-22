@@ -100,9 +100,11 @@ Joining the College of Winterhold is a vanilla Skyrim requirement. You _do_ have
 
 And a lesser constraint here has to do with running the Forbidden Legend quest, where you reassemble the Gauldur amulet. You can't finish that quest without getting into Saarthal, and you can't get into Saarthal without joining the college.
 
-At this time, Tuxborn does not include anything in its load order to eliminate these requirements. So yes, you do need to join the college.
+At this time, Tuxborn does not include anything in its load order to eliminate these requirements. So yes, you do need to join the college. Also, note that the Gauldur amulet is a displayable LOTD artifact, so if nothing else, you'll want to get into Saarthal if you want to complete that quest.
 
 If you specifically don't want to be a mage, we suggest that you do the bare minimum of magic. Perhaps consider your presence at the college an excuse to maybe find out more about how the Voice works, since the power of the Thu'um wielded by the Dragonborn is arguably magic-adjacent! And if you're the thane of Winterhold, you might also RP that you consider the college part of your jurisdiction, and that you want to be able to keep an eye on its events, just to protect and defend the place.
+
+You could also just do the bare minimum of action at the college, but keep in mind as well that finishing the entire college questline will net you additional displays for your LOTD museum. So we do recommend you run the whole thing.
 
 ## "Do I have to be Arch-Mage?"
 

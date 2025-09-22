@@ -48,7 +48,7 @@ Tuxborn's load order changes the name of the Conjure Familiar spell. In our load
 
 This one is one of the least janky of the lot. Faralda will ask you to use the Firebolt spell against a hostile animal, out to the east of the college. You should get a quest marker for your target creature.
 
-Note that, depending on the precise route you take to get to the target, you may pass by the altar with the dead apprentice Rundi. If you do find that altar on the way, stop there. Rundi's Dagger is a displayable artifact for LOTD.
+Depending on the precise route you take to get to the target, you may or may not pass by the altar with the dead apprentice Rundi. If you do find that altar on the way, stop there. Rundi's Dagger is a displayable artifact for LOTD. Note, however, that the Finding Velekh Sain mod hooks into the unused vanilla game data about the missing apprentices (see more on this below). So if you don't go by the altar as part of running this quest, you'll have an opportunity to do so later if you run that quest.
 
 ### Enchanting quest
 

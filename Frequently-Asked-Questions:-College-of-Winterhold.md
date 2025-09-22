@@ -142,4 +142,4 @@ Yes, the Arcane Grotto. See [[Mod player homes available in Tuxborn]] for detail
 
 ## "What other mods impact College of Winterhold content?"
 
-These are summarized on the Factions section of the [[Mods that impact vanilla Skyrim content]] page.
+These are summarized on the Factions section of the [[Mods that impact vanilla Skyrim quests]] page.

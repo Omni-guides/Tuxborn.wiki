@@ -129,3 +129,13 @@ Other than those, Tuxborn does not have any standalone staff mods, though we do 
 Several of the quest mods however have custom staves available. [Legacy of the Dragonborn's wiki mentions several](https://legacy-of-the-dragonborn.fandom.com/wiki/Special:Search?scope=internal&navigationSearch=true&query=staff), but some of those require certain other mods to be present that may not be in Tuxborn's load order. So doublecheck any staves on LOTD's wiki to make sure whether they'll actually be in our modpack.
 
 Glenmoril is also known to have a few staves available. See [[Frequently Asked Questions: Glenmoril]] for further info.
+
+## "Does Tuxborn add any new characters to the College of Winterhold? Any new followers?"
+
+Interesting NPCs adds three characters you may see around the college: Olivia, Eleanor, and Mugnor. Olivia is involved with two large quests from Interesting NPCs, so if you're inclined, you can get those quests by talking to her. Eleanor is a background NPC in the Arcaeneum. And Mugnor becomes relevant if you're running Rumarin (also from Interesting NPCs) as your follower.
+
+The college does not, however, have any known new followers in Tuxborn's load order.
+
+## "Does Tuxborn add any new player home space to the College of Winterhold?"
+
+Yes, the Arcane Grotto. See [[Mod player homes available in Tuxborn]] for details.

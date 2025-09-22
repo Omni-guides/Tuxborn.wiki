@@ -33,7 +33,7 @@ Some important things about this:
 The quest marker is not precise, but it _does_ put you near the target. Swim carefully north of the quest marker location. You should find the chest you need a short distance north of where the quest marker points.
 </details>
 
-## Conjuration quest
+### Conjuration quest
 
 For this one, you'll need to speak to Phinis. He'll ask you to demonstrate your Conjuration ability by taking you out into the courtyard, and asking you to summon a familiar.
 
@@ -44,7 +44,13 @@ For this one, you'll need to speak to Phinis. He'll ask you to demonstrate your 
 Tuxborn's load order changes the name of the Conjure Familiar spell. In our load order, it's called Conjure Spectral Wolf. And you want _that_ specific spell, even if you're already capable of summoning higher level familiars or atronachs. Once you summon your familiar, Phinis will summon a frost atronach that will proceed to fight and defeat your familiar. Phinis will have a few more lines of dialogue, and that will conclude the quest.
 </details>
 
-## Enchanting quest
+### Destruction quest
+
+This one is one of the least janky of the lot. Faralda will ask you to use the Firebolt spell against a hostile animal, out to the east of the college. You should get a quest marker for your target creature.
+
+Note that, depending on the precise route you take to get to the target, you may pass by the altar with the dead apprentice Rundi. If you do find that altar on the way, stop there. Rundi's Dagger is a displayable artifact for LOTD.
+
+### Enchanting quest
 
 Sergius will, once you speak with him, task you with casting a Fire Damage enchantment on a client's sword. This quest is known to be a bit buggy, though. He is _supposed_ to give you a dagger with the enchantment on it, as well as the soul gem he wants you to use, and a note with instructions on what to do. However, perhaps if you know the relevant enchantment already, he may not actually give you the dagger and soul gem, and just give you the note and the client's sword.
 
@@ -61,7 +67,7 @@ This part of the quest can be safely concluded by doing the following:
 This should let you proceed to the next stage of the quest.
 </details>
 
-## Illusion quest
+### Illusion quest
 
 You'll need to speak to Drevis for this one. He'll send you just outside the college, to where some skeevers have dug themselves a nest and are making a nuisance of themselves. Drevis tasks you with getting rid of the skeevers.
 

@@ -87,3 +87,9 @@ Drevis' dialogue with you drops a hint about what he expects you to do: use the 
 
 However, you can still satisfy the quest if you and/or your follower(s) kill the skeevers, regardless. Drevis will accept this as sufficient to finish the lesson.
 </details>
+
+### Reading comprehension quest
+
+This one is super easy. Urag will give you a book and then quiz you on it. All of his questions are easy, assuming that you did in fact read the content of <i>Olaf and the Dragon</i>.
+
+If you have trouble reading the actual book in your inventory (for example if you are playing on a handheld and it's hard for you to read), you can find the full text of the book on the UESP at the [Olaf and the Dragon page](https://en.uesp.net/wiki/Skyrim:Olaf_and_the_Dragon).

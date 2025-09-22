@@ -140,6 +140,10 @@ The college does not, however, have any known new followers in Tuxborn's load or
 
 Yes, the Arcane Grotto. See [[Mod player homes available in Tuxborn]] for details.
 
-## "What other mods impact College of Winterhold content?"
+## "What other mods impact College of Winterhold quest content?"
 
 These are summarized on the Factions section of the [[Mods that impact vanilla Skyrim quests]] page.
+
+## "Does Tuxborn alter the overall layout of the college?"
+
+Not really. We are running [Spaghetti's Faction Halls - College of Winterhold](https://www.nexusmods.com/skyrimspecialedition/mods/99271), which is a very lightweight tweak of clutter items viewable around the college grounds.

@@ -108,7 +108,7 @@ You could also just do the bare minimum of action at the college, but keep in mi
 
 ## "Do I have to be Arch-Mage?"
 
-Likewise, Tuxborn does not currently have anything in its load order to let you bail on being Arch-Mage. So for now, yes, you'll need to accept that position.
+Likewise, Tuxborn does not have anything in its load order to let you bail on being Arch-Mage, and we have no plans to add such a mod. So yes, you'll need to accept that position. If you're not trying to play a mage, as suggested above, we recommend RPing that this ties into your position as Thane of Winterhold, and just generally defending the place as Dragonborn.
 
 ## "I definitely want to play a mage, so does Tuxborn add any custom spells to the game?"
 

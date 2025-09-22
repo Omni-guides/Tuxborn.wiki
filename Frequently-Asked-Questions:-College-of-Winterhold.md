@@ -1,0 +1,34 @@
+This page is an overview of what changes Tuxborn makes to the College of Winterhold.
+
+## Change to the beginning of the College questline
+
+Tuxborn's load order still expects you to talk to Faralda on the bridge up to the college, to gain permission to enter and join as an apprentice. Play through that as you would in vanilla, up through Mirabelle giving you the tour and then taking you to Tolfdir's class on wards. Finish that class.
+
+At that point, the mod [College of Winterhold - Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/66666) begins. This mod will require you to finish seven basic lessons with trainers around the college before you'll progress to the dig at Saarthal, and the rest of the College plot. See next section.
+
+## More about the quest expansion mod
+
+In addition to the five usual spell trainers at the college, you'll also need to speak to Sergius (the trainer for Enchanting), and Urag (the keeper of the Arcaeneum). All seven will have a short quest for you to fulfill.
+
+Each of these quests can be skipped with the provided dialogue option with the NPCs, and you may wish to do that route if you're already familiar with this mod and don't want to play through the lessons again.
+
+However, if you _do_ play through them, be advised that some of the quests are a trifle buggy, and others may not have obvious solutions. Here are some tips on how to complete each quest.
+
+### Alteration quest
+
+This one will require you to go find Arniel Gane and offer him your help. He'll lead you out just north of the college, and ask you to go diving to recover a gem he's looking for, in a sunken chest.
+
+Some important things about this:
+
+1. This quest will teach you the Waterbreathing spell if you don't already know it. Note however that actually casting the spell is not critical to quest completion. If you have an item enchanted with the Waterbreathing enchantment, that'll still work to let you complete the quest. And may be more useful anyway, as it'll give you more time to stay underwater if you need it. But that said...
+2. ... if you are playing Survival Mode, the weather is likely to be a problem. So is the fact that you'll be diving into frigid water. Prepare accordingly. Hot soups and a Flame Cloak spell would be helpful. You can also ask Arniel to build a fire for you, to warm up. 
+3. Since this involves diving, your Stamina will take a hit. If you're underwater long enough, your Stamina may run out completely. Agaih, plan and prepare accordingly.
+4. Some form of light is highly recommended, so that you can actually see underwater as you dive. Ideally, this should be a Circlet of Light or a Necklace of Light, both of which cast an always-on Candlelight spell. Failing that, the actual Candlelight spell, though this will be of limited duration and you'll have to surface again to recast it. This is why an enchanted item is preferable.
+5. Last but not least, you'll get a quest marker for where you're supposed to look, but that quest marker is _not_ precise. This is by design. Click on the below spoiler if you need help finding the chest.
+
+<details>
+<summary><i>Tip on how to find the chest you're diving for...</i></summary>
+<br>
+
+The quest marker is not precise, but it _does_ put you near the target. Swim carefully north of the quest marker location. You should find the chest you need a short distance north of where the quest marker points.
+</details>

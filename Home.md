@@ -66,6 +66,7 @@ These pages cover some topics of interest for once your playthrough has started.
 What it says on the tin. These links all complement the previous section, but will feature a bunch of questions that regularly or semi-regularly come up on #txbn-general on the Discord.
 
 * [[Frequently Asked Questions: Character respec]]
+* [[Frequently Asked Questions: College of Winterhold]]
 * [[Frequently Asked Questions: Content and quests]]
 * [[Frequently Asked Questions: Crafting]]
 * [[Frequently Asked Questions: Dawnguard]]

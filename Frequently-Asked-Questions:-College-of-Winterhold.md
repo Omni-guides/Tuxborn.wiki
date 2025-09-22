@@ -20,7 +20,7 @@ As noted above, this one will require you to go find Arniel Gane and offer him y
 
 Some important things about this:
 
-1. This quest will teach you the Waterbreathing spell if you don't already know it. Note however that actually casting the spell is not critical to quest completion. If you have an item enchanted with the Waterbreathing enchantment, that'll still work to let you complete the quest. And may be more useful anyway, as it'll give you more time to stay underwater if you need it. But that said...
+1. This quest will teach you the Waterbreathing spell if you don't already know it<sup>1</sup>. Note however that actually casting the spell is not critical to quest completion. If you have an item enchanted with the Waterbreathing enchantment, that'll still work to let you complete the quest. And may be more useful anyway, as it'll give you more time to stay underwater if you need it. But that said...
 2. ... if you are playing Survival Mode, the weather is likely to be a problem. So is the fact that you'll be diving into frigid water. Prepare accordingly. Hot soups and a Flame Cloak spell would be helpful. You can also ask Arniel to build a fire for you, to warm up. 
 3. Since this involves diving, your Stamina will take a hit. If you're underwater long enough, your Stamina may run out completely. Again, plan and prepare accordingly.
 4. Some form of light is highly recommended, so that you can actually see underwater as you dive. Ideally, this should be a Circlet of Light or a Necklace of Light, both of which cast an always-on Candlelight spell. Failing that, the actual Candlelight spell, though this will be of limited duration and you'll have to surface again to recast it. This is why an enchanted item is preferable. Lanterns _may_ work in this case, but a Circlet or Necklace of Light is likely to give you better light underwater.
@@ -155,7 +155,7 @@ There are several, some of which you'll get as part of the main college questlin
 * All three books you get from the Caller when you run Fellglow Keep: [Fragment: On Artaeum](https://legacy-of-the-dragonborn.fandom.com/wiki/Fragment:_On_Artaeum), [Night of Tears](https://legacy-of-the-dragonborn.fandom.com/wiki/Night_of_Tears), and [The Last King of the Ayleids](https://legacy-of-the-dragonborn.fandom.com/wiki/Last_King_of_the_Ayleids)
 * All four items belonging to the missing apprentices: [Borvir's Dagger](https://legacy-of-the-dragonborn.fandom.com/wiki/Borvir's_Dagger), [Ilas-Tei's Ring](https://legacy-of-the-dragonborn.fandom.com/wiki/Ilas-Tei's_Ring), [Rundi's Dagger](https://legacy-of-the-dragonborn.fandom.com/wiki/Rundi's_Dagger), and [Yisra's Necklace](https://legacy-of-the-dragonborn.fandom.com/wiki/Yisra's_Necklace)
 * All items carried by the dragon priest Morokei in Labyrinthian: [Morokei](https://legacy-of-the-dragonborn.fandom.com/wiki/Morokei) (the mask), [Morokei's Robes](https://legacy-of-the-dragonborn.fandom.com/wiki/Morokei's_Robes), [Morokei's Gloves](https://legacy-of-the-dragonborn.fandom.com/wiki/Morokei's_Gloves), and [Morokei's Greaves](https://legacy-of-the-dragonborn.fandom.com/wiki/Morokei%27s_Greaves)
-* [Arch-Mage's Robes](https://legacy-of-the-dragonborn.fandom.com/wiki/Archmage%27s_Robes)
+* [Arch-Mage's Robes](https://legacy-of-the-dragonborn.fandom.com/wiki/Archmage%27s_Robes)<sup>2</sup>
 * The [Focusing Crystal](https://legacy-of-the-dragonborn.fandom.com/wiki/Focusing_Crystal) you find at the end of running Mzulft
 * [Korthor](https://legacy-of-the-dragonborn.fandom.com/wiki/Korthor), a dragon priest mask you can find on the college grounds
 * [Mage's Circlet](https://legacy-of-the-dragonborn.fandom.com/wiki/Mage's_Circlet)
@@ -166,3 +166,8 @@ There are several, some of which you'll get as part of the main college questlin
 * [Torc of Labyrinthian](https://legacy-of-the-dragonborn.fandom.com/wiki/Torc_of_Labyrinthian)
 
 The [enchanted rings](https://legacy-of-the-dragonborn.fandom.com/wiki/Enchanted_Rings) you find as part of running the Saarthal portion of the college questline are displayable, but they do _not_ count towards your display count, and you have to place them on display manually. So you'll be okay to skip these if you so wish.
+
+## Notes
+
+1. This is the part where, if you're playing an Argonian, you can go "LOL waterbreathing spell", and just _dive_.
+2. In order for the gloves, greaves, and robe to be displayable, you will need to uncurse them. You can do so by creating a Scroll of Abjuration, which requires Dragon Priest Ashes and a piece of dragonhide. You'll probably get ashes directly off of Morokei when you kill him. And you can make the dragonhide at any tanning rack, using dragon scales.

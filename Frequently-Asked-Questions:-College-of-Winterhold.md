@@ -147,3 +147,14 @@ These are summarized on the Factions section of the [[Mods that impact vanilla S
 ## "Does Tuxborn alter the overall layout of the college?"
 
 Not really. We are running [Spaghetti's Faction Halls - College of Winterhold](https://www.nexusmods.com/skyrimspecialedition/mods/99271), which is a very lightweight tweak of clutter items viewable around the college grounds.
+
+## "What displayable LOTD artifacts are involved with the College of Winterhold?"
+
+There are several, some of which you'll get as part of the main college questline, some of which are things you can discover separately:
+
+* [Saarthal Amulet](https://legacy-of-the-dragonborn.fandom.com/wiki/Saarthal_Amulet)
+* [Shalidor's Stone](https://legacy-of-the-dragonborn.fandom.com/wiki/Shalidor%27s_Stone)
+* [Staff of Magnus](https://legacy-of-the-dragonborn.fandom.com/wiki/Staff_of_Magnus)
+* [Arch-Mage's Robes](https://legacy-of-the-dragonborn.fandom.com/wiki/Archmage%27s_Robes)
+
+The [enchanted rings](https://legacy-of-the-dragonborn.fandom.com/wiki/Enchanted_Rings) you find as part of running the Saarthal portion of the college questline are displayable, but they do _not_ count towards your display count, and you have to place them on display manually. So you'll be okay to skip these if you so wish.

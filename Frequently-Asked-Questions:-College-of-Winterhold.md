@@ -2,13 +2,13 @@ This page is an overview of what changes Tuxborn makes to the College of Winterh
 
 ## "What changes does Tuxborn make to the College of Winterhold questline?"
 
-Tuxborn's load order still expects you to talk to Faralda on the bridge up to the college, to gain permission to enter and join as an apprentice. Play through that as you would in vanilla, up through Mirabelle giving you the tour and then taking you to Tolfdir's class on wards. Finish that class.
+Tuxborn's load order still expects you to talk to Faralda on the bridge up to the College, to gain permission to enter and join as an apprentice. Play through that as you would in vanilla, up through Mirabelle giving you the tour and then taking you to Tolfdir's class on wards. Finish that class.
 
-At that point, the mod [College of Winterhold - Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/66666) begins. This mod will require you to finish seven basic lessons with trainers around the college before you'll progress to the dig at Saarthal, and the rest of the College plot. (See next section for more on this.) After that point, the College questline proceeds as in vanilla Skyrim.
+At that point, the mod [College of Winterhold - Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/66666) begins. This mod will require you to finish seven basic lessons with trainers around the College before you'll progress to the dig at Saarthal, and the rest of the College plot. (See next section for more on this.) After that point, the College questline proceeds as in vanilla Skyrim.
 
 ## "How does the quest expansion mod work?"
 
-Once you have the initial lesson with Tolfdir, you'll need to speak to him to arrange further lessons. In addition to the five usual spell trainers at the college, you'll also need to speak to Sergius (the trainer for Enchanting), and Urag (the keeper of the Arcaeneum). All seven will have a short quest for you to fulfill. Tolfdir will start you off first with teaching you the Waterbreathing spell if you don't know it already, and asking you to find and speak to Arniel Gane. You can also take an extra dialogue option with him to get quest markers, if you have trouble locating all the trainers.
+Once you have the initial lesson with Tolfdir, you'll need to speak to him to arrange further lessons. In addition to the five usual spell trainers at the College, you'll also need to speak to Sergius (the trainer for Enchanting), and Urag (the keeper of the Arcaeneum). All seven will have a short quest for you to fulfill. Tolfdir will start you off first with teaching you the Waterbreathing spell if you don't know it already, and asking you to find and speak to Arniel Gane. You can also take an extra dialogue option with him to get quest markers, if you have trouble locating all the trainers.
 
 Each of these quests can be skipped with the provided dialogue option with the NPCs, and you may wish to do that route if you're already familiar with this mod and don't want to play through the lessons again.
 
@@ -16,7 +16,7 @@ However, if you _do_ play through them, be advised that some of the quests are a
 
 ### Alteration quest
 
-As noted above, this one will require you to go find Arniel Gane and offer him your help. He'll lead you out just north of the college, and ask you to go diving to recover a gem he's looking for, in a sunken chest.
+As noted above, this one will require you to go find Arniel Gane and offer him your help. He'll lead you out just north of the College, and ask you to go diving to recover a gem he's looking for, in a sunken chest.
 
 Some important things about this:
 
@@ -46,7 +46,7 @@ Tuxborn's load order changes the name of the Conjure Familiar spell. In our load
 
 ### Destruction quest
 
-This one is one of the least janky of the lot. Faralda will ask you to use the Firebolt spell against a hostile animal, out to the east of the college. You should get a quest marker for your target creature.
+This one is one of the least janky of the lot. Faralda will ask you to use the Firebolt spell against a hostile animal, out to the east of the College. You should get a quest marker for your target creature.
 
 Depending on the precise route you take to get to the target, you may or may not pass by the altar with the dead apprentice Rundi. If you do find that altar on the way, stop there. Rundi's Dagger is a displayable artifact for LOTD. Note, however, that the Finding Velekh Sain mod hooks into the unused vanilla game data about the missing apprentices (see more on this below). So if you don't go by the altar as part of running this quest, you'll have an opportunity to do so later if you run that quest.
 
@@ -77,7 +77,7 @@ These two commands were cited by JaySerpa (the mod creator) in comments on posts
 
 ### Illusion quest
 
-You'll need to speak to Drevis for this one. He'll send you just outside the college, to where some skeevers have dug themselves a nest and are making a nuisance of themselves. Drevis tasks you with getting rid of the skeevers.
+You'll need to speak to Drevis for this one. He'll send you just outside the College, to where some skeevers have dug themselves a nest and are making a nuisance of themselves. Drevis tasks you with getting rid of the skeevers.
 
 <details>
 <summary><i>Tips on how to do this...</i></summary>
@@ -96,19 +96,19 @@ If you have trouble reading the actual book in your inventory (for example if yo
 
 ## "I don't want to play my character as a mage. Do I _have_ to join the College of Winterhold?"
 
-Joining the College of Winterhold is a vanilla Skyrim requirement. You _do_ have to get access to the college to fulfill the part of the main quest where you have to find the Elder Scroll, and you can't get into the college without joining it.
+Joining the College of Winterhold is a vanilla Skyrim requirement. You _do_ have to get access to the College to fulfill the part of the main quest where you have to find the Elder Scroll, and you can't get into the College without joining it.
 
-And a lesser constraint here has to do with running the Forbidden Legend quest, where you reassemble the Gauldur amulet. You can't finish that quest without getting into Saarthal, and you can't get into Saarthal without joining the college.
+And a lesser constraint here has to do with running the Forbidden Legend quest, where you reassemble the Gauldur amulet. You can't finish that quest without getting into Saarthal, and you can't get into Saarthal without joining the College.
 
-At this time, Tuxborn does not include anything in its load order to eliminate these requirements. So yes, you do need to join the college. 
+At this time, Tuxborn does not include anything in its load order to eliminate these requirements. So yes, you do need to join the College. 
 
-If you specifically don't want to be a mage, we suggest that you do the bare minimum of magic. Perhaps consider your presence at the college an excuse to maybe find out more about how the Voice works, since the power of the Thu'um wielded by the Dragonborn is arguably magic-adjacent! And if you're the thane of Winterhold, you might also RP that you consider the college part of your jurisdiction, and that you want to be able to keep an eye on its events, just to protect and defend the place.
+If you specifically don't want to be a mage, we suggest that you do the bare minimum of magic. Perhaps consider your presence at the College an excuse to maybe find out more about how the Voice works, since the power of the Thu'um wielded by the Dragonborn is arguably magic-adjacent! And if you're the thane of Winterhold, you might also RP that you consider the College part of your jurisdiction, and that you want to be able to keep an eye on its events, just to protect and defend the place.
 
-You could also just do the bare minimum of action at the college, but keep in mind as well that finishing the entire college questline will net you additional displays for your LOTD museum. So we do recommend you run the whole thing.
+You could also just do the bare minimum of action at the College, but keep in mind as well that finishing the entire College questline will net you additional displays for your LOTD museum. So we do recommend you run the whole thing.
 
-### Reasons to join the college related to Legacy of the Dragonborn
+### Reasons to join the College related to Legacy of the Dragonborn
 
-There are a few reasons to run the college just because of Legacy of the Dragonborn:
+There are a few reasons to run the College just because of Legacy of the Dragonborn:
 
 1. A total of 25 known displayable artifacts for your museum (see next section for more on this)
 2. The Gauldur amulet, which you cannot finish without clearing Saarthal, is also a displayable artifact
@@ -116,7 +116,7 @@ There are a few reasons to run the college just because of Legacy of the Dragonb
 
 ## "What displayable LOTD artifacts are involved with the College of Winterhold?"
 
-There are quite a few, some of which you'll get as part of the main college questline, some of which are from college side quests, and some of which are things you can discover in parallel with running college content:
+There are quite a few, some of which you'll get as part of the main College questline, some of which are from side quests, and some of which are things you can discover in parallel with running College content:
 
 * All three books you get from the Caller when you run Fellglow Keep: [Fragment: On Artaeum](https://legacy-of-the-dragonborn.fandom.com/wiki/Fragment:_On_Artaeum), [Night of Tears](https://legacy-of-the-dragonborn.fandom.com/wiki/Night_of_Tears), and [The Last King of the Ayleids](https://legacy-of-the-dragonborn.fandom.com/wiki/Last_King_of_the_Ayleids)
 * All four items belonging to the missing apprentices: [Borvir's Dagger](https://legacy-of-the-dragonborn.fandom.com/wiki/Borvir's_Dagger), [Ilas-Tei's Ring](https://legacy-of-the-dragonborn.fandom.com/wiki/Ilas-Tei's_Ring), [Rundi's Dagger](https://legacy-of-the-dragonborn.fandom.com/wiki/Rundi's_Dagger), and [Yisra's Necklace](https://legacy-of-the-dragonborn.fandom.com/wiki/Yisra's_Necklace)
@@ -125,18 +125,18 @@ There are quite a few, some of which you'll get as part of the main college ques
 * The [Focusing Crystal](https://legacy-of-the-dragonborn.fandom.com/wiki/Focusing_Crystal) you find at the end of running Mzulft
 * [Kahvozein's Fang](https://legacy-of-the-dragonborn.fandom.com/wiki/Kahvozein's_Fang) (from Tolfdir's quest for the Alteration Ritual spell)
 * [Keening](https://legacy-of-the-dragonborn.fandom.com/wiki/Keening_(Tools_of_Kagrenac))
-* [Korthor](https://legacy-of-the-dragonborn.fandom.com/wiki/Korthor), a dragon priest mask you can find on the college grounds
+* [Korthor](https://legacy-of-the-dragonborn.fandom.com/wiki/Korthor), a dragon priest mask you can find on the College grounds
 * [Mage's Circlet](https://legacy-of-the-dragonborn.fandom.com/wiki/Mage's_Circlet)
 * [Mystic Tuning Gloves](https://legacy-of-the-dragonborn.fandom.com/wiki/Mystic_Tuning_Gloves) (from Drevis' side quest)
 * [Saarthal Amulet](https://legacy-of-the-dragonborn.fandom.com/wiki/Saarthal_Amulet)
 * [Savos Aren's Amulet](https://legacy-of-the-dragonborn.fandom.com/wiki/Savos_Aren%27s_Amulet)
-* [Shalidor's Stone](https://legacy-of-the-dragonborn.fandom.com/wiki/Shalidor%27s_Stone) (not directly involved with the college, but findable if you run Shalidor's Maze in Labyrinthian)
+* [Shalidor's Stone](https://legacy-of-the-dragonborn.fandom.com/wiki/Shalidor%27s_Stone) (not directly involved with the College, but findable if you run Shalidor's Maze in Labyrinthian)
 * [Sigil Stone](https://legacy-of-the-dragonborn.fandom.com/wiki/Sigil_Stone) (from Phinis' Conjuration Ritual spell quest)
 * [Staff of Magnus](https://legacy-of-the-dragonborn.fandom.com/wiki/Staff_of_Magnus)
 * [Tolfdir's Alembic](https://legacy-of-the-dragonborn.fandom.com/wiki/Tolfdir%27s_Alembic) (from Tolfdir's side quest for that)
 * [Torc of Labyrinthian](https://legacy-of-the-dragonborn.fandom.com/wiki/Torc_of_Labyrinthian)
 
-The [enchanted rings](https://legacy-of-the-dragonborn.fandom.com/wiki/Enchanted_Rings) you find as part of running the Saarthal portion of the college questline are displayable, but they do _not_ count towards your display count, and you have to place them on display manually. So you'll be okay to skip these if you so wish.
+The [Enchanted Rings](https://legacy-of-the-dragonborn.fandom.com/wiki/Enchanted_Rings) you find as part of running the Saarthal portion of the College questline are displayable, but they do _not_ count towards your display count, and you have to place them on display manually. So you'll be okay to skip these if you so wish.
 
 ## "Do I have to be Arch-Mage?"
 
@@ -164,9 +164,9 @@ Glenmoril is also known to have a few staves available. See [[Frequently Asked Q
 
 ## "Does Tuxborn add any new characters to the College of Winterhold? Any new followers?"
 
-Interesting NPCs adds three characters you may see around the college: Olivia, Eleanor, and Mugnor. Olivia is involved with two large quests from Interesting NPCs, so if you're inclined, you can get those quests by talking to her. Eleanor is a background NPC in the Arcaeneum. And Mugnor becomes relevant if you're running Rumarin (also from Interesting NPCs) as your follower.
+Interesting NPCs adds three characters you may see around the College: Olivia, Eleanor, and Mugnor. Olivia is involved with two large quests from Interesting NPCs, so if you're inclined, you can get those quests by talking to her. Eleanor is a background NPC in the Arcaeneum. And Mugnor becomes relevant if you're running Rumarin (also from Interesting NPCs) as your follower.
 
-The college does not, however, have any known new followers in Tuxborn's load order.
+The College does not, however, have any known new followers in Tuxborn's load order.
 
 ## "Does Tuxborn add any new player home space to the College of Winterhold?"
 
@@ -179,9 +179,9 @@ There are two you'll want to know about:
 1. [Finding Velehk Sain](https://www.nexusmods.com/skyrimspecialedition/mods/19815) overhauls the side quest where you need to acquire four rings to place onto the mysterious gauntlet in the Midden. It ties that quest in with the missing apprentices you hear about from Phinis, and as part of that, moves the four rings out of the Arcaeneum and places them at the four unmarked sites where the missing apprentices died.
 2. [The Tools of Kagrenac](https://www.nexusmods.com/skyrimspecialedition/mods/14168) impacts the side quest [Arniel's Endeavor](https://en.uesp.net/wiki/Skyrim:Arniel%27s_Endeavor). You'll still need to run that quest, but the final forms of Sunder, Keening, and Wraithguard will be achieved by running The Tools of Kagrenac.
 
-## "Does Tuxborn alter the overall layout of the college?"
+## "Does Tuxborn alter the overall layout of the College?"
 
-Not really. We are running [Spaghetti's Faction Halls - College of Winterhold](https://www.nexusmods.com/skyrimspecialedition/mods/99271), which is a very lightweight tweak of clutter items viewable around the college grounds.
+Not really. We are running [Spaghetti's Faction Halls - College of Winterhold](https://www.nexusmods.com/skyrimspecialedition/mods/99271), which is a very lightweight tweak of clutter items viewable around the College grounds.
 
 ## Notes
 

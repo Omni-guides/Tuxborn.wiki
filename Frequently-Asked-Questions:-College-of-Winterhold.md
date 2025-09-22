@@ -160,7 +160,7 @@ There are several, some of which you'll get as part of the main college questlin
 * [Mage's Circlet](https://legacy-of-the-dragonborn.fandom.com/wiki/Mage's_Circlet)
 * [Saarthal Amulet](https://legacy-of-the-dragonborn.fandom.com/wiki/Saarthal_Amulet)
 * [Savos Aren's Amulet](https://legacy-of-the-dragonborn.fandom.com/wiki/Savos_Aren%27s_Amulet)
-* [Shalidor's Stone](https://legacy-of-the-dragonborn.fandom.com/wiki/Shalidor%27s_Stone)
+* [Shalidor's Stone](https://legacy-of-the-dragonborn.fandom.com/wiki/Shalidor%27s_Stone) (not directly involved with the college, but findable if you run Shalidor's Maze in Labyrinthian)
 * [Staff of Magnus](https://legacy-of-the-dragonborn.fandom.com/wiki/Staff_of_Magnus)
 * [Torc of Labyrinthian](https://legacy-of-the-dragonborn.fandom.com/wiki/Torc_of_Labyrinthian)
 

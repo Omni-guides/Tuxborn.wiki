@@ -267,7 +267,7 @@ General notes:
 
 Glenmoril appears to class its one-handed guns (generally, pistols) as "staves", so we're putting them into a separate table here. Along with any actual staves, as well as one-handed guns classed as other types of weapons.
 
-Unless otherwise specified, pistols classed as staves on this table cannot be improved, since the base game does not allow for tempering of staves. Most of them also cannot be deconstructed, although there are exceptions (see the Material to improve/deconstruct column for specifics).
+Unless otherwise specified, pistols classed as staves on this table cannot be improved at a grindstone, since the base game does not allow for tempering of staves. (But see below for more info on improving the pistols.) Most of them also cannot be deconstructed, although there are exceptions (see the Material to improve/deconstruct column for specifics).
 
 <details>
 <summary><i>Details on staves and pistols in Glenmoril...</i></summary>

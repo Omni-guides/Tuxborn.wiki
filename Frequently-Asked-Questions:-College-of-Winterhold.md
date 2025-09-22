@@ -163,6 +163,7 @@ There are several, some of which you'll get as part of the main college questlin
 * [Keening](https://legacy-of-the-dragonborn.fandom.com/wiki/Keening_(Tools_of_Kagrenac))
 * [Korthor](https://legacy-of-the-dragonborn.fandom.com/wiki/Korthor), a dragon priest mask you can find on the college grounds
 * [Mage's Circlet](https://legacy-of-the-dragonborn.fandom.com/wiki/Mage's_Circlet)
+* [Mystic Tuning Gloves](https://legacy-of-the-dragonborn.fandom.com/wiki/Mystic_Tuning_Gloves) (from Drevis' side quest)
 * [Saarthal Amulet](https://legacy-of-the-dragonborn.fandom.com/wiki/Saarthal_Amulet)
 * [Savos Aren's Amulet](https://legacy-of-the-dragonborn.fandom.com/wiki/Savos_Aren%27s_Amulet)
 * [Shalidor's Stone](https://legacy-of-the-dragonborn.fandom.com/wiki/Shalidor%27s_Stone) (not directly involved with the college, but findable if you run Shalidor's Maze in Labyrinthian)

@@ -23,7 +23,7 @@ Some important things about this:
 1. This quest will teach you the Waterbreathing spell if you don't already know it. Note however that actually casting the spell is not critical to quest completion. If you have an item enchanted with the Waterbreathing enchantment, that'll still work to let you complete the quest. And may be more useful anyway, as it'll give you more time to stay underwater if you need it. But that said...
 2. ... if you are playing Survival Mode, the weather is likely to be a problem. So is the fact that you'll be diving into frigid water. Prepare accordingly. Hot soups and a Flame Cloak spell would be helpful. You can also ask Arniel to build a fire for you, to warm up. 
 3. Since this involves diving, your Stamina will take a hit. If you're underwater long enough, your Stamina may run out completely. Again, plan and prepare accordingly.
-4. Some form of light is highly recommended, so that you can actually see underwater as you dive. Ideally, this should be a Circlet of Light or a Necklace of Light, both of which cast an always-on Candlelight spell. Failing that, the actual Candlelight spell, though this will be of limited duration and you'll have to surface again to recast it. This is why an enchanted item is preferable.
+4. Some form of light is highly recommended, so that you can actually see underwater as you dive. Ideally, this should be a Circlet of Light or a Necklace of Light, both of which cast an always-on Candlelight spell. Failing that, the actual Candlelight spell, though this will be of limited duration and you'll have to surface again to recast it. This is why an enchanted item is preferable. Lanterns _may_ work in this case, but a Circlet or Necklace of Light is likely to give you better light underwater.
 5. Last but not least, you'll get a quest marker for where you're supposed to look, but that quest marker is _not_ precise. This is by design. Click on the below spoiler if you need help finding the chest.
 
 <details>
@@ -55,7 +55,7 @@ Note that, depending on the precise route you take to get to the target, you may
 Sergius will, once you speak with him, task you with casting a Fire Damage enchantment on a client's sword. This quest is known to be a bit buggy, though. He is _supposed_ to give you a dagger with the enchantment on it, as well as the soul gem he wants you to use, and a note with instructions on what to do. However, perhaps if you know the relevant enchantment already, he may not actually give you the dagger and soul gem, and just give you the note and the client's sword.
 
 <details>
-<summary><i>Tip on what to do if this happens...</i></summary>
+<summary><i>Tips on what to do if this happens...</i></summary>
 <br>
 
 This part of the quest can be safely concluded by doing the following:
@@ -65,6 +65,14 @@ This part of the quest can be safely concluded by doing the following:
 3. Enchant the sword Sergius gave you with the Fire Damage enchantment, using the Petty Soul Gem
 
 This should let you proceed to the next stage of the quest.
+
+If these steps do _not_ work, alternately, some console commands you can try are:
+
+`setstage cow_enchantment 25`
+
+`setstage cow_enchantment 30`
+
+These two commands were cited by JaySerpa (the mod creator) in comments on posts on the mod's page, as ones you can try to get past the enchanting part of the quest if it's weird for you. So if all else fails give these a try.
 </details>
 
 ### Illusion quest

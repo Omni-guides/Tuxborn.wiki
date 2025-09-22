@@ -93,3 +93,18 @@ However, you can still satisfy the quest if you and/or your follower(s) kill the
 This one is super easy. Urag will give you a book and then quiz you on it. All of his questions are easy, assuming that you did in fact read the content of <i>Olaf and the Dragon</i>.
 
 If you have trouble reading the actual book in your inventory (for example if you are playing on a handheld and it's hard for you to read), you can find the full text of the book on the UESP at the [Olaf and the Dragon page](https://en.uesp.net/wiki/Skyrim:Olaf_and_the_Dragon).
+
+## "I don't actually want to play my character as a mage. Do I _have_ to join the College of Winterhold?"
+
+Joining the College of Winterhold is a vanilla Skyrim requirement. You _do_ have to get access to the college to fulfill the part of the main quest where you have to find the Elder Scroll, and you can't get into the college without joining it.
+
+And a lesser constraint here has to do with running the Forbidden Legend quest, where you reassemble the Gauldur amulet. You can't finish that quest without getting into Saarthal, and you can't get into Saarthal without joining the college.
+
+At this time, Tuxborn does not include anything in its load order to eliminate these requirements. So yes, you do need to join the college.
+
+If you specifically don't want to be a mage, we suggest that you do the bare minimum of magic. Perhaps consider your presence at the college an excuse to maybe find out more about how the Voice works, since the power of the Thu'um wielded by the Dragonborn is arguably magic-adjacent! And if you're the thane of Winterhold, you might also RP that you consider the college part of your jurisdiction, and that you want to be able to keep an eye on its events, just to protect and defend the place.
+
+## "Do I have to be Arch-Mage?"
+
+Likewise, Tuxborn does not currently have anything in its load order to let you bail on being Arch-Mage. So for now, yes, you'll need to accept that position.
+

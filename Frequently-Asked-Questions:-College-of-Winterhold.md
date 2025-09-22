@@ -170,4 +170,4 @@ The [enchanted rings](https://legacy-of-the-dragonborn.fandom.com/wiki/Enchanted
 ## Notes
 
 1. This is the part where, if you're playing an Argonian, you can go "LOL waterbreathing spell", and just _dive_.
-2. In order for the gloves, greaves, and robe to be displayable, you will need to uncurse them. You can do so by creating a Scroll of Abjuration, which requires Dragon Priest Ashes and a piece of dragonhide. You'll probably get ashes directly off of Morokei when you kill him. And you can make the dragonhide at any tanning rack, using dragon scales.
+2. In order for the gloves, greaves, and robe to be displayable, you will need to uncurse them. You can do so by creating a Scroll of Abjuration, which requires Dragon Priest Ashes and a piece of dragonhide. You'll probably get ashes directly off of Morokei when you kill him. And you can make the dragonhide at any tanning rack, using dragon scales. See the mod [Konahrik's Accoutrements](https://www.nexusmods.com/skyrimspecialedition/mods/22206) for more info.

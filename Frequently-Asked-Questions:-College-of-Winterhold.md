@@ -44,6 +44,23 @@ For this one, you'll need to speak to Phinis. He'll ask you to demonstrate your 
 Tuxborn's load order changes the name of the Conjure Familiar spell. In our load order, it's called Conjure Spectral Wolf. And you want _that_ specific spell, even if you're already capable of summoning higher level familiars or atronachs. Once you summon your familiar, Phinis will summon a frost atronach that will proceed to fight and defeat your familiar. Phinis will have a few more lines of dialogue, and that will conclude the quest.
 </details>
 
+## Enchanting quest
+
+Sergius will, once you speak with him, task you with casting a Fire Damage enchantment on a client's sword. This quest is known to be a bit buggy, though. He is _supposed_ to give you a dagger with the enchantment on it, as well as the soul gem he wants you to use, and a note with instructions on what to do. However, perhaps if you know the relevant enchantment already, he may not actually give you the dagger and soul gem, and just give you the note and the client's sword.
+
+<details>
+<summary><i>Tip on what to do if this happens...</i></summary>
+<br>
+
+This part of the quest can be safely concluded by doing the following:
+
+1. Go to the enchanter table on the second floor of the Hall of Countenance
+2. Make sure you have a filled Petty Soul Gem, pull one out of your personal stashed supplies if you need to
+3. Enchant the sword Sergius gave you with the Fire Damage enchantment, using the Petty Soul Gem
+
+This should let you proceed to the next stage of the quest.
+</details>
+
 ## Illusion quest
 
 You'll need to speak to Drevis for this one. He'll send you just outside the college, to where some skeevers have dug themselves a nest and are making a nuisance of themselves. Drevis tasks you with getting rid of the skeevers.

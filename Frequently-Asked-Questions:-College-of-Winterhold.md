@@ -153,13 +153,14 @@ Not really. We are running [Spaghetti's Faction Halls - College of Winterhold](h
 
 ## "What displayable LOTD artifacts are involved with the College of Winterhold?"
 
-There are several, some of which you'll get as part of the main college questline, some of which are things you can discover separately:
+There are quite a few, some of which you'll get as part of the main college questline, some of which are from college side quests, and some of which are things you can discover in parallel with running college content:
 
 * All three books you get from the Caller when you run Fellglow Keep: [Fragment: On Artaeum](https://legacy-of-the-dragonborn.fandom.com/wiki/Fragment:_On_Artaeum), [Night of Tears](https://legacy-of-the-dragonborn.fandom.com/wiki/Night_of_Tears), and [The Last King of the Ayleids](https://legacy-of-the-dragonborn.fandom.com/wiki/Last_King_of_the_Ayleids)
 * All four items belonging to the missing apprentices: [Borvir's Dagger](https://legacy-of-the-dragonborn.fandom.com/wiki/Borvir's_Dagger), [Ilas-Tei's Ring](https://legacy-of-the-dragonborn.fandom.com/wiki/Ilas-Tei's_Ring), [Rundi's Dagger](https://legacy-of-the-dragonborn.fandom.com/wiki/Rundi's_Dagger), and [Yisra's Necklace](https://legacy-of-the-dragonborn.fandom.com/wiki/Yisra's_Necklace)
 * All items carried by the dragon priest Morokei in Labyrinthian: [Morokei](https://legacy-of-the-dragonborn.fandom.com/wiki/Morokei) (the mask), [Morokei's Robes](https://legacy-of-the-dragonborn.fandom.com/wiki/Morokei's_Robes), [Morokei's Gloves](https://legacy-of-the-dragonborn.fandom.com/wiki/Morokei's_Gloves), and [Morokei's Greaves](https://legacy-of-the-dragonborn.fandom.com/wiki/Morokei%27s_Greaves)<sup>2</sup>
 * [Arch-Mage's Robes](https://legacy-of-the-dragonborn.fandom.com/wiki/Archmage%27s_Robes)
 * The [Focusing Crystal](https://legacy-of-the-dragonborn.fandom.com/wiki/Focusing_Crystal) you find at the end of running Mzulft
+* [Kahvozein's Fang](https://legacy-of-the-dragonborn.fandom.com/wiki/Kahvozein's_Fang) (from Tolfdir's quest for the Alteration Ritual spell)
 * [Keening](https://legacy-of-the-dragonborn.fandom.com/wiki/Keening_(Tools_of_Kagrenac))
 * [Korthor](https://legacy-of-the-dragonborn.fandom.com/wiki/Korthor), a dragon priest mask you can find on the college grounds
 * [Mage's Circlet](https://legacy-of-the-dragonborn.fandom.com/wiki/Mage's_Circlet)
@@ -167,7 +168,9 @@ There are several, some of which you'll get as part of the main college questlin
 * [Saarthal Amulet](https://legacy-of-the-dragonborn.fandom.com/wiki/Saarthal_Amulet)
 * [Savos Aren's Amulet](https://legacy-of-the-dragonborn.fandom.com/wiki/Savos_Aren%27s_Amulet)
 * [Shalidor's Stone](https://legacy-of-the-dragonborn.fandom.com/wiki/Shalidor%27s_Stone) (not directly involved with the college, but findable if you run Shalidor's Maze in Labyrinthian)
+* [Sigil Stone](https://legacy-of-the-dragonborn.fandom.com/wiki/Sigil_Stone) (from Phinis' Conjuration Ritual spell quest)
 * [Staff of Magnus](https://legacy-of-the-dragonborn.fandom.com/wiki/Staff_of_Magnus)
+* [Tolfdir's Alembic](https://legacy-of-the-dragonborn.fandom.com/wiki/Tolfdir%27s_Alembic) (from Tolfdir's side quest for that)
 * [Torc of Labyrinthian](https://legacy-of-the-dragonborn.fandom.com/wiki/Torc_of_Labyrinthian)
 
 The [enchanted rings](https://legacy-of-the-dragonborn.fandom.com/wiki/Enchanted_Rings) you find as part of running the Saarthal portion of the college questline are displayable, but they do _not_ count towards your display count, and you have to place them on display manually. So you'll be okay to skip these if you so wish.

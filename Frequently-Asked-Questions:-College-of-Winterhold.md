@@ -75,6 +75,8 @@ If these steps do _not_ work, alternately, some console commands you can try are
 These two commands were cited by JaySerpa (the mod creator) in comments on posts on the mod's page, as ones you can try to get past the enchanting part of the quest if it's weird for you. So if all else fails give these a try.
 </details>
 
+You will then need to take the enchanted sword to the intended client. Expect to run into complications when you get to the target location!
+
 ### Illusion quest
 
 You'll need to speak to Drevis for this one. He'll send you just outside the College, to where some skeevers have dug themselves a nest and are making a nuisance of themselves. Drevis tasks you with getting rid of the skeevers.

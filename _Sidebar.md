@@ -37,6 +37,7 @@
 ## Frequently asked questions
 
 * [[Frequently Asked Questions: Character respec]]
+* [[Frequently Asked Questions: College of Winterhold]]
 * [[Frequently Asked Questions: Content and quests]]
 * [[Frequently Asked Questions: Crafting]]
 * [[Frequently Asked Questions: Dawnguard]]

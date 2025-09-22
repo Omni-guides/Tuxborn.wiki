@@ -113,3 +113,19 @@ Likewise, Tuxborn does not have anything in its load order to let you bail on be
 ## "I definitely want to play a mage, so does Tuxborn add any custom spells to the game?"
 
 Yes, a bunch. See the [[Spells available in Tuxborn]] page for details.
+
+## "Are there custom staves available for mages in Tuxborn?"
+
+There are five different Creations included in the Anniversary Edition that may be of interest to mages who want to fight with staves:
+
+* [Arms of Chaos](https://en.uesp.net/wiki/Skyrim:Arms_of_Chaos)
+* [Gallows Hall](https://en.uesp.net/wiki/Skyrim:Gallows_Hall) (includes Mannimarco's Staff of Worms, if you're playing a necromancer)
+* [Staff of Hasedoki](https://en.uesp.net/wiki/Skyrim:Staff_of_Hasedoki)
+* [Staff of Sheogorath](https://en.uesp.net/wiki/Skyrim:Staff_of_Sheogorath)
+* [Staves](https://en.uesp.net/wiki/Skyrim:Staves_(Creation))
+
+Other than those, Tuxborn does not have any standalone staff mods, though we do have a mod that changes staff animations.
+
+Several of the quest mods however have custom staves available. [Legacy of the Dragonborn's wiki mentions several](https://legacy-of-the-dragonborn.fandom.com/wiki/Special:Search?scope=internal&navigationSearch=true&query=staff), but some of those require certain other mods to be present that may not be in Tuxborn's load order. So doublecheck any staves on LOTD's wiki to make sure whether they'll actually be in our modpack.
+
+Glenmoril is also known to have a few staves available. See [[Frequently Asked Questions: Glenmoril]] for further info.

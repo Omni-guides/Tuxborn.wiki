@@ -9,7 +9,7 @@ Quests covered on this page include:
 * Beyond Skyrim: Bruma
 * Carved Brink
 * Clockwork
-* College of Winterhold
+* College of Winterhold (Saarthal)
 * Depths of the Reach
 * Falskaar
 * Fan Favorite (Dwarven Mail AE armor)
@@ -66,13 +66,11 @@ Details on how to start this quest can be found on the [[Frequently Asked Questi
 
 Details on how to start this quest can be found on the [[Frequently Asked Questions: Clockwork]] page.
 
-## College of Winterhold
+## College of Winterhold (Saarthal)
 
-If you want to play the College of Winterhold, Tuxborn's load order still expects you to get past Faralda on the bridge to get clearance to enter the college. Once you do that, however, the mod [College of Winterhold - Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/66666) kicks in.
+Joining the College of Winterhold works the same as vanilla Skyrim: you need to pass a small test with Faralda, on the bridge up to the College. You then proceed to take the tour with Mirabelle, and do the class on wards with Tolfdir and the other apprentices.
 
-This mod adds seven basic lessons in magic that you need to fulfill before you will progress to Tolfdir's taking you and the other apprentices to Saarthal.
-
-Be advised that this mod is known to have some buggy issues. In order to proceed through it smoothly, you may need to refer to advice given on the mod page linked to here.
+However, in our load order, you will not immediately proceed to Saarthal. You'll need to run seven short lesson quests first, added in by the mod College of Winterhold - Quest Expansion. See the [[Frequently Asked Questions: College of Winterhold]] page for more info.
 
 ## Depths of the Reach
 

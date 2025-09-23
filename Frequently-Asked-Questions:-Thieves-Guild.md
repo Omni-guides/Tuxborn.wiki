@@ -8,6 +8,11 @@ Tuxborn is running the mod [Thieves Guild Requirements](https://www.nexusmods.co
 * Changes starting requirements for the quests Dampened Spirits and Scoundrel's Folly
 * Allows Unusual Gems to stack in your inventory, and also makes it possible to sell them to Ri'saad if you _aren't_ playing the Thieves Guild, and therefore have no intentions of talking to Vex
 
+Some other differences you can expect are:
+
+* As with all NPCs in the game, various Riften and Guild NPCs will probably look different to you if you're only familiar with vanilla Skyrim
+* When running the quest Dampened Spirits, you still need to meet with Maven Black-Briar in the Bee and Barb, but she'll be downstairs rather than upstairs
+
 ## "What are the new starting requirements for joining the Guild?"
 
 You need to fulfill three criteria before Brynjolf will make his pitch to you in Riften:
@@ -26,8 +31,9 @@ These are adjustable in the mod's MCM if you think these defaults are too string
 2. Or, you could just turn that mod off entirely. Since it's in the Optionals section of our load order, this is okay for you to do. Just don't do it on an active save. Start a new game if you disable this mod.
 3. If you'd like an in-character excuse to do a bunch of thievery and pickpocketing, consider running Project AHO early-ish in your playthrough. Due to the very nature of that mod's plot, you can make an argument for robbing everybody in Sadrith Kegran blind being almost a moral imperative! Also, running AHO will give you access to the Typewriter machines that can let you create spellbooks. If you have high enough level soul gems, this can let you get the Invisibility and Muffle spells. Which can aid your thieving endeavors!
 4. Consider picking up Xelzaz as an early follower. His potions of Imperception can give you a guaranteed means of invisibility, and that will _also_ significantly help your ability to steal and pickpocket items.
-5. Khayla, one of the Khajiit who travel with Ri'saad's caravan, is a Sneak trainer. Of the Sneak trainers available in the game, she's likely to be the one you'll encounter first, assuming your game starts in reasonable range of Whiterun. So consider buying training from her as your available gold permits.
-6. Garvey in Markarth is also an option as a Sneak trainer, if your early game puts you within easy range of Markarth, or if you make a point of going there early to pick up Remiel as a follower.
+5. In our load order, Lockpicking and Pickpocket are combined into a single skill tree, Security (see below). This does _not_ apply to enchanted items or potions that provide Lockpicking or Pickpocket buffs. These items are supposed to continue to function as they do in vanilla Skyrim. So be on the lookout for these items, if you can buy them from merchants. Or look for relevant ingredients to make them if you want to play a character who can do Alchemy.
+6. Khayla, one of the Khajiit who travel with Ri'saad's caravan, is a Sneak trainer. Of the Sneak trainers available in the game, she's likely to be the one you'll encounter first, assuming your game starts in reasonable range of Whiterun. So consider buying training from her as your available gold permits.
+7. Garvey in Markarth is also an option as a Sneak trainer, if your early game puts you within easy range of Markarth, or if you make a point of going there early to pick up Remiel as a follower.
 
 (The third trainer for Sneak in the game is Delvin Mallory, but of course, you won't get access to him until you actually join the Guild.)
 </details>

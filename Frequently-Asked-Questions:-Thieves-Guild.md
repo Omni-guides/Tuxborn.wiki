@@ -27,6 +27,8 @@ These are adjustable in the mod's MCM if you think these defaults are too string
 3. Consider picking up Xelzaz as an early follower. His potions of Imperception can give you a guaranteed means of invisibility, and that will _also_ significantly help your ability to steal and pickpocket items.
 4. Khayla, one of the Khajiit who travel with Ri'saad's caravan, is a Sneak trainer. Of the Sneak trainers available in the game, she's likely to be the one you'll encounter first, assuming your game starts in reasonable range of Whiterun. So consider buying training from her as your available gold permits.
 5. Garvey in Markarth is also an option as a Sneak trainer, if your early game puts you within easy range of Markarth, or if you make a point of going there early to pick up Remiel as a follower.
+
+(The third trainer for Sneak in the game is Delvin Mallory, but of course, you won't get access to him until you actually join the Guild.)
 </details>
 
 ## "What are the requirements for launching Dampened Spirits and Scoundrel's Folly?"

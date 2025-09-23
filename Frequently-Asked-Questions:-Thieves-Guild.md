@@ -22,8 +22,8 @@ These are adjustable in the mod's MCM if you think these defaults are too string
 <summary><i>Some tips to meet these requirements...</i></summary>
 <br>
 
-1. If you choose to keep Static Skill Leveling on for your playthrough, you may wish to toggle the option that allows you to level skills as you use them. This can let you level your Sneak faster.
-2. If you'd like an in-character excuse to do a bunch of thievery and pickpocketing, consider running Project AHO early-ish in your playthrough. Due to the very nature of that mod's plot, you can make an argument for robbing everybody in Sadrith Kegran blind being almost a moral imperative. ;)
+1. If you choose to keep Static Skill Leveling on for your playthrough, you may wish to toggle the option that allows you to level skills as you use them. This can let you level your Sneak faster. Or, you could just turn that mod off entirely. Since it's in the Optionals section of our load order, this is okay for you to do.
+2. If you'd like an in-character excuse to do a bunch of thievery and pickpocketing, consider running Project AHO early-ish in your playthrough. Due to the very nature of that mod's plot, you can make an argument for robbing everybody in Sadrith Kegran blind being almost a moral imperative!
 </details>
 
 ## "What are the requirements for launching Dampened Spirits and Scoundrel's Folly?"

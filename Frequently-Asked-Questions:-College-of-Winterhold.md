@@ -24,7 +24,8 @@ Some important things about this:
 2. ... if you are playing Survival Mode, the weather is likely to be a problem. So is the fact that you'll be diving into frigid water. Prepare accordingly. Hot soups and a Flame Cloak spell would be helpful. You can also ask Arniel to build a fire for you, to warm up. 
 3. Since this involves diving, your Stamina will take a hit. If you're underwater long enough, your Stamina may run out completely. Again, plan and prepare accordingly.
 4. Some form of light is highly recommended, so that you can actually see underwater as you dive. Ideally, this should be a Circlet of Light or a Necklace of Light, both of which cast an always-on Candlelight spell. Failing that, the actual Candlelight spell, though this will be of limited duration and you'll have to surface again to recast it. This is why an enchanted item is preferable. Lanterns _may_ work in this case, but a Circlet or Necklace of Light is likely to give you better light underwater.
-5. Last but not least, you'll get a quest marker for where you're supposed to look, but that quest marker is _not_ precise. This is by design. Click on the below spoiler if you need help finding the chest.
+5. Related to previous, you will have better visibility underwater if you dive during the daytime. Try to avoid running this quest at night.
+6. Last but not least, you'll get a quest marker for where you're supposed to look, but that quest marker is _not_ precise. This is by design. Click on the below spoiler if you need help finding the chest.
 
 <details>
 <summary><i>Tip on how to find the chest you're diving for...</i></summary>

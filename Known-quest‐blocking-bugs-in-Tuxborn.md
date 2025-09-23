@@ -137,6 +137,16 @@ If this happens to you, then try these steps to resolve:
 
 This should hopefully make you able to talk to the Khajiit and successfully launch Moonpath.
 
+## Known issues with other mods
+
+### Forgotten Knowledge quest in Midwood Isle breaks if you're playing in third person
+
+While running the [Forgotten Knowledge](https://tes-mods.fandom.com/wiki/Forgotten_Knowledge) quest in Midwood Isle, there is a scene where you go drinking a lot with Tyrek, your temporary follower. You're scripted to drink until you pass out.
+
+If you are playing in third person, however, this can create a situation where you partially clip into the floor and cannot move.
+
+A known workaround for this is to temporarily shift to first person instead. Player Danshov on the #txbn-general channel reported being able to get past this point by going into first person, sitting on a nearby chair, and sitting up again. That unblocked the quest and allowed it to proceed.
+
 ## OLD FIXES, issues resolved in current build or in a upcoming update
 
 ### Bards College Burning of King Olaf Festival doesn't stop

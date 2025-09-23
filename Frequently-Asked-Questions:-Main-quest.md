@@ -95,17 +95,17 @@ Aside from her, just about all the custom followers in the game will have runnin
 
 ## "What other recommendations are there for running the main quest?"
 
-After you have played through the earliest stages of the main quest, here are some recommendations for what happens next.
+After you have played through the earliest stages of the main quest, here are some recommendations for what happens next. Weave those into your playthrough as per your own preferences. Recommendations in this section are recommendations, not mandates!
 
 ### The Way of the Voice
 
-This is the major checkpoint in the main quest you need to hit to unlock a bunch of content in our load order. So try to get to this point as soon as you can, within reason.
+This is the major checkpoint in the main quest you need to hit to unlock a bunch of content in our load order. So try to get to this point as soon as you can, within reason. 
 
-It will also have the benefit of getting you the second word of Unrelenting Force, which is useful in combat.
+It will also get you the second word of Unrelenting Force, which is useful in combat.
 
 Depending on what route you choose to take to get to High Hrothgar, you may be within good range of the spot you need to go to launch Carved Brink. (See [[Frequently Asked Questions: Carved Brink]] for more on this.)
 
-Once you're past this point, we have no particular constraints on when you should do the rest of the stages of the main quest. So weave those into your playthrough as per your own preferences. Recommendations in this section are recommendations, not mandates!
+Once you're past this point, we have no particular constraints on when you should do the rest of the stages of the main quest.
 
 ### The Horn of Jurgen Windcaller
 

@@ -23,7 +23,7 @@ Again, the Tuxborn dev team _cannot support using these mods_, so please take di
 | Mod name | Use case |
 | --- | --- |
 | [Complete Controller Setup](https://www.nexusmods.com/skyrimspecialedition/mods/99978) | Players on handhelds other than Steam Decks may wish to consider this mod for refinement of your controller layout. ROG Ally players on the Discord have been looking into this one. |
-| [Complete Widescreen Fix](https://www.nexusmods.com/skyrimspecialedition/mods/1778) | This mod has been reported as useful for players with ultra-wide monitors. See [[Tuxborn in ultra-wide]] for a bit more info. |
+| [Complete Widescreen Fix](https://www.nexusmods.com/skyrimspecialedition/mods/1778) | This mod has been reported as useful for players with ultra-wide monitors. See [[Tuxborn in ultra‐wide]] for a bit more info. |
 
 ## Credits
 

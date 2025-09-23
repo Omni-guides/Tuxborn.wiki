@@ -68,7 +68,7 @@ Yes. Here's a list of mods with an impact, either direct or indirect:
 | Adamant | Does not directly impact the Thieves Guild, but it's worth reviewing what changes it makes to Sneak, to make sure you're getting the most out of that skill line for your thieving Dragonborn. |
 | Environs - Riften Warehouse | Possibly relevant to Thieves Guild members if you plan to steal goods in Riften. Once you clear out the skooma dealers from the city, this warehouse will no longer be abandoned, so plan accordingly! | 
 | Face Sculptor Expanded | The Face Sculptor is technically Dawnguard content, but since she hangs out in the Ragged Flagon, you _will_ get a very good look at how she's changed. You may even see her plying her services to NPC citizens, or interacting with Thieves Guild NPCs. |
-| Hand to Hand - An Adamant Addon | Does not directly impact the Thieves Guild per se, but _does_ merge Pickpocket and Lockpicking into a single skill line, Security. More on this in next section. |
+| Hand to Hand - An Adamant Addon | This addon mod merges Pickpocket and Lockpicking into a single skill line, Security. This impacts Guild-related trainers.<sup>2</sup> |
 | Interesting NPCs | Adds a Khajiit called Gnives to the Ragged Flagon. He does not have any associated quests, but you can converse with him. |
 | Nightingale Armor and Weapons Retexture SE | Pretty much what the name says. |
 | Rebalancing Anniversary Edition - Quest Requirements | If you want to run the Anniversary Edition quest In the Shadows<sup>1</sup>, RAE sets a requirement of finishing the Thieves Guild quest line first. |
@@ -77,9 +77,4 @@ Yes. Here's a list of mods with an impact, either direct or indirect:
 
 ### Notes
 1. The In the Shadows quest would normally give you the Bow of Shadows, but in our load order, you'll get the Bow of Obfuscation instead. RAE's requirement to finish the Thieves Guild quest first still applies, however, unless you turn that off in RAE's MCM.
-
-## "Why can't I get Lockpicking training anymore from Vex or Ma'jhad?"
-
-We are running the Hand to Hand addon for Adamant, which, in addition to creating a Hand to Hand skill tree, combines Lockpicking and Pickpocket into a single skill tree, Security. This addon removes the training option from Vex, and converts Ma'jhad into a Hand to Hand trainer.
-
-Silda the Unseen and Vipir the Fleet, the vanilla Skyrim trainers in Pickpocket, have been converted to Security trainers. Get your training from either of these characters.
+2.  Hand to Hand addon for Adamant, which, in addition to creating a Hand to Hand skill tree, combines Lockpicking and Pickpocket into a single skill tree, Security. This addon removes the training option from Vex, and converts Ma'jhad into a Hand to Hand trainer. Silda the Unseen and Vipir the Fleet, the vanilla Skyrim trainers in Pickpocket, have been converted to Security trainers. Get your training from either of these characters.

@@ -219,3 +219,4 @@ Thank you to the following players on #txbn-general:
 
 * Arlemy, for bringing to my attention that the Thieves Guild Requirements mod wants you to steal one thing worth 250 septims, not 250 things
 * Kok0, for pointing out that you need to launch Way of the Voice in order to be able to run The Gray Cowl of Nocturnal
+* Cal, for asking about how to start Undeath, and reporting the issue with the necessary note clipping into the floor

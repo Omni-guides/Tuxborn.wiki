@@ -127,13 +127,13 @@ Once you get to the point of needing to run Diplomatic Immunity, and infiltratin
 
 Otherwise, be prepared for them to maybe port into the back areas with you, which could very quickly turn your stealth operation into an aggro rampage!
 
-## A Cornered Rat
+### A Cornered Rat
 
 If you're running the Thieves Guild in your playthrough, you'll probably already have been down in the Ratway by the time you get this objective, and you should easily be able to talk to Brynjolf or Vekel the Man for the info on Esbern.
 
 If you _aren't_ playing the Thieves Guild, you can bypass having to talk to Brynjolf by talking to Keerava in the Bee and Barb instead. (This works in vanilla Skyrim, and should also work in Tuxborn.)
 
-## Alduin's Wall
+### Alduin's Wall
 
 In vanilla Skyrim it's normally a good idea to hold off on running this stage of the main quest until you make it to level 46, so you can get the best possible version of Dragonbane in Sky Haven Temple. In our load order, we're running Artificer, which unlevels all artifacts, so this should no longer be a concern.
 

@@ -18,6 +18,14 @@ You need to fulfill three criteria before Brynjolf will make his pitch to you in
 
 These are adjustable in the mod's MCM if you think these defaults are too stringent.
 
+<details>
+<summary><i>Some tips to meet these requirements...</i></summary>
+<br>
+
+1. If you choose to keep Static Skill Leveling on for your playthrough, you may wish to toggle the option that allows you to level skills as you use them. This can let you level your Sneak faster.
+2. If you'd like an in-character excuse to do a bunch of thievery and pickpocketing, consider running Project AHO early-ish in your playthrough. Due to the very nature of that mod's plot, you can make an argument for robbing everybody in Sadrith Kegran blind being almost a moral imperative. ;)
+</details>
+
 ## "What are the requirements for launching Dampened Spirits and Scoundrel's Folly?"
 
 You need to run at least 6 jobs for Delvin and/or Vex for Dampened Spirits, and 12 for Scoundrel's Folly.

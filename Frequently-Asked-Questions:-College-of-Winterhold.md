@@ -114,7 +114,7 @@ You could also just do the bare minimum of action at the College, but keep in mi
 
 ### Reasons to join the College related to Legacy of the Dragonborn
 
-There are a few reasons to run the College just because of Legacy of the Dragonborn:
+Speaking of your LOTD museum, there are a few reasons to run the College just because of Legacy of the Dragonborn:
 
 1. A total of 25 known displayable artifacts for your museum (see next section for more on this)
 2. The Gauldur amulet, which you cannot finish without clearing Saarthal, is also a displayable artifact
@@ -179,7 +179,11 @@ And these mods are known to have robes (or robe-like Light Armor) available:
 * Legacy of the Dragonborn's [Visage of the Dragonborn](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Visage_of_the_Dragonborn_(SSE)) set can come in robe form for mages
 * Wheels of Lull has Chronographer gear that looks like robes, see [[Frequently Asked Questions: Wheels of Lull]] for more info<sup>3</sup>
 
-Lastly, we note that if you like the look of Telvanni robes, these are a bit more common in our load order than they are in vanilla Skyrim. If you meet a mage wearing these robes in combat, you may be able to acquire them as loot. They may also spawn as random chest loot.
+Lastly, certain robes that appear only rarely in the vanilla game should be more common in our load order, so you may come across these at any time as loot:
+
+* [Green Robes](https://en.uesp.net/wiki/Skyrim:Clothing#0010cff0)
+* [Red Robes](https://en.uesp.net/wiki/Skyrim:Clothing#0010cff2)
+* [Telvanni Robes](https://en.uesp.net/wiki/Skyrim:Specialty_Gear#Telvanni_Robes)
 
 ## "Are there custom staves available for mages in Tuxborn?"
 

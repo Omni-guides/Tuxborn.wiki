@@ -50,7 +50,7 @@ Here's some guidance on followers to consider if you want to join the Guild:
 | Lucien | Not hostile to your joining the Guild, and will sometimes joke about being your partner in crime |
 | Lydia | Actively hostile to your joining the Guild unless you turn off her faction reaction option in her MCM |
 | Remiel | Actively friendly to thievery, and has lines about it, both for herself and in combination with Auri |
-| Xelzaz | Generally neutral to the Guild, but will have some strong opinions on your association with Nocturnal |
+| Xelzaz | Generally neutral to the Guild, but has running commentary on major Guild plot points, and will have some strong opinions on your association with Nocturnal |
 
 ## "Does the Thieves Guild allow for any displayable LOTD items?"
 

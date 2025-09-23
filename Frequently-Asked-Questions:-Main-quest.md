@@ -89,7 +89,7 @@ And even if you get Denstagmer's Ring, stock up on any and all Resist Fire potio
 
 ## "Who are the best followers to have for main quest action?"
 
-Lydia is hands down a solid choice, as the modded version of her we're running ties a character arc for her into her reacting to how you progress through the main quest. Playing through this character arc is recommended, if you're not already familiar with the Improved Follower Dialogue - Lydia mod.
+Lydia is hands down a solid choice, as per above commentary on her.
 
 Aside from her, just about all the custom followers in the game will have running commentary on main quest events. So your options here will be many and varied.
 

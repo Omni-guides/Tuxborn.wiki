@@ -21,6 +21,7 @@ Quests covered on this page include:
 * Tools of the Trade
 * Tools of Kagrenac
 * The Unquiet Dead (Goldenhills Plantation quest)
+* Undeath
 * Warden of the Coast
 * Wheels of Lull
 * Wyrmstooth
@@ -178,6 +179,18 @@ Kicking off the plot requires:
 Be aware also that the end of the plot is tweaked a bit, you will have different requirements to track down the remains of the son. Expect to be pointed at Rannveig's Fast, rather than just finding the skeleton at the well.
 
 Lastly, to take control of the farm, you have to buy the land from Proventus in Dragonsreach. 
+
+## Undeath
+
+You need to fulfill these requirements to be able to launch Undeath:
+
+* Level 30 or above
+* Enchanting at 50 or above
+* Conjuration at 75 or above
+
+If you meet these requirements, then a note should spawn in the Silver-Blood Inn that you can read to kick off the Undeath questline. You'll need to look in the room immediately to the left of the inn's entrance, the one you sleep in when you rent a room for the night.
+
+(If the note is not immediately obvious, search the room thoroughly. At least one Tuxborn player has reported the note clipping into the floor of the room, as of Tuxborn build 1.1.3.)
 
 ## Warden of the Coast
 

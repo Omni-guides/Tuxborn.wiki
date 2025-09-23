@@ -12,6 +12,7 @@ Some other differences you can expect are:
 
 * As with all NPCs in the game, various Riften and Guild NPCs will probably look different to you if you're only familiar with vanilla Skyrim
 * When running the quest Dampened Spirits, you still need to meet with Maven Black-Briar in the Bee and Barb, but she'll be downstairs rather than upstairs
+* Light levels in the Ratway and the Ragged Flagon may be different than what you're used to from the vanilla game, adjust in Azurite Meditation if necessary, or use lanterns
 
 ## "What are the new starting requirements for joining the Guild?"
 

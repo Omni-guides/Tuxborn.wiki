@@ -87,6 +87,56 @@ If you don't want to run Legacy of the Dragonborn, try to get a reason to go hit
 
 And even if you get Denstagmer's Ring, stock up on any and all Resist Fire potions you can find. Also Cure Disease potions, as the primary means of curing the Death's Grip nerf from Shades of Mortality. If Mirmulnir kills you during the fight, your damage _will_ be nerfed, and you need to fix that ASAP as soon as you come back out of the ethereal state. So having a means to do so is critical.
 
+## "Who are the best followers to have for main quest action?"
+
+Lydia is hands down a solid choice, as the modded version of her we're running ties a character arc for her into her reacting to how you progress through the main quest. Playing through this character arc is recommended, if you're not already familiar with the Improved Follower Dialogue - Lydia mod.
+
+Aside from her, just about all the custom followers in the game will have running commentary on main quest events. So your options here will be many and varied.
+
+## "What other recommendations are there for running the main quest?"
+
+After you have played through the earliest stages of the main quest, here are some recommendations for what happens next.
+
+### The Way of the Voice
+
+This is the major checkpoint in the main quest you need to hit to unlock a bunch of content in our load order. So try to get to this point as soon as you can, within reason.
+
+It will also have the benefit of getting you the second word of Unrelenting Force, which is useful in combat.
+
+Depending on what route you choose to take to get to High Hrothgar, you may be within good range of the spot you need to go to launch Carved Brink. (See [[Frequently Asked Questions: Carved Brink]] for more on this.)
+
+Once you're past this point, we have no particular constraints on when you should do the rest of the stages of the main quest. So weave those into your playthrough as per your own preferences. Recommendations in this section are recommendations, not mandates!
+
+### The Horn of Jurgen Windcaller
+
+You may wish to get this stage of the main quest out of the way fairly early in your playthrough, just to make sure you unlock all three words of Unrelenting Force. Also, running Ustengrav will get you access to at least one word of Become Ethereal.
+
+Going to Ustengrav will also put you within range of Morthal, if you want to kick off Laid to Rest there, and set yourself up for the Hjaalmarch thaneship. You will also be within easy range of Myrwatch, but if you're early in your playthrough, you _won't_ be able to get into Myrwatch unless you've altered the Rebalancing Anniversary Requirement setting dictating that your Magicka has to be at least 325.
+
+You'll unlock a recipe to make a replica of the Horn of Jurgen Windcaller for LOTD, once you finish the part of the quest.
+
+### A Blade in the Dark
+
+Since this part of the main quest requires you to go to Kynesgrove, this will put you within reasonable range of starting certain mods if you wish to do so: Project AHO, and Boethiah's Calling - Alternate Questline. Both of these can be kicked off in the Braidwood Inn in Kynesgrove.
+
+You'll also be within reasonably short range of fossil hunter Darnette Lauven's camp, if you have the objective to recruit her for your Explorers Society in LOTD. 
+
+### Diplomatic Immunity
+
+Once you get to the point of needing to run Diplomatic Immunity, and infiltrating the Thalmor Embassy, take stock of what followers you're running _before you do this_. Several of our custom followers have code that will have them port into places to catch up with you, and this may also include the back areas of the Thalmor Embassy. If you specifically want to run the Embassy solo, you should take steps to dismiss any followers with you beforehand, or otherwise tell them to wait for you in whatever location you like.
+
+Otherwise, be prepared for them to maybe port into the back areas with you, which could very quickly turn your stealth operation into an aggro rampage!
+
+## A Cornered Rat
+
+If you're running the Thieves Guild in your playthrough, you'll probably already have been down in the Ratway by the time you get this objective, and you should easily be able to talk to Brynjolf or Vekel the Man for the info on Esbern.
+
+If you _aren't_ playing the Thieves Guild, you can bypass having to talk to Brynjolf by talking to Keerava in the Bee and Barb instead. (This works in vanilla Skyrim, and should also work in Tuxborn.)
+
+## Alduin's Wall
+
+In vanilla Skyrim it's normally a good idea to hold off on running this stage of the main quest until you make it to level 46, so you can get the best possible version of Dragonbane in Sky Haven Temple. In our load order, we're running Artificer, which unlevels all artifacts, so this should no longer be a concern.
+
 ## Credits
 
 Thanks to the following players on #txbn-general:

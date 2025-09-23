@@ -116,7 +116,7 @@ You could also just do the bare minimum of action at the College, but keep in mi
 
 Speaking of your LOTD museum, there are a few reasons to run the College just because of Legacy of the Dragonborn:
 
-1. A total of 25 known displayable artifacts for your museum (see next section for more on this)
+1. Over 25 known displayable artifacts for your museum (see next section for more on this)
 2. The Gauldur amulet, which you cannot finish without clearing Saarthal, is also a displayable artifact
 3. Finishing the College questline and assembling the Gauldur amulet are two of the three requirements to build outposts for your Explorers Society in LOTD
 
@@ -143,6 +143,7 @@ There are quite a few, some of which you'll get as part of the main College ques
 * [Korthor](https://legacy-of-the-dragonborn.fandom.com/wiki/Korthor), a dragon priest mask you can find on the College grounds
 * [Mage's Circlet](https://legacy-of-the-dragonborn.fandom.com/wiki/Mage's_Circlet)
 * [Mystic Tuning Gloves](https://legacy-of-the-dragonborn.fandom.com/wiki/Mystic_Tuning_Gloves) (from Drevis' side quest)
+* [Ring of the Vipereye](https://legacy-of-the-dragonborn.fandom.com/wiki/Ring_of_the_Vipereye_(Legacy_of_the_Dragonborn)) (at the door to the Atronach Forge, in a strongbox)
 * [Saarthal Amulet](https://legacy-of-the-dragonborn.fandom.com/wiki/Saarthal_Amulet)
 * [Savos Aren's Amulet](https://legacy-of-the-dragonborn.fandom.com/wiki/Savos_Aren%27s_Amulet)
 * [Shalidor's Stone](https://legacy-of-the-dragonborn.fandom.com/wiki/Shalidor%27s_Stone) (not directly involved with the College, but findable if you run Shalidor's Maze in Labyrinthian)
@@ -151,6 +152,8 @@ There are quite a few, some of which you'll get as part of the main College ques
 * [Staff of Magnus](https://legacy-of-the-dragonborn.fandom.com/wiki/Staff_of_Magnus)
 * [Tolfdir's Alembic](https://legacy-of-the-dragonborn.fandom.com/wiki/Tolfdir%27s_Alembic) (from Tolfdir's side quest for that)
 * [Torc of Labyrinthian](https://legacy-of-the-dragonborn.fandom.com/wiki/Torc_of_Labyrinthian)
+
+In addition to the above artifacts, various books displayable in the museum may be found in the Arch-Mage's quarters or in the Arcaeneum. Be cautious when trying to take these, as they may be marked Steal. Anything in the Arch-Mage's quarters should become free to take once you are Arch-Mage, however.
 
 The [Enchanted Rings](https://legacy-of-the-dragonborn.fandom.com/wiki/Enchanted_Rings) you find as part of running the Saarthal portion of the College questline are displayable, but they do _not_ count towards your display count, and you have to place them on display manually. So you'll be okay to skip these if you so wish.
 

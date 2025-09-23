@@ -77,4 +77,4 @@ Yes. Here's a list of mods with an impact, either direct or indirect:
 
 ### Notes
 1. The In the Shadows quest would normally give you the Bow of Shadows, but in our load order, you'll get the Bow of Obfuscation instead. RAE's requirement to finish the Thieves Guild quest first still applies, however, unless you turn that off in RAE's MCM.
-2.  Hand to Hand addon for Adamant, which, in addition to creating a Hand to Hand skill tree, combines Lockpicking and Pickpocket into a single skill tree, Security. This addon removes the training option from Vex, and converts Ma'jhad into a Hand to Hand trainer. Silda the Unseen and Vipir the Fleet, the vanilla Skyrim trainers in Pickpocket, have been converted to Security trainers. Get your training from either of these characters.
+2. This addon removes the Lockpicking training option from Vex, and converts Ma'jhad into a Hand to Hand trainer. Silda the Unseen and Vipir the Fleet, the vanilla Skyrim trainers in Pickpocket, have been converted to Security trainers. Get your training from either of these characters.

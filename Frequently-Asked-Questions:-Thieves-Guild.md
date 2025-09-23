@@ -55,12 +55,12 @@ Here's some guidance on followers to consider if you want to join the Guild:
 
 | Follower | Notes |
 | --- | --- |
-| Auri | Actively friendly to thievery, and has reaction lines to joining the Guild; considers herself to join the Guild along with you |
-| Gore | Does not seem hostile to thievery, and makes a crack about stealing drinking money if he's sneaking along with you |
-| Lucien | Not hostile to your joining the Guild, and will sometimes joke about being your partner in crime |
-| Lydia | Actively hostile to your joining the Guild unless you turn off her faction reaction option in her MCM |
-| Remiel | Actively friendly to thievery, and has lines about it, both for herself and in combination with Auri |
-| Xelzaz | Generally neutral to the Guild, but has running commentary on major Guild plot points, and will have some strong opinions on your association with Nocturnal |
+| Auri | Actively friendly to thievery, and has reaction lines to joining the Guild; considers herself to join the Guild along with you. Has commentary on major Guild plot points, although not quite as much as Xelzaz or Remiel. |
+| Gore | Does not seem hostile to thievery, and makes a crack about stealing drinking money if he's sneaking along with you. |
+| Lucien | Not hostile to your joining the Guild, and will sometimes joke about being your partner in crime. |
+| Lydia | Actively hostile to your joining the Guild unless you turn off her faction reaction option in her MCM. |
+| Remiel | Actively friendly to thievery, and has lines about it, both for herself and in combination with Auri. Comments on all major Guild plot points. |
+| Xelzaz | Generally neutral to the Guild, but has running commentary on major Guild plot points, and will have some strong opinions on your association with Nocturnal. |
 
 ## "Does the Thieves Guild allow for any displayable LOTD items?"
 

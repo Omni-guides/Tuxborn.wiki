@@ -143,13 +143,12 @@ If you want a faster port to bring the horse straight to you, hold down on H ins
 
 The H hotkey is set by default in the Simplest Horses mod, which is what Tuxborn uses to manage horses. It is multi-purpose and does the following things:
 
-If you are looking directly at the horse:
-- Short press gives you access to the horse's saddlebag
-- Long press brings up the dialog to rename the horse
-
-If you are not looking directly at the horse:
-- Short press toggles the horse between Wait and Follow states
-- Long press ports the horse back to you if you got separated from it
+| Looking directly at horse? | Press type | Result |
+| --- | --- | --- |
+| Yes | Short press | Access to the horse's saddlebag |
+| Yes | Long press | Launches dialog to rename the horse |
+| No | Short press | Toggles the horse between Wait and Follow states |
+| No | Long press | Ports the horse back to you if you got separated from it |
 
 You can change what key this hotkey is mapped to in the MCM for Simplest Horses, if you wish.
 

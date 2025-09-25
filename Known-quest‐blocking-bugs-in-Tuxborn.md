@@ -6,6 +6,21 @@ Here's the running list of issues we know about so far.
 
 ## Vanilla and AE content
 
+### Boss doesn't spawn and Word Wall doesn't work in final room when running Bleak Falls Barrow
+
+We have had player reports of an issue with Bleak Falls Barrow, when you reach the last room, and two problems happen:
+
+1. The Word Wall for the first word of Unrelenting Force doesn't work
+2. The boss doesn't come out of his sarcophagus
+
+If this happens to you, this workaround should work:
+
+1. Exit the dungeon, using the usual exit you'd do if you'd finished it normally
+2. Then go back inside the same way
+3. To get back up onto the ledge you jumped off of to leave, there should be a prompt to let you climb back up (E if you are playing on PC with keyboard, A button if you're playing on a handheld or with a controller)
+4. Return to the Word Wall, which should now be active
+5. Boss should now exit his sarcophagus as per normal
+
 ### Can't talk to Clavicus Vile's statue in Haemar's Shame
 
 Clavicus Vile's statue in Haemar's Shame is vanilla content, but in Tuxborn, we've got a known issue with the statue being impacted by the There Is No Umbra mod. The issue occurs when the player is not able to initiate conversation with Clavicus Vile, just pray at the shrine. And this can block two different quests: A Daedra's Best Friend (vanilla), and There Is No Umbra.
@@ -210,7 +225,7 @@ This should remove the lid so that you can proceed on through. You may also see 
 ## Credits
 Thanks to the following players on #txbn-general:
 
-* TSP for reporting the issue with the lever on the Atronach Forge during the Daumbra mod
+* TSP for reporting the issue with the lever on the Atronach Forge during the Daumbra mod, and the workaround for the issue in Bleak Falls Barrow
 * locoron for additional detective work on the Daumbra mod problem
 * Kyaralys for reporting the issue with the Companions quests
 * Vengerq for reporting the issue with the Battle of the Champions quest

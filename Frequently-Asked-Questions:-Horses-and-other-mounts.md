@@ -166,7 +166,7 @@ Simplest Horses doesn't have functionality for you to manage more than one horse
 
 So unfortunately, this will mean that any time you change horses, the last horse you rode will return to wherever you found it. Which may be problematic if you want to switch back to that horse at any point.
 
-A way to get around that, though, might be to utilize one or more of the [[Means of teleportation available in Tuxborn]], and set locations to be the locations of the horses you're most interested in riding.
+A way to get around that, though, might be to utilize one or more of the [[Means of teleportation in Tuxborn]], and set locations to be the locations of the horses you're most interested in riding.
 
 ## "Can I take a horse to Solstheim, or to any mod area outside of the Skyrim worldspace?"
 

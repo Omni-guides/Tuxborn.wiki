@@ -162,13 +162,11 @@ If you're on a PC and playing with keyboard and mouse, this means your E key. If
 
 ## "I have several horses now because I tamed all the Wild Horses! Can I manage them all?"
 
-Simplest Horses doesn't have functionality for you to manage more than one horse at once. So if you want to tame all seven of the Wild Horses for Legacy of the Dragonborn purposes, you'll need to do a bit of housekeeping to park whichever horse you're not actively using in an easy to reach location.
+Simplest Horses doesn't have functionality for you to manage more than one horse at once, or to give a horse a specific home (such as one of your houses, or a stable).
 
-See above for info about the H key. You can use that for this purpose. If you know you're going to want to switch horses, then take whatever horse you're currently using to a known location, like a stable or one of your houses. Use the H key to put that horse into a Wait state. It'll stay there until you come back and get it.
+So unfortunately, this will mean that any time you change horses, the last horse you rode will return to wherever you found it. Which may be problematic if you want to switch back to that horse at any point.
 
-Then go find whatever horse you want to ride next, or tame the next Wild Horse if that's your objective.
-
-If you don't take this step, then whatever horse you last rode, when you switch horses, will bugger back off to wherever it originally spawned. And if you want to switch back to that horse later, that would make it a bit of a chore to retrieve it.
+A way to get around that, though, might be to utilize one or more of the [[Means of teleportation available in Tuxborn]], and set locations to be the locations of the horses you're most interested in riding.
 
 ## "Can I take a horse to Solstheim, or to any mod area outside of the Skyrim worldspace?"
 

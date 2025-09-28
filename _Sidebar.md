@@ -13,17 +13,10 @@
 * [[Tuxborn in ultra‐wide]]
 * [[Upgrading Tuxborn]]
 
-## Content and quests
-
 * [[Additional player resources]]
-* [[Armor and weapons available in Tuxborn]]
-* [[How to start various quests in Tuxborn]]
-* [[Means of teleportation in Tuxborn]]
-* [[Mod player homes available in Tuxborn]]
-* [[Recommended starting levels for Tuxborn content]]
-* [[Spells available in Tuxborn]]
 
 * [[Base game content in Tuxborn]]: Overview of how base game content is impacted in Tuxborn
+* [[Content and quests]]: General overview of content and quests information, look here if what you want isn't covered by other topics
 * [[Followers]]: Information on followers available in Tuxborn
 * [[Frequently Asked Questions]]: Index page for all FAQs
 * [[Getting started]]: Look here if you're brand new to Tuxborn and need help getting started

@@ -2,8 +2,8 @@ We have a lot of questions that regularly come up on the #txbn-general channel o
 
 * [[Frequently Asked Questions: Character respec]]: Covers the various ways you can change aspects of your character, including race, appearance, skill points, perk points, and attribute points
 * [[Frequently Asked Questions: Content and quests]]: Covers changes in content between various Tuxborn versions, and other FAQs about content in Tuxborn
-* [[Frequently Asked Questions: Crafting]]
-* [[Frequently Asked Questions: General game functionality]]
-* [[Frequently Asked Questions: Horses and other mounts]]
-* [[Frequently Asked Questions: Shades of Mortality]]
-* [[Frequently Asked Questions: Taking screenshots and Photo Mode]]
+* [[Frequently Asked Questions: Crafting]]: Some general questions about various aspects of crafting, smithing, alchemy, and enchanting
+* [[Frequently Asked Questions: General game functionality]]: Page for general game functionality questions
+* [[Frequently Asked Questions: Horses and other mounts]]: All about horses (and other mounts as well)
+* [[Frequently Asked Questions: Shades of Mortality]]: If you want to know why Tuxborn makes you turn into a ghost when you die, this is the page to check. All about the Shades of Mortality mod, including how to customize or deactivate it
+* [[Frequently Asked Questions: Taking screenshots and Photo Mode]]: Info on how to take screenshots in Tuxborn, and how to use Photo Mode

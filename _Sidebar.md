@@ -16,4 +16,4 @@
 * [[Help with modding Tuxborn]]: Some guidelines to follow if you wish to make any Rule 11 changes to Tuxborn
 * [[Legacy of the Dragonborn]]: Overview for all info pertaining to LOTD
 * [[Quest mod overviews]]: Overviews for all other quest mods in Tuxborn
-* [[Upgrading Tuxborn]]: Info on how and if you should upgrade your existing Tuxborn install for a new release
+* [[Upgrading Tuxborn]]: Info on how and if you should upgrade your existing Tuxborn install to a new release

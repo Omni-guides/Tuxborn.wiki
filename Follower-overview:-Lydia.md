@@ -18,6 +18,8 @@ While her mod changes her substantially, it does _not_ change what kind of warri
 
 This version of Lydia will react to a lot of aspects about your character: your race, your skills, and more. Her MCM covers many of the topics she can comment on, and you can toggle off any you don't want her to talk about. You can also adjust how often she speaks, if you find you'd like her to be more or less talkative.
 
+Note that her commentary on your various skills will also change as you progress in them.
+
 ## Level of commentary about main quest, side quests, factions, and mods
 
 Lydia is scripted to deliver significant character arc commentary in response to your reaching important milestones in the main Skyrim quest. In most cases, she'll automatically trigger these responses. But if she doesn't, try to talk to her and take any unusual dialogue options you see. This will keep her commentary triggering at the appropriate points.

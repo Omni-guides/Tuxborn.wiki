@@ -34,16 +34,6 @@
 * [[Followers by content commentary]]
 * [[Followers: Gore]]
 
-## Frequently asked questions
-
-* [[Frequently Asked Questions: Character respec]]
-* [[Frequently Asked Questions: Content and quests]]
-* [[Frequently Asked Questions: Crafting]]
-* [[Frequently Asked Questions: General game functionality]]
-* [[Frequently Asked Questions: Horses and other mounts]]
-* [[Frequently Asked Questions: Shades of Mortality]]
-* [[Frequently Asked Questions: Taking screenshots and Photo Mode]]
-
 * [[Base game content in Tuxborn]]: Overview of how base game content is impacted in Tuxborn
 * [[Frequently Asked Questions]]: Index page for all FAQs
 * [[Legacy of the Dragonborn]]: Overview for all info pertaining to LOTD

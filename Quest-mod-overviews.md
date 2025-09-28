@@ -10,8 +10,8 @@ Information you can find on these pages will include but not necessarily be limi
 
 This list is _not_ exhaustive. Additional overview pages will be added as Annathepiper plays through additional content. Players who have played through Tuxborn content not covered here are also welcome to submit content to Anna for cleanup and posting. 
 
-* [Mod overview: Carved Brink](https://github.com/Omni-guides/Tuxborn/wiki/Frequently-Asked-Questions%3A-Carved-Brink)
-* [Mod overview: Clockwork](https://github.com/Omni-guides/Tuxborn/wiki/Frequently-Asked-Questions%3A-Clockwork)
+* [[Mod overview: Carved Brink]]
+* [[Mod overview: Clockwork]]
 * [Mod overview: Glenmoril](https://github.com/Omni-guides/Tuxborn/wiki/Frequently-Asked-Questions%3A-Glenmoril)
 * [Mod overview: Gravewind](https://github.com/Omni-guides/Tuxborn/wiki/Frequently-Asked-Questions%3A-Gravewind)
 * [Mod overview: Tools of Kagrenac](https://github.com/Omni-guides/Tuxborn/wiki/Frequently-Asked-Questions%3A-Tools-of-Kagrenac)

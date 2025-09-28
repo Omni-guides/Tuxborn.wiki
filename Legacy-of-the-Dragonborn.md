@@ -2,7 +2,5 @@ This page is the central index for all information pertaining to Legacy of the D
 
 We have several sub-pages on this wiki of interest to LOTD content, so please have a look at the following pages:
 
-* [[Frequently Asked Questions: Legacy of the Dragonborn]]
-    This page covers several general FAQs about playing LOTD.
-* [[Museum displays in Legacy of the Dragonborn]]
-    Information specifically relevant to the museum displays, and any known issues with them in Tuxborn's load order.
+* [[Frequently Asked Questions: Legacy of the Dragonborn]]: This page covers several general FAQs about playing LOTD.
+* [[Museum displays in Legacy of the Dragonborn]]: Information specifically relevant to the museum displays, and any known issues with them in Tuxborn's load order.

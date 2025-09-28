@@ -29,12 +29,8 @@
 * [[Vanilla player homes available in Tuxborn]]
 * [[What to do first in Tuxborn]]
 
-## Followers
-* [[Followers available in Tuxborn]]
-* [[Followers by content commentary]]
-* [[Followers: Gore]]
-
 * [[Base game content in Tuxborn]]: Overview of how base game content is impacted in Tuxborn
+* [[Followers]]: Information on followers available in Tuxborn
 * [[Frequently Asked Questions]]: Index page for all FAQs
 * [[Legacy of the Dragonborn]]: Overview for all info pertaining to LOTD
 * [[Quest mod overviews]]: Overviews for all other quest mods in Tuxborn

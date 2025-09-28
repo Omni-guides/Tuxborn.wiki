@@ -47,7 +47,6 @@
 * [[Frequently Asked Questions: Main quest]]
 * [[Frequently Asked Questions: Shades of Mortality]]
 * [[Frequently Asked Questions: Taking screenshots and Photo Mode]]
-* [[Frequently Asked Questions: Thieves Guild]]
 
 * [[Base game content in Tuxborn]]: Overview of how base game content is impacted in Tuxborn
 * [[Legacy of the Dragonborn]]: Overview for all info pertaining to LOTD

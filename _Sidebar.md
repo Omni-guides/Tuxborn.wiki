@@ -4,8 +4,6 @@
 * [[Save‐safe]]
 * [[Support settings changes]]
 
-* [[Known quest‐blocking bugs in Tuxborn]]
-
 * [[Additional player resources]]
 
 * [[Base game content in Tuxborn]]: Overview of how base game content is impacted in Tuxborn
@@ -14,6 +12,7 @@
 * [[Frequently Asked Questions]]: Index page for all FAQs
 * [[Getting started]]: Look here if you're brand new to Tuxborn and need help getting started
 * [[Help with modding Tuxborn]]: Some guidelines to follow if you wish to make any Rule 11 changes to Tuxborn
+* [[Known quest‐blocking bugs in Tuxborn]]: Running list of known issues that break vanilla and mod quests in Tuxborn
 * [[Legacy of the Dragonborn]]: Overview for all info pertaining to LOTD
 * [[Quest mod overviews]]: Overviews for all other quest mods in Tuxborn
 * [[Upgrading Tuxborn]]: Info on how and if you should upgrade your existing Tuxborn install to a new release

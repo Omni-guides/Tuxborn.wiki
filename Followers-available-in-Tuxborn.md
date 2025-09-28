@@ -153,7 +153,7 @@ If you want to give her a try, you will need to look for her just to the west of
 
 ## Glenmoril followers
 
-Information on the temporary followers available in Glenmoril can be found on the [[Frequently Asked Questions: Glenmoril]] page.
+Information on the temporary followers available in Glenmoril can be found on the [[Mod overview: Glenmoril]] page.
 
 ## Gore
 

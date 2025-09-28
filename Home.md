@@ -44,16 +44,10 @@ These pages cover some topics of interest for once your playthrough has started.
 * [[Additional player resources]]
 * [[Armor and weapons available in Tuxborn]]
 * [[How to start various quests in Tuxborn]]
-* [[Locations and quests to avoid as a low level character]]
 * [[Means of teleportation in Tuxborn]]
 * [[Mod player homes available in Tuxborn]]
-* [[Mods that impact vanilla Skyrim quests]]
 * [[Recommended starting levels for Tuxborn content]]
 * [[Spells available in Tuxborn]]
-* [[Starting recommendations for character generation]]
-* [[Survival mode]]
-* [[Vanilla player homes available in Tuxborn]]
-* [[What to do first in Tuxborn]]
 
 ## Main topics covered on this wiki
 

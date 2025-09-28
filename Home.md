@@ -55,15 +55,10 @@ These pages cover some topics of interest for once your playthrough has started.
 * [[Vanilla player homes available in Tuxborn]]
 * [[What to do first in Tuxborn]]
 
-## Followers
-
-* [[Followers available in Tuxborn]]
-* [[Followers by content commentary]]
-* [[Followers: Gore]]
-
 ## Main topics covered on this wiki
 
 * [[Base game content in Tuxborn]]: Overview of how base game content is changed in Tuxborn. Includes main quest, College of Winterhold, Thieves Guild, Dawnguard, Dragonborn, etc.
+* [[Followers]]: Information on followers available in Tuxborn, from high-level info to in-depth looks
 * [[Frequently Asked Questions]]: FAQs on a variety of topics, look here if none of the other links covers what you're looking for
 * [[Legacy of the Dragonborn]]: Overview page for all info pertaining to Legacy of the Dragonborn.
 * [[Quest mod overviews]]: Overview pages for all other quest mods in Tuxborn.

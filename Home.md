@@ -87,7 +87,8 @@ As a core feature of our modpack, Legacy of the Dragonborn has several pages spe
 * [[Player homes in Legacy of the Dragonborn]]
 * [[Quests in Legacy of the Dragonborn]]
 
-* [[Quest mod overviews]]
+* [[Legacy of the Dragonborn]]: Overview page for all info pertaining to LOTD
+* [[Quest mod overviews]]: Overview pages for all other quest mods in Tuxborn
 
 ## Additional links
 

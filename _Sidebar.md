@@ -49,11 +49,5 @@
 * [[Frequently Asked Questions: Taking screenshots and Photo Mode]]
 * [[Frequently Asked Questions: Thieves Guild]]
 
-## Legacy of the Dragonborn
-
-* [[Frequently Asked Questions: Legacy of the Dragonborn]]
-* [[Museum displays in Legacy of the Dragonborn]]
-* [[Player homes in Legacy of the Dragonborn]]
-* [[Quests in Legacy of the Dragonborn]]
-
-* [[Quest mod overviews]]
+* [[Legacy of the Dragonborn]]: Overview page for all info pertaining to LOTD
+* [[Quest mod overviews]]: Overview pages for all other quest mods in Tuxborn

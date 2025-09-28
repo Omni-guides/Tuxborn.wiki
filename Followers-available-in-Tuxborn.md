@@ -291,42 +291,7 @@ There is also a side quest you can run on the island which will result in your a
 
 ## Xelzaz
 
-<details>
-<summary>Overview of Xelzaz...</summary>
-<p>Here's another follower highly recommended amongst the Tuxborn playerbase. If you ever say to yourself, "gosh, I wish Skyrim had more Argonian followers available," then <a href="https://www.nexusmods.com/skyrimspecialedition/mods/62893">Xelzaz</a> is here to solve that problem for you!</p>
-
-Xelzaz can be found down in the very bottom right corner of the map, by the gate to Morrowind. (For values of "to Morrowind" meaning, purely in-character, as the gate in question doesn't actually go anywhere, it's right on the very edge of the Skyrim map). If you don't know how to get to that spot on your own, you can go into the Bee and Barb in Riften and look for the merchant note on the counter which mentions Xelzaz. That will give you a quest marker you can use to find him.
-
-Given his connection to House Telvanni in Morrowind, this may also make him interesting to fans of that part of Tamriel. Particularly if you take him to Solstheim while running Dragonborn. He'll interact a _lot_ with Neloth in Tel Mithryn.
-
-He is another highly reactive follower, with known commentary to much of the vanilla Skyrim content. And he's also is on record as pairing very well both Remiel and Lucien.
-
-If you want to run the Thieves Guild and/or the Dark Brotherhood, Xel does not approve of either, but neither is he overtly hostile to them. He will not leave you if you choose to join either of those factions. He will, however, have some tart opinions about your relationship to Nocturnal once you get to that point of the Thieves Guild plot.
-
-Meanwhile, he _has_ been reported to be hostile to your siding with the vampires in Dawnguard. So if you want to run that plot path, expect him to likely leave you.
-
-He is not trainable per se, but he has a wide variety of options to influence his behavior, and he can make certain valuable items for you. 
-
-<details>
-<summary>A very noteworthy spoiler along those lines...</summary>
-In particular, Xelzaz can serve as a free source of Cure Disease potions to treat the nerf that hits you if you "die" as part of Shades of Mortality. He <i>will</i> notice if you're under the effect of the nerf, and he'll offer to make you a potion to help. His Cure Disease potions are confirmed to address the nerf, as well. This makes Xelzaz arguably a very important follower to have!
-</details>
-
-It is recommended to pick up Xel early in your playthrough if you want to run him, specifically because he does have so much available commentary on game events. And because of this, allow yourself a few extra seconds after notable game events to see if Xelzaz has something to say! You may miss out on commentary if you try to proceed too quickly, go through a door into another zone, etc.
-
-We don't yet have a confirmation on how Xelzaz deals with your being a werewolf, if you choose to join the Companions.
-
-Also, it is _not_ recommended to finish his first personal quest, A Lawman's Ambition, immediately after recruiting him. The reason for this is a slight spoiler, so...
-
-<details>
-<summary>Why you shouldn't do the quest A Lawman's Ambition too quickly...</summary>
-If you immediately take Xelzaz to the border of Hammerfell, and your Speech and/or rapport with him isn't yet high enough, he <i>will</i> permanently leave your game. So you need to take the time get your Speech leveled up, and/or work on your rapport with Xel. He has a relationship system, and may grow to like or dislike you based on your actions with him. So if you show some interest in his background, maybe give him a gift or two, that should help with rapport.
-
-If you play things right, you may get the option to persuade him to stay with you rather than proceeding to Hammerfell--or even, ideally, change his mind about leaving you and ask to travel with you more instead.
-</details>
-
-Last but not least, if you're playing a character that's actively hostile to necromancy, Xel may be a bad fit for you. He _is_ a necromancer, and will raise undead to help him in combat, similar to Serana. Take that into account when deciding if you want him as a follower! 
-</details>
+Information on Xelzaz can be found on the [[Follower overview: Xelzaz]] page.
 
 ## Credits
 

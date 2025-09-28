@@ -6,8 +6,6 @@
 
 * [[Known quest‐blocking bugs in Tuxborn]]
 
-* [[Upgrading Tuxborn]]
-
 * [[Additional player resources]]
 
 * [[Base game content in Tuxborn]]: Overview of how base game content is impacted in Tuxborn
@@ -18,3 +16,4 @@
 * [[Help with modding Tuxborn]]: Some guidelines to follow if you wish to make any Rule 11 changes to Tuxborn
 * [[Legacy of the Dragonborn]]: Overview for all info pertaining to LOTD
 * [[Quest mod overviews]]: Overviews for all other quest mods in Tuxborn
+* [[Upgrading Tuxborn]]: Info on how and if you should upgrade your existing Tuxborn install for a new release

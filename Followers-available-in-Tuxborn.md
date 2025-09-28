@@ -58,7 +58,9 @@ Consult the [[Followers by content commentary]] page for an overview of how vari
 ## Followers by location
 
 <details>
-<summary>Running list of where to look for certain followers...</summary>
+<summary><i>Running list of where to look for certain followers...</i></summary>
+<br>
+
 <p>Next, if you're in a hurry and you just want to know where you can find followers fast, here's a rough list of good places to look. In all cases, the followers will be either in these locations, or within easy range of them.</p>
 
 * Brittleshin Pass:
@@ -91,7 +93,9 @@ Consult the [[Followers by content commentary]] page for an overview of how vari
 Here's a list of followers known to be good for specific roles, to help you in your squad recruiting choices. I've included a "multiple roles" section in this list as well, which currently includes Lucien and Xelzaz. Lucien is very flexible in terms of training. Xelzaz's fighting style can be customized, but he is also a specialist in unusual potions, and can also cast Healing Hands on the player.
 
 <details>
-<summary>List of followers by recommended role...</summary>
+<summary><i>List of followers by recommended role...</i></summary>
+<br>
+
 <p>Followers most recommended for a given role are in bold.</p>
 
 * Alchemy:
@@ -129,7 +133,9 @@ Here's a list of followers known to be good for specific roles, to help you in y
 ## Auri
 
 <details>
-<summary>Overview of Auri...</summary>
+<summary><i>Overview of Auri...</i></summary>
+<br>
+
 <p>Auri is a Bosmer archer who's a devout follower of the Green Pact. Players familiar with that lore, especially players of Elder Scrolls Online, will recognize a lot of what you can learn about her! Players <i>not</i> familiar with the Green Pact will still be able to pick up a lot about it just by talking to her, and there are also additional conversations about the Green Pact which will trigger if you're also using Remiel as a follower. And yes, this does in fact mean Auri follows the Bosmer practice of eating enemies defeated in battle. You won't ever see her do this on camera, but she <i>will</i> make several comments about this. Some of them are even jokes. ;)</p>
 
 Her adherence to the Green Pact also means that she will react badly if she sees you chopping firewood in front of her, or if she follows you to any mill.

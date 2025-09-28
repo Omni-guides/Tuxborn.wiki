@@ -72,8 +72,9 @@ This information can be considered spoilers. But for players who'd like the help
 | Ravage Magicka | Silence | Frost Mirriam, Orange Dartwing, Lavender, Scathecraw, Spawn Ash, White Cap |
 | Ravage Stamina | Calm | Bone Meal, Hypha Facia, Jazbay Grapes, Scathecraw, Silverside Perch, Skeever Tail | 
 | Ravage Stamina | Command | Bee, Berit's Ashes, Deathbell, Scathecraw, Spawn Ash, Thistle Branch |
+| **Resist Fire** | Fortify Carry Weight | Dragon's Tongue |
 | **Resist Magic** | Fortify Armor Rating | TBD |
-| Slow | Burden | Bloodgrass, Large Antlers, River Betty, Salt, Trama Root |
+| Slow | Burden | Bloodgrass, Elytra Ichor, Large Antlers, River Betty, Rot Scale, Salt, Trama Root |
 | Slow | Fortify Speed | Abecean Longfin, Deathbell, Giant Lichen |
 | **Weakness to Magic** | Reflect Damage | Creep Cluster, Dreugh Wax, Dwarven Oil, Jazbay Grapes, Rock Warbler Egg, Salt Pile, Taproot |
 | **Weakness to Poison** | Fortify Speed | Bleeding Crown, Deathbell, Giant Lichen, Pine Thrush Egg |

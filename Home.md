@@ -63,7 +63,7 @@ These pages cover some topics of interest for once your playthrough has started.
 
 ## Main topics covered on this wiki
 
-* [[Base game content in Tuxborn]]: Overview of how base game content is changed in Tuxborn. 
+* [[Base game content in Tuxborn]]: Overview of how base game content is changed in Tuxborn. Includes main quest, College of Winterhold, Thieves Guild, Dawnguard, Dragonborn, etc.
 * [[Legacy of the Dragonborn]]: Overview page for all info pertaining to Legacy of the Dragonborn.
 * [[Quest mod overviews]]: Overview pages for all other quest mods in Tuxborn.
 

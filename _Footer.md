@@ -12,11 +12,4 @@
 
 **Followers:** [[Followers available in Tuxborn]] | [[Followers by content commentary]] | [[Followers: Gore]]
 
-***
-
-**Frequently asked questions:** [[Frequently Asked Questions: Character respec]] | [[Frequently Asked Questions: Content and quests]] | [[Frequently Asked Questions: Crafting]] | [[Frequently Asked Questions: General game functionality]] | [[Frequently Asked Questions: Horses and other mounts]] | [[Frequently Asked Questions: Shades of Mortality]] | [[Frequently Asked Questions: Taking screenshots and Photo Mode]]
-***
-
-**Legacy of the Dragonborn:** [[Frequently Asked Questions: Legacy of the Dragonborn]] | [[Museum displays in Legacy of the Dragonborn]] | [[Player homes in Legacy of the Dragonborn]] | [[Quests in Legacy of the Dragonborn]]
-
 [[Base game content in Tuxborn]] | [[Frequently Asked Questions]] | [[Legacy of the Dragonborn]] | [[Quest mod overviews]]

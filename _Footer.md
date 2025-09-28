@@ -14,7 +14,7 @@
 
 ***
 
-**Frequently asked questions:** [[Frequently Asked Questions: Character respec]] | [[Frequently Asked Questions: College of Winterhold]] | [[Frequently Asked Questions: Content and quests]] | [[Frequently Asked Questions: Crafting]] | [[Frequently Asked Questions: Dawnguard]] | [[Frequently Asked Questions: Dragonborn]] | [[Frequently Asked Questions: General game functionality]] | [[Frequently Asked Questions: Horses and other mounts]] | [[Frequently Asked Questions: Shades of Mortality]] | [[Frequently Asked Questions: Taking screenshots and Photo Mode]]
+**Frequently asked questions:** [[Frequently Asked Questions: Character respec]] | [[Frequently Asked Questions: Content and quests]] | [[Frequently Asked Questions: Crafting]] | [[Frequently Asked Questions: General game functionality]] | [[Frequently Asked Questions: Horses and other mounts]] | [[Frequently Asked Questions: Shades of Mortality]] | [[Frequently Asked Questions: Taking screenshots and Photo Mode]]
 ***
 
 **Legacy of the Dragonborn:** [[Frequently Asked Questions: Legacy of the Dragonborn]] | [[Museum displays in Legacy of the Dragonborn]] | [[Player homes in Legacy of the Dragonborn]] | [[Quests in Legacy of the Dragonborn]]

@@ -255,28 +255,7 @@ Lucien is trainable, so you can customize however you want him to behave in comb
 
 ## Lydia
 
-<details>
-<summary>Overview of Lydia, because yes, she counts as a modded follower in Tuxborn...</summary>
-<p>Wait, I hear you thinking, isn't Lydia a vanilla follower? In fact, your <i>first</i> major vanilla follower?</p>
-
-Yes. Yes she is. But Tuxborn is running the Improved Follower Dialogue - Lydia mod, so for our purposes, she actually counts as a mod follower.
-
-This version of Lydia has much more in-depth characterization. She reacts to a lot more of Skyrim's main quest, and additionally to significant vanilla side quests as well. Note that she is scripted to deliver her main quest commentary in response to your reaching important milestones in the main quest plot. In most cases she will automatically trigger these responses. But if she doesn't, try to talk to her and take any unusual dialogue options you see. This will keep her commentary triggering at the appropriate points.
-
-She will also react to events in both Legacy of the Dragonborn and Wyrmstooth.
-
-This Lydia is custom voiced. However, Tuxborn's load order also includes two patches to give her interactions with Lucien and Inigo. It's important to note that these patches assume Lydia has her original voice! So if you're running Lucien, Inigo, or both, you may hear Lydia deliver lines that sound like her original voice actress. This is not a matter of her mod being broken, it's simply a matter of the patches not accounting for Lydia not having her original voice.
-
-She is known to react very strongly and very negatively if she thinks you're a Daedra worshipper, or if you join the Thieves Guild or the Dark Brotherhood. The mod author outright says on the Nexus page that his intention with this version of Lydia is that she's best used on a "good guy" playthrough, so this is absolutely intentional. Plan your use of her as a follower accordingly. 
-
-Lydia has a personal side quest, as well as an option to romance her. This romance is well set up, even accounting for the power dynamic of the Dragonborn becoming romantically involved with their own housecarl.
-
-If you have a history of ignoring Lydia in vanilla and getting rid of her by letting her be Steward at a Hearthfire house, be aware this will not work with this version of Lydia. She is set up to specifically _not_ be available as a Steward. You'll even have a dialogue prompt with her where you can ask her about this, and she will turn you down if you offer her the position, on the grounds that it will interfere with her primary job of defending you. This is very much by design on the part of the mod creator.
-
-You still have to start the main quest and acquire Lydia in the vanilla plot flow. But once you get her, you'll see right out of the gate how her dialogue and characterization have changed!
-
-**Important Lydia note: if your personal preferences lean towards not starting the main quest immediately, or if you dismiss Lydia and then re-recruit her later, be advised that this may make interacting with her a little weird. You may need to work through a backlog of her scripted responses before she catches up to where you actually are in your game.**
-</details>
+Information on Tuxborn's version of Lydia can be found on the [[Follower overview: Lydia]] page.
 
 ## Melana
 

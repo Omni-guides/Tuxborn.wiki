@@ -61,12 +61,11 @@ These pages cover some topics of interest for once your playthrough has started.
 * [[Followers by content commentary]]
 * [[Followers: Gore]]
 
-
-
 ## Main topics covered on this wiki
 
-* [[Legacy of the Dragonborn]]: Overview page for all info pertaining to LOTD
-* [[Quest mod overviews]]: Overview pages for all other quest mods in Tuxborn
+* [[Base game content in Tuxborn]]: Overview of how base game content is changed in Tuxborn. 
+* [[Legacy of the Dragonborn]]: Overview page for all info pertaining to Legacy of the Dragonborn.
+* [[Quest mod overviews]]: Overview pages for all other quest mods in Tuxborn.
 
 ## Additional links
 

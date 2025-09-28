@@ -1,3 +1,5 @@
+This page is an overview in FAQ format of the changes made to the main quest by Tuxborn.
+
 ## "Can I play Tuxborn without being the Dragonborn?"
 
 Technically, yes. But be aware that several of our mods actively expect you to be the Dragonborn. And at minimum, to play through the main quest up through finishing The Way of The Voice. So if you don't launch the main quest, you'll be blocked out of a considerable amount of content, and other content may make much less narrative sense even if you can launch it.

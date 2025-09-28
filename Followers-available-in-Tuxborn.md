@@ -37,7 +37,9 @@ There are certain points in the vanilla game, as well as in the various quest mo
 So be mindful of this, and dismiss followers as necessary when you want to run such content. Note that Auri in particular has been reported to be _particularly_ prone to following you into such content. So if you favor Auri as a follower, be aware of this.
 
 <details>
-<summary>Known content where it's a bad idea to have followers with you...</summary>
+<summary><i>Known content where it's a bad idea to have followers with you...</i></summary>
+<br>
+
 <p>Content known to be a risk of this includes:<p>
 
 * Most of Dawnguard: If you have a vanilla follower with you when you take Serana to Castle Volkihar to search for her mother, Serana will refuse to follow you. She will not, however, be aware of any custom followers. So for RP purposes, if nothing else, you may need to dismiss custom followers on your own, if you want to maintain the idea of Serana refusing to go anywhere with you if you have other people around she doesn't trust.
@@ -45,7 +47,7 @@ So be mindful of this, and dismiss followers as necessary when you want to run s
 * Forgotten City: Without getting into spoilers, this mod very, very much expects you to be alone, and one big part of it towards the end in particular makes little sense if you have anyone at all following you.
 * Project AHO: Again, avoiding spoilers, this mod's entire point is pretty much built around you being by yourself. You can't trigger Project AHO in Tuxborn by accident, you have to go looking for it. So since you have that opportunity, dismiss followers appropriately _first_ before you launch this mod.
 * Warden of the Coast: This mod provides you with several NPCs that can be followers as part of its story, and its page on Nexus explicitly recommends against bringing in your own followers.
-* The Wheels of Lull: This mod doesn't prevent you from bringing followers, but due to how it's designed, having more than one or two followers will make running this mod more difficult. See the [[Frequently Asked Questions: Wheels of Lull]] page for more details.
+* The Wheels of Lull: This mod doesn't prevent you from bringing followers, but due to how it's designed, having more than one or two followers will make running this mod more difficult. See the [[Mod overview: Wheels of Lull]] page for more details.
 * Vigilant: This mod is very much considered to be end-game content, and by its very nature, not really appropriate to run with followers. Of the custom followers in Tuxborn, only Gore is known to be set up to interact with this mod, so you can consider bringing him if you want. Just be prepared for intense storytelling as a result.
 </details>
 

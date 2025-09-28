@@ -19,4 +19,4 @@
 
 **Legacy of the Dragonborn:** [[Frequently Asked Questions: Legacy of the Dragonborn]] | [[Museum displays in Legacy of the Dragonborn]] | [[Player homes in Legacy of the Dragonborn]] | [[Quests in Legacy of the Dragonborn]]
 
-[[Base game content in Tuxborn]] | [[Legacy of the Dragonborn]] | [[Quest mod overviews]]
+[[Base game content in Tuxborn]] | [[Frequently Asked Questions]] | [[Legacy of the Dragonborn]] | [[Quest mod overviews]]

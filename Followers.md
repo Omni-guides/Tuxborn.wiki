@@ -4,4 +4,5 @@ Additional follower overviews are on the way, as Annathepiper continues to explo
 
 * [[Followers available in Tuxborn]]: Main overview page for Tuxborn followers
 * [[Followers by content commentary]]: A list of tables calling out which followers have commentary on a wide variety of topics
+* [[Follower overview: Auri]]: An in-depth look at Auri
 * [[Follower overview: Gore]]: An in-depth look at Gore

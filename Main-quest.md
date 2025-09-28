@@ -105,7 +105,7 @@ This is the major checkpoint in the main quest you need to hit to unlock a bunch
 
 It will also get you the second word of Unrelenting Force, which is useful in combat.
 
-Depending on what route you choose to take to get to High Hrothgar, you may be within good range of the spot you need to go to launch Carved Brink. (See [[Frequently Asked Questions: Carved Brink]] for more on this.)
+Depending on what route you choose to take to get to High Hrothgar, you may be within good range of the spot you need to go to launch Carved Brink. (See [[Mod overview: Carved Brink]] for more on this.)
 
 Once you're past this point, we have no particular constraints on when you should do the rest of the stages of the main quest.
 

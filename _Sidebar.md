@@ -49,5 +49,6 @@
 * [[Frequently Asked Questions: Taking screenshots and Photo Mode]]
 * [[Frequently Asked Questions: Thieves Guild]]
 
+* [[Base game content in Tuxborn]]: Overview page for how base game content is impacted in Tuxborn
 * [[Legacy of the Dragonborn]]: Overview page for all info pertaining to LOTD
 * [[Quest mod overviews]]: Overview pages for all other quest mods in Tuxborn

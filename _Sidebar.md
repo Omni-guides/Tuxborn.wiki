@@ -24,10 +24,6 @@
 * [[Mods that impact vanilla Skyrim quests]]
 * [[Recommended starting levels for Tuxborn content]]
 * [[Spells available in Tuxborn]]
-* [[Starting recommendations for character generation]]
-* [[Survival mode]]
-* [[Vanilla player homes available in Tuxborn]]
-* [[What to do first in Tuxborn]]
 
 * [[Base game content in Tuxborn]]: Overview of how base game content is impacted in Tuxborn
 * [[Followers]]: Information on followers available in Tuxborn

@@ -106,7 +106,7 @@ Here's a list of followers known to be good for specific roles, to help you in y
 | LOTD compatibility/reactions | Lydia, **Remiel** |
 | Light Armor and One-handed | Aviendha (has spear for melee fighting), Inigo, Katana (has katana for melee), Melana (once you advance her far enough) |
 | Multiple roles depending on how you train/configure them | Lucien (trainable for a variety of fighting styles and different kinds of spells), Xelzaz (can cast Healing Hands on player, also has custom potions, can do different fighting styles) |
-| Restoration | Megara (once you advance Katana's quest far enough along to pick her up as well), Remiel (can offer to heal you once she's comfortable enough with you |
+| Restoration | Megara (once you advance Katana's quest far enough along to pick her up as well), Remiel (can offer to heal you once she's comfortable enough with you) |
 | Sneak | Inigo |
 | Thieves Guild | Auri, Remiel |
 </details>
@@ -145,20 +145,24 @@ More info on Gore can be found on the [[Follower overview: Gore]] page.
 ## Gorr
 
 <details>
-<summary>Overview of Gorr...</summary>
+<summary><i>Overview of Gorr...</i></summary>
+<br>
+
 <p>Gorr is not to be confused with Gore, despite the similarity of their names. Gorr is a follower from Interesting NPCs, a former arena fighter from Cyrodiil. Since he hangs out in Riverwood, this makes him one of the easiest followers to get in at the start of your game, assuming you either use the vanilla start or otherwise go reasonably quickly to Riverwood.</p>
 
 Personality-wise, Gorr is not complex; his primary interests are food and killing bandits. Most of his random commentary orients around these two things, though this does mean he has at least one good remark about eating Alduin after you kill him. :D
 
 He's most likely best used as a tank, as he's a heavy armor type, and his default gear includes a greatsword.
 
-I include Gorr separately from other Interesting NPC followers here because I _have_ actually run him. Also, since he's in Riverwood to start with, he's a good option for recruiting early followers to do the dragon fight at the watchtower, and I wanted to document that here.
+Gorr is called out here separately from other Interesting NPCs followers, as he's in Riverwood to start with. This makes him a good option for recruiting early in the game, especially for fighting Mirmulnir at the watchtower.
 </details>
 
 ## Inigo
 
 <details>
-<summary>Overview of Inigo...</summary>
+<summary><i>Overview of Inigo...</i></summary>
+<br>
+
 <p>Inigo is another very well-loved and popular follower, featuring considerable commentary about many aspects of the game as well as lots of interactions with other custom followers. He is a Khajiit who's a former skooma junkie, and this gives some unique aspects to his interactions with <i>you</i>. To pick him up as a follower, you can find a note he's left for you on the bar in the Bee and Barb, or you can just go directly to the jail in Riften.</p>
 
 He is _particularly_ entertaining if you're also running Lucien, as the two of them have great comedic chemistry with each other. And he's also an excellent follower to have with you if you're running Moonpath to Elsweyr, just to hear him taunting the Thalmor.

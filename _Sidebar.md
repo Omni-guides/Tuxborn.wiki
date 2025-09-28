@@ -45,5 +45,6 @@
 * [[Frequently Asked Questions: Taking screenshots and Photo Mode]]
 
 * [[Base game content in Tuxborn]]: Overview of how base game content is impacted in Tuxborn
+* [[Frequently Asked Questions]]: Index page for all FAQs
 * [[Legacy of the Dragonborn]]: Overview for all info pertaining to LOTD
 * [[Quest mod overviews]]: Overviews for all other quest mods in Tuxborn

@@ -181,7 +181,7 @@ And these mods are known to have robes (or robe-like Light Armor) available:
 * Glenmoril has a number of clothing items that might be of interest as alternates to mage robes, see [[Mod overview: Glenmoril]] for more info
 * Project AHO and its [Ancient Dwemer Robe](https://legacy-of-the-dragonborn.fandom.com/wiki/Ancient_Dwemer_Robe), or its [Telvanni Hybrid Armor](https://legacy-of-the-dragonborn.fandom.com/wiki/Telvanni_Hybrid_Armor)<sup>3</sup>
 * Legacy of the Dragonborn's [Visage of the Dragonborn](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Visage_of_the_Dragonborn_(SSE)) set can come in robe form for mages
-* Wheels of Lull has Chronographer gear that looks like robes, see [[Frequently Asked Questions: Wheels of Lull]] for more info<sup>3</sup>
+* Wheels of Lull has Chronographer gear that looks like robes, see [[Mod overview: Wheels of Lull]] for more info<sup>3</sup>
 
 Lastly, certain robes that appear only rarely in the vanilla game should be more common in our load order, so you may come across these at any time as loot:
 
@@ -203,7 +203,7 @@ Other than those, Tuxborn does not have any standalone staff mods, though we do 
 
 Several of the quest mods however have custom staves available. [Legacy of the Dragonborn's wiki mentions several](https://legacy-of-the-dragonborn.fandom.com/wiki/Special:Search?scope=internal&navigationSearch=true&query=staff), but some of those require certain other mods to be present that may not be in Tuxborn's load order. So doublecheck any staves on LOTD's wiki to make sure whether they'll actually be in our modpack.
 
-Glenmoril is also known to have a few staves available. See [[Frequently Asked Questions: Glenmoril]] for further info.
+Glenmoril is also known to have a few staves available. See [[Mod overview: Glenmoril]] for further info.
 
 ## "Does Tuxborn add any new characters to the College of Winterhold? Any new followers?"
 

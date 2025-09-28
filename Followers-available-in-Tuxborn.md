@@ -230,28 +230,7 @@ Full details on Legacy of the Dragonborn followers are available on the [[Freque
 
 ## Lucien
 
-<details>
-<summary>Overview of Lucien...</summary>
-<p>Lucien is yet another well-loved follower. He is <i>very</i> reactive, with a wide array of commentary all over Skyrim. His creator, Joseph Russell, documents what Lucien is set up to react to on <a href="https://josephrussellauthor.com/Lucien_Quests.php">this page on the Lucien site</a>.</p>
-
-His ability to react to AE/CC stuff is not complete. But he _does_ react to a lot of AE content, and some of it is absolutely delightful. I heartily recommend taking him to run Forgotten Seasons, at Runoff Caverns. He's splendid to have with you in any Dwemer ruins. And his geeking out over acquiring the Elder Scroll in Alftand is charming.
-
-Lucien is _not_ set up to respond to Dawnguard events, or to interact with Serana. This is notably different enough from his usual behavior that you might want to consider temporarily dismissing him while you run Dawnguard.
-
-He is not set up to respond to Dragonborn events, either. However, he does have significant personal quest action on Solstheim. And he does have a few general Solstheim-related lines.
-
-In terms of mod content, as per Joseph's page, Lucien's range there is somewhat limited. He reacts to:
-
-* Beyond Skyrim - Bruma (not surprisingly, as he is an Imperial and a historian to boot)
-* Moonpath to Elsweyr (also not surprisingly, as Joseph created the unofficial bugfix patch for Moonpath in Tuxborn's load order)
-* Moon and Star
-
-And that's it. Lucien does _not_ react to Legacy of the Dragonborn, unfortunately. Since the Dragonborn Gallery should in theory be very, very relevant to Lucien's interests, we'll all have to hope that his creator will eventually be able to deliver a Lucien update that'll let him do that!
-
-Meanwhile, though, he does also have a lot of entertaining commentary with various other custom followers. He is _hilarious_ paired up with Inigo. And I can also confirm he has fun interaction with Auri.
-
-Lucien is trainable, so you can customize however you want him to behave in combat. By default he leans towards being a mage, but if you want him to use melee or ranged weapons, or specialize in specific armor types, you can train him on that, too. You can also teach him additional spells if you have extra spellbooks (though this may only work on spells available in vanilla content).
-</details>
+Information on Lucien can be found on the [[Follower overview: Lucien]] page.
 
 ## Lydia
 

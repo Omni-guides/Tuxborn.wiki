@@ -1,4 +1,4 @@
-This page is an overview of what changes Tuxborn makes to the College of Winterhold.
+This page is an overview in FAQ format of what changes Tuxborn makes to the College of Winterhold.
 
 ## "What changes does Tuxborn make to the College of Winterhold questline?"
 

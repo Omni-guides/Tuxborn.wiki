@@ -5,4 +5,4 @@ We will, however, provide this information to try to help you prevent anything g
 * [[Modding Tuxborn and You]]: Overview from Ouroboros on primary things you should review before making any modifications to Tuxborn
 * [[Making your own NPC Merge]]: Ouroboros' advice on how to do an NPC merge, which may be necessary as part of modifying Tuxborn to your liking, or making your own load order
 * [[Replacing CS with ENB]]: If you prefer running an ENB over Community Shaders, this is Ouroboros' info on how to do that swap for Tuxborn
-* [[Tuxborn in ultra–wide]]: Tuxborn does not officially support playing on ultra-wide monitors, but we are gathering reports from players who have successfully set up to do that
+* [[Tuxborn in ultra‐wide]]: Tuxborn does not officially support playing on ultra-wide monitors, but we are gathering reports from players who have successfully set up to do that

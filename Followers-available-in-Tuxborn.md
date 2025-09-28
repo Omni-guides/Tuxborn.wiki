@@ -278,34 +278,7 @@ These two followers are additional NPCs added to Cidhna Mine by the mod Tuxborn 
 
 ## Remiel
 
-<details>
-<summary>Overview of Remiel...</summary>
-<p>Remiel is currently one of the most beloved followers amongst the Tuxborn players on the Discord. She has extensive commentary on Legacy of the Dragonborn, including not only general remarks, but <i>also</i> interactions with Legacy NPCs. She will frequently interact with the main NPCs you recruit for the Explorer's Society.</p>
-
-She can even be set up to live at the Safehouse, and actively leaps on the chance to join the Explorer's Society, without you even needing to do much to recruit her.
-
-So she is hands down the best follower to run as your primary follower, if you want to focus on a LOTD playthrough in Tuxborn.
-
-Additionally, she has a lot of great interactions with other followers. She has very strong interactions with both Gore and Auri. So if you're inclined to have more than one follower, Remiel + Auri, Remiel + Gore, or all three of them together, are good combos to consider.
-
-She is one of the most richly characterized followers in our load order, with a great deal you can discover about her as you interact with her. This will include a personal quest you can run with her, as well as a romance option. 
-
-<details>
-<summary>Small spoilers about Remiel's characterization:</summary>
-
-Dialogue available to you with Remiel will eventually reveal that she is canonically asexual, although that term is not used. She is not, however, aromantic. She _can_ be romanced. She's just not interested in sex.
-
-And, although again the actual term is not used, Remiel's general chatter dialogue heavily implies that she is neurodivergent, somewhere on the autism spectrum.
-</details>
-
-Remiel's personal moral compass allows for thievery. She has an amusing conversation with Auri on this very topic! So she's still a viable follower for anyone who wants to run the Thieves Guild.
-
-Remiel's creator has a [guide/FAQ document](https://docs.google.com/document/d/1JUNNalaj6alRwRiY9shqu8AE-NBmNLIR/edit?tab=t.0#heading=h.p0n7xkrlutjs) available on Google Docs, if you have issues running her that you need to solve.
-
-To recruit Remiel, you will need to look for her in the Silver-Blood Inn in Markarth. She has an intro quest involving helping her out by running Nchuand-Zel, and doing this is recommended. It will do the initial setup with her that lets her build her pet automaton Scrap, and it'll get her to the point of being actively recruitable as a follower.
-
-Tuxborn players have reported that Remiel has a habit of disappearing for no apparent reason. If you've gone through her intro quest, however, you should have a miscellaneous objective available in your journal to turn on and track her position. You should also have a spell you can use to summon her back to you.
-</details>
+Information on Remiel can be found at the [[Follower overview: Remiel]] page.
 
 ## Wyrmstooth followers
 

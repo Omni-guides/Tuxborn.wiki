@@ -177,8 +177,8 @@ The Anniversary Edition brings in several options for robes for you to consider:
 And these mods are known to have robes (or robe-like Light Armor) available:
 
 * [Beyond Skyrim: Bruma](https://en.uesp.net/wiki/Beyond_Skyrim:Cyrodiil/Clothing) (Nibenese mage attire)
-* Carved Brink has the Ancient Falmer gear that looks like robes, see [[Frequently Asked Questions: Carved Brink]] for more info<sup>3</sup>
-* Glenmoril has a number of clothing items that might be of interest as alternates to mage robes, see [[Frequently Asked Questions: Glenmoril]] for more info
+* Carved Brink has the Ancient Falmer gear that looks like robes, see [[Mod overview: Carved Brink]] for more info<sup>3</sup>
+* Glenmoril has a number of clothing items that might be of interest as alternates to mage robes, see [[Mod overview: Glenmoril]] for more info
 * Project AHO and its [Ancient Dwemer Robe](https://legacy-of-the-dragonborn.fandom.com/wiki/Ancient_Dwemer_Robe), or its [Telvanni Hybrid Armor](https://legacy-of-the-dragonborn.fandom.com/wiki/Telvanni_Hybrid_Armor)<sup>3</sup>
 * Legacy of the Dragonborn's [Visage of the Dragonborn](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Visage_of_the_Dragonborn_(SSE)) set can come in robe form for mages
 * Wheels of Lull has Chronographer gear that looks like robes, see [[Frequently Asked Questions: Wheels of Lull]] for more info<sup>3</sup>

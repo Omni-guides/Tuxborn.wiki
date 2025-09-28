@@ -157,7 +157,7 @@ Information on the temporary followers available in Glenmoril can be found on th
 
 ## Gore
 
-More info on Gore can be found on the [[Followers: Gore]] page.
+More info on Gore can be found on the [[Follower overview: Gore]] page.
 
 ## Gorr
 

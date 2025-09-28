@@ -26,22 +26,20 @@ Other relevant links:
 * [[Save‐safe]]
 * [[Support settings changes]]
 
-## Help and Modding
-
 * [[Known quest‐blocking bugs in Tuxborn]]
-* [[Upgrading Tuxborn]]
 
 * [[Additional player resources]]
 
 ## Main topics covered on this wiki
 
 * [[Base game content in Tuxborn]]: Overview of how base game content is changed in Tuxborn. Includes main quest, College of Winterhold, Thieves Guild, Dawnguard, Dragonborn, etc.
-* [[Content and quests]]: General overview of content and quests information, look here if what you want isn't covered by other topics. Includes armor and weapons, spells, means of teleportation, player homes added by mods, recommendations on starting levels for quest content, etc.
-* [[Followers]]: Information on followers available in Tuxborn, from high-level info to in-depth looks
-* [[Frequently Asked Questions]]: FAQs on a variety of topics, look here if none of the other links covers what you're looking for
+* [[Content and quests]]: General overview of content and quests information. Includes armor and weapons, spells, means of teleportation, player homes added by mods, recommendations on starting levels for quest content, etc.
+* [[Followers]]: Information on followers available in Tuxborn, from high-level info to in-depth looks.
+* [[Frequently Asked Questions]]: FAQs on a variety of topics, look here if none of the other links covers what you're looking for.
 * [[Help with modding Tuxborn]]: Information you should know if you want to make any Rule 11 changes to Tuxborn, including NPC merges, replacing Community Shaders with ENB, setting up to play in ultra-wide, etc.
 * [[Legacy of the Dragonborn]]: Overview page for all info pertaining to Legacy of the Dragonborn.
 * [[Quest mod overviews]]: Overview pages for all other quest mods in Tuxborn.
+* [[Upgrading Tuxborn]]: What you need to know about upgrading an existing Tuxborn install, including deciding whether you _should_ upgrade.
 
 ## Additional links
 

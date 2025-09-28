@@ -37,21 +37,12 @@ These pages cover general help topics, for known issues in Tuxborn as well as qu
 * [[Tuxborn in ultra‐wide]]
 * [[Upgrading Tuxborn]]
 
-## Content and quests
-
-These pages cover some topics of interest for once your playthrough has started.
-
 * [[Additional player resources]]
-* [[Armor and weapons available in Tuxborn]]
-* [[How to start various quests in Tuxborn]]
-* [[Means of teleportation in Tuxborn]]
-* [[Mod player homes available in Tuxborn]]
-* [[Recommended starting levels for Tuxborn content]]
-* [[Spells available in Tuxborn]]
 
 ## Main topics covered on this wiki
 
 * [[Base game content in Tuxborn]]: Overview of how base game content is changed in Tuxborn. Includes main quest, College of Winterhold, Thieves Guild, Dawnguard, Dragonborn, etc.
+* [[Content and quests]]: General overview of content and quests information, look here if what you want isn't covered by other topics. Includes armor and weapons, spells, means of teleportation, player homes added by mods, recommendations on starting levels for quest content, etc.
 * [[Followers]]: Information on followers available in Tuxborn, from high-level info to in-depth looks
 * [[Frequently Asked Questions]]: FAQs on a variety of topics, look here if none of the other links covers what you're looking for
 * [[Legacy of the Dragonborn]]: Overview page for all info pertaining to Legacy of the Dragonborn.

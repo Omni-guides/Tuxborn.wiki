@@ -8,6 +8,8 @@
 
 <details>
 <summary>...</summary>
+<br>
+
 * [[Known quest‐blocking bugs in Tuxborn]]
 * [[Modding Tuxborn and You]]
 * [[Making your own NPC Merge]]

@@ -16,25 +16,15 @@ We occasionally get asked if we take donations. If you'd like to throw a septim 
 * [Omni](https://ko-fi.com/omni1)
 * [Annathepiper](https://ko-fi.com/annathepiper)
 
-## Installation and config guides
-
-The Readme provided on the [main page of this repo](https://github.com/Omni-guides/Tuxborn) provides everything you need to know to install the modpack, so please refer to that as your primary guide.
-
-Other relevant links:
-
-* [[Other PC Handhelds]]
-* [[Save‐safe]]
-* [[Support settings changes]]
-
-* [[Additional player resources]]
-
 ## Main topics covered on this wiki
 
+* [[Additional player resources]]: Miscellaneous additional resources for players.
 * [[Base game content in Tuxborn]]: Overview of how base game content is changed in Tuxborn. Includes main quest, College of Winterhold, Thieves Guild, Dawnguard, Dragonborn, etc.
 * [[Content and quests]]: General overview of content and quests information. Includes armor and weapons, spells, means of teleportation, player homes added by mods, recommendations on starting levels for quest content, etc.
 * [[Followers]]: Information on followers available in Tuxborn, from high-level info to in-depth looks.
 * [[Frequently Asked Questions]]: FAQs on a variety of topics, look here if none of the other links covers what you're looking for.
 * [[Help with modding Tuxborn]]: Information you should know if you want to make any Rule 11 changes to Tuxborn, including NPC merges, replacing Community Shaders with ENB, setting up to play in ultra-wide, etc.
+* [[Installation and config guides]]: Information you should know about installing and configuring Tuxborn, including playing on handhelds besides Steam Deck, playing across multiple devices, etc.
 * [[Known quest‐blocking bugs in Tuxborn]]: Running list of known issues in Tuxborn content that could possibly break a quest in progress. Includes known workarounds where applicable.
 * [[Legacy of the Dragonborn]]: Overview page for all info pertaining to Legacy of the Dragonborn.
 * [[Quest mod overviews]]: Overview pages for all other quest mods in Tuxborn.

@@ -50,11 +50,11 @@ This table covers faction questlines (both main stories and faction-related side
 
 ## Dawnguard
 
-See the [[Frequently Asked Questions: Dawnguard]] page for more information.
+See the [[Dawnguard]] page for more information.
 
 ## Dragonborn
 
-See the [[Frequently Asked Questions: Dragonborn]] page.
+See the [[Dragonborn]] page.
 
 ## Anniversary Edition
 

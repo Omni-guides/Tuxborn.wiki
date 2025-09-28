@@ -6,12 +6,15 @@
 
 ## Help and Modding
 
+<details>
+<summary>...</summary>
 * [[Known quest‐blocking bugs in Tuxborn]]
 * [[Modding Tuxborn and You]]
 * [[Making your own NPC Merge]]
 * [[Replacing CS with ENB]]
 * [[Tuxborn in ultra‐wide]]
 * [[Upgrading Tuxborn]]
+</details>
 
 ## Content and quests
 

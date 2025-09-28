@@ -28,13 +28,7 @@ Other relevant links:
 
 ## Help and Modding
 
-These pages cover general help topics, for known issues in Tuxborn as well as questions people often ask about certain types of modifications to the list.
-
 * [[Known quest‐blocking bugs in Tuxborn]]
-* [[Modding Tuxborn and You]]
-* [[Making your own NPC Merge]]
-* [[Replacing CS with ENB]]
-* [[Tuxborn in ultra‐wide]]
 * [[Upgrading Tuxborn]]
 
 * [[Additional player resources]]

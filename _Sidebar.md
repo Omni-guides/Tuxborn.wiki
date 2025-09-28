@@ -1,3 +1,5 @@
+**Tuxborn wiki links**:
+
 * [[Additional player resources]]: Miscellaneous additional resources of interest
 
 * [[Base game content in Tuxborn]]: Overview of how base game content is impacted in Tuxborn

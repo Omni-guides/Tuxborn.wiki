@@ -21,7 +21,7 @@ You'll have a Call Remi spell in your spells list that you can use to bring her 
 
 Remiel's a great follower to consider if you want to do a Thieves Guild run. Her personal moral compass as well as her family history lean towards the wrong side of the law, and so she's actively friendly to thievery. You can ask her to lockpick for you, if you don't want to pick locks yourself, or if you don't intend to use any of Tuxborn's available lock-opening spells.
 
-She's not very powerful at magic, but she _does_ do some personal study at healing spells. If you don't have a stronger Restoration mage in your party (such as Megara), you can ask her to heal you in combat.
+She's not very powerful at magic, but she _does_ do some personal study at healing spells. If you don't have a stronger Restoration mage in your party (such as Megara), you can ask her to heal you in combat. Likewise, she experiments with alchemy. But if you're brave enough to try any of her potions, expect unpredictable results.
 
 Fighting-wise, Remiel is probably best for one-handed or ranged fighting. As part of her personal side quests, she will eventually develop her own crossbow.
 
@@ -46,6 +46,8 @@ So she is hands down the best follower to run as a primary follower, if you want
 Additionally, Remiel has a lot of great interactions with other followers. Her strongest interactions are with Gore, Auri, and Xelzaz. So if you're inclined to run Remi in conjunction with one or more other followers, put heavy thought into those as your candidates.
 
 Of the three, we most recommend Xelzaz, as the conversations Remiel and Xelzaz have together are splendid ways to get glimpses of the backstories of both characters, as well as how both of them think. (In particular, look for how Remiel reacts when Xelzaz gives you Roovi!) 
+
+But that said, Remiel has great interactions with Gore involving teaching him to read, and she and Auri together are a menace to shopkeepers everywhere.
 
 ## Some important notes
 

@@ -98,36 +98,17 @@ Here's a list of followers known to be good for specific roles, to help you in y
 
 <p>Followers most recommended for a given role are in bold.</p>
 
-* Alchemy:
-    - Remiel
-    - **Xelzaz**
-* Archery/ranged non-magical fighting:
-    - **Auri**
-    - Inigo
-    - Katana (has rifle for ranged fighting)
-* Heavy Armor and Two-handed:
-    - Gore
-    - Gorr
-    - Lydia
-    - Melana (once you advance her far enough)
-* Legacy of the Dragonborn compatibility/reactions:
-    - Lydia
-    - **Remiel**
-* Light Armor and One-handed:
-    - Aviendha (has spear for melee fighting)
-    - Inigo
-    - Katana (has katana for melee)
-    - Melana (once you advance her far enough)
-* Multiple roles depending on how you train/configure them:
-    - Lucien (trainable for a variety of fighting styles and different kinds of spells)
-    - Xelzaz (can cast Healing Hands on player, also has custom potions, can do different fighting styles)
-* Restoration:
-    - Megara (once you advance Katana's quest far enough along to pick her up as well)
-* Sneak:
-    - Inigo
-* Thieves Guild:
-    - Auri
-    - Remiel
+| Role | Recommended follower |
+| --- | --- |
+| Alchemy | Remiel, **Xelzaz** |
+| Archery/Ranged non-magical fighting | **Auri**, Inigo, Katana (has rifle for ranged fighting) |
+| Heavy Armor and Two-handed | Gore, Gorr, Lydia, Melana (once you advance her far enough) |
+| LOTD compatibility/reactions | Lydia, **Remiel** |
+| Light Armor and One-handed | Aviendha (has spear for melee fighting), Inigo, Katana (has katana for melee), Melana (once you advance her far enough) |
+| Multiple roles depending on how you train/configure them | Lucien (trainable for a variety of fighting styles and different kinds of spells), Xelzaz (can cast Healing Hands on player, also has custom potions, can do different fighting styles) |
+| Restoration | Megara (once you advance Katana's quest far enough along to pick her up as well), Remiel (can offer to heal you once she's comfortable enough with you |
+| Sneak | Inigo |
+| Thieves Guild | Auri, Remiel |
 </details>
 
 ## Auri
@@ -137,7 +118,9 @@ More info on Auri can be found on the [[Follower overview: Auri]] page.
 ## Aviendha
 
 <details>
-<summary>Overview of Aviendha...</summary>
+<summary><i>Overview of Aviendha...</i></summary>
+<br>
+
 <p>This is the follower added to Skyrim by the Wheel of Time mod, which does what you'd probably expect from that name: it sets up crossover content between Skyrim and the world of the Wheel of Time books by Robert Jordan. Aviendha appears as a character in those books, and how well this version of her adheres to her portrayal in the series is outside the scope of this wiki page. Players who've read the books will need to judge for themselves how accurate the mod's portrayal of her is.</p>
 
 She's a decent early game follower, with a focus on archery and the use of her spear. (She is less interesting as an archer than Auri, however, so if you want an archer, get Auri instead.)

@@ -12,8 +12,8 @@ This list is _not_ exhaustive. Additional overview pages will be added as Annath
 
 * [[Mod overview: Carved Brink]]
 * [[Mod overview: Clockwork]]
-* [Mod overview: Glenmoril](https://github.com/Omni-guides/Tuxborn/wiki/Frequently-Asked-Questions%3A-Glenmoril)
-* [Mod overview: Gravewind](https://github.com/Omni-guides/Tuxborn/wiki/Frequently-Asked-Questions%3A-Gravewind)
-* [Mod overview: Tools of Kagrenac](https://github.com/Omni-guides/Tuxborn/wiki/Frequently-Asked-Questions%3A-Tools-of-Kagrenac)
-* [Mod overview: Wheels of Lull](https://github.com/Omni-guides/Tuxborn/wiki/Frequently-Asked-Questions%3A-Wheels-of-Lull)
-* [Mod overview: Wyrmstooth](https://github.com/Omni-guides/Tuxborn/wiki/Frequently-Asked-Questions%3A-Wyrmstooth)
+* [[Mod overview: Glenmoril]]
+* [[Mod overview: Gravewind]]
+* [[Mod overview: Tools of Kagrenac]]
+* [[Mod overview: Wheels of Lull]]
+* [[Mod overview: Wyrmstooth]]

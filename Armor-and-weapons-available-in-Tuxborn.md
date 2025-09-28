@@ -43,7 +43,7 @@ Several named weapons available in the AE as part of the Ghosts of Tribunal plot
 
 ## Carved Brink armor and weapons
 
-More info on this can be found on the [[Frequently Asked Questions: Carved Brink]] page.
+More info on this can be found on the [[Mod overview: Carved Brink]] page.
 
 ## Crossbows
 

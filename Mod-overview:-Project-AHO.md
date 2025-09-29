@@ -24,7 +24,7 @@ Once you're at that stage of Project AHO's plot, just bring whatever followers y
 
 ## "What should I bring to run Project AHO?"
 
-Here's the thing: AHO's plot will launch with _all of your gear being confiscated_. So what you have with you is entirely irrelevant.
+Here's the thing: AHO's plot will launch with _all of your gear being confiscated_. (You'll get it all back later.) So what you have with you is entirely irrelevant.
 
 You will however want to make a judgment call on whether or not to take advantage of the Stash Supplies spell from Legacy of the Dragonborn. This could get you immediate access to crafting supplies, so that you can re-arm yourself, and AHO _will not_ block you from using that spell if you want. But it does bend AHO's narrative rather hard, so decide for yourself if you want to allow yourself that luxury, or challenge yourself and keep from using the spell for RP reasons.
 
@@ -114,3 +114,7 @@ If you want some OP fun with Conjuration abilities, then let us recommend that y
 If you want to know more, including help on where to find all the chess pieces, then read up on the [Strategist](https://tes-mods.fandom.com/wiki/Strategist) page on the TES Mods wiki.
 
 Also, if you have designs on joining the Thieves Guild, consider running Project AHO as part of your prep for that. Its plot is handing you an entire town of people you can arguably rob blind as a moral imperative!
+
+Talk to the Amusing Mudcrab once you have access to your gold again. The Mudcrab will get you some very helpful info for raiding a treasure vault in Bkhalzarf.
+
+And take the time to talk to Ra'zhirra, and build up his rapport with you. He'll be a fence for stolen goods once you do--also highly relevant to anyone who wants to run the Thieves Guild.

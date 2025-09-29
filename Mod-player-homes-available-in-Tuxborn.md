@@ -34,40 +34,7 @@ Full information on these homes is on the [[Player homes in Legacy of the Dragon
 
 ## More on Project AHO homes
 
-There are two player homes available via the Project AHO mod. Which one you get, one or the other or both, will depend on what plot choices you make when playing through that storyline.
-
-### The AHO (Aetherial Hyperspace Observatory)
-
-This is the primary player home for the mod, and is the most significant reward you get for playing it. Like the Dev Aveza, it is a mobile player home. Unlike the Dev Aveza, however, it has a limited number of places it can actually land, and none of those are within easy range of any city. The places it can land are:
-
-* Alftand
-* Avanchnzel
-* Deep Folk Crossing
-* Nchardak
-* Reachwind Eyrie
-* The Tower of Mzark
-
-Note that since the AHO _can_ land at Nchardak on Solstheim, if you run Project AHO before you run Dragonborn, you can then later use the AHO to travel to and from Solstheim as you wish. Which gives you a potential easy way to store stuff on Solstheim prior to getting Severin Manor.
-
-While the AHO's landing spots are limited, it does have a large number of features worth considering. It has all expected crafting stations, as well as several custom ones. And since it's a Dwemer construction, several of its stations are in fact Dwemer machines. Two of its most notable ones are:
-
-* A machine that functions similarly to the Face Sculptor in Riften and allows you to change your appearance
-* A machine that creates bottled juices out of raw foods, which can give you significant buffs when consumed
-
-While the standard way of getting this ship is to play through the entire Project AHO plot, our load order includes the [Unofficial Project AHO - Bugfix and Improvement Patch](https://www.nexusmods.com/skyrimspecialedition/mods/41751). And one of the things this mod does is to allow for a way to get the AHO without actually running the plot _at all_.
-
-<details>
-<summary><i>Spoiler on how to get the AHO without running the plot...</i></summary>
-<br>
-
-As per the bugfix patch's page on Nexus, you should be able to find the AHO's control cube behind Faendal's house in Riverwood.
-</details>
-
-### Hla Fang
-
-Hla Fang is a house in Sadrith Kegran, the primary setting where Project AHO takes place. You will not get access to this house unless you a) play through the entire plot, and b) pay 20,000 gold to the leader of Sadrith Kegran.
-
-Project AHO does not really give you any serious reason to return to Sadrith Kegran once its plot is done. So whether it's worth it to pay the 20,000 gold to get the house is very much a matter of your opinion of the ending of the plot, how kindly disposed you are to the leaders of the settlement, and whether you're enough of a completist player to want every single house in the game!
+See the [[Mod overview: Project AHO]] page for more information on its player homes.
 
 ## Other mod homes
 

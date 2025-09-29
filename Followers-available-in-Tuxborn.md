@@ -4,6 +4,8 @@ Overall, there are a whole lot of custom followers available in Tuxborn, several
 
 This list is _definitely_ not exhaustive, but we'll try to keep it as up to date as possible.
 
+Several of our most popular followers have their own pages on this wiki, so you won't see them covered here. Followers that have their own pages include [[Follower overview: Auri]](Auri), [[Follower overview: Gore]](Gore), [[Follower overview: Lucien]](Lucien), [[Follower overview: Lydia]](Lydia), [[Follower overview: Remiel]](Remiel), and [[Follower overview: Xelzaz]](Xelzaz).
+
 ## Follower framework
 
 Tuxborn's follower framework is UMF, [Underwhelming Multiple Followers](https://www.nexusmods.com/skyrimspecialedition/mods/25745), which is by and large only really applicable to vanilla followers. Adding custom followers to it is _not_ recommended.

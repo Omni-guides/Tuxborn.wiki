@@ -122,8 +122,14 @@ Take note of the chess board in the council hall in Sadrith Kegran. There are 32
 If you have designs on joining the Thieves Guild, consider running Project AHO as part of your prep for that. Its plot is handing you an entire town of people you can arguably rob blind as a moral imperative! Remember that if you want to steal anything, you will need to crouch before you'll get the prompt to do so. (Also, if you haven't stolen anything prior to launching Project AHO, this can also fulfill the requirement to launch The Gray Cowl of Nocturnal.)
 
 <details>
-<summary><i>A small but useful spoiler for if you're going to run the Thieves Guild...</i></summary>
+<summary><i>Small but useful spoilers for if you're going to steal anything in Sadrith Kegran...</i></summary>
 <br>
+
+Aid in thievery is a strong argument for you to keep the Stash Supplies spell active, if nothing else so you can make Invisibility or Pickpocketing potions to use.
+
+Start your thievery by nabbing anything that isn't nailed down in the house of Shanath Selthri, the Dunmer who buys you at the slave auction. Shanath is _also_ a prime target for pickpocketing!
+
+If you start pickpocketing residents, try to focus on getting their elven daggers. Those will be a lot easier to pickpocket than anything else they're carrying, depending on your skill level in Security.
 
 Stealing anything in Sadrith Kegran _does_ have the potential of triggering Skyrim's vanilla [Hired Thug](https://en.uesp.net/wiki/Skyrim:Hired_Thug) encounter. Fun fact: as long as you are still enslaved in Sadrith Kegran, you will not be able to attack any resident of the town. But Hired Thugs _are not_ covered by this constraint, so you can attack them at will if you need to!
 </details>

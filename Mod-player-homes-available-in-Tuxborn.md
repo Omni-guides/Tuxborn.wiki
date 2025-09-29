@@ -55,7 +55,9 @@ While the AHO's landing spots are limited, it does have a large number of featur
 While the standard way of getting this ship is to play through the entire Project AHO plot, our load order includes the [Unofficial Project AHO - Bugfix and Improvement Patch](https://www.nexusmods.com/skyrimspecialedition/mods/41751). And one of the things this mod does is to allow for a way to get the AHO without actually running the plot _at all_.
 
 <details>
-<summary>Spoiler on how to get the AHO without running the plot...</summary>
+<summary><i>Spoiler on how to get the AHO without running the plot...</i></summary>
+<br>
+
 As per the bugfix patch's page on Nexus, you should be able to find the AHO's control cube behind Faendal's house in Riverwood.
 </details>
 

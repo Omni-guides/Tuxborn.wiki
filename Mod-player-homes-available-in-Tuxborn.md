@@ -115,9 +115,7 @@ If a home not actually physically in Skyrim does not appeal to you, its being lo
 
 ### Greenmore Manor
 
-This is apparently the player home available in Beyond Reach. I have yet to actually play that.
-
-So all I know about it is that it costs 40,000 gold to get, making it the most expensive known home in Tuxborn's load order, at least if you don't count the extra money to furnish out Fort Valus on Wyrmstooth.
+This is the player home available in Beyond Reach. It costs 40,000 gold, making it the most expensive known home in Tuxborn's load order, at least if you don't count the extra money to furnish out Fort Valus on Wyrmstooth.
 
 Player feedback on this home is that it has a very high-class feel to it, and its middle area can be configured as either a luxury living room, or a combat room.
 
@@ -132,9 +130,9 @@ So this is definitely NOT a good candidate for a primary home base for your Drag
 
 ### Horndew Lodge
 
-This is the player home in Falskaar. I haven't personally played Falskaar yet, so all I know about this house is what's called out on [the page for it](https://tes-mods.fandom.com/wiki/Horndew_Lodge) on the TES Mods wiki.
+This is the player home in Falskaar. What's known about this house is what's called out on [the page for it](https://tes-mods.fandom.com/wiki/Horndew_Lodge) on the TES Mods wiki.
 
-We have had issues with the Falskaar worldspace being buggy, with issues with missing assets. The team will be doublechecking that as part of our final release of the 1.0 build. Players still running the 0.5.2 build or earlier test builds, be aware that you may or may not run into trouble trying to acquire this house.
+In past builds of Tuxborn, we've had issues with the Falskaar worldspace being buggy, with issues with missing assets. We _think_ we've fixed those issues, but if you see any problems with missing assets as part of acquiring this house, let us know in #txbn-support.
 
 ### House of the Arcane Arts
 

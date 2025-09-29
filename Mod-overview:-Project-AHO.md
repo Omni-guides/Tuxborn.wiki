@@ -16,9 +16,9 @@ The minimum level requirement is 15. However, we recommend 25 or greater. There 
 
 ## "So I shouldn't bring followers to Project AHO?"
 
-No, or at least, not at first. Narratively speaking, it will make no sense for followers to come into Sadrith Kegran with you right out of the gate. Several of our custom followers _will_ however port into that worldspace with you, despite it making no sense for them to be there. So far this is confirmed to repro with Katana, Auri, and Xelzaz, and may repro with other custom followers as well, depending on their individual AI. Any followers running vanilla code, however, will automatically be dismissed from your service--so that should include Interesting NPCs followers, as well as most base game followers. It may or may not include Lydia, since we're running her as as a modded follower.
+No, or at least, not at first. Narratively speaking, it will make no sense for followers to come into Sadrith Kegran with you right out of the gate. Several of our custom followers _will_ however port into that worldspace with you, despite it making no sense for them to be there. So far this is confirmed to repro with Katana, Auri, and Xelzaz, and may repro with other custom followers as well, depending on their individual AI. Any followers running vanilla code, however, will automatically be dismissed from your service--so that should include Interesting NPCs followers, as well as most base game followers. (It may or may not include Lydia, since we're running her as as a modded follower.)
 
-To be on the safe side, we recommend that if you have any active followers, either dismiss them from your service or ask them to wait somewhere appropriate before launching this mod. You'll have an opportunity to leave the mod worldspace partway through the plot, so you can return to them and get them back on duty later. (Once that happens, you can also bring them into the aforementioned Dwemer ruin with you, for backup against the hostiles in there.)
+To be on the safe side, we recommend that if you have any active followers, either dismiss them from your service or ask them to wait somewhere appropriate before launching this mod. You'll have an opportunity to leave the mod worldspace partway through the plot, so you can return to them and get them back on duty later. Once that happens, you can also bring them into the aforementioned Dwemer ruin with you, for backup against the hostiles in there.
 
 Once you're at that stage of Project AHO's plot, just bring whatever followers you already like. AHO is not set up narrative-wise to allow for _any_ followers, so its plot won't change based on who you might or might not have with you.
 
@@ -111,7 +111,7 @@ You will need to make a judgment call on whether or not to take advantage of the
 
 Take note of the chess board in the council hall in Sadrith Kegran. There are 32 pieces to fill that thing, scattered all around the town in various buildings, and it _will_ be worth your time to find those. If you want to know more, including help on where to find all the chess pieces, then read up on the [Strategist](https://tes-mods.fandom.com/wiki/Strategist) page on the TES Mods wiki.
 
-If you have designs on joining the Thieves Guild, consider running Project AHO as part of your prep for that. Its plot is handing you an entire town of people you can arguably rob blind as a moral imperative!
+If you have designs on joining the Thieves Guild, consider running Project AHO as part of your prep for that. Its plot is handing you an entire town of people you can arguably rob blind as a moral imperative! Remember that if you want to steal anything, you will need to crouch before you'll get the prompt to do so. (Also, if you haven't stolen anything prior to launching Project AHO, this can also fulfill the requirement to launch The Gray Cowl of Nocturnal.)
 
 Talk to the Amusing Mudcrab once you have access to your gold again. The Mudcrab will get you some very helpful info for raiding a treasure vault in Bkhalzarf.
 

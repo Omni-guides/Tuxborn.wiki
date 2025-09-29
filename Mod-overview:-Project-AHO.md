@@ -36,7 +36,7 @@ Yes, it has a small number of them. You can see a list of them [here on LOTD's w
 
 See the list mentioned in the previous section. The Telvanni Hybrid Armor and Boots are _not_ a complete set, but they might be interesting to spellsword builds, particularly if you're playing a Dunmer.
 
-And it's worth your time to do the side quest to learn how to craft the Telvanni bow, as the Aetherium version of that _is_ displayable. But also, it's a very mid-game bow in general and should serve you well until you're able to get something more powerful.
+And it's worth your time to do the side quest to learn how to craft the Telvanni bow, as the Aetherium version of that _is_ displayable. But also, it's a very good mid-game bow in general and should serve you well until you're able to get something more powerful.
 
 Additionally, once you start running the Dwemer ruin Bkhalzarf, you will find any number of Ancient Dwarven Swords and Greatswords. If you like Dwemer weapons, you might pick up whichever of these appeals to you. They aren't displayable, but they are slightly more powerful than regular Dwemer weapons. So they could be decent early-to-mid-game melee weapons until you upgrade to something better.
 

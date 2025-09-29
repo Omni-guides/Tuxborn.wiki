@@ -26,6 +26,8 @@ Once you're at that stage of Project AHO's plot, just bring whatever followers y
 
 Here's the thing: AHO's plot will launch with _all of your gear being confiscated_. (You'll get it all back later.) So what you have with you is entirely irrelevant.
 
+That said, you will still be able to cast any spells you've learned. You won't be able to attack anyone with them (at least not until you regain your freedom). But if you plan on conducting any thievery in Sadrith Kegran, any spells for opening locks you can get your mitts on prior to running this plot would be very helpful. So consider going for those.
+
 ## "Speaking of LOTD, does Project AHO have any displayable artifacts?"
 
 Yes, it has a small number of them. You can see a list of them [here on LOTD's wiki](https://legacy-of-the-dragonborn.fandom.com/wiki/Dragonborn_Hall_(SSE)#Project_AHO_Display).

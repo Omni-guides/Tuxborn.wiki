@@ -125,13 +125,10 @@ If you have designs on joining the Thieves Guild, consider running Project AHO a
 <summary><i>Small but useful spoilers for if you're going to steal anything in Sadrith Kegran...</i></summary>
 <br>
 
-Aid in thievery is a strong argument for you to keep the Stash Supplies spell active, if nothing else so you can make Invisibility or Pickpocketing potions to use.
-
-Start your thievery by nabbing anything that isn't nailed down in the house of Shanath Selthri, the Dunmer who buys you at the slave auction. Shanath is _also_ a prime target for pickpocketing!
-
-If you start pickpocketing residents, try to focus on getting their elven daggers. Those will be a lot easier to pickpocket than anything else they're carrying, depending on your skill level in Security.
-
-Stealing anything in Sadrith Kegran _does_ have the potential of triggering Skyrim's vanilla [Hired Thug](https://en.uesp.net/wiki/Skyrim:Hired_Thug) encounter. Fun fact: as long as you are still enslaved in Sadrith Kegran, you will not be able to attack any resident of the town. But Hired Thugs _are not_ covered by this constraint, so you can attack them at will if you need to!
+1. Aid in thievery is a strong argument for you to keep the Stash Supplies spell active, if nothing else so you can make Invisibility or Pickpocketing potions to use.
+2. Start your thievery by nabbing anything that isn't nailed down in the house of Shanath Selthri, the Dunmer who buys you at the slave auction. Shanath is _also_ a prime target for pickpocketing!
+3. If you start pickpocketing residents, try to focus on getting their elven daggers. Those will be a lot easier to pickpocket than anything else they're carrying, depending on your skill level in Security.
+4. Stealing anything in Sadrith Kegran _does_ have the potential of triggering Skyrim's vanilla [Hired Thug](https://en.uesp.net/wiki/Skyrim:Hired_Thug) encounter. Fun fact: as long as you are still enslaved in Sadrith Kegran, you will not be able to attack any resident of the town. But Hired Thugs _are not_ covered by this constraint, so you can attack them at will if you need to!
 </details>
 
 Talk to the Amusing Mudcrab once you have access to your gold again. The Mudcrab will get you some very helpful info for raiding a treasure vault in Bkhalzarf.

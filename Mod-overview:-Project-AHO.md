@@ -38,6 +38,8 @@ See the list mentioned in the previous section. The Telvanni Hybrid Armor and Bo
 
 And it's worth your time to do the side quest to learn how to craft the Telvanni bow, as the Aetherium version of that _is_ displayable. But also, it's a very mid-game bow in general and should serve you well until you're able to get something more powerful.
 
+Additionally, once you start running the Dwemer ruin Bkhalzarf, you will find any number of Ancient Dwarven Swords and Greatswords. If you like Dwemer weapons, you might pick up whichever of these appeals to you. They aren't displayable, but they are slightly more powerful than regular Dwemer weapons. So they could be decent early-to-mid-game melee weapons until you upgrade to something better.
+
 ## "Does Project AHO have any player homes?"
 
 Yes, two.
@@ -74,3 +76,39 @@ As per the bugfix patch's page on Nexus, you should be able to find the AHO's co
 Hla Fang is a house in Sadrith Kegran, the primary setting where Project AHO takes place. You will not get access to this house unless you a) play through the entire plot, and b) pay 20,000 gold to the leader of Sadrith Kegran.
 
 Project AHO does not really give you any serious reason to return to Sadrith Kegran once its plot is done. So whether it's worth it to pay the 20,000 gold to get the house is very much a matter of your opinion of the ending of the plot, how kindly disposed you are to the leaders of the settlement, and whether you're enough of a completist player to want every single house in the game!
+
+## "Does Project AHO include any new followers?"
+
+There are two followers available via Project AHO: Snippy and, depending on your plot choices, Slyboots.
+
+Of the two, Snippy is the more important one. He's a Dwemer automation with several unique functions that could help you out in your gameplay, including a toggleable light, the ability to pick locks, and the ability to charge your soul gems.
+
+Star Wars fans will instantly see that Snippy is heavily inspired by BB-8, and basically looks and sounds like a Dwemer version of that droid. He does ride a pretty thin line between "fun" and "immersion breaking". But the good news is, if the idea of a blatantly Star-Wars-inspired automaton is a bit too much for your immersion preferences, you cannot find him by accident, you do have to explicitly look for him.
+
+To get Snippy if you want him, you will need to run the side quest [Crack'n'Chirp](https://tes-mods.fandom.com/wiki/Crack%27n%27Chirp).
+
+Slyboots is involved with the side quest [Be Aware of Darkness](https://tes-mods.fandom.com/wiki/Be_Aware_of_Darkness). Whether you get Slyboots as a follower will depend on your choices in that quest. How useful it is as a follower is as of yet unknown. But given that it looks like a grotesque mutated spriggan, it probably wouldn't fit well with most playthroughs. Unless you're specifically playing a Dragonborn lich or a vampire or something, in which case having a horrible-looking creature following you around might be in character.
+
+## "What other custom content is available in Project AHO?"
+
+There are a number of new spells you can get, the most notable of which is a Cure Disease spell. You will also get access to two different Typewriter machines which will let you create spell tomes for any spells you don't know yet. This will include not only vanilla spells, but also ones included in Apocalypse and Mysticism. It will require you to have filled soul gems of various sizes, as well as sealed spell cubes you can find around the mod's worldspace as loot. So be on the lookout for those.
+
+You will also find a number of Dwemer statuettes which, when you pick them up, will bump each and every one of your skills up by a point. So definitely look for those. They should be scattered all over Bkhalzarf, the Dwemer ruin involved with the plot.
+
+## "What side quests are available in Project AHO?"
+
+There are several, and you can find out more about them on the [Project AHO page](https://tes-mods.fandom.com/wiki/Project_AHO) on the TES Mods wiki.
+
+How many of these you run is up to you, and much will depend upon how friendly you feel like being to the residents of Sadrith Kegran, keeping in mind that this town _is enslaving you_.
+
+That said, we do recommend considering these quests just because their rewards are valuable:
+
+* [A Legacy of Ancestors](https://tes-mods.fandom.com/wiki/A_Legacy_of_Ancestors), because the Time Break spell is super useful
+* [Crack'n'Chirp](https://tes-mods.fandom.com/wiki/Crack%27n%27Chirp) if you want Snippy
+* [Forgotten Art](https://tes-mods.fandom.com/wiki/Forgotten_Art) to learn how to make Telvanni bows and arrows
+
+## "What are some other recommendations for running Project AHO?"
+
+If you want some OP fun with Conjuration abilities, then let us recommend that you take note of the chess board in the council hall in Sadrith Kegran. There are 32 pieces to fill that thing, scattered all around the town, and it _will_ be worth your time to do that.
+
+If you want to know more, including help on where to find all the chess pieces, then read up on the [Strategist](https://tes-mods.fandom.com/wiki/Strategist) page on the TES Mods wiki.

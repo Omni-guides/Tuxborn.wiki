@@ -2,6 +2,8 @@
 
 If your Dragonborn is hunting for a place to call home, and you're specifically interested in the player homes added by the mods in Tuxborn's load order, this is the page to go over those. If you want to look up info about the vanilla/AE homes, look at the [[Vanilla player homes available in Tuxborn]] page instead.
 
+For mods where we have in-depth overview pages, their player homes are described on those pages.
+
 ## Mod homes
 
 Here are the player homes confirmed available in mods in the Tuxborn load order.
@@ -97,11 +99,11 @@ The Arcane Grotto (not to be confused with the Abandoned Grotto) is down in the 
 
 ### Clockwork Castle
 
-See the [[Frequently Asked Questions: Clockwork]] page for more information on Clockwork Castle.
+See the [[Mod overview: Clockwork]] page for more information on Clockwork Castle.
 
 ### Fort Valus
 
-More on Fort Valus, the primary player home available in the Wyrmstooth mod, can be found on the [[Frequently Asked Questions: Wyrmstooth]] page.
+More on Fort Valus, the primary player home available in the Wyrmstooth mod, can be found on the [[Mod overview: Wyrmstooth]] page.
 
 ### Freywyn Hall
 
@@ -120,7 +122,8 @@ So all I know about it is that it costs 40,000 gold to get, making it the most e
 Player feedback on this home is that it has a very high-class feel to it, and its middle area can be configured as either a luxury living room, or a combat room.
 
 <details>
-<summary>However, BIG CAVEAT AND SPOILER WARNING:</summary>
+<summary><i>‼️ However, BIG CAVEAT AND SPOILER WARNING: ‼️</i></summary>
+<br>
 
 [This Reddit post](https://www.reddit.com/r/skyrimmods/comments/14h5zzd/beyond_reach_player_homes_spoilers_for_brs_main/) says that this home is DESTROYED depending on the choices you make in the Beyond Reach plot. Player LilBeee on the Tuxborn Discord confirms this.
 
@@ -135,7 +138,7 @@ We have had issues with the Falskaar worldspace being buggy, with issues with mi
 
 ### House of the Arcane Arts
 
-More on this house on the [[Frequently Asked Questions: Carved Brink]] page.
+More on this house on the [[Mod overview: Carved Brink]] page.
 
 ### Krovaxis
 

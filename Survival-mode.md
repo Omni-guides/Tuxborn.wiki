@@ -87,6 +87,8 @@ If you don't want to bother to cook your own food but still want to take advanta
     * Your spouse if you have one
     * Millie in the LOTD museum will make you one on request as well
 * If you have [Xelzaz](https://www.nexusmods.com/skyrimspecialedition/mods/62893) as a follower, he can cook for you twice per day
+* As part of his camping functionality (see above), Gore can also cook for you
+* Katana and her crew (Megara and Shale) can cook for you as well
 
 ## Cold in Survival Mode
 
@@ -116,4 +118,4 @@ And if you want to deliberately restrict the use of the airship for RP purposes,
 
 As noted above in previous sections, both Gore and Xelzaz would be strong followers to consider for a Survival Mode run.
 
-Katana and her crew may also be good to consider, as they can all cook for you, and Megara can heal you and cure diseases.
+Katana and her crew may also be good to consider, as they can all cook for you as noted above, and Megara can heal you and cure diseases.

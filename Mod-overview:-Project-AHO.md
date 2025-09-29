@@ -113,7 +113,7 @@ If you want some OP fun with Conjuration abilities, then let us recommend that y
 
 If you want to know more, including help on where to find all the chess pieces, then read up on the [Strategist](https://tes-mods.fandom.com/wiki/Strategist) page on the TES Mods wiki.
 
-Also, if you have designs on joining the Thieves Guild, consider running Project AHO as part of your prep for that. Its plot is handing you an entire town of people you can arguably rob blind as a moral imperative!
+If you have designs on joining the Thieves Guild, consider running Project AHO as part of your prep for that. Its plot is handing you an entire town of people you can arguably rob blind as a moral imperative!
 
 Talk to the Amusing Mudcrab once you have access to your gold again. The Mudcrab will get you some very helpful info for raiding a treasure vault in Bkhalzarf.
 

@@ -109,9 +109,7 @@ That said, we do recommend considering these quests just because their rewards a
 
 You will need to make a judgment call on whether or not to take advantage of the Stash Supplies spell from Legacy of the Dragonborn. This could get you immediate access to crafting supplies, so that you can re-arm yourself, and AHO _will not_ block you from using that spell if you want. But it does bend AHO's narrative rather hard, so decide for yourself if you want to allow yourself that luxury, or challenge yourself and keep from using the spell for RP reasons.
 
-If you want some OP fun with Conjuration abilities, then let us recommend that you take note of the chess board in the council hall in Sadrith Kegran. There are 32 pieces to fill that thing, scattered all around the town, and it _will_ be worth your time to do that.
-
-If you want to know more, including help on where to find all the chess pieces, then read up on the [Strategist](https://tes-mods.fandom.com/wiki/Strategist) page on the TES Mods wiki.
+If you want some OP fun with Conjuration abilities, then let us recommend that you take note of the chess board in the council hall in Sadrith Kegran. There are 32 pieces to fill that thing, scattered all around the town, and it _will_ be worth your time to do that. If you want to know more, including help on where to find all the chess pieces, then read up on the [Strategist](https://tes-mods.fandom.com/wiki/Strategist) page on the TES Mods wiki.
 
 If you have designs on joining the Thieves Guild, consider running Project AHO as part of your prep for that. Its plot is handing you an entire town of people you can arguably rob blind as a moral imperative!
 

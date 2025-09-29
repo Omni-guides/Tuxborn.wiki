@@ -118,3 +118,5 @@ Also, if you have designs on joining the Thieves Guild, consider running Project
 Talk to the Amusing Mudcrab once you have access to your gold again. The Mudcrab will get you some very helpful info for raiding a treasure vault in Bkhalzarf.
 
 And take the time to talk to Ra'zhirra, and build up his rapport with you. He'll be a fence for stolen goods once you do--also highly relevant to anyone who wants to run the Thieves Guild.
+
+Lastly, even if you're not necessarily intending to play a stealth build, consider investing enough perks in the Sneak tree to unlock the Trespasser perk. This will make navigating Bkhalzarf a _lot_ easier, as that place is riddled with pressure plate traps. (Be mindful of this, too, if you come back in later with followers!)

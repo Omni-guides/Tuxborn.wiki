@@ -241,18 +241,7 @@ Also, note that while Melana is trainable, her focus is so far known to be on me
 
 ## Project AHO followers
 
-<details>
-<summary>Overview of Project AHO followers...</summary>
-<p>There are two followers available via Project AHO: Snippy and, depending on your plot choices, Slyboots.</p>
-
-Of the two, Snippy is the more important one. He's a Dwemer automation with several unique functions that could help you out in your gameplay, including a toggleable light, the ability to pick locks, and the ability to charge your soul gems.
-
-Star Wars fans will instantly see that Snippy is heavily inspired by BB-8, and basically looks and sounds like a Dwemer version of that droid. He does ride a pretty thin line between "fun" and "immersion breaking". But the good news is, if the idea of a blatantly Star-Wars-inspired automaton is a bit too much for your immersion preferences, you cannot find him by accident, you do have to explicitly look for him.
-
-To get Snippy if you want him, you will need to run the side quest [Crack'n'Chirp](https://tes-mods.fandom.com/wiki/Crack%27n%27Chirp).
-
-Slyboots is involved with the side quest [Be Aware of Darkness](https://tes-mods.fandom.com/wiki/Be_Aware_of_Darkness). Whether you get Slyboots as a follower will depend on your choices in that quest. How useful it is as a follower is as of yet unknown. But given that it looks like a grotesque mutated spriggan, it probably wouldn't fit well with most playthroughs. Unless you're specifically playing a Dragonborn lich or a vampire or something, in which case having a horrible-looking creature following you around might be in character.
-</details>
+See [[Mod overview: Project AHO]] for info on its two followers.
 
 ## Ralya and Runs-With-Sticks
 

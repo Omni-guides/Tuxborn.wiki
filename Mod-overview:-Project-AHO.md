@@ -129,7 +129,7 @@ If you have designs on joining the Thieves Guild, consider running Project AHO a
 2. If you've unlocked the most basic smithing perks, you should also be able to make yourself lockpicks, assuming you have stashed iron ore and/or ingots you can get at via Stash Supplies. There is a fully functional smithy in Sadrith Kegran, and you will get absolutely no challenge from town residents for using it.
 3. Start your thievery by nabbing anything that isn't nailed down in the house of Shanath Selthri, the Dunmer who buys you at the slave auction.
 4. Shanath is _also_ a prime target for pickpocketing!
-5. When pickpocketing residents, try to focus on getting their Elven Daggers. Those will be a lot easier to pickpocket than anything else they're carrying, depending on your skill level in Security.
+5. When pickpocketing residents, try to focus on getting their Elven Daggers. Those will be a lot easier to pickpocket than anything else they're carrying, depending on your skill level in Security. Also, these daggers _will_ respawn, so you can even pickpocket them off of various residents multiple times, depending on how long in game-time you spend in Sadrith Kegran.
 6. Stealing anything in Sadrith Kegran _does_ have the potential of triggering Skyrim's vanilla [Hired Thug](https://en.uesp.net/wiki/Skyrim:Hired_Thug) encounter. Fun fact: as long as you are still enslaved in Sadrith Kegran, you will not be able to attack any resident of the town. But Hired Thugs _are not_ covered by this constraint, so you can attack them at will if you need to!
 </details>
 

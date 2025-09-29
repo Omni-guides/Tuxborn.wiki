@@ -16,9 +16,9 @@ The minimum level requirement is 15. However, we recommend 25 or greater. There 
 
 ## "So I shouldn't bring followers to Project AHO?"
 
-No, or at least, not at first. Narratively speaking, it will make no sense for followers to come into Sadrith Kegran with you right out of the gate. Several of our custom followers _will_ however port into that worldspace with you, despite it making no sense for them to be there.
+No, or at least, not at first. Narratively speaking, it will make no sense for followers to come into Sadrith Kegran with you right out of the gate. Several of our custom followers _will_ however port into that worldspace with you, despite it making no sense for them to be there. So far this is confirmed to repro with Katana, Auri, and Xelzaz, and may repro with other custom followers as well, depending on their individual AI. Any followers running vanilla code, however, will automatically be dismissed from your service--so that should include Interesting NPCs followers, as well as most base game followers. It may or may not include Lydia, since we're running her as as a modded follower.
 
-So we recommend that if you have any active followers, either dismiss them from your service or ask them to wait somewhere appropriate before launching this mod. You'll have an opportunity to leave the mod worldspace partway through the plot, so you can return to them and get them back on duty later. (Once that happens, you can also bring them into the aforementioned Dwemer ruin with you, for backup against the hostiles in there.)
+To be on the safe side, we recommend that if you have any active followers, either dismiss them from your service or ask them to wait somewhere appropriate before launching this mod. You'll have an opportunity to leave the mod worldspace partway through the plot, so you can return to them and get them back on duty later. (Once that happens, you can also bring them into the aforementioned Dwemer ruin with you, for backup against the hostiles in there.)
 
 Once you're at that stage of Project AHO's plot, just bring whatever followers you already like. AHO is not set up narrative-wise to allow for _any_ followers, so its plot won't change based on who you might or might not have with you.
 

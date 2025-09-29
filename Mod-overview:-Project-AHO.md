@@ -26,8 +26,6 @@ Once you're at that stage of Project AHO's plot, just bring whatever followers y
 
 Here's the thing: AHO's plot will launch with _all of your gear being confiscated_. (You'll get it all back later.) So what you have with you is entirely irrelevant.
 
-You will however want to make a judgment call on whether or not to take advantage of the Stash Supplies spell from Legacy of the Dragonborn. This could get you immediate access to crafting supplies, so that you can re-arm yourself, and AHO _will not_ block you from using that spell if you want. But it does bend AHO's narrative rather hard, so decide for yourself if you want to allow yourself that luxury, or challenge yourself and keep from using the spell for RP reasons.
-
 ## "Speaking of LOTD, does Project AHO have any displayable artifacts?"
 
 Yes, it has a small number of them. You can see a list of them [here on LOTD's wiki](https://legacy-of-the-dragonborn.fandom.com/wiki/Dragonborn_Hall_(SSE)#Project_AHO_Display).
@@ -108,6 +106,8 @@ That said, we do recommend considering these quests just because their rewards a
 * [Forgotten Art](https://tes-mods.fandom.com/wiki/Forgotten_Art) to learn how to make Telvanni bows and arrows
 
 ## "What are some other recommendations for running Project AHO?"
+
+You will need to make a judgment call on whether or not to take advantage of the Stash Supplies spell from Legacy of the Dragonborn. This could get you immediate access to crafting supplies, so that you can re-arm yourself, and AHO _will not_ block you from using that spell if you want. But it does bend AHO's narrative rather hard, so decide for yourself if you want to allow yourself that luxury, or challenge yourself and keep from using the spell for RP reasons.
 
 If you want some OP fun with Conjuration abilities, then let us recommend that you take note of the chess board in the council hall in Sadrith Kegran. There are 32 pieces to fill that thing, scattered all around the town, and it _will_ be worth your time to do that.
 

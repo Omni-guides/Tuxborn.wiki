@@ -108,7 +108,9 @@ So put careful thought into what player homes you want. A strategically located 
 
 Also, remember that LOTD does provide access to the Stash Supplies spell on its MCM. Depending on how hardcore you want to be in your RP, you may or may not wish to take advantage of this in Survival Mode. We will however note that while not all things stashed via that spell can be retrieved without returning to the Safehouse, the spell _will_ let you get at Miscellaneous items. And torches and AE Camping Supplies get filed under Miscellaneous.
 
-Likewise, either of the mobile player homes available in Tuxborn could be much more important in Survival Mode, the Dev Aveza in particular. If you get the airship, having it will bypass just about all overland travel you'd otherwise need to do through cold areas. And if you want to deliberately restrict the use of the airship for RP purposes, keep in mind as well that it can also serve as a place to keep heavy supplies, like torches and camping supplies.
+Likewise, either of the mobile player homes available in Tuxborn could be much more important in Survival Mode, the Dev Aveza in particular. If you get the airship, having it will bypass just about all overland travel you'd otherwise need to do through cold areas. You _will_ still need to travel to various places overland to get them discovered so that the Dev Aveza can actually reach them, so you aren't completely off the hook for traveling in the cold--but you will only have to go to those places overland _once_.
+
+And if you want to deliberately restrict the use of the airship for RP purposes, keep in mind as well that it can also serve as a place to keep heavy supplies, like torches and camping supplies.
 
 ## Best followers to consider for Survival Mode
 

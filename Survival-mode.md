@@ -49,7 +49,7 @@ But fortunately, our load order does include some additional options to travel a
 
 ## Camping in Survival Mode
 
-Tuxborn does not include a standalone camping mod, but we do have a couple of options to consider if you want to plan to camp in Survival Mode, especially if you're doing a no-fast-travel run and you haven't acquired either the airship or the AHO yet.
+Tuxborn does not include a standalone camping mod, but we do have a few options to consider if you want to plan to camp in Survival Mode, especially if you're doing a no-fast-travel run and you haven't acquired either the airship or the AHO yet.
 
 ### AE Camping
 
@@ -66,6 +66,10 @@ However, there are three things to be aware of when making Camping Supplies.
 Rains' Shelter is the superior choice for camping, with or without Survival Mode active. This is an item available via Legacy of the Dragonborn, and you don't even have to launch LOTD beforehand if you know where to look. 
 
 See [this section](https://github.com/Omni-guides/Tuxborn/wiki/Frequently-Asked-Questions:-Legacy-of-the-Dragonborn#rains-shelter) of the [[Frequently Asked Questions: Legacy of the Dragonborn]] page for details.
+
+### Gore
+
+Gore has custom camping functionality. So if you pick him up as an early follower, you can take advantage of this. See [his mod page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/85298) for more details on how this would work.
 
 ## Food and hunger in Survival Mode
 
@@ -84,8 +88,18 @@ If you don't want to bother to cook your own food but still want to take advanta
     * Millie in the LOTD museum will make you one on request as well
 * If you have [Xelzaz](https://www.nexusmods.com/skyrimspecialedition/mods/62893) as a follower, he can cook for you twice per day
 
+## Cold in Survival Mode
+
+Starfrost's page on Nexus goes into detail on how it handles cold. It's less punishing on the player than vanilla Skyrim's Survival Mode, but you will still be vulnerable to the weather and should plan accordingly.
+
+See above recommendations re: camping, since you'll need to do that a lot when traversing cold areas. Also see recommendations re: food, and in particular, sources of hot food.
+
+Think very carefully about your armor choices, as you will get better warmth protection off of Heavy Armor than you will Light Armor. You may wish to plan your build around Heavy Armor, accordingly. If you tend to prefer Light Armor, you might also consider a Heavy Armor build specifically for cold parts of the map, and a Light Armor build for the less cold parts.
+
+Keep yourself as healthy as possible, as Starfrost gives you Warmth bonuses for that.
+
+And keep a stock of torches handy, as those can also help. Just be mindful that torches have weight, and since your carry weight will be nerfed, you don't want to carry a crazy amount of torches with you.
+
 ## Best followers to consider for Survival Mode
 
-As noted in previous section, Xelzaz can cook for you. He can make you hot soups, and these are a necessary staple in a Survival Mode run, especially if you're low on fire salts to make your own soups.
-
-Gore is also a strong follower to consider for Survival Mode. He has custom camping functionality, and if you don't already have a means to camp yourself (either the AE Camping Supplies or Rains' Shelter), then Gore's ability to make camp should help you a lot.
+As noted above in previous sections, both Gore and Xelzaz would be strong followers to consider for a Survival Mode run.

@@ -83,3 +83,9 @@ If you don't want to bother to cook your own food but still want to take advanta
     * Your spouse if you have one
     * Millie in the LOTD museum will make you one on request as well
 * If you have [Xelzaz](https://www.nexusmods.com/skyrimspecialedition/mods/62893) as a follower, he can cook for you twice per day
+
+## Best followers to consider for Survival Mode
+
+As noted in previous section, Xelzaz can cook for you. He can make you hot soups, and these are a necessary staple in a Survival Mode run, especially if you're low on fire salts to make your own soups.
+
+Gore is also a strong follower to consider for Survival Mode. He has custom camping functionality, and if you don't already have a means to camp yourself (either the AE Camping Supplies or Rains' Shelter), then Gore's ability to make camp should help you a lot.

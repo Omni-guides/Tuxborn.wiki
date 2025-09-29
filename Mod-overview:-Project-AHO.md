@@ -3,7 +3,7 @@ This mod provides an overview of Project AHO as included in the Tuxborn load ord
 ## "What is Project AHO about?"
 
 Project AHO is a mod that forces the Dragonborn into slavery, when you are captured by slavers from a hidden Dunmer settlement in Eastmarch. The plot centers around your efforts to regain your freedom.
-o
+
 ## "How do I start Project AHO?"
 
 We are running the patch that allows for you to control when this mod launches. You still need to be at least level 15 to have access to the quest start, but once you reach that level, go to Kynesgrove and speak with Iddra, the innkeeper at the Braidwood Inn. She'll have a clearly marked dialogue option you can use to launch AHO's plot.

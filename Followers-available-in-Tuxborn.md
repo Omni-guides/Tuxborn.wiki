@@ -4,7 +4,7 @@ Overall, there are a whole lot of custom followers available in Tuxborn, several
 
 This list is _definitely_ not exhaustive, but we'll try to keep it as up to date as possible.
 
-Several of our most popular followers have their own pages on this wiki, so you won't see them covered here. Followers that have their own pages include [[Follower overview: Auri]](Auri), [[Follower overview: Gore]](Gore), [[Follower overview: Lucien]](Lucien), [[Follower overview: Lydia]](Lydia), [[Follower overview: Remiel]](Remiel), and [[Follower overview: Xelzaz]](Xelzaz).
+Several of our most popular followers have their own pages on this wiki, so you won't see them covered here. Those follower overview pages include [[Follower overview: Auri]], [[Follower overview: Gore]], [[Follower overview: Lucien]], [[Follower overview: Lydia]], [[Follower overview: Remiel]], and [[Follower overview: Xelzaz]].
 
 ## Follower framework
 
@@ -113,10 +113,6 @@ Here's a list of followers known to be good for specific roles, to help you in y
 | Thieves Guild | Auri, Remiel |
 </details>
 
-## Auri
-
-More info on Auri can be found on the [[Follower overview: Auri]] page.
-
 ## Aviendha
 
 <details>
@@ -139,10 +135,6 @@ If you want to give her a try, you will need to look for her just to the west of
 ## Glenmoril followers
 
 Information on the temporary followers available in Glenmoril can be found on the [[Mod overview: Glenmoril]] page.
-
-## Gore
-
-More info on Gore can be found on the [[Follower overview: Gore]] page.
 
 ## Gorr
 
@@ -230,14 +222,6 @@ Once you recruit her, she will give you a Mystical Feather which grants you a po
 
 Full details on Legacy of the Dragonborn followers are available on the [[Frequently Asked Questions: Legacy of the Dragonborn]] page.
 
-## Lucien
-
-Information on Lucien can be found on the [[Follower overview: Lucien]] page.
-
-## Lydia
-
-Information on Tuxborn's version of Lydia can be found on the [[Follower overview: Lydia]] page.
-
 ## Melana
 
 <details>
@@ -278,10 +262,6 @@ Slyboots is involved with the side quest [Be Aware of Darkness](https://tes-mods
 These two followers are additional NPCs added to Cidhna Mine by the mod Tuxborn is running to expand that location and plot. You can recruit them for help in breaking out of the mine, which can be very useful if you don't want to side with Madanach. Neither of them are very complex; they appear to just use vanilla follower code. But they are perfectly acceptable if all you need out of them is to be additional fighters. Once you run Cidhna Mine, you might consider using them as stewards for the Hearthfire houses.
 </details>
 
-## Remiel
-
-Information on Remiel can be found at the [[Follower overview: Remiel]] page.
-
 ## Wyrmstooth followers
 
 <details>
@@ -290,10 +270,6 @@ When you run the Wyrmstooth main plot, you will partner with a group of mercenar
 
 There is also a side quest you can run on the island which will result in your acquiring a wolf, Faelor, as an animal follower. She can be useful in combat, and will follow you back to Skyrim, although she will never enter any buildings.
 </details>
-
-## Xelzaz
-
-Information on Xelzaz can be found on the [[Follower overview: Xelzaz]] page.
 
 ## Credits
 

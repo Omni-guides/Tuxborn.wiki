@@ -14,6 +14,10 @@ Take that dialogue option, and you'll get an objective to go investigate a suspi
 
 The minimum level requirement is 15. However, we recommend 25 or greater. There is a Dwemer ruin you'll need to navigate through as part of the latter half of AHO's plotline, and it's full of hostiles that may be too much to handle under level 25. There will be both large mobs of automatons, as well as boss-tier single ones. And since AHO's narrative expects you to be by yourself, at least on your first time through that ruin, you won't have access to followers to help you.
 
+Also, regardless of your level, this is a mod whose narrative relies upon you being the Dragonborn. It does not explicitly require you to finish any particular stage of the main quest, but you should at least have played into it far enough to be aware of your Dragonborn status. Otherwise, AHO will make a lot less sense. 
+
+So consider launching this at some point after you've made it through The Way of the Voice. AHO does not require that stage of the main quest as a checkpoint, but since several other mods in our load order do, it will serve well as a guideline here too.
+
 ## "So I shouldn't bring followers to Project AHO?"
 
 No, or at least, not at first. Narratively speaking, it will make no sense for followers to come into Sadrith Kegran with you right out of the gate. Several of our custom followers _will_ however port into that worldspace with you, despite it making no sense for them to be there. So far this is confirmed to repro with Katana, Auri, and Xelzaz, and may repro with other custom followers as well, depending on their individual AI. Any followers running vanilla code, however, will automatically be dismissed from your service--so that should include Interesting NPCs followers, as well as most base game followers. (It may or may not include Lydia, since we're running her as as a modded follower.)

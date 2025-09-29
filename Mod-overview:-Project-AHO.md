@@ -121,6 +121,13 @@ Take note of the chess board in the council hall in Sadrith Kegran. There are 32
 
 If you have designs on joining the Thieves Guild, consider running Project AHO as part of your prep for that. Its plot is handing you an entire town of people you can arguably rob blind as a moral imperative! Remember that if you want to steal anything, you will need to crouch before you'll get the prompt to do so. (Also, if you haven't stolen anything prior to launching Project AHO, this can also fulfill the requirement to launch The Gray Cowl of Nocturnal.)
 
+<details>
+<summary><i>A small but useful spoiler for if you're going to run the Thieves Guild...</i></summary>
+<br>
+
+Stealing anything in Sadrith Kegran _does_ have the potential of triggering Skyrim's vanilla [Hired Thug](https://en.uesp.net/wiki/Skyrim:Hired_Thug) encounter. Fun fact: as long as you are still enslaved in Sadrith Kegran, you will not be able to attack any resident of the town. But Hired Thugs _are not_ covered by this constraint, so you can attack them at will if you need to!
+</details>
+
 Talk to the Amusing Mudcrab once you have access to your gold again. The Mudcrab will get you some very helpful info for raiding a treasure vault in Bkhalzarf.
 
 And take the time to talk to Ra'zhirra, and build up his rapport with you. He'll be a fence for stolen goods once you do--also highly relevant to anyone who wants to run the Thieves Guild.

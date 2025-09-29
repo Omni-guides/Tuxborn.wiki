@@ -18,7 +18,7 @@
 
 * [[Known quest‐blocking bugs in Tuxborn]]: Running list of known issues that break vanilla and mod quests in Tuxborn
 
-* [[Legacy of the Dragonborn]]: Overview for all info pertaining to LOTD
+* [[Legacy of the Dragonborn]]: Overview for all things pertaining to LOTD
 
 * [[Quest mod overviews]]: Overviews for all other quest mods in Tuxborn
 

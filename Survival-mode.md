@@ -115,3 +115,5 @@ And if you want to deliberately restrict the use of the airship for RP purposes,
 ## Best followers to consider for Survival Mode
 
 As noted above in previous sections, both Gore and Xelzaz would be strong followers to consider for a Survival Mode run.
+
+Katana and her crew may also be good to consider, as they can all cook for you, and Megara can heal you and cure diseases.

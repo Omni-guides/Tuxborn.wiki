@@ -48,7 +48,7 @@ There are several, which you can get from the various residents in the settlemen
 
 ## "What are some other recommendations for running The Forgotten City?"
 
-When you come out of the citadel and are approached by a terrified Miranda about looters breaking into the city and putting everyone at risk, you may find it difficult to play through that part:
+When you come out of your initial visit to the citadel and are approached by a terrified Miranda about looters breaking into the city and putting everyone at risk, you may find it difficult to play through that part:
 
 <details>
 <summary>‼️ <i>Spoiler on what to do when the looters show up...</i> ‼️</summary>

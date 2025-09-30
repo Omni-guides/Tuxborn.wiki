@@ -65,11 +65,16 @@ While it is possible to play through the ending of the plot without getting all 
 <summary>‼️ <i>Huge spoiler re: getting all four pieces of the Immaculate Dwarven Armor...</i> ‼️</summary>
 <br>
 
+***
+
 You will not be able to acquire all four pieces of this armor without either pickpocketing the cuirass off of Rykas, or outright killing him. He will flat out refuse to sell it to you, and you have no other options besides theft or murder. And yes, this _will_ mean deliberately invoking the Dwarves' Law.
 
 If you're playing a thief, and you've leveled your Security skill high enough to unlock the Perfect Touch perk that lets you pickpocket equipped items, you can go that route. Otherwise, you're going to have to kill him.
 
 Consider reporting him to Jarl Matellus as your likely suspect, for an RP reason to go after him.
+
+***
+
 </details>
 
 If you want to try playing through the ending of this mod _without_ getting all four pieces of the armor (and therefore avoiding the choices you have to make in the above second spoiler), then you should have a high enough Magicka pool and a high enough skill in Restoration to constantly heal yourself. Heavily enchanted gear that can boost your Health Regeneration may help in this regard.

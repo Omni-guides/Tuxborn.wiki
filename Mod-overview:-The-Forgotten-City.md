@@ -86,7 +86,7 @@ If you want to try playing through the ending of this mod _without_ getting all 
 
 The part where you have to get the Immaculate Dwarven Gauntlets requires a lot of jumping. If this is not something you're good at in Skyrim, take your time with this part. A good light source should help you better determine where to jump. You may also want to adjust the settings in the INI file for Contextual Crosshair so that your crosshair will appear, at least if you have your hands up, so that you can better target which direction you're jumping in.
 
-Last but not least, as noted above, don't come into this mod with your followers. Some followers may auto-port in with you, and you could absolutely summon certain followers to you. But the circumstances of the story are such that plot points _will break_ if you have followers with you:
+Last but not least, as noted above, don't come into this mod with your followers. Some followers may auto-port in with you, and you could absolutely summon certain followers to you. But the circumstances of the story are such that the plot _will break_ if you have followers with you:
 
 <details>
 <summary>‼️ <i>The plot point that breaks if you have followers with you...</i> ‼️</summary>

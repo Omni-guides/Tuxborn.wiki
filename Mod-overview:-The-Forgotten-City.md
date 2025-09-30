@@ -84,7 +84,7 @@ Consider reporting him to Jarl Matellus as your likely suspect, for an RP reason
 
 If you want to try playing through the ending of this mod _without_ getting all four pieces of the armor (and therefore avoiding the choices you have to make in the above second spoiler), then you should have a high enough Magicka pool and a high enough skill in Restoration to constantly heal yourself. Heavily enchanted gear that can boost your Health Regeneration may help in this regard.
 
-Last but not least, as noted above, don't come into this mod with your followers. Some followers may auto-port in with you, and you could absolutely summon certain followers to you. But the circumstances of the story are such that the plot _will break_ if you have followers with you:
+Last but not least, as noted above, don't come into this mod with your followers. Some followers may auto-port in with you, and you could absolutely summon certain followers to you. But the circumstances of the story are such that the plot _will break_ if you have followers with you. Not in a way that prevents finishing the mod, but more a question of breaking immersion:
 
 <details>
 <summary>‼️ <i>The plot point that breaks if you have followers with you...</i> ‼️</summary>

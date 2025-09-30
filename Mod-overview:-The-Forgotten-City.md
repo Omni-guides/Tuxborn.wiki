@@ -53,6 +53,7 @@ When you come out of your initial visit to the citadel and are approached by a t
 <details>
 <summary>‼️ <i>Spoiler on what to do when the looters show up...</i> ‼️</summary>
 <br>
+
 ***
 
 Do not, repeat, DO NOT engage the looters in the open. Doing so will invoke the Dwarves' Law.
@@ -69,6 +70,7 @@ While it is possible to play through the ending of the plot without getting all 
 <details>
 <summary>‼️ <i>Huge spoiler re: getting all four pieces of the Immaculate Dwarven Armor...</i> ‼️</summary>
 <br>
+
 ***
 
 You will not be able to acquire all four pieces of this armor without either pickpocketing the cuirass off of Rykas, or outright killing him. He will flat out refuse to sell it to you, and you have no other options besides theft or murder. And yes, this _will_ mean deliberately invoking the Dwarves' Law.
@@ -87,6 +89,7 @@ Last but not least, as noted above, don't come into this mod with your followers
 <details>
 <summary>‼️ <i>The plot point that breaks if you have followers with you...</i> ‼️</summary>
 <br>
+
 ***
 
 The Immaculate Dwarven Armor is essentially meant to protect you from radiation, although that term is not used by the mod. It's a huge plot point that you need to get the complete set to keep the "strange energy" from killing you as you proceed down to the final climax of the story.

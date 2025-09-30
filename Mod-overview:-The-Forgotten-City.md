@@ -59,6 +59,7 @@ Do not, repeat, DO NOT engage the looters in the open. Doing so will invoke the 
 However, once you talk to Miranda, if you look to your immediate left, there should be a door leading into the shaft the looters are using to come down into the city. You can safely engage the looters there without activating the Dwarves' Law and destroying the town.
 </details>
 
+While it is possible to play through the ending of the plot without getting all four pieces of the Immaculate Dwarven Armor, it is not recommended, especially if you want them for museum display. But there's a big problem with that:
 
 <details>
 <summary>‼️ <i>Huge spoiler re: getting all four pieces of the Immaculate Dwarven Armor...</i> ‼️</summary>

@@ -49,7 +49,7 @@ There are several, which you can get from the various residents in the settlemen
 ## "What are some other recommendations for running The Forgotten City?"
 
 <details>
-<summary><i>Huge spoiler re: getting all four pieces of the Immaculate Dwarven Armor...</i></summary>
+<summary>‼️ <i>Huge spoiler re: getting all four pieces of the Immaculate Dwarven Armor...</i> ‼️</summary>
 <br>
 
 You will not be able to acquire all four pieces of this armor without either pickpocketing the cuirass off of Rykas, or outright killing him. He will flat out refuse to sell it to you, and you have no other options besides theft or murder. And yes, this _will_ mean deliberately invoking the Dwarves' Law.

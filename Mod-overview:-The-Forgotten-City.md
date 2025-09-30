@@ -54,9 +54,14 @@ When you come out of the citadel and are approached by a terrified Miranda about
 <summary>‼️ <i>Spoiler on what to do when the looters show up...</i> ‼️</summary>
 <br>
 
+***
+
 Do not, repeat, DO NOT engage the looters in the open. Doing so will invoke the Dwarves' Law.
 
 However, once you talk to Miranda, if you look to your immediate left, there should be a door leading into the shaft the looters are using to come down into the city. You can safely engage the looters there without activating the Dwarves' Law and destroying the town.
+
+***
+
 </details>
 
 While it is possible to play through the ending of the plot without getting all four pieces of the Immaculate Dwarven Armor, it is not recommended, especially if you want them for museum display. But there's a big problem with that:
@@ -87,7 +92,12 @@ Last but not least, as noted above, don't come into this mod with your followers
 <summary>‼️ <i>The plot point that breaks if you have followers with you...</i> ‼️</summary>
 <br>
 
+***
+
 The Immaculate Dwarven Armor is essentially meant to protect you from radiation, although that term is not used by the mod. It's a huge plot point that you need to get the complete set to keep the "strange energy" from killing you as you proceed down to the final climax of the story.
 
 And if you have followers with you, _they are not impacted by that in the slightest_. There's no extra armor to give them, even though the "strange energy" should absolutely affect them too.
+
+***
+
 </details>

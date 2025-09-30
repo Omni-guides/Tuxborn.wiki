@@ -62,6 +62,8 @@ However, once you talk to Miranda, if you look to your immediate left, there sho
 ***
 </details>
 
+The part where you have to get the Immaculate Dwarven Gauntlets requires a lot of jumping. If this is not something you're good at in Skyrim, take your time with this part. A good light source should help you better determine where to jump. You may also want to adjust the settings in the INI file for Contextual Crosshair so that your crosshair will appear, at least if you have your hands up, so that you can better target which direction you're jumping in.
+
 While it is possible to play through the ending of the plot without getting all four pieces of the Immaculate Dwarven Armor, it is not recommended, especially if you want them for museum display. But there's a big problem with that:
 
 <details>
@@ -79,8 +81,6 @@ Consider reporting him to Jarl Matellus as your likely suspect, for an RP reason
 </details>
 
 If you want to try playing through the ending of this mod _without_ getting all four pieces of the armor (and therefore avoiding the choices you have to make in the above second spoiler), then you should have a high enough Magicka pool and a high enough skill in Restoration to constantly heal yourself. Heavily enchanted gear that can boost your Health Regeneration may help in this regard.
-
-The part where you have to get the Immaculate Dwarven Gauntlets requires a lot of jumping. If this is not something you're good at in Skyrim, take your time with this part. A good light source should help you better determine where to jump. You may also want to adjust the settings in the INI file for Contextual Crosshair so that your crosshair will appear, at least if you have your hands up, so that you can better target which direction you're jumping in.
 
 Last but not least, as noted above, don't come into this mod with your followers. Some followers may auto-port in with you, and you could absolutely summon certain followers to you. But the circumstances of the story are such that the plot _will break_ if you have followers with you:
 

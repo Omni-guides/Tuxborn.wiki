@@ -66,4 +66,8 @@ While it is possible to play through the ending of the plot without getting all 
 <br>
 
 You will not be able to acquire all four pieces of this armor without either pickpocketing the cuirass off of Rykas, or outright killing him. He will flat out refuse to sell it to you, and you have no other options besides theft or murder. And yes, this _will_ mean deliberately invoking the Dwarves' Law.
+
+If you're playing a thief, and you've leveled your Security skill high enough to unlock the Perfect Touch perk that lets you pickpocket equipped items, you can go that route. Otherwise, you're going to have to kill him.
+
+Consider reporting him to Jarl Matellus as your likely suspect, for an RP reason to go after him.
 </details>

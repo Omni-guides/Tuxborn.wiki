@@ -48,6 +48,18 @@ There are several, which you can get from the various residents in the settlemen
 
 ## "What are some other recommendations for running The Forgotten City?"
 
+When you come out of the citadel and are approached by a terrified Miranda about looters breaking into the city and putting everyone at risk, you may find it difficult to play through that part:
+
+<details>
+<summary>‼️ <i>Spoiler on what to do when the looters show up...</i> ‼️</summary>
+<br>
+
+Do not, repeat, DO NOT engage the looters in the open. Doing so will invoke the Dwarves' Law.
+
+However, once you talk to Miranda, if you look to your immediate left, there should be a door leading into the shaft the looters are using to come down into the city. You can safely engage the looters there without activating the Dwarves' Law and destroying the town.
+</details>
+
+
 <details>
 <summary>‼️ <i>Huge spoiler re: getting all four pieces of the Immaculate Dwarven Armor...</i> ‼️</summary>
 <br>

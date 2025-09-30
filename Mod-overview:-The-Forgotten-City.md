@@ -1,0 +1,56 @@
+This is the overview page for The Forgotten City, one of Tuxborn's DLC-sized quest mods!
+
+## "What is The Forgotten City about?"
+
+When you, the Dragonborn, are asked to help an adventurer find her missing brother, this will lead you to discovering a settlement cut off from the rest of Skyrim--and needing to take action to save it from complete destruction.
+
+## "How do I start The Forgotten City?"
+
+You will receive a letter by courier from someone named Cassia asking for your help. Reading that letter will kick off the mod, and you'll get an objective to meet Cassia at 
+
+Normally this would happen at level 5. But in our load order, the letter's arrival is delayed until you reach level 25.
+
+## "What's a good level to start The Forgotten City?"
+
+25 is the minimum requirement. We suggest 30+ depending on what Difficulty level you're playing at.
+
+## "What followers can I bring to The Forgotten City?"
+
+This mod's narrative expects you to run it alone. Several of our custom followers have AI that will allow them to port into the mod's playspace to catch up with you. And while this might be helpful in fights, it will be immersion breaking for the circumstances of the story.
+
+So we recommend that if you are running one or more followers, either dismiss them from your service, or ask them to wait for you in an appropriate location. The circumstances of the mod start should provide you with an appropriate RP point where you can do this. Cassia will not accompany you into the main mod space, so you can ask your followers to wait with her.
+
+## "Does The Forgotten City have any displayable LOTD artifacts?"
+
+Yes, there are six of them. However, depending on how you play through the mod, you may not be able to acquire all of them. You can see the list of them on the [Forgotten City display](https://legacy-of-the-dragonborn.fandom.com/wiki/Dragonborn_Hall_(Classic_Skyrim)#The_Forgotten_City_Display) info on the LOTD wiki.
+
+If you explicitly want to make sure you get all six listed artifacts, you'll need to follow the plot branch that will let you do this. The [Forget-Me-Not quest page](https://tes-mods.fandom.com/wiki/Forget-Me-Not) on the TES Mods wiki has info on what you'd need to do. (Obviously, that involves spoilers, so click that link with caution.)
+
+## "What armor and weapons are available in The Forgotten City?"
+
+There is a full set of armor that is highly relevant to the plot, and which also makes up four of the six displayable LOTD artifacts. LOTD's wiki doesn't specify if these armor piece have replica recipes. So be sure to doublecheck at your replica station before deciding if you want to use or display the armor set.
+
+## "Does The Forgotten City have any player homes?"
+
+You will be given living quarters for the duration of the plot, but they are very basic. And you will not need to return to the mod's worldspace once you're done with the plot, so it has no need for a full player home.
+
+## "Does The Forgotten City include any new followers?"
+
+No.
+
+## "What other custom content is available in The Forgotten City?"
+
+It does not include any new Shouts, spells, potions, etc.
+
+## "What side quests are available in The Forgotten City?"
+
+There are several, which you can get from the various residents in the settlement where the story is set. Take the time to do them, as it will be appropriate for you to do so due to the circumstances of the plot.
+
+## "What are some other recommendations for running The Forgotten City?"
+
+<details>
+<summary><i>Huge spoiler re: getting all four pieces of the Immaculate Dwarven Armor...</i></summary>
+<br>
+
+You will not be able to acquire all four pieces of this armor without either pickpocketing the cuirass off of Rykas, or outright killing him. He will flat out refuse to sell it to you, and you have no other options besides theft or murder. And yes, this _will_ mean deliberately invoking the Dwarves' Law.
+</details>

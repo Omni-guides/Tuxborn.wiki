@@ -53,7 +53,6 @@ When you come out of the citadel and are approached by a terrified Miranda about
 <details>
 <summary>‼️ <i>Spoiler on what to do when the looters show up...</i> ‼️</summary>
 <br>
-
 ***
 
 Do not, repeat, DO NOT engage the looters in the open. Doing so will invoke the Dwarves' Law.
@@ -61,7 +60,6 @@ Do not, repeat, DO NOT engage the looters in the open. Doing so will invoke the 
 However, once you talk to Miranda, if you look to your immediate left, there should be a door leading into the shaft the looters are using to come down into the city. You can safely engage the looters there without activating the Dwarves' Law and destroying the town.
 
 ***
-
 </details>
 
 While it is possible to play through the ending of the plot without getting all four pieces of the Immaculate Dwarven Armor, it is not recommended, especially if you want them for museum display. But there's a big problem with that:
@@ -69,7 +67,6 @@ While it is possible to play through the ending of the plot without getting all 
 <details>
 <summary>‼️ <i>Huge spoiler re: getting all four pieces of the Immaculate Dwarven Armor...</i> ‼️</summary>
 <br>
-
 ***
 
 You will not be able to acquire all four pieces of this armor without either pickpocketing the cuirass off of Rykas, or outright killing him. He will flat out refuse to sell it to you, and you have no other options besides theft or murder. And yes, this _will_ mean deliberately invoking the Dwarves' Law.
@@ -79,7 +76,6 @@ If you're playing a thief, and you've leveled your Security skill high enough to
 Consider reporting him to Jarl Matellus as your likely suspect, for an RP reason to go after him.
 
 ***
-
 </details>
 
 If you want to try playing through the ending of this mod _without_ getting all four pieces of the armor (and therefore avoiding the choices you have to make in the above second spoiler), then you should have a high enough Magicka pool and a high enough skill in Restoration to constantly heal yourself. Heavily enchanted gear that can boost your Health Regeneration may help in this regard.
@@ -91,7 +87,6 @@ Last but not least, as noted above, don't come into this mod with your followers
 <details>
 <summary>‼️ <i>The plot point that breaks if you have followers with you...</i> ‼️</summary>
 <br>
-
 ***
 
 The Immaculate Dwarven Armor is essentially meant to protect you from radiation, although that term is not used by the mod. It's a huge plot point that you need to get the complete set to keep the "strange energy" from killing you as you proceed down to the final climax of the story.
@@ -99,5 +94,4 @@ The Immaculate Dwarven Armor is essentially meant to protect you from radiation,
 And if you have followers with you, _they are not impacted by that in the slightest_. There's no extra armor to give them, even though the "strange energy" should absolutely affect them too.
 
 ***
-
 </details>

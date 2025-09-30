@@ -4,7 +4,7 @@ You have options! This page is to go over what some of those options are.
 
 ## Main quest
 
-If you don't specifically _want_ to delay running Skyrim's main quest, we recommend starting that. See the [[Frequently Asked Questions: Main quest]] page for details.
+If you don't specifically _want_ to delay running Skyrim's main quest, we recommend starting that. See the [[Main quest]] page for details.
 
 ## Launch Legacy of the Dragonborn
 

@@ -31,6 +31,8 @@ However, since she's not trainable, you may find her usefulness limited once you
 
 Aviendha does not have a wide variety of commentary in general; she's not nearly as talkative as a lot of other followers in our load order. If you prefer less talkative followers, you might consider Aviendha on those grounds.
 
+She is known to have some commentary on your house, and will chat with your spouse and/or children.
+
 <details>
 <summary><i>Small spoiler on a topic Aviendha may throw at you...</i></summary>
 <br>
@@ -47,7 +49,7 @@ Aviendha may advocate to you that you take Ysolda as a romantic interest, and sh
 
 Aviendha out of the gate is set up to respond very positively to Whiterun, and to make friends with Ysolda and Adrianne there. She has a small number of conversations you may hear her have with those two NPCs in particular.
 
-Aviendha does not appear to have much in the way of reacting to other followers or to general game events, though.
+Aviendha is also set up to have commentary on major main quest events, as well as the weather and major Skyrim locations. But her range of comments on those topics isn't large, and if you're running her in conjunction with other, more talkative followers, her remarks may be easily overlooked.
 
 ## Some important notes
 
@@ -55,3 +57,4 @@ Once you're past a certain point of the Wheel of Time mod, Aviendha is not hugel
 
 However, according to the Wheel of Time mod page, the final quest stage of the mod involves unlocking the ability to romance her. So if that's of interest to you, you should probably keep her available to play up to that part. And if you're a WoT fan in particular, you may just want her around for RP and ambiance reasons.
 
+If you choose to dismiss her from her service, she will return to the Bannered Mare in Whiterun. She has no known means of asking her to live at any specific player home, so if you do dismiss her but decide to recruit her again later, look for her there.

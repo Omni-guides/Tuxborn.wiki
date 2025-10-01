@@ -204,6 +204,8 @@ The quest will start once you encounter the NPC Byron.
 * Access to Sancre Tor, which will in turn get you access to several significant relics, not only for the ones directly related to this plot, but also the Bow of Shadows
 
 The Visage of the Dragonborn gear alone is worth doing this entire quest for, so put some thought into when you want to aim to do this quest in your playthrough. Because even if you don't use the gear as your final armor, it will significantly boost your ability to achieve the final armor you actually want.
+
+One more note about Shattered Legacy: its early stages should take you to a fort at Pale Pass, where there is active combat going on betweeh the Imperials and the Stormcloaks. It's not necessary for you to participate in that combat. However, if you're not running the Skyrim civil war and you haven't yet acquired pieces of the Imperial Dragon or Storm-Bear armor sets for display in your museum, you might find them here. Look for officers on either side as you're running Pale Pass, and if you have the chance to loot them, you might be able to get the armor pieces.
 </details>
 
 ## "How do I launch the Explorers Society expeditions?"

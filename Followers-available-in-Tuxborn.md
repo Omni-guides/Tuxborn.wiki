@@ -18,7 +18,7 @@ Consult the provided Nexus link for more info on how UMF works.
 
 As noted above, UMF can manage up to three followers at once, as long as they're running vanilla code. This basically means, any of the known vanilla followers, plus followers provided by the Interesting NPCs mod.
 
-Pretty much every other follower in Tuxborn is going to have their own custom follower code. And none of those followers care about how many other followers you may happen to have. In fact, several followers will actually have additional dialogue depending on who else you're running! See details on the various followers below, for tips on which custom followers are good to run in combo with others.
+Pretty much every other follower in Tuxborn is going to have their own custom follower code. And none of those followers care about how many other followers you may happen to have. In fact, several followers will actually have additional dialogue depending on who else you're running! See details on the various follower overview pages, for tips on which custom followers are good to run in combo with others.
 
 So for all intents and purposes, you can run pretty much as many followers as you like. It's entirely up to you.
 
@@ -26,9 +26,9 @@ So for all intents and purposes, you can run pretty much as many followers as yo
 
 Just about all of the custom followers in Tuxborn have their own custom AIs. Methods vary on how to summon a custom follower back to you, if they get separated from you.
 
-Generally, however, this will be either a spell you can cast, or a power you can invoke from your Powers menu. This page will try to note the appropriate method to summon a follower, if the method to do so for specific followers is known.
+Generally, however, this will be either a spell you can cast, or a power you can invoke from your Powers menu. Follower overview pages will note the appropriate method to summon the follower, if the method to do so for them is known.
 
-You may wish to add such spells and/or Powers to your Favorites. Steam Deck players in particular may wish to assign the resulting Favorite hotkeys to any available back button, _or_ set up a radial menu to be launched off a trackpad.
+You may wish to add such spells and/or powers to your Favorites. Steam Deck players in particular may wish to assign the resulting Favorite hotkeys to any available back button, _or_ set up a radial menu to be launched off a trackpad.
 
 UMF includes a "Check" command that should port any missing followers it knows about to you. And the MCM for UMF allows for assigning a hotkey to that command. So as with the various custom follower means of summons, having that on a hotkey means you can put it on your Favorites.
 

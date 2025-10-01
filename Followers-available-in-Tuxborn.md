@@ -103,12 +103,12 @@ Here's a list of followers known to be good for specific roles, to help you in y
 | Role | Recommended follower |
 | --- | --- |
 | Alchemy | Remiel, **Xelzaz** |
-| Archery/Ranged non-magical fighting | **Auri**, Inigo, Katana (has rifle for ranged fighting) |
+| Archery/Ranged non-magical fighting | **Auri**, Aviendha, Inigo, Katana (has rifle for ranged fighting) |
 | Heavy Armor and Two-handed | Gore, Gorr, Lydia, Melana (once you advance her far enough) |
 | LOTD compatibility/reactions | Lydia, **Remiel** |
 | Light Armor and One-handed | Aviendha (has spear for melee fighting), Inigo, Katana (has katana for melee), Melana (once you advance her far enough) |
 | Multiple roles depending on how you train/configure them | Lucien (trainable for a variety of fighting styles and different kinds of spells), Xelzaz (can cast Healing Hands on player, also has custom potions, can do different fighting styles) |
-| Restoration | Megara (once you advance Katana's quest far enough along to pick her up as well), Remiel (can offer to heal you once she's comfortable enough with you) |
+| Restoration | Lucien (can be set up to heal you in combat if necessary), **Megara** (once you advance Katana's quest far enough along to pick her up as well), Remiel (can offer to heal you once she's comfortable enough with you) |
 | Sneak | Inigo |
 | Thieves Guild | Auri, Remiel |
 </details>

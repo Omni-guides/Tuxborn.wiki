@@ -38,7 +38,7 @@ So we suggest pairing Auri with no more that one highly talkative follower.
 
 Her adherence to the Green Pact also means that she will react badly if she sees you chopping firewood in front of her, or if she follows you to any mill.
 
-Auri specializes with the bow in combat. It's possible to get her to use daggers if she runs out of arrows, but she will _not_ do that by default, and you have to explicitly set her up to do that. Otherwise, if she runs out of arrows, she'll start trying to punch opponents.
+Auri specializes with the bow in combat. It's possible to get her to use daggers for melee fighting, but she will _not_ do that by default, and you have to explicitly set her up to do that. Otherwise, if she runs out of arrows, she'll start trying to punch opponents.
 
 By extension, this also means that you have to keep her regularly equipped with arrows. Her mod includes a special crafting recipe for the bone arrows she prefers, which you can make at a tanning rack. But she will not restrict herself to those arrows; you can give her any arrows you have available. Just be aware that she has _two_ inventories, one for stuff you might need her to carry, and one that controls what gear she's actually using. Make sure you put the arrows in the right inventory.
 

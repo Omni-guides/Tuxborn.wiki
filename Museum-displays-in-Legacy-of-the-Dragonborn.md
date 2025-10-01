@@ -9,9 +9,9 @@ There are a few different ways to do this:
 3. Give displayable items to Auryen
 4. Place items manually yourself
 
-Using the Prep Station is usually the least complicated way to display items, as it will take everything in your inventory that's displayable. However, this can sometimes backfire on you, as it will _not_ care if the displayable item is a quest item! It will also not care if it's a thing you might actually want to use.
+Using the Prep Station is usually the least complicated way to display items, as it will take everything in your inventory that's displayable. However, this can sometimes backfire on you, as it will _not_ care if the displayable item is a quest item! It will also not care if it's a thing you might actually want to use. The best known way to prevent this from happening is to mark a quest item or useful item as a Favorite, because the station _will_ check for that.
 
-So if you want a bit more direct control over what things get displayed, consider using the chest, or give things to Auryen. That way you'll know for sure that a thing to be displayed is a thing you specifically _intend_ to be displayed.
+If you want a bit more direct control over what things get displayed, consider using the chest, or give things to Auryen. That way you'll know for sure that a thing to be displayed is a thing you specifically _intend_ to be displayed.
 
 Last but not least, you can also take items to their display locations yourself, if you know where they belong in the museum. In most cases, all you'll need to do is simply place the item on the intended display. Some known exceptions to this are:
 

@@ -1,5 +1,26 @@
 This page covers questions on the topic of how to display items in the Dragonborn Gallery, in Legacy of the Dragonborn. See the main [[Frequently Asked Questions: Legacy of the Dragonborn]] page for other topics pertinent to LOTD.
 
+## "How do I display an item in the museum?"
+
+There are a few different ways to do this:
+
+1. Use the Display Prep Station in the Hall of Heroes office
+2. Use the Display Drop-off chest immediately to the left of the Prep Station
+3. Give displayable items to Auryen
+4. Place items manually yourself
+
+Using the Prep Station is usually the least complicated way to display items, as it will take everything in your inventory that's displayable. However, this can sometimes backfire on you, as it will _not_ care if the displayable item is a quest item! It will also not care if it's a thing you might actually want to use.
+
+So if you want a bit more direct control over what things get displayed, consider using the chest, or give things to Auryen. That way you'll know for sure that a thing to be displayed is a thing you specifically _intend_ to be displayed.
+
+Last but not least, you can also take items to their display locations yourself, if you know where they belong in the museum. In most cases, all you'll need to do is simply place the item on the intended display. Some known exceptions to this are:
+
+1. The Armory, where you'll need to place items in the storage cabinet to the left of the stairs when you come in
+2. The gems display in the Gallery of Natural Science
+3. The cabinet for the Jewelry display on the second floor of the Hall of Heroes
+
+If you don't know where to put a particular item, you can almost always find out where it belongs by looking it up on [the LOTD wiki](https://legacy-of-the-dragonborn.fandom.com/wiki/Legacy_of_the_Dragonborn_Wiki).
+
 ## "How can I tell if an item is displayable in the museum?"
 
 <p>Our load order handles this by three symbols, provided via these mods working together:</p>

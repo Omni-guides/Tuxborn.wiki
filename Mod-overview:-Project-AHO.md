@@ -75,6 +75,8 @@ Also, while the standard way of getting this ship is to play through the entire 
 As per the bugfix patch's page on Nexus, you should be able to find the AHO's control cube behind Faendal's house in Riverwood.
 </details>
 
+If you acquire the AHO, we suggest leaving it at the Tower of Mzark for its proximity to Heljarchen Hall. From Heljarchen, it's a straight shot down to Whiterun across the open plains. And if you walk or ride the distance, you may not even run into anything hostile.
+
 ### Hla Fang
 
 Hla Fang is a house in Sadrith Kegran, the primary setting where Project AHO takes place. You will not get access to this house unless you a) play through the entire plot, and b) pay 20,000 gold to the leader of Sadrith Kegran.

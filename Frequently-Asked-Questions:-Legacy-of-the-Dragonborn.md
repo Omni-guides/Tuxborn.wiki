@@ -163,6 +163,14 @@ When you get 5 Archaeology points, you will gain a new perk point to spend on an
 * The booklets on the table in the main room of the Explorers Society guildhall
 * The Custom Skills icon on the main UI, which appears to the right of the Skills icon
 
+## "Why is my Carry Weight suddenly over 100K? Isn't that way OP?"
+
+This is the Ease Burden feature of Legacy of the Dragonborn. This feature will activate in LOTD-controlled spaces, generally the museum and the Safehouse, but also belowdecks on the Dev Aveza. Its general intended use is to make it easier for you to carry large quantities of displayable items while in the museum, so it'll take less time for you to display them as you wish. And, it helps with crafting as well, if you have all of your crafting materials in your inventory and you want to work for a while on creating replicas or other displayable items.
+
+In theory, this feature is supposed to activate for all player homes. In actual practice, it seems to only activate in spaces that LOTD controls, So you'll see it turn on inside the museum and Safehouse, belowdecks on the Dev Aveza, and if you find and take over Deepholme, there as well. You may see a message about it turning on in any other player home you have, but in those cases, the message will be erroneous. This is an LOTD-side issue, and not one we can do anything about.
+
+If you decide you don't want this feature active even in LOTD spaces, you can toggle it off in the LOTD Settings MCM.
+
 ## Credits
 
 Many thanks to the following players on #txbn-general for contributions to this page:

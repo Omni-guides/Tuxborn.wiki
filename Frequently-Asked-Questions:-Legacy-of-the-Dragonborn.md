@@ -29,6 +29,7 @@ What's covered here are general questions about LOTD. We also have subpages on t
 <details>
 <summary><i>What you need to know about LOTD performance, especially if you play on Steam Deck...</i></summary>
 <br>
+
 <p>Legacy of the Dragonborn performance is a top goal of this modpack, and we have curated the load order with that goal explicitly in mind. It should perform well on all of our supported platforms, especially the Steam Deck. As part of our first formal release, we playtested LOTD up through 300 displays in the museum, and running the Night At the Museum quest. We're reasonably confident of its stability.</p>
 
 So don't be afraid to give it a try! But also, if you do run into performance issues, please inform us, so that we can work to address them for a future release.
@@ -63,6 +64,7 @@ In the meantime, try one or more of these suggested workarounds if you start see
 <details>
 <summary><i>What you'd miss by not running LOTD...</i></summary>
 <br>
+
 LOTD is a core feature of our modpack, but it is not required. If you don't take direct steps to launch Legacy of the Dragonborn yourself (such as via the Relic Hunter Alternate Start), Auryen, the museum curator, will send you a letter inviting you to contact him if you sell any item displayable at the museum to any merchant. You are, however, free to ignore this if you don't want to play the mod.
 
 LOTD is almost entirely self-contained, plot-wise. So it won't impact any other mod content in the load order, or vanilla Skyrim content, if you don't play it.

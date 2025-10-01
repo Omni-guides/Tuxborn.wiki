@@ -44,6 +44,20 @@ As described on the Curator's Companion page linked here, there are three main t
 
 One caveat for this is that the Curator's Companion mod is known to be a little flaky when tracking items that have known variants, such as the backpacks from the Anniversary Edition. See below for more info on this.
 
+## "I want to make a replica of something, but the replica recipe doesn't show up at the station!"
+
+The replica stations have some fairly strict rules about when you can make a replica of a displayable item. Two big things to check first are, making sure you don't have it favorited, and also that it's not equipped, tempered, or enchanted. If you want to actually use the original item, make a replica _first_, and then improve the original in whatever way you see fit.
+
+Also, if the item is a quest item you'll turn in at the end of the quest, you probably won't see a replica option for it at the station until after you've turned in the item.
+
+Last but not least, some items just will flat out not have replica recipes. Not all displayable items do.
+
+See the LOTD wiki page for [Replica Stations](https://legacy-of-the-dragonborn.fandom.com/wiki/Replica_Station) for more info.
+
+If you are not sure whether the item you want to make a replica of actually has a recipe to do so, look that item up on [the LOTD wiki](https://legacy-of-the-dragonborn.fandom.com/wiki/Legacy_of_the_Dragonborn_Wiki). LOTD's official wiki is generally good about stating whether or not you can make a replica of something at all. So if the wiki doesn't say you can, assume this is intended behavior on LOTD's part.
+
+If you have your heart set on both using and displaying an item that doesn't have an actual replica recipe you can use at the station, your only real solution for this will be to get into the console and spawn an extra copy. Best practice for that would be to, again, doublecheck the item on LOTD's wiki. They will most likely have the relevant item ID included under Technical Info for the item, in a sidebar.
+
 ## "How can I get displayable versions of all the guard armor sets for the Armory?"
 
 We are using Sons of Skyrim in our load order, which changes up all the various hold guard armors. Gear you might get off a dead guard is _not_ going to be displayable by default, usually. So here are the known methods you can use to get displayable versions of those armor pieces for your museum:

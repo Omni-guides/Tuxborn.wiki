@@ -224,7 +224,7 @@ There are two you'll want to know about:
 
 ## "Does Tuxborn alter the overall layout of the College?"
 
-Not really. We are running [Spaghetti's Faction Halls - College of Winterhold](https://www.nexusmods.com/skyrimspecialedition/mods/99271), which is a very lightweight tweak of clutter items viewable around the College grounds.
+Not really, aside from the changes to the Midden brought in by the Arcane Grotto mod. We are running [Spaghetti's Faction Halls - College of Winterhold](https://www.nexusmods.com/skyrimspecialedition/mods/99271), which is a very lightweight tweak of clutter items viewable around the College grounds.
 
 ## Notes
 

@@ -25,6 +25,16 @@ Again, the Tuxborn dev team _cannot support using these mods_, so please take di
 | [Complete Controller Setup](https://www.nexusmods.com/skyrimspecialedition/mods/99978) | Players on handhelds other than Steam Decks may wish to consider this mod for refinement of your controller layout. ROG Ally players on the Discord have been looking into this one. |
 | [Complete Widescreen Fix](https://www.nexusmods.com/skyrimspecialedition/mods/1778) | This mod has been reported as useful for players with ultra-wide monitors. See [[Tuxborn in ultra‐wide]] for a bit more info. |
 
+## Guides from Annathepiper
+
+Anna has some guides on her blog that are of interest to Tuxborn players. Since these are guides written by Anna, please ask her about this info if you have questions:
+
+* [HOWTO: Set up a radial menu on a Steam Deck game](https://skyrim.annathepiper.org/2025/03/25/howto-set-up-a-radial-menu-on-a-steam-deck-game/): Steam Deck players might want to learn how to set up a radial menu, as having one available can greatly improve the Tuxborn play experience.
+* [HOWTO: Sync Skyrim saves between devices](https://skyrim.annathepiper.org/2025/03/14/howto-sync-skyrim-saves-between-devices/): Players interested in playing the same Tuxborn save across multiple devices should have a look at this guide for suggestions on how to set that up.
+* [HOWTO: Use Syncthing to sync between devices](https://skyrim.annathepiper.org/2025/05/21/howto-use-syncthing-to-sync-between-devices/): This is a guide to using Syncthing to sync your saves across devices, if you want to use this tool in particular to sync your Tuxborn saves.
+
+
+
 ## Credits
 
 All hail the following players on #txbn-general for the resources listed here:

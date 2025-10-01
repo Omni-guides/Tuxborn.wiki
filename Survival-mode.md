@@ -89,6 +89,7 @@ If you don't want to bother to cook your own food but still want to take advanta
 * If you have [Xelzaz](https://www.nexusmods.com/skyrimspecialedition/mods/62893) as a follower, he can cook for you twice per day
 * As part of his camping functionality (see above), Gore can also cook for you
 * Katana and her crew (Megara and Shale) can cook for you as well
+* If you acquire the AHO via the Project AHO mod, it has a machine on board that can make juices out of raw foods, and these will give you significant buffs when consumed
 
 ## Cold in Survival Mode
 

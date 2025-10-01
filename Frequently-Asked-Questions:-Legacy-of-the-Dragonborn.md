@@ -169,6 +169,8 @@ This is the Ease Burden feature of Legacy of the Dragonborn. Its general intende
 
 In theory, this feature is supposed to activate for all player homes. In actual practice, it seems to only activate in spaces that LOTD controls. So you'll see it turn on inside the museum and Safehouse, belowdecks on the Dev Aveza, and if you find and take over Deepholme, there as well. You may see a message about it turning on in any other player home you have, but in those cases, the message will be erroneous. This is a LOTD-side issue, and not one we can do anything about.
 
+Also, be advised that this feature has been known to occasionally _not_ activate when it should. So even when arriving at the museum, whether you come in through the front entrance or go up the stairs to enter the Safehouse, you may see Ease Burden fail to activate as expected. We do not have a known root cause for this, though it may be related to lingering LOTD perf issues in general. If you see it happen, you may be able to avoid the problem by following some of the same suggested performance workarounds we recommend for Steam Deck players. (See these further up the page.)
+
 If you decide you don't want this feature active even in LOTD spaces, you can toggle it off in the LOTD Settings MCM.
 
 ## Credits

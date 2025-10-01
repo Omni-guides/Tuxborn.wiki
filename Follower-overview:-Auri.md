@@ -44,4 +44,6 @@ By extension, this also means that you have to keep her regularly equipped with 
 
 As per the FAQ on [her mod page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/11278), the way you do this is to take the dialogue option "Let's talk about traveling together" --> "Let me check your gear."
 
+Also, if you ask her to use daggers in combat, she will _not_ use her bow. She can't be asked to switch back and forth between the two. So you'll need to choose which method you want her to use for fighting.
+
 She can be romanced! Although be advised, it is not the wisest choice in the world to ask her to live in a house made of wood. ;D

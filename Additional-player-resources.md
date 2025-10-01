@@ -29,7 +29,7 @@ Again, the Tuxborn dev team _cannot support using these mods_, so please take di
 
 Anna has some guides on her blog that are of interest to Tuxborn players. Since these are guides written by Anna, please ask her about this info if you have questions:
 
-* [HOWTO: Set up a radial menu on a Steam Deck game](https://skyrim.annathepiper.org/2025/03/25/howto-set-up-a-radial-menu-on-a-steam-deck-game/): Steam Deck players might want to learn how to set up a radial menu, as having one available can greatly improve the Tuxborn play experience.
+* [HOWTO: Set up a radial menu on a Steam Deck game](https://skyrim.annathepiper.org/2025/03/25/howto-set-up-a-radial-menu-on-a-steam-deck-game/): Steam Deck players might want to learn how to set up a radial menu, as having one available can greatly improve the Tuxborn play experience. Steam Deck players are the primary intended audience for this guide, but the process should also work for PC players who use controllers, if your controller has a trackpad on it or configurable buttons.
 * [HOWTO: Sync Skyrim saves between devices](https://skyrim.annathepiper.org/2025/03/14/howto-sync-skyrim-saves-between-devices/): Players interested in playing the same Tuxborn save across multiple devices should have a look at this guide for suggestions on how to set that up.
 * [HOWTO: Use Syncthing to sync between devices](https://skyrim.annathepiper.org/2025/05/21/howto-use-syncthing-to-sync-between-devices/): This is a guide to using Syncthing to sync your saves across devices, if you want to use this tool in particular to sync your Tuxborn saves.
 

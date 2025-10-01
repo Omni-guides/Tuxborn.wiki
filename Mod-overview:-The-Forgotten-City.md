@@ -6,7 +6,7 @@ When you, the Dragonborn, are asked to help an adventurer find her missing broth
 
 ## "How do I start The Forgotten City?"
 
-You will receive a letter by courier from someone named Cassia asking for your help. Reading that letter will kick off the mod, and you'll get an objective to meet Cassia at 
+You will receive a letter by courier from someone named Cassia asking for your help. Reading that letter will kick off the mod, and you'll get an objective to meet Cassia at the entrance of the ruins she and her brother have been exploring.
 
 Normally this would happen at level 5. But in our load order, the letter's arrival is delayed until you reach level 25.
 

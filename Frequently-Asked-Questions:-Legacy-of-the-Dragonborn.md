@@ -109,20 +109,6 @@ In addition to the five members of the Explorers Society, once you have 350 disp
 He is fixed at level 25, so he would most likely be useful as an early game follower.
 </details>
 
-## "I want to make a replica of something, but the replica recipe doesn't show up at the station!"
-
-The replica stations have some fairly strict rules about when you can make a replica of a displayable item. Two big things to check first are, making sure you don't have it favorited, and also that it's not equipped, tempered, or enchanted. If you want to actually use the original item, make a replica _first_, and then improve the original in whatever way you see fit.
-
-Also, if the item is a quest item you'll turn in at the end of the quest, you probably won't see a replica option for it at the station until after you've turned in the item.
-
-Last but not least, some items just will flat out not have replica recipes. Not all displayable items do.
-
-See the LOTD wiki page for [Replica Stations](https://legacy-of-the-dragonborn.fandom.com/wiki/Replica_Station) for more info.
-
-If you are not sure whether the item you want to make a replica of actually has a recipe to do so, look that item up on [the LOTD wiki](https://legacy-of-the-dragonborn.fandom.com/wiki/Legacy_of_the_Dragonborn_Wiki). LOTD's official wiki is generally good about stating whether or not you can make a replica of something at all. So if the wiki doesn't say you can, assume this is intended behavior on LOTD's part.
-
-If you have your heart set on both using and displaying an item that doesn't have an actual replica recipe you can use at the station, your only real solution for this will be to get into the console and spawn an extra copy. Best practice for that would be to, again, doublecheck the item on LOTD's wiki. They will most likely have the relevant item ID included under Technical Info for the item, in a sidebar.
-
 ## "How do I get additional rewards via The Curator's Companion achievements?"
 
 The Curator's Companion, the helper mod we have that adds a bunch of extra functionality to Legacy of the Dragonborn, includes achievements you can unlock for running Legacy. In total, there are fifty achievements. By default, if you unlock one, you will get 1,000 gold deposited into a chest in the master bedroom in the Safehouse, right by the bed. Certain specific achievements will also grant you special items, such as the Backpack of the Curator, the Blade of the Curator, etc. You can see a list of those special items on [The Curator's Companion page](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Curator%27s_Companion) on the LOTD wiki.

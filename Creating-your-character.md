@@ -118,12 +118,17 @@ This one lets you proceed to break out of the cell you're in. Why you're in that
 <summary><i>Strategy and spoilers for how to handle this option...</i></summary>
 <br>
 
+***
+
 <ol>
 <li>You will find yourself in the <a href="https://en.uesp.net/wiki/Skyrim:Abandoned_Prison">Abandoned Prison</a> near Fort Amol.
 <li>This prison is haunted and contains several angry ghosts. They <i>will</i> kill you if they see you, and as a starting character, you will die very quickly. So your best strategy is to sneak past these ghosts.
 <li>Once you lockpick your way out of your cell, you will see a short corridor that leads forward to six cells. Creep carefully forward, and grab a few potentially useful items off the nearby table.
 <li>On the UESP link given here, you can find details about the layout of the place. Paragraphs four and five of the "Abandoned Prison" section of that page will give you some details on routes you can take to sneak out of the prison. Keep in mind that they're written from the standpoint of you coming into the area from the opposite direction, so take a few moments to account for that when deciding your escape route!
 </ol>
+
+***
+
 </details>
 
 ### Arrived By Ship
@@ -164,9 +169,15 @@ Once free of the wreck, you will be in visual range of the ruin Yngvild. Dependi
 If you take this start, and you intend to use Starfrost to play Survival Mode, you might wish to adjust its settings to your liking before you leave the chargen cell, to reduce the risk of hypothermia as you try to swim to safety!
 
 <details>
-<summary>Strategy suggestions for if you take this start...</summary>
+<summary><i>Strategy suggestions for if you take this start...</i></summary>
+<br>
+
+***
+
 <p>Depending on which direction you swim, you may also come ashore near a spot of vanilla content: <a href="https://en.uesp.net/wiki/Skyrim:Hela%27s_Folly">Hela's Folly</a>. This is a spot you'd only normally need to visit if you get the Dark Brotherhood quest to assassinate Deekus, or in some cases, to find the Helm of Winterhold for Jarl Korir. Deekus is only level 4, so if you're feeling particularly hostile, you might consider taking him out as a source of immediately accessible gear. But he will be higher level than you still, so he may be a little hard for you to kill.</p>
 </details>
+
+***
 
 ### Attacked and Left for Dead
 
@@ -175,17 +186,28 @@ This one is likewise challenging. You can spawn in a large variety of places all
 But this one, and the previous, are potentially fun to consider for inventing a backstory for your character.
 
 <details>
-<summary>Strategy and spoilers for if you spawn near Steamcrag Camp in Eastmarch...</summary>
+<summary><i>Strategy and spoilers for if you spawn near Steamcrag Camp in Eastmarch...</i></summary>
+<br>
+
+***
+
 <ol>
 <li>You'll be very near the wrecked wagon that normally appears in vanilla Skyrim at this location. In Tuxborn's load order, since we're running Interesting NPCs, there will be a seemingly wounded Khajiit by that wagon.
 <li>I say seemingly, because she is of course setting a trap for unwary travelers, and she <i>will</i> attack you. And she is likely to kill you very quickly, since you're a starting character.
 <li>However, you are also very near to the giant camp. So a handy way to deal with this Khajiit is to run over near the giant camp and get the giant's attention! Then turn around and run in <i>any other direction</i>, to get out of the giant's way.
 <li>Let the giant kill the Khajiit <i>for you</i>. Then wait for the giant to stomp off about his business, loot the Khajiit's body, and voila, you have gear.
 </ol>
+
+***
+
 </details>
 
 <details>
-<summary>Strategy for if you spawn on Solstheim...</summary>
+<summary><i>Strategy for if you spawn on Solstheim...</i></summary>
+<br>
+
+***
+
 <ol>
 <li>Depending on where you are on on the island, make a mad dash for Raven Rock or the Skaal village, whichever one is closer.
 <li>It is very likely you'll get killed by something, bears or nix-hounds or even ash spawn. If you haven't turned off Shades of Mortality, this will also mean you'll take the nerf off that mod's death mechanic, and you'll need to either get potions of Cure Disease to fix it, or else find somewhere safe to sleep it off.
@@ -194,6 +216,9 @@ But this one, and the previous, are potentially fun to consider for inventing a 
 <li>Do any favor quests you can find to raise coin. Also, hunt around the shore for any black pearls you can find, because those are expensive and easy to sell to get coin fast!
 <li>Get back to the Skyrim mainland ASAP, once you have enough coin to pay for passage back to Windhelm.
 </ol>
+
+***
+
 </details>
 
 ## How long you should wait in the starting cell

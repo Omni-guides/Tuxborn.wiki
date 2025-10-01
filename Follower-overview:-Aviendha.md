@@ -1,4 +1,4 @@
-This is the follower added to Skyrim by the Wheel of Time mod, which does what you'd probably expect from that name: it sets up crossover content between Skyrim and the world of the Wheel of Time books by Robert Jordan. Aviendha appears as a character in those books, and how well this version of her adheres to her portrayal in the series is outside the scope of this wiki page. Players who've read the books will need to judge for themselves how accurate the mod's portrayal of her is.
+This is the follower added to Skyrim by the [Wheel of Time mod](https://www.nexusmods.com/skyrimspecialedition/mods/55404?tab=description), which does what you'd probably expect from that name: it sets up crossover content between Skyrim and the world of the Wheel of Time books by Robert Jordan. Aviendha appears as a character in those books, and how well this version of her adheres to her portrayal in the series is outside the scope of this wiki page. Players who've read the books will need to judge for themselves how accurate the mod's portrayal of her is.
 
 ## Where and when to recruit her
 
@@ -20,6 +20,15 @@ So the safest way to determine Aviendha's refID is as follows:
 4. Then return to your current save
 5. Use the refID noted in step 3 for this command: `prid refID` (replace refID here with the actual refID)
 6. Then use this command to move Aviendha to you: `moveto player`
+
+### Using Aviendha with UMF
+
+The Wheel of Time mod page says the following re: managing Aviendha with follower frameworks:
+
+> Don't manage Aviendha with follower frameworks such as AFT and NFF, as it may cause issues with her functionality. 
+If you insist on using another framework anyway, wait until after the quest Darkfriends, as it will most likely fail otherwise.
+
+Because of this, we recommend _against_ trying to manage her with UMF, even though UMF is a lightweight follower framework mod. If you want to try it anyway, we therefore recommend _only_ using UMF as a possible means to summon her back to you if you get separated, by using UMF's Check command. (We will update this page if we can confirm if that safely works. Until we do, attempt this only with the greatest caution, and make sure to make a viable save file first so that you can return to that save if trying this does not work for you.)
 
 ## Best follower use
 

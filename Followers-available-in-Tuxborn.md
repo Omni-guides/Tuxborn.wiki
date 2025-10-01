@@ -4,7 +4,7 @@ Overall, there are a whole lot of custom followers available in Tuxborn, several
 
 This list is _definitely_ not exhaustive, but we'll try to keep it as up to date as possible.
 
-Several of our most popular followers have their own pages on this wiki, so you won't see them covered here. Those follower overview pages include [[Follower overview: Auri]], [[Follower overview: Gore]], [[Follower overview: Lucien]], [[Follower overview: Lydia]], [[Follower overview: Remiel]], and [[Follower overview: Xelzaz]].
+Several of our most popular followers have their own pages on this wiki, so you won't see them covered here. Those follower overview pages include [[Follower overview: Auri]], [[Follower overview: Aviendha]], [[Follower overview: Gore]], [[Follower overview: Lucien]], [[Follower overview: Lydia]], [[Follower overview: Remiel]], and [[Follower overview: Xelzaz]].
 
 ## Follower framework
 
@@ -111,25 +111,6 @@ Here's a list of followers known to be good for specific roles, to help you in y
 | Restoration | Megara (once you advance Katana's quest far enough along to pick her up as well), Remiel (can offer to heal you once she's comfortable enough with you) |
 | Sneak | Inigo |
 | Thieves Guild | Auri, Remiel |
-</details>
-
-## Aviendha
-
-<details>
-<summary><i>Overview of Aviendha...</i></summary>
-<br>
-
-<p>This is the follower added to Skyrim by the Wheel of Time mod, which does what you'd probably expect from that name: it sets up crossover content between Skyrim and the world of the Wheel of Time books by Robert Jordan. Aviendha appears as a character in those books, and how well this version of her adheres to her portrayal in the series is outside the scope of this wiki page. Players who've read the books will need to judge for themselves how accurate the mod's portrayal of her is.</p>
-
-She's a decent early game follower, with a focus on archery and the use of her spear. (She is less interesting as an archer than Auri, however, so if you want an archer, get Auri instead.)
-
-Aviendha out of the gate is set up to respond very positively to Whiterun, and to make friends with Ysolda and Adrianne there. She will also _very strongly_ advocate to the player that you take on Ysolda as a romantic interest, which you may or may not find annoying, so be on the lookout for that if you choose to run her.
-
-Aviendha does not appear to have much in the way of reacting to other followers or to general game events, though. And since she's not trainable, you may find her usefulness limited once you're past the early stretches of your playthrough.
-
-She can be romanced, although her functionality for doing so is less complex than other romance-able custom followers, so this may or may not appeal to you.
-
-If you want to give her a try, you will need to look for her just to the west of the bridge that leads into Riverwood, on the north bank of the river. She should spawn coming through a portal from her world. Note that finding Aviendha will _also_ trigger the Wheel of Time mod's overall questline, so be prepared to deal with that as well.
 </details>
 
 ## Glenmoril followers

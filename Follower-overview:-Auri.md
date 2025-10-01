@@ -20,7 +20,7 @@ Auri is not quite as talkative as other major custom followers in our load order
 
 ## Level of commentary about main quest, side quests, factions, and mods
 
-She is known so far to comment on major main quest events, as well as the Thieves Guild and College of Winterhold plotlines.
+She is known so far to comment on major main quest events, as well as the Thieves Guild and College of Winterhold plotlines. Talking to Auri directly while running the Thieves Guild is recommended, as you'll get additional dialogue options with her that way.
 
 She'll get particularly snarky in battle if she's going up against another Bosmer.
 
@@ -47,3 +47,5 @@ As per the FAQ on [her mod page on Nexus](https://www.nexusmods.com/skyrimspecia
 Also, if you ask her to use daggers in combat, she will _not_ use her bow. She can't be asked to switch back and forth between the two. So you'll need to choose which method you want her to use for fighting.
 
 She can be romanced! Although be advised, it is not the wisest choice in the world to ask her to live in a house made of wood. ;D
+
+Lastly, Auri is known to be missing audio on more than a few of her voiced lines. This is an Auri-side issue, not one Tuxborn can fix. So if you want to run her as a follower, you may need to activate subtitles to make sure you won't miss some of the things she'll have to say.

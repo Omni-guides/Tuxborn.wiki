@@ -84,7 +84,7 @@ We will update this section of the page if we confirm this workaround applies on
 
 ## Suggestions for character race selection
 
-In-depth advice on what race you should play is outside the scope of this doc, but I _will_ note that the Tuxborn load order includes mods which influences racial buffs, so this may play into your build choices. Players may wish to do a little preliminary research on the following mods, to see what these buffs are:
+In-depth advice on what race you should play is outside the scope of this doc, but I _will_ note that the Tuxborn load order includes mods which influence racial buffs, so this may play into your build choices. Players may wish to do a little preliminary research on the following mods, to see what these buffs are:
 
 * [Freyr - Integrated Standing Stones of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/88043)
 * [Mannaz - Integrated Races of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/87219)

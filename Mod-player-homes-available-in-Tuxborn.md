@@ -12,7 +12,7 @@ Here is a full list of known player homes available in mods in the Tuxborn load 
 | --- | --- | --- |
 | Arcane Grotto | The Midden - Expanded | See below |
 | Clockwork Castle | Clockwork | See [[Mod overview: Clockwork]]
-| Fort Valus | Wyrmstooth | See [[Mod overview: Wyrmstooth |
+| Fort Valus | Wyrmstooth | See [[Mod overview: Wyrmstooth]] |
 | Freywyn Hall | Midwood Isle | See below |
 | Greenmore Manor | Beyond Reach | See below |
 | Horndew Lodge | Falskaar | See below |
@@ -23,11 +23,12 @@ Here is a full list of known player homes available in mods in the Tuxborn load 
 | Shadowdrift Estate | Warden of the Coast | See below |
 | Shanta Filibb | The Gray Cowl of Nocturnal - 10th Anniversary | See below |
 | Tenmar Forest Hideout | Moonpath to Elsweyr | See below |
-| The Annals | Tsatampra Xiros | See below |
+| The Annals | Tsatampra Xiros | [See below](annals) |
 | The Asylum | Identity Crisis | See below |
 | The Tower of Eyes | Waking Nightmare | See below |
 
-### The Annals
+<a href="#annals">
+## The Annals
 
 The Annals is a section of Apocrypha that you can claim as part of running the Tsatampra Xiros mod. 
 

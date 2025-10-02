@@ -25,6 +25,13 @@ Again, the Tuxborn dev team _cannot support using these mods_, so please take di
 | [Complete Controller Setup](https://www.nexusmods.com/skyrimspecialedition/mods/99978) | Players on handhelds other than Steam Decks may wish to consider this mod for refinement of your controller layout. ROG Ally players on the Discord have been looking into this one. |
 | [Complete Widescreen Fix](https://www.nexusmods.com/skyrimspecialedition/mods/1778) | This mod has been reported as useful for players with ultra-wide monitors. See [[Tuxborn in ultra‐wide]] for a bit more info. |
 
+## Player-recommended preset packs
+
+The following is a list of preset packs confirmed by Tuxborn players as working out of the box with the modpack. Pick and choose from these at your discretion. Tuxborn may or may not have all mods necessary in its load order to achieve the same results portrayed by the screenshots on these pages, but if it's linked here, you can assume it'll deliver at least playable results.
+
+* [Duneborne](https://www.nexusmods.com/skyrimspecialedition/mods/92750) - An assortment of male Redguard presets
+* [Duncan De la Fonte](https://www.nexusmods.com/skyrimspecialedition/mods/19946) - A Breton male preset
+
 ## Guides from Annathepiper
 
 Anna has some guides on her blog that are of interest to Tuxborn players. Since these are guides written by Anna, please ask her about this info if you have questions:

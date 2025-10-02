@@ -4,6 +4,8 @@ Once you get out of RaceMenu, as per how Alternate Start works, you will then fi
 
 Please note that Tuxborn's selection of Alternate Start options is smaller than the standard set. We have limited the number of available options for performance and stability reasons. What options we do include are detailed on this page.
 
+Also note that our set of start options does _not_ include the original vanilla Skyrim start, which brings you into Helgen as a prisoner to be executed. You will need to take other steps to launch the game's main quest. See the [[Main quest]] page for more details on that.
+
 ## Escape My Cell
 
 This one lets you proceed to break out of the cell you're in. Why you're in that prison to begin with could be an intriguing question to consider for your character's backstory and RP choices.

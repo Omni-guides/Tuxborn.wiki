@@ -4,6 +4,10 @@ This page covers several recommendations for creating your character in Tuxborn.
 
 ### Loading provided presets
 
+<details>
+<summary><i>Instructions on how to load provided presets in RaceMenu...</i></summary>
+<br>
+
 Tuxborn's load order includes three different sets of pre-made presets. You should be able to get at these by using RaceMenu's UI to get to the Presets tab.
 
 If you are a Steam Deck (or Ally or other handheld) player, or playing with a controller on PC, you should then be able to use your left stick to load the dialogue for finding the provided presets.
@@ -11,6 +15,7 @@ If you are a Steam Deck (or Ally or other handheld) player, or playing with a co
 PC keyboard players, you should use your F5 key.
 
 By default, the UI should take you to the correct directory immediately. You should see subdirectories that contain all three of the sets of provided presets, from Foamimi, Lamenthia, and Zooey. There are a large number of presets in each directory, so feel free to browse all of them and see if any of them are to your liking.
+</details>
 
 ### Loading your own presets
 

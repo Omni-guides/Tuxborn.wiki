@@ -46,7 +46,7 @@ Related to Ancient Nord Stalhrim, since the Elmlock armor set can be smelted dow
 
 Several of the items in the [Tools of the Trade](https://legacy-of-the-dragonborn.fandom.com/wiki/Tools_of_the_Trade) quest are found on Solstheim. Most notable among these are Picky's Beacon and Picky's Resonator, which give you the ability to summon the Dev Aveza to a new position if you wish to do so. So if this sounds fun to you, you may want to prioritize going to Solstheim earlier in your playthrough, so you can get those items.
 
-You should be able to take the Dev Aveza to Solstheim, and then use it while you're there. However, you'll need to go to Solstheim first via the boat at Windhelm's docks first, just so that you can discover Raven Rock and have that available for the airship reach it. If you want use of the airship on Solstheim, you should make your initial visit to Raven Rock brief. Then return to Skyrim, pick up the airship, and come back at your leisure.
+You should be able to take the Dev Aveza to Solstheim, and then use it while you're there. However, you'll need to go to Solstheim first via the boat at Windhelm's docks first, just so that you can discover Raven Rock and have that available for the airship to reach it. If you want use of the airship on Solstheim, you should make your initial visit to Raven Rock brief. Then return to Skyrim, pick up the airship, and come back at your leisure.
 
 ### Lucien
 

@@ -4,6 +4,7 @@ If your Dragonborn is hunting for a place to call home, and you're specifically 
 
 For mods where we have in-depth overview pages, their player homes are described on those pages. See the [[Quest mod overviews]] page for the list of those mods, or note the relevant links in the table below.
 
+<a id="top"></a>
 ## Mod homes
 
 Here is a full list of known player homes available in mods in the Tuxborn load order.
@@ -41,6 +42,8 @@ It includes the following features:
 * If and only if you have the Oghma Infinium, you can get a +5 skill buff to either the Warrior, Thief, or Mage skills, and can swap which buffs you get around
 
 Finding the Annals and kicking off the mod happens at the Derelict Shanty overlooking the Sea of Ghosts.
+
+[Back to top](#top)
 
 ### The Asylum
 

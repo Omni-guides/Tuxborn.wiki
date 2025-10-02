@@ -18,15 +18,15 @@ Here is a full list of known player homes available in mods in the Tuxborn load 
 | Greenmore Manor | Beyond Reach | [See below](#greenmoremanor) |
 | Horndew Lodge | Falskaar | [See below](#horndewlodge) |
 | House of the Arcane Arts | Carved Brink | See [[Mod overview: Carved Brink]]
-| Krovaxis | Krovaxis | See below |
+| Krovaxis | Krovaxis | [See below](#krovaxis) |
 | Multiple homes | Legacy of the Dragonborn | See [[Player homes in Legacy of the Dragonborn]] |
 | Multiple homes | Project AHO | See [[Mod overview: Project AHO]] |
-| Shadowdrift Estate | Warden of the Coast | See below |
-| Shanta Filibb | The Gray Cowl of Nocturnal - 10th Anniversary | See below |
-| Tenmar Forest Hideout | Moonpath to Elsweyr | See below |
+| Shadowdrift Estate | Warden of the Coast | [See below](#shadowdriftestate) |
+| Shanta Filibb | The Gray Cowl of Nocturnal - 10th Anniversary | [See below](#shantafilibb) |
+| Tenmar Forest Hideout | Moonpath to Elsweyr | [See below](#hideout) |
 | The Annals | Tsatampra Xiros | [See below](#annals) |
 | The Asylum | Identity Crisis | [See below](#asylum) |
-| The Tower of Eyes | Waking Nightmare | See below |
+| The Tower of Eyes | Waking Nightmare | [See below](#tower) |
 
 <a id="freywynhall"></a>
 ## Freywyn Hall
@@ -66,7 +66,8 @@ In past builds of Tuxborn, we've had issues with the Falskaar worldspace being b
 
 [Back to top](#top)
 
-### Krovaxis
+<a id="krovaxis"></a>
+## Krovaxis
 
 This player home is very remote, in Winterhold. And will probably not be appropriate as a home base unless you are explicitly playing a vampire, and/or a follower of Molag Bal.
 
@@ -83,7 +84,10 @@ As per the [mod's page on Nexus](https://www.nexusmods.com/skyrimspecialedition/
 * 4 mannequins, 4 bookcases, 8 weapon racks, 1 bed (the Shrine Tender's Repose)
 * All vanilla crafting including a custom smelter, enchanting table, and alchemy lab (Furnace, Shrine of Molag Bal, and Antiquitous Research)
 
-### Shanta Filibb
+[Back to top](#top)
+
+<a id="shantafilibb"></a>
+## Shanta Filibb
 
 This is the player home available in the 10th anniversary edition of The Gray Cowl of Nocturnal, which Tuxborn includes in its load order. It has a selection of upgrades you can purchase for it at the emporium in Ben Arai, including an armory, smithing stations, and an enchanting station. The basement includes several mannequins and weapons racks. Design-wise, it has a mostly outdoor focus, though this can be problematic when sandstorms come in!
 
@@ -91,11 +95,17 @@ Its location in the worldspace for Gray Cowl argues against it being your primar
 
 Additionally, there is a shack in Ben Arai known to be usable as a home prior to getting Shanta Filibb, if you need to.
 
-### Shadowdrift Estate
+[Back to top](#top)
+
+<a id="shadowdriftestate">
+## Shadowdrift Estate
 
 This is the player home you acquire as part of completing Warden of the Coast. It's not upgradeable, but it is full and large. And, a notable feature of it is that any and all followers you acquire during the mod's story will sandbox there.
 
-### Tenmar Forest Hideout
+[Back to top](#top)
+
+<a id="hideout"></a>
+## Tenmar Forest Hideout
 
 While playing Moonpath to Elsweyr you get access to a home base, the Tenmar Forest Hideout. This is an open-air jungle hideout, and includes all crafting stations.
 
@@ -103,16 +113,10 @@ However, VERY IMPORTANT CAVEAT: it is not possible to return to the Moonpath wor
 
 Because of this, the Hideout is not really a good candidate for a player home base. And since you _can't_ go back to the space once you're done with the mod's plot, be aware that there are two items at the hideout that are displayable in the Legacy of the Dragonborn museum: Kordir's Skooma and Firebrand Wine. You should make sure to grab these items while you're there.
 
-
+[Back to top](#top)
 
 <a id="annals"></a>
 ## The Annals
-
-<details>
-<summary><i>Overview of the Annals...</i></summary>
-<br>
-
-***
 
 The Annals is a section of Apocrypha that you can claim as part of running the Tsatampra Xiros mod. 
 
@@ -126,19 +130,10 @@ It includes the following features:
 
 Finding the Annals and kicking off the mod happens at the Derelict Shanty overlooking the Sea of Ghosts.
 
-***
-
 [Back to top](#top)
-</details>
 
 <a id="asylum"></a>
 ## The Asylum
-
-<details>
-<summary><i>Overview of the Asylum...</i></summary>
-<br>
-
-***
 
 The Asylum is the player home you can get as part of playing the Identity Crisis mod. As you might guess from the name, the mod centers on Sheogorath, and the house is appropriately themed. It uses a bunch of the same assets as the dungeon in the Saints and Seducers Creation, so if you've played that as part of the Anniversary Edition, the Asylum will probably look familiar. It is located northeast of Windhelm, at the Abandoned Stable.
 
@@ -146,30 +141,19 @@ You will be given a quest objective to obtain the house, but other things you'll
 
 The house comes with all crafting stations, and an assortment of storage chests and mannequins. Portals can be opened from the house back to Skyrim, and you will be expected to open the portals as part of completing the mod. A fourth custom one can also be added for a non-monetary price, which you will need to discover as part of the mod as well.
 
-***
-
 [Back to top](#top)
-</details>
 
 <a id="arcanegrotto"></a>
 ## The Arcane Grotto
-
-<details>
-<summary><i>Overview of the Arcane Grotto...</i></summary>
-<br>
-
-***
 
 The Arcane Grotto (not to be confused with the Abandoned Grotto) is down in the Midden, underneath the College of Winterhold. It's added in by The Midden - Expanded. So if you're playing a mage build, this may be a good choice for you.
 
 Taking immediate control of the place is easy, as you must simply confront and kill its owner. There is however additional plot mileage you can play through once you do that, and a considerable amount of area to explore. So take the time to do this, and see what you can discover!
 
-***
-
 [Back to top](#top)
-</details>
 
-### The Tower of Eyes
+<a id="tower"></a>
+## The Tower of Eyes
 
 This is the home you can get as part of running the Waking Nightmare mod. It's located in the Underkeep in the Ratway, next to Shadowfoot Sanctum. However, this house's theme is Vaermina. Which would suit a Dragonborn who explicitly follows that Daedric Prince, but any Dragonborn that does _not_ may not find this the most suitable abode to acquire. As always, YMMV.
 
@@ -182,6 +166,8 @@ Amenities the house offers include:
 * A brazier at the very bottom of the house that can grant you temporary fortifications to a selected school of magic, which requires the Skull of Corruption to activate
 * A Pool of Reflection, which grants you aetherial access to the various Jarls' palaces, and which even lets you fight the Jarls
 * A full suite of crafting stations, and assorted containers
+
+[Back to top](#top)
 
 ## Credits
 

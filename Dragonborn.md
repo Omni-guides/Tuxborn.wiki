@@ -42,6 +42,10 @@ Pretty much [what it says on the tin](https://www.nexusmods.com/skyrimspecialedi
 
 Related to Ancient Nord Stalhrim, since the Elmlock armor set can be smelted down into stalhrim due to how that mod constructs the armor (see the [[Armor and weapons available in Tuxborn]] page for details), this is also a sneaky backdoor way to build up a stock of stalhrim if you have enough ebony to burn to make multiple sets of that armor.
 
+### Frost Giant Overhaul - Mihail Monsters and Animals
+
+This mod is a replacer for frost giants in general, and Karstaag in particular. It also reworks some of Karstaag's attacks. See recommendation notes below.
+
 ### Legacy of the Dragonborn
 
 Several of the items in the [Tools of the Trade](https://legacy-of-the-dragonborn.fandom.com/wiki/Tools_of_the_Trade) quest are found on Solstheim. Most notable among these are Picky's Beacon and Picky's Resonator, which give you the ability to summon the Dev Aveza to a new position if you wish to do so. So if this sounds fun to you, you may want to prioritize going to Solstheim earlier in your playthrough, so you can get those items.
@@ -90,6 +94,7 @@ The following base game items from Solstheim have LOTD displays:
 * [Stormfang](https://legacy-of-the-dragonborn.fandom.com/wiki/Stormfang)
 * Both halves of the Amethyst Claw, when you run Vahlok's Tomb
 * The mask and other gear pieces dropped by Vahlok, in the same tomb
+* The dragon Sahrotaar, who will die during your final confrontation with Miraak, will drop scales you can use to make a display for him in the Gallery of Natural Science
 
 The [Kagrumez Resonance Gems](https://legacy-of-the-dragonborn.fandom.com/wiki/Kagrumez_Resonance_Gem) are displayable, but only manually, and they do not bump up your display count.
 

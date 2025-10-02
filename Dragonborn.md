@@ -72,9 +72,28 @@ This is the main mod we're using to do an overhaul of all settlements on Solsthe
 
 ## "Does Dragonborn have displayable relics for the LOTD museum?"
 
-Yes! All of the Black Books normally found on Solstheim should be displayable, as well as Miraak's gear. Details can be found on [the Hermaeus Mora and Miraak display](https://legacy-of-the-dragonborn.fandom.com/wiki/Daedric_Exhibit_Hall_(SSE)#Hermaeus_Mora_and_Miraak_display) page on the LOTD wiki.
+Yes!
 
-Also, see above note re: some of the items in the Tools of the Trade quest being located on Solstheim. These are also displayable, so you'll want to think about which ones you'll want to actively use, and which ones you'll put on display in the museum.
+### Base game content
+
+The following base game items from Solstheim have LOTD displays:
+
+* All of the Black Books, and Miraak's gear. Details can be found on [the Hermaeus Mora and Miraak display](https://legacy-of-the-dragonborn.fandom.com/wiki/Daedric_Exhibit_Hall_(SSE)#Hermaeus_Mora_and_Miraak_display) page on the LOTD wiki
+* If you're high enough level to take out Karstaag, [his skull](https://legacy-of-the-dragonborn.fandom.com/wiki/Karstaag's_Skull)
+* [The Lusty Argonian Maid folio](https://legacy-of-the-dragonborn.fandom.com/wiki/Lusty_Argonian_Maid_Folio) you can recover from the Wreck of the Strident Squall (you'll be able to make a copy of it in the museum after you give the original book back to Cindiri)
+* Bonemold armor worn by Redoran guards, or craftable by you if you have the materials
+* [The Champion's Cudgel](https://legacy-of-the-dragonborn.fandom.com/wiki/Champion's_Cudgel) wielded by Falx Carius
+* [The Bloodskal Blade](https://legacy-of-the-dragonborn.fandom.com/wiki/Bloodskal_Blade)
+* [The Deathbrand Treasure Map](https://legacy-of-the-dragonborn.fandom.com/wiki/Deathbrand_Treasure_Map)
+* All four pieces of the Deathbrand armor set, as well as Bloodscythe and Soulrender, the two scimitars wielded by the ghost of Haknir Death-Brand
+* [Horksbane](https://legacy-of-the-dragonborn.fandom.com/wiki/Horksbane)
+* [Stormfang](https://legacy-of-the-dragonborn.fandom.com/wiki/Stormfang)
+
+### Legacy of the Dragonborn content
+
+See above note re: some of the items in the Tools of the Trade quest being located on Solstheim. These are also displayable, so you'll want to think about which ones you'll want to actively use, and which ones you'll put on display in the museum.
+
+### CC content
 
 Many of the armor, weapons, and clothing items covered in [Ghosts of the Tribunal](https://en.uesp.net/wiki/Skyrim:Ghosts_of_the_Tribunal) will have displays in the Hall of Wonders. There's an entire side area of the lower floor of that hall for Ghosts of the Tribunal content.
 

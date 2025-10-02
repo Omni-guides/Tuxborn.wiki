@@ -27,7 +27,7 @@ Here is a full list of known player homes available in mods in the Tuxborn load 
 | The Asylum | Identity Crisis | See below |
 | The Tower of Eyes | Waking Nightmare | See below |
 
-<a href="annals">
+<a id="annals"></a>
 ## The Annals
 
 The Annals is a section of Apocrypha that you can claim as part of running the Tsatampra Xiros mod. 

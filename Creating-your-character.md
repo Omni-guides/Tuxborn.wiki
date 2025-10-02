@@ -36,6 +36,10 @@ See the [[Additional player resources]] page for some suggestions on presets on 
 
 ### Saving a new preset
 
+<details>
+<summary><i>How to save your character settings as a preset to use again later...</i></summary>
+<br>
+
 Once you get your character design the way you want it, if you want to do so, you can save out a new preset with that design for later use.
 
 Deck/Handheld/Controller players, you can do that on the RaceMenu Presets tab with your right stick.
@@ -47,6 +51,7 @@ Look in this location for your newly saved preset file:
 `/overwrite/SKSE/Plugins/CharGen/Presets`
 
 It is recommended that you move or at least copy the file out of that location, to whatever other directory you like, so that you have a backup copy if you need one.
+</details>
 
 ### Using Presets in RaceMenu if you want to run a BFCO profile on Deck, other handheld, or playing with controller
 

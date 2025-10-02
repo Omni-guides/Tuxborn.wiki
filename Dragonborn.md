@@ -88,12 +88,10 @@ The following base game items from Solstheim have LOTD displays:
 * All four pieces of the Deathbrand armor set, as well as Bloodscythe and Soulrender, the two scimitars wielded by the ghost of Haknir Death-Brand
 * [Horksbane](https://legacy-of-the-dragonborn.fandom.com/wiki/Horksbane)
 * [Stormfang](https://legacy-of-the-dragonborn.fandom.com/wiki/Stormfang)
+* Both halves of the Amethyst Claw, when you run Vahlok's Tomb
+* The mask and other gear pieces dropped by Vahlok, in the same tomb
 
 The [Kagrumez Resonance Gems](https://legacy-of-the-dragonborn.fandom.com/wiki/Kagrumez_Resonance_Gem) are displayable, but only manually, and they do not bump up your display count.
-
-### Legacy of the Dragonborn content
-
-See above note re: some of the items in the Tools of the Trade quest being located on Solstheim. These are also displayable, so you'll want to think about which ones you'll want to actively use, and which ones you'll put on display in the museum.
 
 ### CC content
 
@@ -105,6 +103,12 @@ Armor items covered in other CC content will also be displayable, though you may
 * [Netch Leather Armor](https://en.uesp.net/wiki/Skyrim:Netch_Leather_Armor): all of the armor pieces of the various netch leather types
 * [Nix-Hound](https://en.uesp.net/wiki/Skyrim:Nix-Hound): the spellbook to summon your new nix-hound 
 * [Staff of Sheogorath](https://en.uesp.net/wiki/Skyrim:Staff_of_Sheogorath): the Staff, as well as the Fork of Horripilation
+
+### Legacy of the Dragonborn content
+
+See above note re: some of the items in the Tools of the Trade quest being located on Solstheim. These are also displayable, so you'll want to think about which ones you'll want to actively use, and which ones you'll put on display in the museum.
+
+Also, when you finish the Dragonborn plot, a Skaal villager will come find you with a gift from Frea. The [Skaal Amulet](https://legacy-of-the-dragonborn.fandom.com/wiki/Skaal_Amulet) exists in the base game, but is not normally acquired by the player. LOTD gives you access to this object, and makes it displayable.
 
 ## Credits
 

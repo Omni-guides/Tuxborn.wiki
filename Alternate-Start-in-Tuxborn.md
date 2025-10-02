@@ -27,13 +27,13 @@ This one lets you proceed to break out of the cell you're in. Why you're in that
 
 </details>
 
-### Arrived By Ship
+## Arrived By Ship
 
 This is the option you should use if you want to do the Relic Hunter start with Legacy of the Dragonborn, in which case you should choose Solitude as your destination. You can take any other option as well, if you do not want to do the Relic Hunter start.
 
 If you choose Solitude, once you land on the docks, you should get an additional prompt asking you if you want to be the museum relic hunter. Choose whichever option you prefer.
 
-### Patron At An Inn
+## Patron At An Inn
 
 This is a very easy one to take. It's a useful one to consider if you want immediate access to:
 
@@ -50,13 +50,13 @@ Keep in mind that starting in locations along the northern half of the map, or i
 
 It's worth considering this option if you want to do Survival Mode, just to put yourself somewhere reasonably easy to start with, and to stock up on supplies before you begin adventuring.
 
-### Camping In the Woods
+## Camping In the Woods
 
 This one is good for an easy way to get near Helgen for purposes of launching the main quest. May also be appropriate if you want to play a hunter type character, or perhaps a Bosmer.
 
 This could be a start choice for a Survival Mode run, too. You'll have a starting camp, a campfire if the weather is poor, and enough gear on you that you should be able to hunt for food.
 
-### Shipwrecked Off the Coast
+## Shipwrecked Off the Coast
 
 This one can be challenging. If you choose this start, you will spawn in the Wreck of the Skinny Horker, which went down in the Sea of Ghosts roughly at the center of the very top of the map. You will need to find your way out of the shipwreck, and this will require you to dive a time or two before you can finally find a hole in the hull large enough to escape through. Be sure to take any items you can find as you flee.
 
@@ -76,7 +76,7 @@ If you take this start, and you intend to use Starfrost to play Survival Mode, y
 
 </details>
 
-### Attacked and Left for Dead
+## Attacked and Left for Dead
 
 This one is likewise challenging. You can spawn in a large variety of places all over the map, including Solstheim. So you may need to run at top speed for the nearest known settlement!
 

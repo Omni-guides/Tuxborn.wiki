@@ -95,6 +95,7 @@ The following base game items from Solstheim have LOTD displays:
 * Both halves of the Amethyst Claw, when you run Vahlok's Tomb
 * The mask and other gear pieces dropped by Vahlok, in the same tomb
 * The dragon Sahrotaar, who will die during your final confrontation with Miraak, will drop scales you can use to make a display for him in the Gallery of Natural Science
+* All craftable pieces of stalhrim armor, and all stalhrim weapons, to fill out the Stalhrim display in the Armory
 
 The [Kagrumez Resonance Gems](https://legacy-of-the-dragonborn.fandom.com/wiki/Kagrumez_Resonance_Gem) are displayable, but only manually, and they do not bump up your display count.
 

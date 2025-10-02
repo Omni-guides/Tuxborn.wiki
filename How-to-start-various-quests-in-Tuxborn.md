@@ -2,29 +2,23 @@ This page covers how to start various important quests available in the Tuxborn 
 
 Some of this information duplicates what's on the [[Vanilla player homes available in Tuxborn]] and [[Mod player homes available in Tuxborn]] pages, but since those cases are relevant here, I've called them out here as well.
 
+For content that's part of the base game, including Anniversary Edition content, have a look at [[Base game content]] to get an idea of how that is impacted by our load order (including the Thieves Guild, the College of Winterhold, Goldenhills Plantation, etc.).
+
+Several of the larger quest mods in our load order have their own overview pages, so we will not cover them there. The individual overviews can be found linked at [[Quest mod overviews]]. Here, we'll cover shorter blurbs about smaller quest mods.
+
 Quests covered on this page include:
 
 * Anniversary Edition quests for armor, homes, or weapons
 * Beyond Reach
 * Beyond Skyrim: Bruma
-* Carved Brink
-* Clockwork
-* College of Winterhold (Saarthal)
 * Depths of the Reach
 * Falskaar
 * Fan Favorite (Dwarven Mail AE armor)
 * The Gray Cowl of Nocturnal
-* Legacy of the Dragonborn
-* Moonpath to Elsweyr
 * Midwood Isle
-* Thieves Guild
-* Tools of the Trade
-* Tools of Kagrenac
 * The Unquiet Dead (Goldenhills Plantation quest)
 * Undeath
 * Warden of the Coast
-* Wheels of Lull
-* Wyrmstooth
 
 ## Anniversary Edition quests for armor, homes, or weapons
 
@@ -57,20 +51,6 @@ This is one of the few mods that actually has a bit of info about it up on the U
 Be advised that Beyond Skyrim: Bruma is a working prototype for the eventual release of Beyond Skyrim: Cyrodiil. As such, certain things that happen in Bruma's main plotline, depending on your choices, may or may not actually have proper resolutions. One very major plot point does _not_ have a resolution in Bruma, but _will_ once BS: Cyrodiil finally drops, according to their devs.
 
 It is possible that Auryen might send you to Bruma to get random relics for the museum, if you need an in-character excuse to go down there. 
-
-## Carved Brink
-
-Details on how to start this quest can be found on the [[Frequently Asked Questions: Carved Brink]] page.
-
-## Clockwork
-
-Details on how to start this quest can be found on the [[Frequently Asked Questions: Clockwork]] page.
-
-## College of Winterhold (Saarthal)
-
-Joining the College of Winterhold works the same as vanilla Skyrim: you need to pass a small test with Faralda, on the bridge up to the College. You then proceed to take the tour with Mirabelle, and do the class on wards with Tolfdir and the other apprentices.
-
-However, in our load order, you will not immediately proceed to Saarthal. You'll need to run seven short lesson quests first, added in by the mod College of Winterhold - Quest Expansion. See the [[Frequently Asked Questions: College of Winterhold]] page for more info.
 
 ## Depths of the Reach
 
@@ -123,45 +103,11 @@ If you are _not_ planning on running the Thieves Guild but want to run Gray Cowl
 
 You don't need to take any action to launch this plot other than get to level 20. Once you do, you'll receive a message that someone is very anxious to talk to you in Whiterun. That'll kick off the Helgen Reborn plot.
 
-## Legacy of the Dragonborn
-
-How to start Legacy of the Dragonborn is covered on the [[Frequently Asked Questions: Legacy of the Dragonborn]] page.
-
 ## Midwood Isle
 
 Midwood is another quest that'll require you to finish The Way of the Voice. Once you do that, you should get a courier with a letter from an unidentified sender, who'll ask you to come to the Frozen Hearth in Winterhold.
 
 Go do that, and you'll kick off Midwood's main quest.
-
-## Moonpath to Elsweyr
-
-Moonpath to Elsweyr can't be run independently in our load order. It's bundled with Legacy of the Dragonborn. See the [[Frequently Asked Questions: Legacy of the Dragonborn]] page for information on how to launch this mod.
-
-## Project AHO
-
-Tuxborn has the patch to allow for Project AHO to launch whenever _you_ want it to, versus being forced into it. You need to speak to the innkeeper at the inn in Kynesgrove to get the pointer to kick off this quest.
-
-This is another one that will restrict you to the mod worldspace until a certain milestone is reached. You'll also be deprived of all your gear. (However, if you turn on the Stash Supplies spell in Legacy of the Dragonborn's settings, you can totally work around that!)
-
-Project AHO requires you to be at least level 15. But we don't recommend trying to start it until you're at least level 20 or so. Maybe higher, depending on your build. There's a very crunchy Dwemer ruin to run in the latter part of AHO's plot, and that will be very, very challenging if you're a lower level character.
-
-It will however make that Dwemer ruin, Bkhalzarf, a _lot_ easier to navigate if you have the Trespasser perk (Adamant's version of the vanilla Light Foot perk) on the Sneak skill tree. Consider dropping points on that part of the Sneak tree before running this plot, even if you're not necessarily intending to run a full stealth build.
-
-AHO will auto-dismiss any followers you're running who are powered by vanilla follower code. But it is _not_ likely to dismiss any custom followers you're running, and it will break immersion with AHO's plot if they port in with you. So I recommend that to be safe, for RP purposes, dismiss all followers before you launch AHO. Invent whatever headcanon is appropriate for your playthrough for why you do this.
-
-You will eventually reach a point in AHO's plot when you will have the opportunity to regain your gear and your followers. There will still be additional plot to go through at that time. Again, depending on your build, you may or may not wish to get your followers back before heading into the more difficult portion of Bkhalzarf: the left wing. If you have a large follower group, it might actually be wiser to call back in only any followers specifically known to not trigger traps. Choose wisely.
-
-## Thieves Guild
-
-See the [[Frequently Asked Questions: Thieves Guild]] page for further info on this.
-
-## Tools of the Trade
-
-This is a side quest in Legacy of the Dragonborn, and highly recommended to acquire certain very tasty items. More on this can be found on the [[Frequently Asked Questions: Legacy of the Dragonborn]] page.
-
-## Tools of Kagrenac
-
-Information on how to launch this quest can be found on the [[Frequently Asked Questions: Tools of Kagrenac]] page.
 
 ## The Unquiet Dead (Goldenhills Plantation)
 
@@ -197,19 +143,6 @@ This one will auto-start when you reach level 25, and enter any major city. You 
 Dispatch these thugs, and read the leader's orders. You'll get an objective to go find the alleged "Dragonborn" and see what's going on.
 
 (Note: annoyingly, the orders carried by the leader of the thugs will refer to the "Dragonborn" they're seeking with male pronouns. Which does break immersion if you are playing a female character, or if you chose non-binary or feminine pronouns for your male Dragonborn.)
-
-## Wheels of Lull
-
-See the [[Frequently Asked Questions: Wheels of Lull]] page for more info on this.
-
-## Wyrmstooth
-
-You must fulfill two requirements for Wyrmstooth's main quest to launch:
-
-* You must be level 10
-* You must also finish The Way of the Voice
-
-Once both of these requirements are met, you'll be met by a messenger who wants you to come to the Bannered Mare in Whiterun and speak to Lurius Liore. Go do that, and he'll get you started on the main Wyrmstooth quest line.
 
 ## Credits
 

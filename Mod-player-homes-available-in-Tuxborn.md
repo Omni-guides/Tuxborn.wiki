@@ -48,6 +48,77 @@ If a home not actually physically in Skyrim does not appeal to you, its being lo
 [Back to top](#top)
 </details>
 
+<a id="greenmoremanor"></a>
+## Greenmore Manor
+
+<details>
+<summary><i>Overview of Greenmore Manor...</i></summary>
+
+***
+
+This is the player home available in Beyond Reach. It costs 40,000 gold, making it the most expensive known home in Tuxborn's load order, at least if you don't count the extra money to furnish out Fort Valus on Wyrmstooth.
+
+Player feedback on this home is that it has a very high-class feel to it, and its middle area can be configured as either a luxury living room, or a combat room.
+
+<details>
+<summary><i>‼️ However, BIG CAVEAT AND SPOILER WARNING: ‼️</i></summary>
+<br>
+
+[This Reddit post](https://www.reddit.com/r/skyrimmods/comments/14h5zzd/beyond_reach_player_homes_spoilers_for_brs_main/) says that this home is DESTROYED depending on the choices you make in the Beyond Reach plot. Player LilBeee on the Tuxborn Discord confirms this.
+
+So this is definitely NOT a good candidate for a primary home base for your Dragonborn, at least not once you finish Beyond Reach. While you're running that mod, though, it should serve very well as a home base if you have the gold to burn through to get it.
+</details>
+
+***
+
+[Back to top](#top)
+</details>
+
+### Horndew Lodge
+
+This is the player home in Falskaar. What's known about this house is what's called out on [the page for it](https://tes-mods.fandom.com/wiki/Horndew_Lodge) on the TES Mods wiki.
+
+In past builds of Tuxborn, we've had issues with the Falskaar worldspace being buggy, with issues with missing assets. We _think_ we've fixed those issues, but if you see any problems with missing assets as part of acquiring this house, let us know in #txbn-support.
+
+### Krovaxis
+
+This player home is very remote, in Winterhold. And will probably not be appropriate as a home base unless you are explicitly playing a vampire, and/or a follower of Molag Bal.
+
+If you're game to try it, you will get a marker and quest objective leading to this house after you complete the House of Horrors quest.
+
+Once you unlock the Stone of Reprisal, the house is yours. 
+
+As per the [mod's page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/34750), it has the following features:
+
+* The vampire Elder Saaruk will inflict the player with Sanguinare Vampiris should they desire (Note: I made the decision NOT to include a Vampire Lord option to avoid conflicts with the Dawnguard DLC).
+* Unwholesome Flesh will allow the enterprising vampire to feed without end.
+* The Stone of Reprisal will allow the player to travel between the Riften and Solitude Halls of the Dead and back again.
+* 3 custom storage containers (Cabinet of Curiosities, Embalming Station, and Ancient Weapon Cache) as well as 3 burial urns.
+* 4 mannequins, 4 bookcases, 8 weapon racks, 1 bed (the Shrine Tender's Repose)
+* All vanilla crafting including a custom smelter, enchanting table, and alchemy lab (Furnace, Shrine of Molag Bal, and Antiquitous Research)
+
+### Shanta Filibb
+
+This is the player home available in the 10th anniversary edition of The Gray Cowl of Nocturnal, which Tuxborn includes in its load order. It has a selection of upgrades you can purchase for it at the emporium in Ben Arai, including an armory, smithing stations, and an enchanting station. The basement includes several mannequins and weapons racks. Design-wise, it has a mostly outdoor focus, though this can be problematic when sandstorms come in!
+
+Its location in the worldspace for Gray Cowl argues against it being your primary home base, but it can certainly serve as a temporary base while you're engaged with the Gray Cowl plotline.
+
+Additionally, there is a shack in Ben Arai known to be usable as a home prior to getting Shanta Filibb, if you need to.
+
+### Shadowdrift Estate
+
+This is the player home you acquire as part of completing Warden of the Coast. It's not upgradeable, but it is full and large. And, a notable feature of it is that any and all followers you acquire during the mod's story will sandbox there.
+
+### Tenmar Forest Hideout
+
+While playing Moonpath to Elsweyr you get access to a home base, the Tenmar Forest Hideout. This is an open-air jungle hideout, and includes all crafting stations.
+
+However, VERY IMPORTANT CAVEAT: it is not possible to return to the Moonpath worldspace once you're done with running Moonpath to Elsweyr.
+
+Because of this, the Hideout is not really a good candidate for a player home base. And since you _can't_ go back to the space once you're done with the mod's plot, be aware that there are two items at the hideout that are displayable in the Legacy of the Dragonborn museum: Kordir's Skooma and Firebrand Wine. You should make sure to grab these items while you're there.
+
+
+
 <a id="annals"></a>
 ## The Annals
 
@@ -111,64 +182,6 @@ Taking immediate control of the place is easy, as you must simply confront and k
 
 [Back to top](#top)
 </details>
-
-### Greenmore Manor
-
-This is the player home available in Beyond Reach. It costs 40,000 gold, making it the most expensive known home in Tuxborn's load order, at least if you don't count the extra money to furnish out Fort Valus on Wyrmstooth.
-
-Player feedback on this home is that it has a very high-class feel to it, and its middle area can be configured as either a luxury living room, or a combat room.
-
-<details>
-<summary><i>‼️ However, BIG CAVEAT AND SPOILER WARNING: ‼️</i></summary>
-<br>
-
-[This Reddit post](https://www.reddit.com/r/skyrimmods/comments/14h5zzd/beyond_reach_player_homes_spoilers_for_brs_main/) says that this home is DESTROYED depending on the choices you make in the Beyond Reach plot. Player LilBeee on the Tuxborn Discord confirms this.
-
-So this is definitely NOT a good candidate for a primary home base for your Dragonborn, at least not once you finish Beyond Reach. While you're running that mod, though, it should serve very well as a home base if you have the gold to burn through to get it.
-</details>
-
-### Horndew Lodge
-
-This is the player home in Falskaar. What's known about this house is what's called out on [the page for it](https://tes-mods.fandom.com/wiki/Horndew_Lodge) on the TES Mods wiki.
-
-In past builds of Tuxborn, we've had issues with the Falskaar worldspace being buggy, with issues with missing assets. We _think_ we've fixed those issues, but if you see any problems with missing assets as part of acquiring this house, let us know in #txbn-support.
-
-### Krovaxis
-
-This player home is very remote, in Winterhold. And will probably not be appropriate as a home base unless you are explicitly playing a vampire, and/or a follower of Molag Bal.
-
-If you're game to try it, you will get a marker and quest objective leading to this house after you complete the House of Horrors quest.
-
-Once you unlock the Stone of Reprisal, the house is yours. 
-
-As per the [mod's page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/34750), it has the following features:
-
-* The vampire Elder Saaruk will inflict the player with Sanguinare Vampiris should they desire (Note: I made the decision NOT to include a Vampire Lord option to avoid conflicts with the Dawnguard DLC).
-* Unwholesome Flesh will allow the enterprising vampire to feed without end.
-* The Stone of Reprisal will allow the player to travel between the Riften and Solitude Halls of the Dead and back again.
-* 3 custom storage containers (Cabinet of Curiosities, Embalming Station, and Ancient Weapon Cache) as well as 3 burial urns.
-* 4 mannequins, 4 bookcases, 8 weapon racks, 1 bed (the Shrine Tender's Repose)
-* All vanilla crafting including a custom smelter, enchanting table, and alchemy lab (Furnace, Shrine of Molag Bal, and Antiquitous Research)
-
-### Shanta Filibb
-
-This is the player home available in the 10th anniversary edition of The Gray Cowl of Nocturnal, which Tuxborn includes in its load order. It has a selection of upgrades you can purchase for it at the emporium in Ben Arai, including an armory, smithing stations, and an enchanting station. The basement includes several mannequins and weapons racks. Design-wise, it has a mostly outdoor focus, though this can be problematic when sandstorms come in!
-
-Its location in the worldspace for Gray Cowl argues against it being your primary home base, but it can certainly serve as a temporary base while you're engaged with the Gray Cowl plotline.
-
-Additionally, there is a shack in Ben Arai known to be usable as a home prior to getting Shanta Filibb, if you need to.
-
-### Shadowdrift Estate
-
-This is the player home you acquire as part of completing Warden of the Coast. It's not upgradeable, but it is full and large. And, a notable feature of it is that any and all followers you acquire during the mod's story will sandbox there.
-
-### Tenmar Forest Hideout
-
-While playing Moonpath to Elsweyr you get access to a home base, the Tenmar Forest Hideout. This is an open-air jungle hideout, and includes all crafting stations.
-
-However, VERY IMPORTANT CAVEAT: it is not possible to return to the Moonpath worldspace once you're done with running Moonpath to Elsweyr.
-
-Because of this, the Hideout is not really a good candidate for a player home base. And since you _can't_ go back to the space once you're done with the mod's plot, be aware that there are two items at the hideout that are displayable in the Legacy of the Dragonborn museum: Kordir's Skooma and Firebrand Wine. You should make sure to grab these items while you're there.
 
 ### The Tower of Eyes
 

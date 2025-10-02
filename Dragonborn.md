@@ -70,6 +70,19 @@ One of the landing pads for the AHO is located at Nchardak.
 
 This is the main mod we're using to do an overhaul of all settlements on Solstheim.
 
+## "Does Dragonborn have displayable relics for the LOTD museum?"
+
+Yes! All of the Black Books normally found on Solstheim should be displayable, as well as Miraak's gear. Details can be found on [the Hermaeus Mora and Miraak display](https://legacy-of-the-dragonborn.fandom.com/wiki/Daedric_Exhibit_Hall_(SSE)#Hermaeus_Mora_and_Miraak_display) page on the LOTD wiki.
+
+Also, see above note re: some of the items in the Tools of the Trade quest being located on Solstheim. These are also displayable, so you'll want to think about which ones you'll want to actively use, and which ones you'll put on display in the museum.
+
+Many of the armor, weapons, and clothing items covered in Ghosts of the Tribunal will have displays in the Hall of Wonders. There's an entire side area of the lower floor of that hall for Ghosts of the Tribunal content.
+
+Armor items covered in other CC content will also be displayable, though you may need to specifically craft them first to get displayable versions. This will include:
+
+* [Alternative Armors - Stalhrim Fur](https://en.uesp.net/wiki/Skyrim:Alternative_Armors_-_Stalhrim_Fur)
+* [Netch Leather Armor](https://en.uesp.net/wiki/Skyrim:Netch_Leather_Armor)
+
 ## Credits
 
 Thank you to the following players on #txbn-general for contributing information for this page:

@@ -96,6 +96,8 @@ The following base game items from Solstheim have LOTD displays:
 * The mask and other gear pieces dropped by Vahlok, in the same tomb
 * The dragon Sahrotaar, who will die during your final confrontation with Miraak, will drop scales you can use to make a display for him in the Gallery of Natural Science
 * All craftable pieces of stalhrim armor, and all stalhrim weapons, to fill out the Stalhrim display in the Armory
+* If you're running the Thieves Guild, and you do the side quest to get the improved bonemold formula back for Glover Mallory, the armor pieces you can make as a result will be displayable
+* Related to previous, if you then go tell Sapphire that Glover is her father, the Exquisite Sapphire she gives you can be displayed
 
 The [Kagrumez Resonance Gems](https://legacy-of-the-dragonborn.fandom.com/wiki/Kagrumez_Resonance_Gem) are displayable, but only manually, and they do not bump up your display count.
 
@@ -109,6 +111,7 @@ Armor items covered in other CC content will also be displayable, though you may
 * [Netch Leather Armor](https://en.uesp.net/wiki/Skyrim:Netch_Leather_Armor): all of the armor pieces of the various netch leather types
 * [Nix-Hound](https://en.uesp.net/wiki/Skyrim:Nix-Hound): the spellbook to summon your new nix-hound 
 * [Staff of Sheogorath](https://en.uesp.net/wiki/Skyrim:Staff_of_Sheogorath): the Staff, as well as the Fork of Horripilation
+* [Nordic Jewelry](https://en.uesp.net/wiki/Skyrim:Nordic_Jewelry): the ring, amulet, and circlet you can randomly buy as loot from merchants, as well as the Certificate of Authenticity you receive when you do so. You will also be able to craft these items after running the relevant side quest on Solstheim, if you still need to find them
 
 ### Legacy of the Dragonborn content
 

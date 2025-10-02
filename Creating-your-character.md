@@ -185,9 +185,10 @@ If you take this start, and you intend to use Starfrost to play Survival Mode, y
 ***
 
 <p>Depending on which direction you swim, you may also come ashore near a spot of vanilla content: <a href="https://en.uesp.net/wiki/Skyrim:Hela%27s_Folly">Hela's Folly</a>. This is a spot you'd only normally need to visit if you get the Dark Brotherhood quest to assassinate Deekus, or in some cases, to find the Helm of Winterhold for Jarl Korir. Deekus is only level 4, so if you're feeling particularly hostile, you might consider taking him out as a source of immediately accessible gear. But he will be higher level than you still, so he may be a little hard for you to kill.</p>
-</details>
 
 ***
+
+</details>
 
 ### Attacked and Left for Dead
 

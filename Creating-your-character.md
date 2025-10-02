@@ -19,6 +19,10 @@ By default, the UI should take you to the correct directory immediately. You sho
 
 ### Loading your own presets
 
+<details>
+<summary><i>How to load your own presets in RaceMenu in Tuxborn...</i></summary>
+<br>
+
 If you have your own previously made preset files you'd like to use, _or_ presets acquired from other creators, this is also an option. As long as the preset file is in .jslot format, you should be able to include it in your Tuxborn files.
 
 You will need to manually place any such files you want to use in the following path in the Tuxborn install, once it's completed:
@@ -27,12 +31,8 @@ You will need to manually place any such files you want to use in the following 
 
 You should place such files _before_ starting the game, so that RaceMenu will actually see them.
 
-#### Suggested external preset packs
-
-The following is a list of preset packs confirmed by Tuxborn players as working out of the box with the modpack. Pick and choose from these at your discretion. Tuxborn may or may not have all mods necessary in its load order to achieve the same results portrayed by the screenshots on these pages, but if it's linked here, you can assume it'll deliver at least playable results.
-
-* [Duneborne](https://www.nexusmods.com/skyrimspecialedition/mods/92750) - An assortment of male Redguard presets
-* [Duncan De la Fonte](https://www.nexusmods.com/skyrimspecialedition/mods/19946) - A Breton male preset
+See the [[Additional player resources]] page for some suggestions on presets on Nexus known to work acceptably well with Tuxborn.
+</details>
 
 ### Saving a new preset
 

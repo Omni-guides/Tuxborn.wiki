@@ -2,7 +2,7 @@
 
 If your Dragonborn is hunting for a place to call home, and you're specifically interested in the player homes added by the mods in Tuxborn's load order, this is the page to go over those. If you want to look up info about the vanilla/AE homes, look at the [[Vanilla player homes available in Tuxborn]] page instead.
 
-For mods where we have in-depth overview pages, their player homes are described on those pages. See the [[Quest mod overviews]] page for the list of those mods.
+For mods where we have in-depth overview pages, their player homes are described on those pages. See the [[Quest mod overviews]] page for the list of those mods, or note the relevant links in the table below.
 
 ## Mod homes
 
@@ -10,39 +10,22 @@ Here is a full list of known player homes available in mods in the Tuxborn load 
 
 | Home name | Mod | Notes |
 | --- | --- | --- |
+| Arcane Grotto | The Midden - Expanded | See below |
+| Clockwork Castle | Clockwork | See [[Mod overview: Clockwork]]
+| Fort Valus | Wyrmstooth | See [[Mod overview: Wyrmstooth |
+| Freywyn Hall | Midwood Isle | See below |
+| Greenmore Manor | Beyond Reach | See below |
+| Horndew Lodge | Falskaar | See below |
+| House of the Arcane Arts | Carved Brink | See [[Mod overview: Carved Brink]]
+| Krovaxis | Krovaxis | See below |
 | Multiple homes | Legacy of the Dragonborn | See [[Player homes in Legacy of the Dragonborn]] |
 | Multiple homes | Project AHO | See [[Mod overview: Project AHO]] |
+| Shadowdrift Estate | Warden of the Coast | See below |
+| Shanta Filibb | The Gray Cowl of Nocturnal - 10th Anniversary | See below |
+| Tenmar Forest Hideout | Moonpath to Elsweyr | See below |
 | The Annals | Tsatampra Xiros | See below |
 | The Asylum | Identity Crisis | See below |
-
-Here are the player homes confirmed available in mods in the Tuxborn load order.
-
-* The Annals - Tsatampra Xiros
-* The Asylum - Identity Crisis
-* Arcane Grotto - The Midden - Expanded
-* Clockwork Castle - Clockwork
-* Fort Valus - Wyrmstooth
-* Freywyn Hall - Midwood Isle
-* Greenmore Manor - Beyond Reach
-* Horndew Lodge - Falskaar
-* House of the Arcane Arts - Carved Brink
-* Krovaxis - In mod of same name
-* Shanta Filibb - The Gray Cowl of Nocturnal - 10th anniversary
-* Shadowdrift Estate - Warden of the Coast
-* Tenmar Forest Hideout - Moonpath to Elsweyr
-* The Tower of Eyes - Waking Nightmare
-
-## More on Legacy of the Dragonborn homes
-
-Legacy of the Dragonborn has several options available as player homes: two actual homes, one airship, three outposts, and one very fancy tent that can serve as a miniature player home when you're traveling.
-
-Full information on these homes is on the [[Player homes in Legacy of the Dragonborn]] page.
-
-## More on Project AHO homes
-
-See the [[Mod overview: Project AHO]] page for more information on its player homes.
-
-## Other mod homes
+| The Tower of Eyes | Waking Nightmare | See below |
 
 ### The Annals
 
@@ -69,14 +52,6 @@ The house comes with all crafting stations, and an assortment of storage chests 
 ### The Arcane Grotto
 
 The Arcane Grotto (not to be confused with the Abandoned Grotto) is down in the Midden, underneath the College of Winterhold. It's added in by The Midden - Expanded. So if you're playing a mage build, this may be a good choice for you. There's some plot mileage you need to play through before you can take control of the place, but your only blocker to that is taking out the mod's primary boss.
-
-### Clockwork Castle
-
-See the [[Mod overview: Clockwork]] page for more information on Clockwork Castle.
-
-### Fort Valus
-
-More on Fort Valus, the primary player home available in the Wyrmstooth mod, can be found on the [[Mod overview: Wyrmstooth]] page.
 
 ### Freywyn Hall
 
@@ -106,10 +81,6 @@ So this is definitely NOT a good candidate for a primary home base for your Drag
 This is the player home in Falskaar. What's known about this house is what's called out on [the page for it](https://tes-mods.fandom.com/wiki/Horndew_Lodge) on the TES Mods wiki.
 
 In past builds of Tuxborn, we've had issues with the Falskaar worldspace being buggy, with issues with missing assets. We _think_ we've fixed those issues, but if you see any problems with missing assets as part of acquiring this house, let us know in #txbn-support.
-
-### House of the Arcane Arts
-
-More on this house on the [[Mod overview: Carved Brink]] page.
 
 ### Krovaxis
 
@@ -161,14 +132,6 @@ Amenities the house offers include:
 * A brazier at the very bottom of the house that can grant you temporary fortifications to a selected school of magic, which requires the Skull of Corruption to activate
 * A Pool of Reflection, which grants you aetherial access to the various Jarls' palaces, and which even lets you fight the Jarls
 * A full suite of crafting stations, and assorted containers
-
-### White Pine Lodge
-
-White Pine Lodge is the player home available in the worldspace for Beyond Skyrim - Bruma. You have to play all of the main Bruma plot before you get permission to buy the house. But once you get that permission, acquisition and furnishing is similar to Breezehome in Whiterun, in that you pay gold to the city steward for it.
-
-The home's quite nice, but like a few other homes on this list, lacks a smelter. But there's a working forge in the city that _does_ have a smelter, so YMMV on whether this is a dealbreaker for you for choosing a home base.
-
-Being located in Bruma will possibly be the larger dealbreaker, as that is of course outside the main Skyrim worldspace, so it is not exactly conveniently located to anything else.
 
 ## Credits
 

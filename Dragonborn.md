@@ -52,6 +52,8 @@ You should be able to take the Dev Aveza to Solstheim, and then use it while you
 
 Dumzbthar is a Dwemer ruin added by Lucien's mod, and you will visit that as part of the latter stages of his personal questline.
 
+It's not confirmed whether Dumzbthar is accessible without running Lucien, but it's likely _not_. We will update this page when we confirm for sure.
+
 ### Morrowind Creatures
 
 As you would expect from the name, the [Morrowind Creatures](https://www.nexusmods.com/skyrimspecialedition/mods/50435) mod adds creatures to the game that originated in Morrowind. The most significant one of these that you'll see on Solstheim in particular is a rideable guar in Raven Rock.

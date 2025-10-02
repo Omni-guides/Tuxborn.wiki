@@ -97,13 +97,14 @@ Yes!
 The following base game items from Solstheim have LOTD displays:
 
 * All of the Black Books, and Miraak's gear. Details can be found on [the Hermaeus Mora and Miraak display](https://legacy-of-the-dragonborn.fandom.com/wiki/Daedric_Exhibit_Hall_(SSE)#Hermaeus_Mora_and_Miraak_display) page on the LOTD wiki
-* If you're high enough level to take out Karstaag, [his skull](https://legacy-of-the-dragonborn.fandom.com/wiki/Karstaag's_Skull)
+* [Karstaag's skull](https://legacy-of-the-dragonborn.fandom.com/wiki/Karstaag's_Skull)
 * [The Lusty Argonian Maid folio](https://legacy-of-the-dragonborn.fandom.com/wiki/Lusty_Argonian_Maid_Folio) you can recover from the Wreck of the Strident Squall (you'll be able to make a copy of it in the museum after you give the original book back to Cindiri)
 * Bonemold armor worn by Redoran guards, or craftable by you if you have the materials
 * [The Champion's Cudgel](https://legacy-of-the-dragonborn.fandom.com/wiki/Champion's_Cudgel) wielded by Falx Carius
 * [The Bloodskal Blade](https://legacy-of-the-dragonborn.fandom.com/wiki/Bloodskal_Blade)
 * [The Deathbrand Treasure Map](https://legacy-of-the-dragonborn.fandom.com/wiki/Deathbrand_Treasure_Map)
 * All four pieces of the Deathbrand armor set, as well as Bloodscythe and Soulrender, the two scimitars wielded by the ghost of Haknir Death-Brand
+* [Hoarfrost](https://legacy-of-the-dragonborn.fandom.com/wiki/Hoarfrost)
 * [Horksbane](https://legacy-of-the-dragonborn.fandom.com/wiki/Horksbane)
 * [Stormfang](https://legacy-of-the-dragonborn.fandom.com/wiki/Stormfang)
 * Both halves of the Amethyst Claw, when you run Vahlok's Tomb
@@ -112,6 +113,9 @@ The following base game items from Solstheim have LOTD displays:
 * All craftable pieces of stalhrim armor, and all stalhrim weapons, to fill out the Stalhrim display in the Armory
 * If you're running the Thieves Guild, and you do the side quest to get the improved bonemold formula back for Glover Mallory, the armor pieces you can make as a result will be displayable
 * Related to previous, if you then go tell Sapphire that Glover is her father, the Exquisite Sapphire she gives you can be displayed
+* All six Ahzidal items you find as you run Kolbjorn Barrow
+* The mask and gear dropped by Ahzidal, at the end of running Kolbjorn Barrow
+* The mask and gear dropped by Zahkriisos, at the end of running Raven Rock Mine and Bloodskal Barrow
 
 The [Kagrumez Resonance Gems](https://legacy-of-the-dragonborn.fandom.com/wiki/Kagrumez_Resonance_Gem) are displayable, but only manually, and they do not bump up your display count.
 

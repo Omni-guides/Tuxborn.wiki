@@ -31,6 +31,10 @@ Here is a full list of known player homes available in mods in the Tuxborn load 
 <a id="annals"></a>
 ## The Annals
 
+<details>
+<summary><i>Overview of the Annals...</i></summary>
+<br>
+
 The Annals is a section of Apocrypha that you can claim as part of running the Tsatampra Xiros mod. 
 
 It includes the following features:
@@ -44,6 +48,7 @@ It includes the following features:
 Finding the Annals and kicking off the mod happens at the Derelict Shanty overlooking the Sea of Ghosts.
 
 [Back to top](#top)
+</details>
 
 ### The Asylum
 

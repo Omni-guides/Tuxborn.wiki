@@ -60,8 +60,6 @@ This could be a start choice for a Survival Mode run, too. You'll have a startin
 
 This one can be challenging. If you choose this start, you will spawn in the Wreck of the Skinny Horker, which went down in the Sea of Ghosts roughly at the center of the very top of the map. You will need to find your way out of the shipwreck, and this will require you to dive a time or two before you can finally find a hole in the hull large enough to escape through. Be sure to take any items you can find as you flee.
 
-Once free of the wreck, you will be in visual range of the ruin Yngvild. Depending on which direction you decide to take to get back to shore, you may also be within range of the island where Warden of the Coast takes place. If you go ashore onto that island, though, you most likely will not be able to do anything of interest--that mod requires you to play up through The Way of the Voice before its quest will launch.
-
 If you take this start, and you intend to use Starfrost to play Survival Mode, you might wish to adjust its settings to your liking before you leave the chargen cell, to reduce the risk of hypothermia as you try to swim to safety!
 
 <details>
@@ -70,7 +68,13 @@ If you take this start, and you intend to use Starfrost to play Survival Mode, y
 
 ***
 
-<p>Depending on which direction you swim, you may also come ashore near a spot of vanilla content: <a href="https://en.uesp.net/wiki/Skyrim:Hela%27s_Folly">Hela's Folly</a>. This is a spot you'd only normally need to visit if you get the Dark Brotherhood quest to assassinate Deekus, or in some cases, to find the Helm of Winterhold for Jarl Korir. Deekus is only level 4, so if you're feeling particularly hostile, you might consider taking him out as a source of immediately accessible gear. But he will be higher level than you still, so he may be a little hard for you to kill.</p>
+Depending on which direction you swim away from the wreck, there are three potential nearby things you may encounter.
+
+First, you may come ashore at a spot of vanilla content: <a href="https://en.uesp.net/wiki/Skyrim:Hela%27s_Folly">Hela's Folly</a>. This is a spot you'd only normally need to visit if you get the Dark Brotherhood quest to assassinate Deekus, or in some cases, to find the Helm of Winterhold for Jarl Korir. Deekus is only level 4, so if you're feeling particularly hostile, you might consider taking him out as a source of immediately accessible gear. But he will be higher level than you still, so he may be a little hard for you to kill.
+
+Second, once you are free of the wreck, you will be in visual range of the ruin Yngvild. Entering Yngvild at this point is definitely not recommended, as you are a starting character and you won't be geared up to fight the hostiles in there. The UESP recommends at least level 8 for entering Yngvild, so we likewise recommend you avoid going in there.
+
+‼️ **And third, a warning.** ‼️ You may also find the island where Warden of the Coast takes place. If you go ashore onto that island, though, you will _not_ be able to do anything of interest--that mod requires you to play up through The Way of the Voice before its quest will launch, and you also need to be at least level 25. In particular, do _not_ enter Snowdrift Estate, you'll be stuck in there if you do.
 
 ***
 

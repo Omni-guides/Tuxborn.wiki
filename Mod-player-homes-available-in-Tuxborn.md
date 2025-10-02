@@ -23,11 +23,11 @@ Here is a full list of known player homes available in mods in the Tuxborn load 
 | Shadowdrift Estate | Warden of the Coast | See below |
 | Shanta Filibb | The Gray Cowl of Nocturnal - 10th Anniversary | See below |
 | Tenmar Forest Hideout | Moonpath to Elsweyr | See below |
-| The Annals | Tsatampra Xiros | [See below](annals) |
+| The Annals | Tsatampra Xiros | [See below](#annals) |
 | The Asylum | Identity Crisis | See below |
 | The Tower of Eyes | Waking Nightmare | See below |
 
-<a href="#annals">
+<a href="annals">
 ## The Annals
 
 The Annals is a section of Apocrypha that you can claim as part of running the Tsatampra Xiros mod. 

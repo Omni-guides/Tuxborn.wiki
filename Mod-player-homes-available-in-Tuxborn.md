@@ -10,12 +10,13 @@ Here is a full list of known player homes available in mods in the Tuxborn load 
 
 | Home name | Mod | Notes |
 | --- | --- | --- |
-| Multiple homes | Legacy of the Dragonborn | See [[Player homes in Legacy of the Dragonborn]] for more info. |
+| Multiple homes | Legacy of the Dragonborn | See [[Player homes in Legacy of the Dragonborn]] |
+| Multiple homes | Project AHO | See [[Mod overview: Project AHO]] |
+| The Annals | Tsatampra Xiros | See below |
+| The Asylum | Identity Crisis | See below |
 
 Here are the player homes confirmed available in mods in the Tuxborn load order.
 
-* The Safehouse, the Dev Aveza, Karagas' Tower, the Explorer's Society Outposts, and Rains' Shelter - Legacy of the Dragonborn
-* The AHO and/or Hla Fang (depending on your plot choices) - Project AHO
 * The Annals - Tsatampra Xiros
 * The Asylum - Identity Crisis
 * Arcane Grotto - The Midden - Expanded

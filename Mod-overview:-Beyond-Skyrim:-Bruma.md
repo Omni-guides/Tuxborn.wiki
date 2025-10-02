@@ -83,7 +83,9 @@ There are a small number of them, again documented on the UESP, at the [Quests](
 
 If you need an RP excuse to go to Bruma, note also that Auryen in Legacy of the Dragonborn may send you down there with one of his random "find me a relic" fetch quests.
 
-If Auryen doesn't hand you a convenient "fetch me this random relic" quest, you might also think about what circumstances would be appropriate for your Dragonborn to go down to Cyrodiil, and how to work this in in relation to other quests you may have going on at the same time. Legacy of the Dragonborn's Shattered Legacy quest will send you to Pale Pass, so you might take that as an opportunity to head into Bruma before or after. The access point LOTD uses to get you into Pale Pass is very near to the gate you'd use to enter Cyrodiil.
+LOTD's Shattered Legacy quest will send you to Pale Pass, so you might take that as an opportunity to head into Bruma before or after. The access point LOTD uses to get you into Pale Pass is very near to the gate you'd use to enter Cyrodiil.
+
+If you don't get a convenient "find me a relic" quest off of Auryen to go to Bruma, or you don't feel like taking advantage of Shattered Legacy's objective to send you to Pale Pass, then in general think a bit about what circumstances would feel appropriate to you for your Dragonborn to go to Cyrodiil. It could be appropriate to go there early, before you're aware of the bigger stakes for saving the world from Alduin. _Or_, you might not feel it appropriate to go to a whole other province while Skyrim is still in active danger. Whatever feels best for your playthrough.
 
 Lastly, one big thing you should really keep in mind is that Beyond Skyrim: Bruma is _not_ a final product. It is the proof of concept for Beyond Skyrim: Cyrodiil. This is why Bruma may feel a bit rough around the edges to you.
 

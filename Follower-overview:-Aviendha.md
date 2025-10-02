@@ -21,6 +21,8 @@ So the safest way to determine Aviendha's refID is as follows:
 5. Use the refID noted in step 3 for this command: `prid refID` (replace refID here with the actual refID)
 6. Then use this command to move Aviendha to you: `moveto player`
 
+We will update this page if we confirm a known constant refID for her.
+
 ### Using Aviendha with UMF
 
 The Wheel of Time mod page says the following re: managing Aviendha with follower frameworks:

@@ -2,7 +2,7 @@ This page covers how to start various important quests available in the Tuxborn 
 
 Some of this information duplicates what's on the [[Vanilla player homes available in Tuxborn]] and [[Mod player homes available in Tuxborn]] pages, but since those cases are relevant here, I've called them out here as well.
 
-For content that's part of the base game, including Anniversary Edition content, have a look at [[Base game content]] to get an idea of how that is impacted by our load order (including the Thieves Guild, the College of Winterhold, Goldenhills Plantation, etc.).
+For content that's part of the base game, including Anniversary Edition content, have a look at [[Base game content in Tuxborn]] to get an idea of how that is impacted by our load order (including the Thieves Guild, the College of Winterhold, Goldenhills Plantation, etc.).
 
 Several of the larger quest mods in our load order have their own overview pages, so we will not cover them there. The individual overviews can be found linked at [[Quest mod overviews]]. Here, we'll cover shorter blurbs about smaller quest mods.
 

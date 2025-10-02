@@ -50,9 +50,9 @@ You should be able to take the Dev Aveza to Solstheim, and then use it while you
 
 ### Lucien
 
-Dumzbthar is a Dwemer ruin added by Lucien's mod, and you will visit that as part of the latter stages of his personal questline.
+Dumzbthar is a Dwemer ruin added by Lucien's mod, and you will visit that as part of the latter stages of his personal questline. It is located a short distance from White Ridge Barrow, in the northwestern portion of Solstheim.
 
-It's not confirmed whether Dumzbthar is accessible without running Lucien, but it's likely _not_. We will update this page when we confirm for sure.
+You will _not_ be able to enter Dumzbthar if you're not running Lucien as a follower, as he is the only source of the necessary key to enter the ruin.
 
 ### Morrowind Creatures
 
@@ -69,3 +69,9 @@ One of the landing pads for the AHO is located at Nchardak.
 ### Spaghetti's Solstheim
 
 This is the main mod we're using to do an overhaul of all settlements on Solstheim.
+
+## Credits
+
+Thank you to the following players on #txbn-general for contributing information for this page:
+
+* Danshov | Kida, for confirming Dumzbthar is not accessible if you don't have Lucien as a follower

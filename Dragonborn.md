@@ -89,6 +89,8 @@ The following base game items from Solstheim have LOTD displays:
 * [Horksbane](https://legacy-of-the-dragonborn.fandom.com/wiki/Horksbane)
 * [Stormfang](https://legacy-of-the-dragonborn.fandom.com/wiki/Stormfang)
 
+The [Kagrumez Resonance Gems](https://legacy-of-the-dragonborn.fandom.com/wiki/Kagrumez_Resonance_Gem) are displayable, but only manually, and they do not bump up your display count.
+
 ### Legacy of the Dragonborn content
 
 See above note re: some of the items in the Tools of the Trade quest being located on Solstheim. These are also displayable, so you'll want to think about which ones you'll want to actively use, and which ones you'll put on display in the museum.

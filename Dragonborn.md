@@ -76,7 +76,15 @@ This is the main mod we're using to do an overhaul of all settlements on Solsthe
 
 ## "What followers are best to bring to Solstheim?"
 
+Consider any of the following options.
+
+Gore will react to your being initially attacked by the Miraak cultists. As per his mod page on Nexus, he should also have Dragonborn-specific commentary once you're on Solstheim.
+
 As noted above, Lucien's personal quest involves the Dwemer ruin Dumzbthar. You won't be able to access that ruin without Lucien, so if you're interested in it, bring him. He does not have much in the way of Solstheim-specific commentary otherwise, nor does he comment on Dragonborn events. But the Dwemer ruin is large and has an interesting two-stage plot to explore.
+
+Lydia in vanilla Skyrim was already one of the better housecarls to bring to Solstheim, since she does have Solstheim-specific commentary even in vanilla. If you're still running her by the time you make it to Solstheim, the modded version of her will likely be comparable if not better. We'll update this page with more specifics when we have them.
+
+Remiel should have Dragonborn-specific commentary, as well as commentary on _some_ of the base game side quests, as per her mod page on Nexus.
 
 Xelzaz is a very strong contender for best follower to bring to Solstheim, due to his House Telvanni background. He's known to interact a lot with Neloth at Tel Mithryn.
 

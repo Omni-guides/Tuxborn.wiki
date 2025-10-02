@@ -74,6 +74,12 @@ One of the landing pads for the AHO is located at Nchardak.
 
 This is the main mod we're using to do an overhaul of all settlements on Solstheim.
 
+## "What followers are best to bring to Solstheim?"
+
+As noted above, Lucien's personal quest involves the Dwemer ruin Dumzbthar. You won't be able to access that ruin without Lucien, so if you're interested in it, bring him. He does not have much in the way of Solstheim-specific commentary otherwise, nor does he comment on Dragonborn events. But the Dwemer ruin is large and has an interesting two-stage plot to explore.
+
+Xelzaz is a very strong contender for best follower to bring to Solstheim, due to his House Telvanni background. He's known to interact a lot with Neloth at Tel Mithryn.
+
 ## "Does Dragonborn have displayable relics for the LOTD museum?"
 
 Yes!

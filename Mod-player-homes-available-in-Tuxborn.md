@@ -15,7 +15,7 @@ Here is a full list of known player homes available in mods in the Tuxborn load 
 | Clockwork Castle | Clockwork | See [[Mod overview: Clockwork]]
 | Fort Valus | Wyrmstooth | See [[Mod overview: Wyrmstooth]] |
 | Freywyn Hall | Midwood Isle | [See below](#freywynhall) |
-| Greenmore Manor | Beyond Reach | See below |
+| Greenmore Manor | Beyond Reach | [See below](#greenmoremanor) |
 | Horndew Lodge | Falskaar | See below |
 | House of the Arcane Arts | Carved Brink | See [[Mod overview: Carved Brink]]
 | Krovaxis | Krovaxis | See below |

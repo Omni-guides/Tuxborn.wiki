@@ -25,7 +25,7 @@ Here is a full list of known player homes available in mods in the Tuxborn load 
 | Shanta Filibb | The Gray Cowl of Nocturnal - 10th Anniversary | See below |
 | Tenmar Forest Hideout | Moonpath to Elsweyr | See below |
 | The Annals | Tsatampra Xiros | [See below](#annals) |
-| The Asylum | Identity Crisis | See below |
+| The Asylum | Identity Crisis | [See below](#asylum) |
 | The Tower of Eyes | Waking Nightmare | See below |
 
 <a id="annals"></a>
@@ -50,13 +50,21 @@ Finding the Annals and kicking off the mod happens at the Derelict Shanty overlo
 [Back to top](#top)
 </details>
 
-### The Asylum
+<a id="asylum"></a>
+## The Asylum
+
+<details>
+<summary><i>Overview of the Asylum...</i></summary>
+<br>
 
 The Asylum is the player home you can get as part of playing the Identity Crisis mod. As you might guess from the name, the mod centers on Sheogorath, and the house is appropriately themed. It uses a bunch of the same assets as the dungeon in the Saints and Seducers Creation, so if you've played that as part of the Anniversary Edition, the Asylum will probably look familiar. It is located northeast of Windhelm, at the Abandoned Stable.
 
 You will be given a quest objective to obtain the house, but other things you'll need to do to complete the mod must be discovered via player exploration.
 
 The house comes with all crafting stations, and an assortment of storage chests and mannequins. Portals can be opened from the house back to Skyrim, and you will be expected to open the portals as part of completing the mod. A fourth custom one can also be added for a non-monetary price, which you will need to discover as part of the mod as well.
+
+[Back to top](#top)
+</details>
 
 ### The Arcane Grotto
 

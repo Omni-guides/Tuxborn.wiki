@@ -76,12 +76,14 @@ Yes! All of the Black Books normally found on Solstheim should be displayable, a
 
 Also, see above note re: some of the items in the Tools of the Trade quest being located on Solstheim. These are also displayable, so you'll want to think about which ones you'll want to actively use, and which ones you'll put on display in the museum.
 
-Many of the armor, weapons, and clothing items covered in Ghosts of the Tribunal will have displays in the Hall of Wonders. There's an entire side area of the lower floor of that hall for Ghosts of the Tribunal content.
+Many of the armor, weapons, and clothing items covered in [Ghosts of the Tribunal](https://en.uesp.net/wiki/Skyrim:Ghosts_of_the_Tribunal) will have displays in the Hall of Wonders. There's an entire side area of the lower floor of that hall for Ghosts of the Tribunal content.
 
-Armor items covered in other CC content will also be displayable, though you may need to specifically craft them first to get displayable versions. This will include:
+Armor items covered in other CC content will also be displayable, though you may need to specifically craft armor pieces first to get displayable versions. CC content known to have displayable items includes:
 
-* [Alternative Armors - Stalhrim Fur](https://en.uesp.net/wiki/Skyrim:Alternative_Armors_-_Stalhrim_Fur)
-* [Netch Leather Armor](https://en.uesp.net/wiki/Skyrim:Netch_Leather_Armor)
+* [Alternative Armors - Stalhrim Fur](https://en.uesp.net/wiki/Skyrim:Alternative_Armors_-_Stalhrim_Fur): all four armor pieces
+* [Netch Leather Armor](https://en.uesp.net/wiki/Skyrim:Netch_Leather_Armor): all of the armor pieces of the various netch leather types
+* [Nix-Hound](https://en.uesp.net/wiki/Skyrim:Nix-Hound): the spellbook to summon your new nix-hound 
+* [Staff of Sheogorath](https://en.uesp.net/wiki/Skyrim:Staff_of_Sheogorath): the Staff, as well as the Fork of Horripilation
 
 ## Credits
 

@@ -41,10 +41,10 @@ This is a very easy one to take. It's a useful one to consider if you want immed
 * Markarth, if you want to recruit Remiel
 * Riften, if you want to join the Thieves Guild, or be in range of finding Xelzaz
 * Riverwood, for a close-to-vanilla start
-* Solitude, for quick access to the museum (maybe for a non-Relic Hunter start), if you want to do the Bards College very early, or if you want to join the Imperial Legion
+* Solitude, for quick access to the LOTD museum (if you're doing the non-Relic-Hunter start), if you want to do the Bards College very early, or if you want to join the Imperial Legion
 * Whiterun for a close-to-vanilla start, or if you want to join the Companions
 * Windhelm, if you want to join the Stormcloaks
-* Winterhold, if you want to join the mage college
+* Winterhold, if you want to join the College of Winterhold
 
 Keep in mind that starting in locations along the northern half of the map, or in Markarth, will put you up against opponents more likely to be challenging for starting characters. You may need extra time to equip and train your character up a bit, before trying to fight anything. Plan wisely.
 

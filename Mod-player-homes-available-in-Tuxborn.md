@@ -94,7 +94,7 @@ The house comes with all crafting stations, and an assortment of storage chests 
 [Back to top](#top)
 </details>
 
-<a id="#arcanegrotto"></a>
+<a id="arcanegrotto"></a>
 ## The Arcane Grotto
 
 <details>

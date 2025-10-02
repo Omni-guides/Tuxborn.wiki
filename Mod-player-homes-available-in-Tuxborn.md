@@ -28,6 +28,25 @@ Here is a full list of known player homes available in mods in the Tuxborn load 
 | The Asylum | Identity Crisis | [See below](#asylum) |
 | The Tower of Eyes | Waking Nightmare | See below |
 
+<a id="freywynhall"></a>
+## Freywyn Hall
+
+<details>
+<summary><i>Overview of Freywyn Hall...</i></summary>
+<br>
+
+***
+
+Freywyn Hall is the player home available to you on Midwood, from the Midwood Isle mod. It's similar to the Hearthfire houses in that you have to buy the land it sits on, and then do work to build it out. Like the Hearthfire houses, it has a carpenter's bench on site that you use to build out the various wings of it. It's comparable in price to the Hearthfire houses as well.
+
+However, the layout of the house is unique to it, which is neat. It has a decent amount of storage chests and almost all crafting stations, but it does _not_ include a smelter. It's only a short walk away to the nearest town, Florin, which _does_ have a decent complement of merchants, including a blacksmith with a smelter. So the lack of one in the house may or may not be a dealbreaker for you.
+
+If a home not actually physically in Skyrim does not appeal to you, its being located on Midwood may be a dealbreaker. On the upside, though, beachfront property! 🏖️
+
+***
+
+[Back to top](#top)
+
 <a id="annals"></a>
 ## The Annals
 
@@ -74,17 +93,23 @@ The house comes with all crafting stations, and an assortment of storage chests 
 [Back to top](#top)
 </details>
 
-### The Arcane Grotto
+<a id="#arcanegrotto"></a>
+## The Arcane Grotto
 
-The Arcane Grotto (not to be confused with the Abandoned Grotto) is down in the Midden, underneath the College of Winterhold. It's added in by The Midden - Expanded. So if you're playing a mage build, this may be a good choice for you. There's some plot mileage you need to play through before you can take control of the place, but your only blocker to that is taking out the mod's primary boss.
+<details>
+<summary><i>Overview of the Arcane Grotto...</i></summary>
+<br>
 
-### Freywyn Hall
+***
 
-Freywyn Hall is the player home available to you on Midwood, from the Midwood Isle mod. It's similar to the Hearthfire houses in that you have to buy the land it sits on, and then do work to build it out. Like the Hearthfire houses, it has a carpenter's bench on site that you use to build out the various wings of it. It's comparable in price to the Hearthfire houses as well.
+The Arcane Grotto (not to be confused with the Abandoned Grotto) is down in the Midden, underneath the College of Winterhold. It's added in by The Midden - Expanded. So if you're playing a mage build, this may be a good choice for you.
 
-However, the layout of the house is unique to it, which is neat. It has a decent amount of storage chests and almost all crafting stations, but it does _not_ include a smelter. It's only a short walk away to the nearest town, Florin, which _does_ have a decent complement of merchants, including a blacksmith with a smelter. So the lack of one in the house may or may not be a dealbreaker for you.
+Taking immediate control of the place is easy, as you must simply confront and kill its owner. There is however additional plot mileage you can play through once you do that, and a considerable amount of area to explore. So take the time to do this, and see what you can discover!
 
-If a home not actually physically in Skyrim does not appeal to you, its being located on Midwood may be a dealbreaker. On the upside, though, beachfront property! 🏖️
+***
+
+[Back to top](#top)
+</details>
 
 ### Greenmore Manor
 

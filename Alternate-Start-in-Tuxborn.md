@@ -62,12 +62,6 @@ This one can be challenging. If you choose this start, you will spawn in the Wre
 
 If you take this start, and you intend to use Starfrost to play Survival Mode, you might wish to adjust its settings to your liking before you leave the chargen cell, to reduce the risk of hypothermia as you try to swim to safety!
 
-<details>
-<summary><i>Strategy suggestions for if you take this start...</i></summary>
-<br>
-
-***
-
 Depending on which direction you swim away from the wreck, there are three potential nearby things you may encounter.
 
 First, you may come ashore at a spot of vanilla content: <a href="https://en.uesp.net/wiki/Skyrim:Hela%27s_Folly">Hela's Folly</a>. This is a spot you'd only normally need to visit if you get the Dark Brotherhood quest to assassinate Deekus, or in some cases, to find the Helm of Winterhold for Jarl Korir. Deekus is only level 4, so if you're feeling particularly hostile, you might consider taking him out as a source of immediately accessible gear. But he will be higher level than you still, so he may be a little hard for you to kill.
@@ -75,10 +69,6 @@ First, you may come ashore at a spot of vanilla content: <a href="https://en.ues
 Second, once you are free of the wreck, you will be in visual range of the ruin Yngvild. Entering Yngvild at this point is definitely not recommended, as you are a starting character and you won't be geared up to fight the hostiles in there. The UESP recommends at least level 8 for entering Yngvild, so we likewise recommend you avoid going in there.
 
 ‼️ **And third, a warning.** ‼️ You may also find the island where Warden of the Coast takes place. If you go ashore onto that island, though, you will _not_ be able to do anything of interest--that mod requires you to play up through The Way of the Voice before its quest will launch, and you also need to be at least level 25. In particular, do _not_ enter Snowdrift Estate, you'll be stuck in there if you do.
-
-***
-
-</details>
 
 ## Attacked and Left for Dead
 

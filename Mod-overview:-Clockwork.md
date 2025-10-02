@@ -117,5 +117,5 @@ We definitely recommend making them rather than hunting for them, unless you spe
 
 Also, be sure to make and/or acquire a total of 11 pipe pieces, even though the quest requires you to have only 10. You'll want an extra one to display in your LOTD museum.
 
-Once you have all the pipe pieces you need, then you can proceed to use those pieces to repair pipes. Be aware that you will _not_ initiall have quest markers for all of the spots that need repairing, although quest markers do eventually turn on. In general, the spots that need repair are all in the Hall of Elements, and you will be able to note them visually as spots where steam is leaking out from obviously broken pipes. At these spots, look for an activator to let you repair the damage.
+Once you have all the pipe pieces you need, then you can proceed to use those pieces to repair pipes. Be aware that you will _not_ initially have quest markers for all of the spots that need repairing, although quest markers do eventually turn on. In general, the spots that need repair are all in the Hall of Elements, and you will be able to note them visually as spots where steam is leaking out from obviously broken pipes. At these spots, look for an activator to let you repair the damage.
 </details>

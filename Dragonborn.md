@@ -110,6 +110,14 @@ See above note re: some of the items in the Tools of the Trade quest being locat
 
 Also, when you finish the Dragonborn plot, a Skaal villager will come find you with a gift from Frea. The [Skaal Amulet](https://legacy-of-the-dragonborn.fandom.com/wiki/Skaal_Amulet) exists in the base game, but is not normally acquired by the player. LOTD gives you access to this object, and makes it displayable.
 
+## "What recommendations are there for running Dragonborn in Tuxborn?"
+
+If you have an opportunity to go to Solstheim prior to formally launching the Dragonborn DLC, try to do so. If you can pre-discover Raven Rock, this will give you a fast travel marker you can use to come back in on the Dev Aveza. And this, in turn, will give you player home/storage space to use prior to acquiring Severin Manor.
+
+If you run Project AHO prior to running Dragonborn, and you pick up the AHO, you should _not_ need to pre-discover Nchardak to go to that location. The AHO's control cube should let you just send the AHO straight there.
+
+If you're feeling ambitious enough to try to take out Karstaag the ghost frost giant, we are running a mod that modifies him, but you should absolutely still consider him an end-game level boss. Vanilla tactics for fighting Karstaag are still applicable here. He's a level 90 monster and will do brutal frost attacks. Frost resistance is pretty much mandatory. Weapons that do fire damage should also be critical.
+
 ## Credits
 
 Thank you to the following players on #txbn-general for contributing information for this page:

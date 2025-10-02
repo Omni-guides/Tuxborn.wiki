@@ -2,9 +2,15 @@
 
 If your Dragonborn is hunting for a place to call home, and you're specifically interested in the player homes added by the mods in Tuxborn's load order, this is the page to go over those. If you want to look up info about the vanilla/AE homes, look at the [[Vanilla player homes available in Tuxborn]] page instead.
 
-For mods where we have in-depth overview pages, their player homes are described on those pages.
+For mods where we have in-depth overview pages, their player homes are described on those pages. See the [[Quest mod overviews]] page for the list of those mods.
 
 ## Mod homes
+
+Here is a full list of known player homes available in mods in the Tuxborn load order.
+
+| Home name | Mod | Notes |
+| --- | --- | --- |
+| Multiple homes | Legacy of the Dragonborn | See [[Player homes in Legacy of the Dragonborn]] for more info. |
 
 Here are the player homes confirmed available in mods in the Tuxborn load order.
 
@@ -24,7 +30,6 @@ Here are the player homes confirmed available in mods in the Tuxborn load order.
 * Shadowdrift Estate - Warden of the Coast
 * Tenmar Forest Hideout - Moonpath to Elsweyr
 * The Tower of Eyes - Waking Nightmare
-* White Pine Lodge - Beyond Skyrim - Bruma
 
 ## More on Legacy of the Dragonborn homes
 

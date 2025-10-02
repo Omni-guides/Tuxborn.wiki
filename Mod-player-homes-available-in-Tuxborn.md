@@ -16,7 +16,7 @@ Here is a full list of known player homes available in mods in the Tuxborn load 
 | Fort Valus | Wyrmstooth | See [[Mod overview: Wyrmstooth]] |
 | Freywyn Hall | Midwood Isle | [See below](#freywynhall) |
 | Greenmore Manor | Beyond Reach | [See below](#greenmoremanor) |
-| Horndew Lodge | Falskaar | See below |
+| Horndew Lodge | Falskaar | [See below](#horndewlodge) |
 | House of the Arcane Arts | Carved Brink | See [[Mod overview: Carved Brink]]
 | Krovaxis | Krovaxis | See below |
 | Multiple homes | Legacy of the Dragonborn | See [[Player homes in Legacy of the Dragonborn]] |
@@ -31,30 +31,16 @@ Here is a full list of known player homes available in mods in the Tuxborn load 
 <a id="freywynhall"></a>
 ## Freywyn Hall
 
-<details>
-<summary><i>Overview of Freywyn Hall...</i></summary>
-<br>
-
-***
-
 Freywyn Hall is the player home available to you on Midwood, from the Midwood Isle mod. It's similar to the Hearthfire houses in that you have to buy the land it sits on, and then do work to build it out. Like the Hearthfire houses, it has a carpenter's bench on site that you use to build out the various wings of it. It's comparable in price to the Hearthfire houses as well.
 
 However, the layout of the house is unique to it, which is neat. It has a decent amount of storage chests and almost all crafting stations, but it does _not_ include a smelter. It's only a short walk away to the nearest town, Florin, which _does_ have a decent complement of merchants, including a blacksmith with a smelter. So the lack of one in the house may or may not be a dealbreaker for you.
 
 If a home not actually physically in Skyrim does not appeal to you, its being located on Midwood may be a dealbreaker. On the upside, though, beachfront property! 🏖️
 
-***
-
 [Back to top](#top)
-</details>
 
 <a id="greenmoremanor"></a>
 ## Greenmore Manor
-
-<details>
-<summary><i>Overview of Greenmore Manor...</i></summary>
-
-***
 
 This is the player home available in Beyond Reach. It costs 40,000 gold, making it the most expensive known home in Tuxborn's load order, at least if you don't count the extra money to furnish out Fort Valus on Wyrmstooth.
 
@@ -69,10 +55,7 @@ Player feedback on this home is that it has a very high-class feel to it, and it
 So this is definitely NOT a good candidate for a primary home base for your Dragonborn, at least not once you finish Beyond Reach. While you're running that mod, though, it should serve very well as a home base if you have the gold to burn through to get it.
 </details>
 
-***
-
 [Back to top](#top)
-</details>
 
 <a id="horndewlodge"></a>
 ## Horndew Lodge

@@ -157,6 +157,8 @@ If you and your followers are geared up well enough, you'll probably do all righ
 
 And to get through the seven swinging blade traps as fast as possible, you might just want to speed run right through there with Whirlwind Sprint. Or, if you have it, the Shadow Step spell. Then just summon all your followers to catch up with you, using the UMF Check command if you need to, or any summons means provided by custom followers. This will take a lot less time than trying to shepherd a large squad of followers through those traps!
 
+Once you've reopened Raven Rock Mine, then you can proceed to find Captain Veleth at Old Attius Farm, and kick off March of the Dead. Once you do that, you can proceed to Served Cold, and gaining citizenship in Raven Rock and ownership of Severin Manor.
+
 If you're feeling ambitious enough to try to take out Karstaag the ghost frost giant, we are running a mod that modifies him, but you should absolutely still consider him an end-game level boss. Vanilla tactics for fighting Karstaag are still applicable here. He's a level 90 monster and will do brutal frost attacks. Frost resistance is pretty much mandatory. Weapons that do fire damage should also be critical.
 
 ## Credits

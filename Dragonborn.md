@@ -139,6 +139,8 @@ If you have an opportunity to go to Solstheim prior to formally launching the Dr
 
 If you run Project AHO prior to running Dragonborn, and you pick up the AHO, you should _not_ need to pre-discover Nchardak to go to that location. The AHO's control cube should let you just send the AHO straight there.
 
+Auryen's random relic fetch quest may possibly send you to Solstheim, as well as the research projects you can launch from the desk in the museum library. Also, if you're running the Thieves Guild, jobs from Delvin or Vex may send you to Raven Rock. Take advantage of any of these options as you like, for excuses to go to Solstheim pre-Dragonborn. Or, even just consider making a preliminary recon mission to find out more about this Miraak guy, and why he wants to kill you! Whatever works best for your character.
+
 If you're feeling ambitious enough to try to take out Karstaag the ghost frost giant, we are running a mod that modifies him, but you should absolutely still consider him an end-game level boss. Vanilla tactics for fighting Karstaag are still applicable here. He's a level 90 monster and will do brutal frost attacks. Frost resistance is pretty much mandatory. Weapons that do fire damage should also be critical.
 
 ## Credits

@@ -116,6 +116,7 @@ The following base game items from Solstheim have LOTD displays:
 * All six Ahzidal items you find as you run Kolbjorn Barrow
 * The mask and gear dropped by Ahzidal, at the end of running Kolbjorn Barrow
 * The mask and gear dropped by Zahkriisos, at the end of running Raven Rock Mine and Bloodskal Barrow
+* The Ancient Nordic Pickaxe you get back from Crescius, by request of Glover Mallory
 
 The [Kagrumez Resonance Gems](https://legacy-of-the-dragonborn.fandom.com/wiki/Kagrumez_Resonance_Gem) are displayable, but only manually, and they do not bump up your display count.
 
@@ -144,6 +145,17 @@ If you have an opportunity to go to Solstheim prior to formally launching the Dr
 If you run Project AHO prior to running Dragonborn, and you pick up the AHO, you should _not_ need to pre-discover Nchardak to go to that location. The AHO's control cube should let you just send the AHO straight there.
 
 Auryen's random relic fetch quest may possibly send you to Solstheim, as well as the research projects you can launch from the desk in the museum library. Also, if you're running the Thieves Guild, jobs from Delvin or Vex may send you to Raven Rock. Take advantage of any of these options as you like, for excuses to go to Solstheim pre-Dragonborn. Or, even just consider making a preliminary recon mission to find out more about this Miraak guy, and why he wants to kill you! Whatever works best for your character.
+
+Getting Severin Manor is not quite as critical if you have the Dev Aveza or the AHO, and can use either while you're on Solstheim. If you want to get the house anyway, be sure to run the relevant plots to unlock access to it. We recommend getting Glover's objective to recover his Ancient Nordic Pickaxe first. Then, when you go to speak to Crescius in Raven Rock Mine, make sure to ask him for the pickaxe _before_ you enter the mine. You'll want that pickaxe to properly mine the two stalhrim ore veins you'll find.
+
+Bloodskal Barrow has two different areas which may be challenging to your followers:
+
+* The large multi-level area with a waterfall, where you'll have to fight multiple high-level draugr, at least two of which will be archers and who will take potshots at you and your followers
+* The corridor with not one, not two, but SEVEN swinging blade traps
+
+If you and your followers are geared up well enough, you'll probably do all right with the draugr. But if you're feeling extra cautious, and if you're running Lydia, you might want to set her Essential to guarantee she'll make it through there intact.
+
+And to get through the seven swinging blade traps as fast as possible, you might just want to speed run right through there with Whirlwind Sprint. Or, if you have it, the Shadow Step spell. Then just summon all your followers to catch up with you, using the UMF Check command if you need to, or any summons means provided by custom followers. This will take a lot less time than trying to shepherd a large squad of followers through those traps!
 
 If you're feeling ambitious enough to try to take out Karstaag the ghost frost giant, we are running a mod that modifies him, but you should absolutely still consider him an end-game level boss. Vanilla tactics for fighting Karstaag are still applicable here. He's a level 90 monster and will do brutal frost attacks. Frost resistance is pretty much mandatory. Weapons that do fire damage should also be critical.
 

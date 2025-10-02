@@ -74,11 +74,14 @@ So this is definitely NOT a good candidate for a primary home base for your Drag
 [Back to top](#top)
 </details>
 
-### Horndew Lodge
+<a id="horndewlodge"></a>
+## Horndew Lodge
 
 This is the player home in Falskaar. What's known about this house is what's called out on [the page for it](https://tes-mods.fandom.com/wiki/Horndew_Lodge) on the TES Mods wiki.
 
 In past builds of Tuxborn, we've had issues with the Falskaar worldspace being buggy, with issues with missing assets. We _think_ we've fixed those issues, but if you see any problems with missing assets as part of acquiring this house, let us know in #txbn-support.
+
+[Back to top](#top)
 
 ### Krovaxis
 

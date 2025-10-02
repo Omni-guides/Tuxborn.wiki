@@ -11,10 +11,10 @@ Here is a full list of known player homes available in mods in the Tuxborn load 
 
 | Home name | Mod | Notes |
 | --- | --- | --- |
-| Arcane Grotto | The Midden - Expanded | See below |
+| Arcane Grotto | The Midden - Expanded | [See below](#arcanegrotto) |
 | Clockwork Castle | Clockwork | See [[Mod overview: Clockwork]]
 | Fort Valus | Wyrmstooth | See [[Mod overview: Wyrmstooth]] |
-| Freywyn Hall | Midwood Isle | See below |
+| Freywyn Hall | Midwood Isle | [See below](#freywynhall) |
 | Greenmore Manor | Beyond Reach | See below |
 | Horndew Lodge | Falskaar | See below |
 | House of the Arcane Arts | Carved Brink | See [[Mod overview: Carved Brink]]
@@ -46,6 +46,7 @@ If a home not actually physically in Skyrim does not appeal to you, its being lo
 ***
 
 [Back to top](#top)
+</details>
 
 <a id="annals"></a>
 ## The Annals

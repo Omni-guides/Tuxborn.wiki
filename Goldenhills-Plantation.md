@@ -52,7 +52,7 @@ Any other housecarl besides Lydia should still be eligible to be a steward at Go
 
 We recommend doublechecking the Personal Steward page linked just above, and seeing which of the available base game characters makes best RP sense to you to use.
 
-In addition to the base game characters, Interesting NPCs characters who can be followers should in theory _also_ be able to serve as stewards, since they use vanilla follower code. You may not wish to do this with the so-called "super" followers available from that mod if you like those followers well enough to have them on active duty, but the regular-tier followers are a possible consideration. We can confirm at the very least that this works with Gorr, from that mod.
+In addition to the base game characters, Interesting NPCs characters who can be followers should in theory _also_ be able to serve as stewards, since they use vanilla follower code. You may not wish to do this with the so-called "super" followers available from that mod if you like one or more of those followers well enough to have them on active duty, but the regular-tier followers are a possible consideration. We can confirm at the very least that this works with Gorr, from that mod.
 
 [This page on Interesting NPCs followers](https://3dnpc.com/wiki/interesting-npcs/followers/) should give you an idea of potential stewards to consider.
 

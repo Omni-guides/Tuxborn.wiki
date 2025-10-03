@@ -34,7 +34,15 @@ Players who don't mind doing a Rule 11 may be interested in [Growl and Sacrilege
 
 ## "Can I be a vampire and a lich at the same time in Tuxborn?"
 
-Again, not without taking advantage of glitches in the game to do this. We do not currently have a recommended route to follow to do this safely in the game without glitch manipulation, or using the console.
+Again, not without taking advantage of glitches in the game to do this.
+
+## "Can I be a vampire and a lich and a werewolf all at the same time?"
+
+See previous answers.
+
+In general, we don't recommend trying to pursue more than one of these routes at once, as that's generally not the gameplay intention of either Skyrim itself or the mods we're running. 
+
+Also, we do not have a known reliable RP path to follow that will let you do this without manipulating game glitches, or console shenanigans. We will however update this page if we can confirm a glitch-free, console-free path to take.
 
 ## "I'm trying to transform into a vampire lord, but the animation is broken!"
 

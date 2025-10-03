@@ -14,7 +14,7 @@ Here is a full list of known player homes available in mods in the Tuxborn load 
 | Arcane Grotto | The Midden - Expanded | [See below](#arcanegrotto) |
 | Clockwork Castle | Clockwork | See [[Mod overview: Clockwork]]
 | Fort Valus | Wyrmstooth | See [[Mod overview: Wyrmstooth]] |
-| Freywyn Hall | Midwood Isle | [See below](#freywynhall) |
+| Freywyn Hall | Midwood Isle | See [[Mod overview: Midwood Isle] |
 | Greenmore Manor | Beyond Reach | [See below](#greenmoremanor) |
 | Horndew Lodge | Falskaar | [See below](#horndewlodge) |
 | House of the Arcane Arts | Carved Brink | See [[Mod overview: Carved Brink]]
@@ -27,17 +27,6 @@ Here is a full list of known player homes available in mods in the Tuxborn load 
 | The Annals | Tsatampra Xiros | [See below](#annals) |
 | The Asylum | Identity Crisis | [See below](#asylum) |
 | The Tower of Eyes | Waking Nightmare | [See below](#tower) |
-
-<a id="freywynhall"></a>
-## Freywyn Hall
-
-Freywyn Hall is the player home available to you on Midwood, from the Midwood Isle mod. It's similar to the Hearthfire houses in that you have to buy the land it sits on, and then do work to build it out. Like the Hearthfire houses, it has a carpenter's bench on site that you use to build out the various wings of it. It's comparable in price to the Hearthfire houses as well.
-
-However, the layout of the house is unique to it, which is neat. It has a decent amount of storage chests and almost all crafting stations, but it does _not_ include a smelter. It's only a short walk away to the nearest town, Florin, which _does_ have a decent complement of merchants, including a blacksmith with a smelter. So the lack of one in the house may or may not be a dealbreaker for you.
-
-If a home not actually physically in Skyrim does not appeal to you, its being located on Midwood may be a dealbreaker. On the upside, though, beachfront property! 🏖️
-
-[Back to top](#top)
 
 <a id="greenmoremanor"></a>
 ## Greenmore Manor

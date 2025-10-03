@@ -24,7 +24,7 @@ Given that we have several other means of taking screenshots available, this one
 
 ## "Where is Steam's default screenshot location on Windows?"
 
-If you play Skyrim in Windows (whether on a PC or on a handheld), your default screenshot location will be here:
+If you play Skyrim in Windows (whether on a PC or on a handheld), your default screenshot location will be here for screenshots taken when you hit F12:
 
 `C:\Program Files (x86)\Steam\userdata\<userid>\760\remote\489830\screenshots`
 

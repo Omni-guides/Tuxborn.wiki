@@ -18,6 +18,8 @@ Some base game quests to pursue that will put you up against groups of vampires 
 
 ### Mod methods
 
+Sacrilege adds an Alchemy recipe for a Potion of Embracing which will grant you vampirism upon consumption, unless you are immune to diseases. Requires 1 Flawless Ruby + 1 Vampire Dust.
+
 If you acquire Krovaxis as a player home and you are not already a vampire, there's an NPC there who can infect you as well.
 
 ## "What do I need to do to become a vampire lord?"

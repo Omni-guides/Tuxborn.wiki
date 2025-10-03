@@ -1,0 +1,29 @@
+Community Shaders has a complex UI that can't be easily handled via an MCM or an INI file. This page discusses how players on handheld devices can get at the CS UI.
+
+Handheld players will want to note two things
+
+1. The proper hotkey expected to launch Community Shaders, so you can bind that hotkey to a button or radial menu on your handheld
+2. How to use your handheld's functionality to bring up a mouse pointer, and how to emulate mouse clicks
+
+## "What keybind will bring up the UI for Community Shaders?"
+
+By default, it is set to the End key. 
+
+If for some reason you'd like to set it to some other key, you can do so in the CS UI in the General > Keybindings settings.
+
+## "How can I use the UI for Community Shaders on a Steam Deck?"
+
+Steam Deck players have one of two options here:
+
+1. Use these keybinds for any available back button
+2. Set up a radial menu, and assign these keybinds to options on that menu
+
+Anna has a guide to how to create a radial menu on a Steam Deck on the [[Additional player resources]] page.
+
+Once the UI for Community Shaders is loaded, then you can use the Steam Deck's built-in functionality to activate a mouse pointer:
+
+1. Hold down the STEAM button on the left side of your device
+2. Roll your thumb over your right trackpad to spawn a pointer
+3. Use your right trigger for mouse clicks
+
+This will let you work with the UI as you need to.

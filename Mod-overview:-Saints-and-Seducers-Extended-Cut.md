@@ -1,0 +1,117 @@
+This page covers everything you need to know about [Skyrim Extended Cut - Saints and Seducers](https://www.nexusmods.com/skyrimspecialedition/mods/72772) in the Tuxborn load order.
+
+## "What is this mod about?"
+
+It is a complete overhaul of the [Saints & Seducers Creation](https://en.uesp.net/wiki/Skyrim:Saints_%26_Seducers) that's part of the Anniversary Edition.
+
+That Creation brings Dark, Golden, Amber, and Madness armor to Skyrim, and also gives you a plot that centers around defeating two groups of bandits that are working for a mad sorcerer in Solitude's sewers.
+
+The mod completely overhauls that plot, eliminating the bandit camps, and taking you first directly into the Solitude sewers... and then into the Shivering Isles. There will be much more involvement with Staada, who appears in the Creation, as well as the mad sorcerer Theron.
+
+The mod's depiction of the Shivering Isles pays homage to their depiction in Oblivion. So you can expect multiple lore details from that game's Shivering Isles content to show up here.
+
+Also, it includes alternate means to acquire several artifacts related to Sheogorath and the Shivering Isles, including the Staff of Sheogorath, the bow Ruin's Edge, and the weapon Shadowrend (which can manifest as either a greatsword or a battleaxe).
+
+## "How do I start Saints and Seducers Extended Cut?"
+
+You must be at least level 20, and you must complete the vanilla Skyrim quest The Mind of Madness, to acquire the Wabbajack.
+
+Once you meet these requirements, then you should experience a small earthquake in Solitude and get an objective to investigate the source of the quake. This will lead you down into the sewers to launch the quest. The sewers area is _mostly_ the same as depicted in the Creation, but it has been altered a bit for this mod. And you'll have a different encounter at the end of the area, which will lead you into the Shivering Isles.
+
+## "What level is recommended to run Saints and Seducers Extended Cut?"
+
+20 is required as noted above, though you may wish to aim for 30+. Most of the hostiles you'll encounter while running this mod are basic mobs, and you should do fine with those. But in the Shivering Isles, you'll run into larger monsters such as Hungers and Scalons, as well as Thoron himself as the final boss. Thoron is a powerful mage, and can do strong shock damage, so unless you're prepared for that fight, he may be a little challenging to take down if you're still in the 20's for level.
+
+## "What followers are best to bring to Saints and Seducers Extended Cut?"
+
+Gore is our current only known follower in our load order to have commentary specific to this mod. So if you have him as your follower, he'll have some things to say about the situation.
+
+Any other follower besides Gore is up to you. Any follower who can cast lightning spells or who's equipped with a lightning staff would be a good counter against Thoron. And in general, if you have a good squad, any other hostile in the Shivering Isles should not be too much of a concern.
+
+## "Does Saints and Seducers Extended Cut have any displayable LOTD artifacts?"
+
+Yes. Many of them are ported directly over from the original Saints & Seducers Creation, and include:
+
+* All Golden weapons and armor
+* All Dark weapons and armor
+* All Amber weapons and armor
+* All Madness weapons and armor
+* Amber ore and ingots
+* Madness ore and ingots
+* Staada's helmet
+* Thoron's helmet (called Madness Helmet of Recovery in the Creation)
+* Arcane Blacksmith's Apron
+* Ring of Disrobing
+* Nerveshatter
+* Assorted Alchemy ingredients, including:
+    * Bliss Bug Thorax
+    * Flame Stalk
+    * Green Butterfly Wing
+    * Purple Butterfly Wing
+    * Rot Scale
+    * Screaming Maw
+    * Thorn Hook
+* Mystic Venom
+* Soul Tomato
+
+In addition to the above, certain other artifacts related to Sheogorath and the Shivering Isles _also_ appear in this mod, and should likewise be displayable in the museum:
+
+* Fork of Horripilation
+* Ruin's Edge
+* Shadowrend
+* Staff of Sheogorath
+
+Grummite gear appears in this mod as well as the gear types from the original Creation, and some of that gear will be displayable.
+
+## "What kinds of weapons and armor are available in Saints and Seducers Extended Cut?"
+
+See previous section: all Amber, Dark, Golden, and Madness gear from the original Creation appear in this mod. You should be able to learn how to make Dark and Golden gear just by running the mod's main quest.
+
+Side quests will get you the ability to learn Amber and Madness Smithing. See the Side Quests commentary below.
+
+The original Creation specifies certain conditions for your ability to make these types of gear, so here's how that compares to Tuxborn's load order:
+
+| Gear type | Vanilla requirement | Tuxborn requirement |
+| --- | --- | --- |
+| Amber | Glass Smithing | Exotic Smithing |
+| Dark | Daedric Smithing | Mythic Smithing |
+| Golden | Daedric Smithing | Mythic Smithing |
+| Madness | Ebony Smithing | Advanced Smithing |
+
+Grummite gear also appears, as noted above, but there is no known means to be able to craft that gear. We will update this page if we confirm otherwise.
+
+## "If artifacts from other Creations appear in this mod, does Tuxborn disable those other Creations?"
+
+As of Tuxborn 1.1.3, the Creations for Shadowrend, the Staff of Sheogorath, and Ruin's Edge are _not_ disabled. So players on that build of Tuxborn may find conflicts between those Creations and the content of this mod. There is a good chance that if you run both, you will wind up with two copies of the same artifacts. Consider this a boon of Sheogorath if you like. ;D
+
+This discrepancy is expected to be addressed in Tuxborn 1.2.
+
+## "Does Saints and Seducers Extended Cut have a player home?"
+
+No.
+
+## "Are there any new followers in Saints and Seducers Extended Cut?"
+
+No. But it maintains the spell you can acquire from the original Creation, which will let you summon Staada to fight for you if you decide you need her. She will give you this at the end of running the mod's main quest.
+
+(This is another discrepancy between the mod and the original Creation, where you have to use the Sheogorath-Shaped Amber and other items to create the spellbook at the Atronach Forge. You should not need to do this in Tuxborn's load order, and in fact you probably will not be able to do, unless you skip running a certain side quest in the mod and keep the Sheogorath-Shaped Amber for yourself.)
+
+## "The original Creation has the Sword of Jyggalag. How do I get that in Saints and Seducers Extended Cut?"
+
+The mod does not appear to allow for this without console shenanigans. It _does_ appear, but it is not normally acquirable by the player. We'll update this page if we learn otherwise.
+
+## "What side quests are available in Saints and Seducers Extended Cut?"
+
+There are a few, so take the time to explore the area. The playspace for the mod isn't terribly large, so it should not take you too much time to find them all. Doing so is recommended, if you want to learn how to do Amber and Madness Smithing.
+
+Tips: look for a shop with a corgi nearby in the Mania portion of the island, and an Argonian merchant in the swamp in Dementia.
+
+## "There are odd dark brown areas on Staada, is this a texture issue?"
+
+You may notice a dark brown area along Staada's back. Ouroboros confirms this is a feature, not a bug. Staada is wearing a leather corset under her armor. It just looks very odd in comparison with her general skin tone, as well as her Golden armor.
+
+## "What are some other recommendations for running Saints and Seducers Extended Cut?"
+
+This mod utilizes a _lot_ of the ingredients normally available via the original Creation, as well as ingredients that show up in the Rare Curios creation. If you're fond of Alchemy, harvest everything you see. There should be freely available ingredients all over the worldspace.
+
+Similarly, look for hollowed stumps to harvest to build up a stock of amber.

@@ -20,7 +20,9 @@ Once you meet these requirements, then you should experience a small earthquake 
 
 ## "What level is recommended to run Saints and Seducers Extended Cut?"
 
-20 is required as noted above, though you may wish to aim for 30+. Most of the hostiles you'll encounter while running this mod are basic mobs, and you should do fine with those. But in the Shivering Isles, you'll run into larger monsters such as Hungers and Scalons, as well as Thoron himself as the final boss. Thoron is a powerful mage, and can do strong shock damage, so unless you're prepared for that fight, he may be a little challenging to take down if you're still in the 20's for level.
+20 is required as noted above, though you may wish to aim for 30+. Most of the hostiles you'll encounter while running this mod are basic mobs, and you should do fine with those over level 30. 
+
+But in the Shivering Isles, you'll run into larger monsters such as Hungers and Scalons, as well as Thoron himself as the final boss. Thoron is a powerful mage, and can do strong shock damage, so unless you're prepared for that fight, he may be a little challenging to take down if you're still in the 20's for level.
 
 ## "What followers are best to bring to Saints and Seducers Extended Cut?"
 
@@ -115,3 +117,5 @@ You may notice a dark brown area along Staada's back. Ouroboros confirms this is
 This mod utilizes a _lot_ of the ingredients normally available via the original Creation, as well as ingredients that show up in the Rare Curios creation. If you're fond of Alchemy, harvest everything you see. There should be freely available ingredients all over the worldspace.
 
 Similarly, look for hollowed stumps to harvest to build up a stock of amber.
+
+For the basic mobs you're likely to encounter (groups of Exiled), note that some of them do melee attacks, but others are mages and will often hit you with Destruction spells. Elemental resistances are therefore recommended. Enchant your gear appropriately, or come in with a stock of appropriate potions.

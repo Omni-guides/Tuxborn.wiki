@@ -12,9 +12,13 @@ The standard means of doing this from vanilla Skyrim still applies: get infected
 * Dark Ancestor
 * Laid to Rest
 
+If you acquire Krovaxis as a player home and you are not already a vampire, there's an NPC there who can infect you as well.
+
 ## "What do I need to do to become a vampire lord?"
 
 Standard vanilla Skyrim means apply here as well. You will need to gain vampire lord status from either Harkon or Serana in Dawnguard.
+
+Note: Krovaxis does _not_ include an option to let you become a vampire lord.
 
 ## "I'm trying to transform into a vampire lord, but the animation is broken!"
 

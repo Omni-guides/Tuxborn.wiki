@@ -108,6 +108,10 @@ There are a few, so take the time to explore the area. The playspace for the mod
 
 Tips: look for a shop with a corgi nearby in the Mania portion of the island, and an Argonian merchant in the swamp in Dementia.
 
+## "That corgi is frigging adorable and I REQUIRE HIM, can I get him as a pet? 😍"
+
+Not in Tuxborn's current load order. Players willing to Rule 11 their load order can however install [Merlin the Corgi](https://www.nexusmods.com/skyrimspecialedition/mods/56433), which should have a provided integration patch to allow you to recruit that corgi as a follower. Merlin's creator says this is the intended canonical way to acquire Merlin if you want him.
+
 ## "There are odd dark brown areas on Staada, is this a texture issue?"
 
 You may notice a dark brown area along Staada's back. Ouroboros confirms this is a feature, not a bug. Staada is wearing a leather corset under her armor. It just looks very odd in comparison with her general skin tone, as well as her Golden armor.

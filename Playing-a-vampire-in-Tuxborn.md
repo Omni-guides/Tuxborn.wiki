@@ -32,6 +32,10 @@ Not without taking advantages of glitches in the game to do this, or Rule 11'ing
 
 Players who don't mind doing a Rule 11 may be interested in [Growl and Sacrilege Hybrid](https://www.nexusmods.com/skyrimspecialedition/mods/45939), which is intended to solve this exact problem.
 
+## "Can I be a vampire and a lich at the same time in Tuxborn?"
+
+Again, not without taking advantage of glitches in the game to do this. We do not currently have a recommended route to follow to do this safely in the game without glitch manipulation, or using the console.
+
 ## "I'm trying to transform into a vampire lord, but the animation is broken!"
 
 This has been reported on the mod page as a possible issue outside the context of Tuxborn. We do not have a known fix for it at this time, but there is a reported workaround confirmed as functional.

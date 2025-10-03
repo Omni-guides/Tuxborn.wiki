@@ -102,6 +102,14 @@ No. But it maintains the spell you can acquire from the original Creation, which
 
 The mod does not appear to allow for this without console shenanigans. It _does_ appear, but it is not normally acquirable by the player. We'll update this page if we learn otherwise.
 
+## "Can I still get the Manic and Demented Elytra Nymphs as pets?"
+
+Unknown. We'll update here when this is confirmed one way or the other.
+
+## "Can I still get the scrolls and spell tomes to summon generic Golden Saints or Dark Seducers?"
+
+Again, unknown. Stand by for updates when we can confirm for sure.
+
 ## "What side quests are available in Saints and Seducers Extended Cut?"
 
 There are a few, so take the time to explore the area. The playspace for the mod isn't terribly large, so it should not take you too much time to find them all. Doing so is recommended, if you want to learn how to do Amber and Madness Smithing.

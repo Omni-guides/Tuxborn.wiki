@@ -20,3 +20,12 @@ Here are the known keybinds for various important mods in the Tuxborn load order
 | Community Shaders | End |
 | Immersive Equipment Displays | Backspace |
 | Open Animation Replacer | Shift + O |
+
+## "How can I use these keybinds on a Steam Deck?"
+
+Steam Deck players have one of two options here:
+
+1. Use these keybinds for any available back button
+2. Set up a radial menu, and assign these keybinds to options on that menu
+
+Anna has a guide to how to create a radial menu on a Steam Deck on the [[Additional player resources]] page.

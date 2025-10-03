@@ -18,6 +18,7 @@ This list is _not_ exhaustive. Additional overview pages will be added as Annath
 * [[Mod overview: Gravewind]]
 * [[Mod overview: Midwood Isle]]
 * [[Mod overview: Project AHO]]
+* [[Mod overview: Saints and Seducers Extended Cut]]
 * [[Mod overview: The Forgotten City]]
 * [[Mod overview: Tools of Kagrenac]]
 * [[Mod overview: Wheels of Lull]]

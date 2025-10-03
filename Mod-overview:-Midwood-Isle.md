@@ -52,9 +52,11 @@ He is not known to be competitive with any of our major custom followers, though
 
 ## "What other custom content is available in Midwood Isle?"
 
-You can learn two new Shouts, nine new spells, and a new enchantment. There are also a variety of books unique to the mod, including a new Black Book.
+You can learn two new Shouts, nine new spells, and a new enchantment. There are also a variety of books unique to the mod, which explore the lore behind Midwood's settling, and the Sonmer people. If you're interested in that backstory, take the time to read those books.
 
-There is also a spirit horse you can ride, but he is available only while you are within the realm of Lastendell, and cannot generally be used in game.
+There is a brand new Black Book, which is part of one of the quests you'll run when you reach the realm of Lastendell.
+
+There is also a spirit horse you can ride, but he is available only while you are within Lastendell, and cannot generally be used in game.
 
 ## "What side quests are available in Midwood Isle?"
 

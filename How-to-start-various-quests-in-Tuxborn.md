@@ -111,18 +111,7 @@ Go do that, and you'll kick off Midwood's main quest.
 
 ## The Unquiet Dead (Goldenhills Plantation)
 
-The Goldenhills Plantation farm, which is part of the AE, is modified in Tuxborn. Normally you show up on this farm and find it haunted, and you have to find out what happened to it.
-
-We're running a mod called CC Farming, which makes some significant changes to that plot. Initially, you will find the family _alive_. Be aware that you can sell crops to the husband if you want, and the wife is actually an Alchemy trainer! So if either of these is useful to you, choose wisely as to when you want to launch the plot.
-
-Kicking off the plot requires:
-
-1. You have to be at least level 15, although this is customizable if you want.
-2. Speak to the innkeeper in either Rorikstead or Whiterun, and ask them if if there any problems around town that need handling. This will then give you the pointer to proceed to the farm, and you'll find the family dead as per the vanilla start of the plot.
-
-Be aware also that the end of the plot is tweaked a bit, you will have different requirements to track down the remains of the son. Expect to be pointed at Rannveig's Fast, rather than just finding the skeleton at the well.
-
-Lastly, to take control of the farm, you have to buy the land from Proventus in Dragonsreach. 
+See the [[Goldenhills Plantation]] page for further details on this. We're running CC Farming, which heavily impacts that plot.
 
 ## Undeath
 

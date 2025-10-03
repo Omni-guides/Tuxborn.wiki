@@ -28,6 +28,12 @@ Once the UI for Community Shaders is loaded, then you can use the Steam Deck's b
 
 This will let you work with the UI as you need to.
 
+## "How can I use the UI for Community Shaders on other handhelds?"
+
+Players on other handheld types besides Steam Deck will basically need to follow the same ideas described above: how to map controls on your device, and how to handle mouse functionality.
+
+ROG Ally players should doublecheck your device's capabilities on the [ROG Ally FAQ](https://rog.asus.com/us/support/faq/1050046/) page.
+
 ## "Can I use a Bluetooth keyboard for Community Shaders on my handheld?"
 
 If you happen to have a Bluetooth keyboard available, absolutely. Just be sure to doublecheck your keyboard in case it does not have a physical End key. It may require you to do a key combo to simulate that, such as Fn + Right Arrow.

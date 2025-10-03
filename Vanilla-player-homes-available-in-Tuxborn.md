@@ -81,17 +81,7 @@ While a bunch of the AE homes have display spaces for a lot of Skyrim's artifact
 
 ### Goldenhills Plantation
 
-Goldenhills gets its own section because Tuxborn's load order alters it significantly, courtesy of the CC Farming mod.
-
-Even if you don't use this farm as a home base, it's _very_ useful to acquire just as an income generator. Once you build it out, it includes all crafting stations, a stone quarry, and a clay deposit. So it could be an excellent secondary home base, and it's a good place to go if you need materials to build out the Legacy of the Dragonborn guildhall and outposts. It's even a short run or ride away from the location of one of the outposts!
-
-In terms of CC Farming's changes, an important first note here is that the husband and wife will still be _alive_ when you first visit the location! In order to trigger the plot, you have to be at least level 15, and ask an innkeeper in either Rorikstead or Whiterun if they have any problems that need handling. Given you can buy crops from Urval, and his wife Jonquil can sell you alchemy stuff _and_ train you in Alchemy up to level 50, you may want to choose wisely as to when to kick off that plot.
-
-In addition to changing the starting requirements, CC Farming also rearranges the tail end of the plot, the parts involving finding what's left of the kid. You still need to go to the well as per the vanilla version of the plot, but you will _not_ find his remains or his toy sword there. Instead you'll find an additional journal that will point you to Rannveig's Fast. The good part of this is, it gives you an actual in character excuse to go there. 
-
-When the plot concludes, you then must buy the farm from Proventus in Dragonsreach.
-
-CC Farming rearranges the buildout of Goldenhills as well, adding upgrades you can make to the available planting space, as well as bumping up the number of farmhands you can hire. Of note is that if you hire beggars to work for you here, you can also give them extra gold to buy themselves actual clothes to wear, instead of rags. And you can hire guards to watch over the place.
+See [[Goldenhills Plantation]] for further details on this home, as it is heavily modified in our load order and has its own full wiki page here.
 
 ### Hendraheim
 

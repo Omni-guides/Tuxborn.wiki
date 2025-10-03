@@ -1,0 +1,22 @@
+Some of the mods in Tuxborn's load order have custom UI you'll need to launch separately from the main game UI if you want to adjust settings in them. These mods are ones with complex enough settings that they can't easily be handled with an MCM or INI files.
+
+Examples include:
+
+* Community Shaders
+* Immersive Equipment Displays
+* Open Animation Replacer
+
+This page discusses how players on handheld devices can make use of the UI for these mods. In general, handheld players will need to be aware of two things:
+
+* The proper hotkey expected to launch these mods, so you can bind that hotkey to a button or radial menu on your handheld
+* How to use your handheld's functionality to bring up a mouse pointer, and how to emulate mouse clicks
+
+## "What keybinds will bring up UI for these mods?"
+
+Here are the known keybinds for various important mods in the Tuxborn load order:
+
+| Mod | Keybind |
+| --- | --- |
+| Community Shaders | End |
+| Immersive Equipment Displays | Backspace |
+| Open Animation Replacer | Shift + O |

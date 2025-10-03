@@ -26,6 +26,12 @@ Standard vanilla Skyrim means apply here as well. You will need to gain vampire 
 
 Note: Krovaxis does _not_ include an option to let you become a vampire lord.
 
+## "Can I be a vampire and a werewolf at the same time in Tuxborn?"
+
+Not without taking advantages of glitches in the game to do this, or Rule 11'ing your install.
+
+Players who don't mind doing a Rule 11 may be interested in [Growl and Sacrilege Hybrid](https://www.nexusmods.com/skyrimspecialedition/mods/45939), which is intended to solve this exact problem.
+
 ## "I'm trying to transform into a vampire lord, but the animation is broken!"
 
 This has been reported on the mod page as a possible issue outside the context of Tuxborn. We do not have a known fix for it at this time, but there is a reported workaround confirmed as functional.

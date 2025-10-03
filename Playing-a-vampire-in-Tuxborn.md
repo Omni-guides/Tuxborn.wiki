@@ -6,11 +6,17 @@ We are running [Sacrilege](https://www.nexusmods.com/skyrimspecialedition/mods/4
 
 ## "What do I need to do to become a vampire in Tuxborn?"
 
-The standard means of doing this from vanilla Skyrim still applies: get infected with Sanguinare Vampiris by any vampire. Quests to pursue that will put you up against groups of vampires will include:
+The standard means of doing this from vanilla Skyrim still applies: get infected with Sanguinare Vampiris by any vampire. 
+
+### Vanilla vampire quests
+
+Some base game quests to pursue that will put you up against groups of vampires include:
 
 * A Daedra's Best Friend
 * Dark Ancestor
 * Laid to Rest
+
+### Mod methods
 
 If you acquire Krovaxis as a player home and you are not already a vampire, there's an NPC there who can infect you as well.
 

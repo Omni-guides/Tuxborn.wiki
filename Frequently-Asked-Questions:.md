@@ -21,7 +21,7 @@ Here are the known keybinds for various important mods in the Tuxborn load order
 | Immersive Equipment Displays | Backspace |
 | Open Animation Replacer | Shift + O |
 
-## "How can I use these keybinds on a Steam Deck?"
+## "How can I use these mods on a Steam Deck?"
 
 Steam Deck players have one of two options here:
 
@@ -29,3 +29,11 @@ Steam Deck players have one of two options here:
 2. Set up a radial menu, and assign these keybinds to options on that menu
 
 Anna has a guide to how to create a radial menu on a Steam Deck on the [[Additional player resources]] page.
+
+Note also that OAR wants you to use Shift + O, _not_ just the O key. On Steam Deck, this requires you to set Shift as the primary keybind. Then use the O key as a sub-command. This will allow sending both keys whenever you hit the mapped button on your Deck, or when you hit the mapped menu option, whichever you decide to set up.
+
+Once the UI for the mod you want to look at it loaded, then you can use the Steam Deck's built-in functionality to activate a mouse pointer:
+
+1. Hold down the STEAM button on the left side of your device
+2. Roll your thumb over your right trackpad to spawn a pointer
+3. Use your right trigger for mouse clicks

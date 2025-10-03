@@ -37,3 +37,5 @@ Once the UI for the mod you want to look at is loaded, then you can use the Stea
 1. Hold down the STEAM button on the left side of your device
 2. Roll your thumb over your right trackpad to spawn a pointer
 3. Use your right trigger for mouse clicks
+
+This will let you work with the UI as you need to.

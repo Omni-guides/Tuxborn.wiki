@@ -34,6 +34,8 @@ This will let you work with the UI as you need to.
 
 Players on other handheld types besides Steam Deck will basically need to follow the same ideas described above: how to map controls on your device, and how to handle mouse functionality.
 
+Any handheld that uses SteamOS, or otherwise has access to Steam via Windows or Linux, should be able to use the same UI as Steam Deck players to map keybinds for buttons.
+
 ROG Ally players should doublecheck your device's capabilities on the [ROG Ally FAQ](https://rog.asus.com/us/support/faq/1050046/) page.
 
 ## "Can I use a Bluetooth keyboard for Community Shaders on my handheld?"

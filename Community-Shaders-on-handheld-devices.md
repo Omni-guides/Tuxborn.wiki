@@ -1,6 +1,6 @@
 Community Shaders has a complex UI that can't be easily handled via an MCM or an INI file. This page discusses how players on handheld devices can get at the CS UI.
 
-Handheld players will want to note two things
+Handheld players will want to note two things:
 
 1. The proper hotkey expected to launch Community Shaders, so you can bind that hotkey to a button or radial menu on your handheld
 2. How to use your handheld's functionality to bring up a mouse pointer, and how to emulate mouse clicks

@@ -15,8 +15,10 @@ If for some reason you'd like to set it to some other key, you can do so in the 
 
 Steam Deck players have one of two options here:
 
-1. Use these keybinds for any available back button
-2. Set up a radial menu, and assign these keybinds to options on that menu
+1. Bind the End key to any available back button
+2. Set up a radial menu, and assign the End key to options on that menu
+
+When you are setting up a keybind, either for one of your back buttons _or_ for a radial menu, note that in the UI for doing so, you will need to go to the Numpad section to get to the End key. It does not appear in the main Keyboard section.
 
 Anna has a guide to how to create a radial menu on a Steam Deck on the [[Additional player resources]] page.
 

@@ -4,13 +4,25 @@ This page is an overview of information relevant to being a vampire in Tuxborn.
 
 We are running [Sacrilege](https://www.nexusmods.com/skyrimspecialedition/mods/42408) from Enairim. Refer to that mod page for details on how it overhauls vampire play in the game.
 
+## "What do I need to do to become a vampire in Tuxborn?"
+
+The standard means of doing this from vanilla Skyrim still applies: get infected with Sanguinare Vampiris by any vampire. Quests to pursue that will put you up against groups of vampires will include:
+
+* A Daedra's Best Friend
+* Dark Ancestor
+* Laid to Rest
+
+## "What do I need to do to become a vampire lord?"
+
+Standard vanilla Skyrim means apply here as well. You will need to gain vampire lord status from either Harkon or Serana in Dawnguard.
+
 ## "I'm trying to transform into a vampire lord, but the animation is broken!"
 
 This has been reported on the mod page as a possible issue outside the context of Tuxborn. We do not have a known fix for it at this time, but there is a reported workaround confirmed as functional.
 
 Try feeding on any available vampire cattle NPC. This should return your transformation animation to normal.
 
-## "I cannot wield the Raze or Conjure Gargoyle spells when I'm in flight mod as a vampire lord!"
+## "I cannot wield the Raze or Conjure Gargoyle spells when I'm in flight mode as a vampire lord!"
 
 The workaround for feeding on any available vampire cattle NPC should work to solve this problem as well. This has been confirmed to work in Tuxborn.
 

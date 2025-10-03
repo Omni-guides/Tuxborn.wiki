@@ -115,7 +115,7 @@ Not in Tuxborn's current load order. Players willing to Rule 11 their load order
 ## "The shopkeeper at the Near Corgi Shop is who I think it is, isn't he?"
 
 <details>
-<summary><i>This is a spoiler, but a very tiny one, since it **is** rather obvious...</i></summary>
+<summary><i>This is a spoiler, but a very tiny one, since it</i> <b>is</b> <i>rather obvious...</i></summary>
 <br>
 
 Yes. Yes he is. You didn't think a mod set in the Shivering Isles wasn't going to have him show up somewhere, did you? 😁

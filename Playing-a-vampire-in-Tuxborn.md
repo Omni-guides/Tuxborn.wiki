@@ -26,6 +26,12 @@ Standard vanilla Skyrim means apply here as well. You will need to gain vampire 
 
 Note: Krovaxis does _not_ include an option to let you become a vampire lord.
 
+## "If I'm a vampire, can I play Dawnguard on the site of the Dawnguard?"
+
+Nothing in our load order is known to change how vanilla Skyrim handles this. So base game behavior still applies here. Durak will absolutely not notice if you're a vampire when he makes the Dawnguard recruitment speech to you, and you can also make the initial contact with Isran.
+
+Once you're past that point, however, Dawnguard members will not deal with you at all until you are cured. You may be directed to Falion in Morthal to deal with this, or, you could consider contracting lycanthropy to get rid of your vampirism. (Because apparently the Dawnguard does _not_ care about werewolves.)
+
 ## "Can I be a vampire and a werewolf at the same time in Tuxborn?"
 
 Not without taking advantages of glitches in the game to do this, or Rule 11'ing your install.

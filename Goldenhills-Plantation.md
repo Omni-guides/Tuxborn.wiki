@@ -55,3 +55,7 @@ We recommend doublechecking the Personal Steward page linked just above, and see
 In addition to the base game characters, Interesting NPCs characters who can be followers should in theory _also_ be able to serve as stewards. You may not wish to do this with the so-called "super" followers available from that mod, but the regular-tier followers are a possible consideration. We can confirm at the very least that this works with Gorr, from that mod.
 
 [This page on Interesting NPCs followers](https://3dnpc.com/wiki/interesting-npcs/followers/) should give you an idea of potential stewards to consider.
+
+## "What other recommendations are there for running Goldenhills Plantation?"
+
+If you choose to run the Pets of Skyrim content from the AE, the farm is a good potential place to send assorted pets to hang out for when you don't want them with you. The Pets of Skyrim code allows you to tell the pets where their homes should be.

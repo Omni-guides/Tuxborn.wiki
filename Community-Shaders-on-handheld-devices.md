@@ -27,3 +27,7 @@ Once the UI for Community Shaders is loaded, then you can use the Steam Deck's b
 3. Use your right trigger for mouse clicks
 
 This will let you work with the UI as you need to.
+
+## "Can I use a Bluetooth keyboard for Community Shaders on my handheld?"
+
+If you happen to have a Bluetooth keyboard available, absolutely. Just be sure to doublecheck your keyboard in case it does not have a physical End key. It may require you to do a key combo to simulate that, such as Fn + Right Arrow.

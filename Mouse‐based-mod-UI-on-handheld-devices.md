@@ -2,14 +2,14 @@ Some of the mods in Tuxborn's load order have custom UI you'll need to launch se
 
 Examples include:
 
-* Community Shaders
-* Immersive Equipment Displays
-* Open Animation Replacer
+1. Community Shaders
+2. Immersive Equipment Displays
+3. Open Animation Replacer
 
 This page discusses how players on handheld devices can make use of the UI for these mods. In general, handheld players will need to be aware of two things:
 
-* The proper hotkey expected to launch these mods, so you can bind that hotkey to a button or radial menu on your handheld
-* How to use your handheld's functionality to bring up a mouse pointer, and how to emulate mouse clicks
+1. The proper hotkey expected to launch these mods, so you can bind that hotkey to a button or radial menu on your handheld
+2. How to use your handheld's functionality to bring up a mouse pointer, and how to emulate mouse clicks
 
 ## "What keybinds will bring up UI for these mods?"
 
@@ -32,7 +32,7 @@ Anna has a guide to how to create a radial menu on a Steam Deck on the [[Additio
 
 Note also that OAR wants you to use Shift + O, _not_ just the O key. On Steam Deck, this requires you to set Shift as the primary keybind. Then use the O key as a sub-command. This will allow sending both keys whenever you hit the mapped button on your Deck, or when you hit the mapped menu option, whichever you decide to set up.
 
-Once the UI for the mod you want to look at it loaded, then you can use the Steam Deck's built-in functionality to activate a mouse pointer:
+Once the UI for the mod you want to look at is loaded, then you can use the Steam Deck's built-in functionality to activate a mouse pointer:
 
 1. Hold down the STEAM button on the left side of your device
 2. Roll your thumb over your right trackpad to spawn a pointer

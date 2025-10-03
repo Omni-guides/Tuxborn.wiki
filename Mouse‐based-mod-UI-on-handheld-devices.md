@@ -21,7 +21,7 @@ Here are the known keybinds for various important mods in the Tuxborn load order
 | Immersive Equipment Displays | Backspace |
 | Open Animation Replacer | Shift + O |
 
-## "How can I use these mods on a Steam Deck?"
+## "How can I use the UI for these mods on a Steam Deck?"
 
 Steam Deck players have one of two options here:
 

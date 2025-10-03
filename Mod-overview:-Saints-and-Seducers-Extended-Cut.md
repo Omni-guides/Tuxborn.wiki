@@ -112,6 +112,15 @@ Tips: look for a shop with a corgi nearby in the Mania portion of the island, an
 
 Not in Tuxborn's current load order. Players willing to Rule 11 their load order can however install [Merlin the Corgi](https://www.nexusmods.com/skyrimspecialedition/mods/56433), which should have a provided integration patch to allow you to recruit that corgi as a follower. Merlin's creator says this is the intended canonical way to acquire Merlin if you want him.
 
+## "The shopkeeper at the Near Corgi Shop _is_ who I think it is, isn't he?"
+
+<details>
+<summary><i>This is a spoiler, but a very tiny one, since it _is_ rather obvious...</i></summary>
+<br>
+
+Yes. Yes he is. You didn't think a mod set in the Shivering Isles wasn't going to have him show up somewhere, did you? 😁
+</details>:
+
 ## "There are odd dark brown areas on Staada, is this a texture issue?"
 
 You may notice a dark brown area along Staada's back. Ouroboros confirms this is a feature, not a bug. Staada is wearing a leather corset under her armor. It just looks very odd in comparison with her general skin tone, as well as her Golden armor.

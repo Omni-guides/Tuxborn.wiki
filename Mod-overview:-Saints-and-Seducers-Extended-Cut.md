@@ -119,7 +119,7 @@ Not in Tuxborn's current load order. Players willing to Rule 11 their load order
 <br>
 
 Yes. Yes he is. You didn't think a mod set in the Shivering Isles wasn't going to have him show up somewhere, did you? 😁
-</details>:
+</details>
 
 ## "There are odd dark brown areas on Staada, is this a texture issue?"
 

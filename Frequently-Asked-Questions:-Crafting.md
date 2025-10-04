@@ -4,7 +4,7 @@ You can't. These are removed by the Simonrim mods we're running.
 
 ## "Carved Brink has powders that are named like they're supposed to fortify crafting, but they don't, why is that?"
 
-Carved Brink's powders did have their abilities changed by the Simonrim mods, but their names were _not_ changed, since that would involve a more direct patch. So just note that any powders from Carved Brink, even if their names suggest otherwise, will not be able to fortify your crafting skills either.
+Carved Brink's powders did have their abilities changed by the Simonrim mods, because their various abilities are vanilla, so they were indirectly impacted. But their names were _not_ changed, since that would involve a more direct patch. So just note that any powders from Carved Brink, even if their names suggest otherwise, will not be able to fortify your crafting skills either.
 
 ## "Does this mean I can't improve my gear up to Legendary?"
 

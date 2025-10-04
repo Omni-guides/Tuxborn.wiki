@@ -12,12 +12,12 @@ The following are known means you can still use to fortify your crafting skills.
 
 ### Vanilla means
 
-* The Forgemaster's Fingers, which in many circumstances you'll need to retrieve in order to become Blood-Kin to the Orcs, and which will still work to fortify your Smithing
+None of the known vanilla means for boosting your crafting skills are known to work in our load order. This is due to changes from the Simonrim mods, primarily Artificer.
 
 ### Legacy of the Dragonborn means
 
 * The Deck of Builders in Legacy of the Dragonborn, which will give you +10 to Smithing, Alchemy, and Enchanting.
-* The dragon priest mask [Vahlok](https://legacy-of-the-dragonborn.fandom.com/wiki/Vahlok) still works to buff your enchanting. As per the LOTD wiki, it buffs it by 20%.
+* The dragon priest mask [Vahlok](https://legacy-of-the-dragonborn.fandom.com/wiki/Vahlok) still works to buff your enchanting. As per the LOTD wiki, it buffs it by 20%. Vahlok is _not_ a vanilla dragon priest mask, it's added in by LOTD, so it's not covered by the changes from Artificer.
 
 Additionally, there's an extra means available via Legacy of the Dragonborn, but this is a spoiler, so:
 

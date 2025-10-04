@@ -40,7 +40,7 @@ Pretty useful! Even if you don't use it as your primary home base, it's _very_ u
 
 ## "What kind of crops can I plant at Goldenhills?"
 
-This is entirely up to you. If you are interested in Alchemy, you may consider dedicating one or more of the planting fields to Alchemy ingredients.
+This is entirely up to you. If you are interested in Alchemy, you may consider dedicating one or more of the planting fields to Alchemy ingredients. Most Alchemy ingredients can be planted there, with a few exceptions (Nirnroot, Crimson Nirnroot). Basically anything you cna plant in a base game planting spot can be planted here.
 
 But if you're also playing Survival Mode, you may wish to dedicate all of the fields to food crops. We recommend a good assortment of all major types of crops in Skyrim, just to make sure you have all necessary ingredients to create useful food items with the recipes in Gourmet.
 

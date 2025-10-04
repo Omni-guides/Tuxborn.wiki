@@ -14,19 +14,17 @@ It does not mean that. You should still be able to reasonably improve all your g
 
 The following are known means you can still use to fortify your crafting skills.
 
-### Vanilla means
+None of the known vanilla means for boosting your crafting skills are known to work in our load order. This is due to changes from the Simonrim mods Thaumaturgy (which impacts Enchanting), Apothecary (which impacts Alchemy), Adamant (which impacts perks), and Artificer (which impacts unique artifacts).
 
-None of the known vanilla means for boosting your crafting skills are known to work in our load order. This is due to changes from the Simonrim mods, primarily Artificer.
+However, a few means exist via Legacy of the Dragonborn that you can still use, as they are not impacted by the Simonrim mods. These include:
 
-### Legacy of the Dragonborn means
-
-* The Deck of Builders in Legacy of the Dragonborn, which will give you +10 to Smithing, Alchemy, and Enchanting.
+* The Deck of Builders, which will give you +10 to Smithing, Alchemy, and Enchanting. This is not a huge buff, but it may be enough to bump you up another tier in ability, if you're borderline. And it may even get you a second level of Legendary-level improvement on your gear.
 * The dragon priest mask [Vahlok](https://legacy-of-the-dragonborn.fandom.com/wiki/Vahlok) still works to buff your enchanting. As per the LOTD wiki, it buffs it by 20%. Vahlok is _not_ a vanilla dragon priest mask, it's added in by LOTD, so it's not covered by the changes from Artificer.
 
-Additionally, there's an extra means available via Legacy of the Dragonborn, but this is a spoiler, so:
+Last but not least, finishing the quest Shattered Legacy will get you a full get of gear with significant buffs to your enchanting:
 
 <details>
-<summary><i>A tasty way to get enchantment buffs at the tail end of a Legacy of the Dragonborn quest...</i></summary>
+<summary><i>Details on the Visage of the Dragonborn gear and how it buffs your Enchanting...</i></summary>
 <br>
 
 <p>If you finish the quest Shattered Legacy, you will get access to a set of gear called Visage of the Dragonborn. And if you have every single piece of this gear equipped, including the Sword of Ancient Tongues which Auryen will give you when you have 550 displays in your museum, you will get the following very tasty bonuses to enchanting:</p>

@@ -121,7 +121,7 @@ LOTD's wiki says that you need to recruit all five members of the guild, but in 
 
 The map will give you quest markers for all 16 tools covered by the quest, and a few of them in particular are highly recommended:
 
-* Rains' Shelter - portable mini-home you can use as a tent, and which also hooks into the Safehouse storage. See above for more on Rains' Shelter
+* Rains' Shelter - portable mini-home you can use as a tent, and which also hooks into the Safehouse storage. See [[Player homes in Legacy of the Dragonborn]] for more on Rains' Shelter
 * Deano's Bag - green backpack which gives you +200 to carry weight, very useful if you're a loot goblin
 * Picky's Beacon and Picky's Resonator - these two items will allow you to actually remote control the Dev Aveza and bring it to you, but you have to go to Solstheim to get both of them
 

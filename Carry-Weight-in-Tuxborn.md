@@ -79,4 +79,4 @@ While horses are a base game/AE thing, horse functionality is expanded a bit via
 
 You can use this mod's hotkey, H, to do several things with a horse, including accessing its saddlebag so that you can give it things to carry for you.
 
-See [[Horses and other mounts in Tuxborn]] for more info.
+See [[Frequently Asked Questions: Horses and other mounts]] for more info.

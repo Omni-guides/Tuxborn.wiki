@@ -62,6 +62,8 @@ This is the Simonrim mod we're running that impacts a lot of the artifacts in th
 
 There are two items you can buy from the vendor at the Roadside Ruins that include Carry Weight buffs as part of their enchantments: Hircine's Helmet and the Mask of Hircine. You can buy these items as soon as the vendor spawns, you do _not_ have to start Glenmoril. But he won't spawn until you're level 30.
 
+These items can be disenchanted! So if you don't want to wear those specific items, you can still learn their enchantments and apply them to any other items that will take them. Each one includes a Carry Weight bump as part of its enchantment, along with boosting your Magicka, Stamina, and Health regeneration. So they're very valuable enchantments to put onto any items that can take them.
+
 See the [[Mod overview: Glenmoril]] page for more information. Look in the Light Armor section specifically.
 
 ### Hand to Hand - An Adamant Addon

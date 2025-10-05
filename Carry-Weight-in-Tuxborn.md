@@ -7,8 +7,7 @@ The following methods from the Skyrim base game will still work in our load orde
 * Fortify Carry Weight potions, including potions you buy, and potions you craft
 * Generic enchanted items with a Fortify Carry Weight enchantment
 * Riding any horse will let you bypass Carry Weight limits as long as you're riding
-
-Check the UESP [Fortify Carry Weight](https://en.uesp.net/wiki/Skyrim:Fortify_Carry_Weight) page for more info.
+* Asking your follower(s) to carry things for you
 
 ### Base game methods impacted by other mods
 
@@ -21,6 +20,8 @@ The Steed Stone no longer provides a Carry Weight bonus, as the Standing Stones 
 ## Anniversary Edition methods
 
 The AE content includes [craftable backpacks](https://en.uesp.net/wiki/Skyrim:Adventurer%27s_Backpack_Items), all of which will give you a +75 boost to Carry Weight. Some of them will give additional buffs as well, so they are good to consider for early Carry Weight booting, especially if any of the additional buffs work well with the build you want for your character.
+
+The pets you can acquire as part of running Pets of Skyrim can all carry small amounts of things, if you equip them with a backpack. See [Pets of Skyrim](https://en.uesp.net/wiki/Skyrim:Pets_of_Skyrim) on the UESP for more info.
 
 ## Legacy of the Dragonborn methods
 
@@ -73,7 +74,7 @@ This armor set is craftable early in the game at any forge, and the items you ca
 
 We recommend making one of these as the superior option over the AE backpacks, unless one of the additional buffs on an AE backpack appeals to you more for your character.
 
-## Simplest Horses
+### Simplest Horses
 
 While horses are a base game/AE thing, horse functionality is expanded a bit via the horse mod we're running, Simplest Horses.
 

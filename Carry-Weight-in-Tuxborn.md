@@ -68,6 +68,12 @@ This mod merges the Pickpocket and Lockpicking skill trees into a single Securit
 
 Deep Pockets has two tiers you can drop perk points on. Tier 1 gets you +50 to Carry Weight. Tier 2 is +100.
 
+### Mannaz
+
+The Mannaz mod changes racial buffs around for all characters, and for Nords in particular, it adds extra passives all Nords can get off of the various Standing Stones on Solstheim. One of the passives it offers is +100 to Carry Weight.
+
+This is therefore probably not feasible in the early parts of a playthrough, for the vast majority of players. Playing a Nord and taking the Left for Dead Alternate Start option _might_ spawn you on Solstheim. But this is not guaranteed. So Nords will basically have to hold off getting this passive until you run the Dragonborn DLC.
+
 ### Seasoned Traveller Armor
 
 This armor set is craftable early in the game at any forge, and the items you can make from it include backpacks that give you +100 to Carry Weight. This makes them a very good option for an early boost to your Carry Weight. Plus, they can come in a few different colors.

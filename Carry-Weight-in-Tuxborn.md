@@ -91,3 +91,16 @@ While horses are a base game/AE thing, horse functionality is expanded a bit via
 You can use this mod's hotkey, H, to do several things with a horse, including accessing its saddlebag so that you can give it things to carry for you. If you do this, just remember your horse has the items! It's very easy to lose track of things if you give them to your horse and then forget you did so later.
 
 See [[Frequently Asked Questions: Horses and other mounts]] for more info.
+
+### Various mods that add cloaks
+
+While cloaks are not broadly available in our load order, we are running a few mods that include them, so with a little bit of effort you can easily get one. This is relevant to Carry Weight because cloaks _can_ be enchanted, and they can take Fortify Carry Weight enchantments.
+
+Some ways you can get a cloak include:
+
+* From any dead guard, as many hold guards will be wearing cloaks from the Sons of Skyrim mod
+    * Guaranteed dead guards can be found at Shor's Watchtower, and they are likely to be wearing Rift cloaks
+    * Guards will also be likely to die during any dragon attack on a city or town
+* Beyond Reach includes two craftable types of cloak that you can make at any tanning rack:
+    * A basic brown Guard Cloak
+    * A green cloak called Madoc's Mantle

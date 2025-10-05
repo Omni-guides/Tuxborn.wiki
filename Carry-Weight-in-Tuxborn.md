@@ -84,6 +84,6 @@ We recommend making one of these as the superior option over the AE backpacks, u
 
 While horses are a base game/AE thing, horse functionality is expanded a bit via the horse mod we're running, Simplest Horses.
 
-You can use this mod's hotkey, H, to do several things with a horse, including accessing its saddlebag so that you can give it things to carry for you.
+You can use this mod's hotkey, H, to do several things with a horse, including accessing its saddlebag so that you can give it things to carry for you. If you do this, just remember your horse has the items! It's very easy to lose track of things if you give them to your horse and then forget you did so later.
 
 See [[Frequently Asked Questions: Horses and other mounts]] for more info.

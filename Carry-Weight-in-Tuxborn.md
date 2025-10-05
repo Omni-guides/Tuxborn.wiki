@@ -5,11 +5,13 @@ This page is an overview of ways to raise your Carry Weight limit in Tuxborn, wi
 The following methods from the Skyrim base game will still work in our load order:
 
 * Fortify Carry Weight potions, including potions you buy, and potions you craft
-* Items with a Fortify Carry Weight enchantment
+* Generic enchanted items with a Fortify Carry Weight enchantment
 
 Check the UESP [Fortify Carry Weight](https://en.uesp.net/wiki/Skyrim:Fortify_Carry_Weight) page for more info.
 
-Tip: one of the early random world encounters you can have in Skyrim is the one with the three revelers drinking mead. If you give the leader of that group an extra bottle of Honningbrew Mead, he'll give you his Charmed Necklace as a gift, and that's a +25 boost to Carry Weight. So it's a good idea to carry an extra bottle of Honningbrew Mead with you, in case you have that encounter. (And even if you don't have that encounter until you don't actually need the necklace for Carry Weight purposes, it's also a displayable artifact in the LOTD museum!)
+Several unique items from the Skyrim base game with Carry Weight enchantments are impacted by the mod Artificer. See below for more on that.
+
+The Extra Pockets perk from the Pickpocket skill tree has been impacted by the Adamant Hand to Hand addon. Again, see below.
 
 ## Anniversary Edition methods
 
@@ -17,11 +19,52 @@ The AE content includes [craftable backpacks](https://en.uesp.net/wiki/Skyrim:Ad
 
 ## Legacy of the Dragonborn methods
 
-There are three significant things LOTD contributes to our load order, which will greatly alleviate Carry Weight problems:
+There are four significant things LOTD contributes to our load order, which will greatly alleviate Carry Weight problems:
 
-1. The Stash Supplies spell, which can be toggled on via the main LOTD Settings MCM as soon as you start your game, even if you haven't started LOTD yet
-2. Deano's Bottomless Pack, available via the Tools of the Trade quest (or just by finding it in the world if you know where to look)
-3. The Ease Burden passive which will activate in all spaces controlled by Legacy of the Dragonborn
+1. The Stash Supplies spell, which can be toggled on via the main LOTD Settings MCM as soon as you start your game, even if you haven't started LOTD yet.
+2. Deano's Bottomless Pack, available via the Tools of the Trade quest (or just by finding it in the world if you know where to look). It gives you +200 to Carry Weight.
+3. The Ease Burden passive which will activate in all spaces controlled by Legacy of the Dragonborn. This is only useful inside LOTD-controlled spaces, but it makes it much, much easier to carry crazy large amounts of items around the LOTD museum.
+4. Rains' Shelter, like Deano's Bottomless Pack, is a Tools of the Trade item. It does not impact your Carry Weight directly. But like the Stash Supplies spell, it will give you direct access to Safehouse storage. So it can help bypass the whole question of Carry Weight nicely.
 
-The [[Legacy of the Dragonborn]] section of the wiki will cover all of these things.
+See [[Quests available in Legacy of the Dragonborn]] and [[Player homes available in Legacy of the Dragonborn]] for more information.
+
+## Methods from other mods
+
+### Apocalypse
+
+The Apocalypse mod includes an Expert-level Alteration spell called Deep Storage, which will give you access to an infinite underground storage space. You will need a high enough level of Alteration to be able to cast it, though.
+
+There are three possible ways to find this spell:
+
+1. Buy it from Tolfdir at the College of Winterhold when your Alteration is high enough
+2. Run Project AHO and get access to the two Typewriter machines included in that mod, which could let you craft a copy of the spellbook for yourself if you have an Sealed Alteration spell cube, and a filled Grand Soul Gem
+3. It may occasionally show up in the world as random loot
+
+### Artificer
+
+This is the Simonrim mod we're running that impacts a lot of the artifacts in the game. For purposes of Carry Weight, the relevant changes it makes are as follows:
+
+1. The dragon priest mask Volsung no longer has a Carry Weight bonus
+2. Saint Jiub's Locket _does_ still have a Carry Weight bonus, and it is in fact increased, from +50 to +100
+3. Thieves Guild armor pieces all have their Carry Weight buffs bumped, including your original armor, the improved version if you ask Tonilia to improve that piece specifically, and the final armor you'll get as Guildmaster
+4. The Charmed Necklace you can get from the mead revelers random encounter, if you give the leader an extra bottle of Honningbrew Mead, has been bumped from +25 to +50
+5. The Black Book Filament and Filigree on Solstheim will now give you +50 to Carry Weight if you choose the power Secret of Strength
+
+### Glenmoril
+
+There are two items you can buy from the vendor at the Roadside Ruins that include Carry Weight buffs as part of their enchantments: Hircine's Helmet and the Mask of Hircine. You can buy these items as soon as the vendor spawns, you do _not_ have to start Glenmoril. But he won't be available until level 30.
+
+See the [[Mod overview: Glenmoril]] page for more information. Look in the Light Armor section specifically.
+
+### Hand to Hand - An Adamant Addon
+
+This mod merges the Pickpocket and Lockpicking skill trees into a single Security skill tree. As part of that change, the Extra Pockets perk in Pickpocket from the base game has been replaced with the Deep Pockets perk in Security.
+
+Deep Pockets has two tiers you can drop perk points on. Tier 1 gets you +50 to Carry Weight. Tier 2 is +100.
+
+### Seasoned Traveller Armor
+
+This armor set is craftable early in the game at any forge, and the items you can make from it include backpacks that give you +100 to Carry Weight. This makes them a very good option for an early boost to your Carry Weight. Plus, they can come in a few different colors.
+
+We recommend making one of these as the superior option over the AE backpacks, unless one of the additional buffs on an AE backpack appeals to you more for your character.
 

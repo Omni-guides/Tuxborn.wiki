@@ -6,12 +6,17 @@ The following methods from the Skyrim base game will still work in our load orde
 
 * Fortify Carry Weight potions, including potions you buy, and potions you craft
 * Generic enchanted items with a Fortify Carry Weight enchantment
+* Riding any horse will let you bypass Carry Weight limits as long as you're riding
 
 Check the UESP [Fortify Carry Weight](https://en.uesp.net/wiki/Skyrim:Fortify_Carry_Weight) page for more info.
+
+### Base game methods impacted by other mods
 
 Several unique items from the Skyrim base game with Carry Weight enchantments are impacted by the mod Artificer. See below for more on that.
 
 The Extra Pockets perk from the Pickpocket skill tree has been impacted by the Adamant Hand to Hand addon. Again, see below.
+
+The Steed Stone no longer provides a Carry Weight bonus, as the Standing Stones have been entirely overhauled by the mod Freyr.
 
 ## Anniversary Edition methods
 
@@ -26,7 +31,7 @@ There are four significant things LOTD contributes to our load order, which will
 3. The Ease Burden passive which will activate in all spaces controlled by Legacy of the Dragonborn. This is only useful inside LOTD-controlled spaces, but it makes it much, much easier to carry crazy large amounts of items around the LOTD museum.
 4. Rains' Shelter, like Deano's Bottomless Pack, is a Tools of the Trade item. It does not impact your Carry Weight directly. But like the Stash Supplies spell, it will give you direct access to Safehouse storage. So it can help bypass the whole question of Carry Weight nicely.
 
-See [[Quests available in Legacy of the Dragonborn]] and [[Player homes available in Legacy of the Dragonborn]] for more information.
+See [[Quests in Legacy of the Dragonborn]] and [[Player homes in Legacy of the Dragonborn]] for more information.
 
 ## Methods from other mods
 
@@ -52,7 +57,7 @@ This is the Simonrim mod we're running that impacts a lot of the artifacts in th
 
 ### Glenmoril
 
-There are two items you can buy from the vendor at the Roadside Ruins that include Carry Weight buffs as part of their enchantments: Hircine's Helmet and the Mask of Hircine. You can buy these items as soon as the vendor spawns, you do _not_ have to start Glenmoril. But he won't be available until level 30.
+There are two items you can buy from the vendor at the Roadside Ruins that include Carry Weight buffs as part of their enchantments: Hircine's Helmet and the Mask of Hircine. You can buy these items as soon as the vendor spawns, you do _not_ have to start Glenmoril. But he won't spawn until you're level 30.
 
 See the [[Mod overview: Glenmoril]] page for more information. Look in the Light Armor section specifically.
 
@@ -68,3 +73,10 @@ This armor set is craftable early in the game at any forge, and the items you ca
 
 We recommend making one of these as the superior option over the AE backpacks, unless one of the additional buffs on an AE backpack appeals to you more for your character.
 
+## Simplest Horses
+
+While horses are a base game/AE thing, horse functionality is expanded a bit via the horse mod we're running, Simplest Horses.
+
+You can use this mod's hotkey, H, to do several things with a horse, including accessing its saddlebag so that you can give it things to carry for you.
+
+See [[Horses and other mounts in Tuxborn]] for more info.

@@ -1,4 +1,4 @@
-This page is an overview of ways to raise your Carry Weight limit in Tuxborn, without having to resort to the console.
+This page is an overview of ways to raise your Carry Weight limit in Tuxborn, or bypass it entirely with in-game methods, without having to resort to the console.
 
 ## Base game methods
 
@@ -25,12 +25,13 @@ The pets you can acquire as part of running Pets of Skyrim can all carry small a
 
 ## Legacy of the Dragonborn methods
 
-There are four significant things LOTD contributes to our load order, which will greatly alleviate Carry Weight problems:
+There are five significant things LOTD contributes to our load order, which will greatly alleviate Carry Weight problems:
 
 1. The Stash Supplies spell, which can be toggled on via the main LOTD Settings MCM as soon as you start your game, even if you haven't started LOTD yet.
 2. Deano's Bottomless Pack, available via the Tools of the Trade quest (or just by finding it in the world if you know where to look). It gives you +200 to Carry Weight.
 3. The Ease Burden passive which will activate in all spaces controlled by Legacy of the Dragonborn. This is only useful inside LOTD-controlled spaces, but it makes it much, much easier to carry crazy large amounts of items around the LOTD museum.
 4. Rains' Shelter, like Deano's Bottomless Pack, is a Tools of the Trade item. It does not impact your Carry Weight directly. But like the Stash Supplies spell, it will give you direct access to Safehouse storage. So it can help bypass the whole question of Carry Weight nicely.
+5. If you are fortunate enough to find the [Phantasmal Chest](https://legacy-of-the-dragonborn.fandom.com/wiki/Phantasmal_Chest) (this is not guaranteed in all playthroughs), you can use that as a summonable container whenever you need it, once you clear out its original (valuable!) contents.
 
 See [[Quests in Legacy of the Dragonborn]] and [[Player homes in Legacy of the Dragonborn]] for more information.
 

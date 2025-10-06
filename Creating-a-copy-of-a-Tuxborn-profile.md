@@ -8,7 +8,8 @@ These steps should be applicable to all platforms and profiles:
 4. A dialog box should appeaer that includes all Tuxborn profiles. Whichever one is currently active should be highlighted.
 5. Click on the profile you want to modify, if it's not already the active one.
 6. Click on the Copy button immediately to the right.
-7. You'll be prompted to enter a name for the new profile, so go ahead and do that.
+7. You'll be prompted to enter a name for the new profile, so do that, and click OK.
+8. You should now have a new profile to add new mods to.
 
 You may notice the Transfer Saves button as well. We recommend you do _not_ transfer saves if you have any active Tuxborn saves already. The reason for this is, if you try to apply new mods to existing saves, you'll run the risk of breaking those saves.
 

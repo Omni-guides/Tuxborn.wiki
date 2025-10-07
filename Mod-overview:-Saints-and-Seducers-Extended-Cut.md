@@ -128,9 +128,9 @@ And the key for this door is on a table in the chamber where you'll kill the bos
 
 ## "Can I still get the Manic and Demented Elytra Nymphs as pets?"
 
-_Sort of_. There is a particular Argonian merchant you'll want to look for anyway, for the side quest The Lunatic's Treasure. This merchant has the Elytra Nymphs, and you can buy them from him. Note that he has given them names!
+Yes! There is a particular Argonian merchant you'll want to look for anyway, for the side quest The Lunatic's Treasure. This merchant has the Elytra Nymphs, and you can buy them from him. Note that he has given them names!
 
-(TBD: whether the static displays for both Elytra Nymphs will still activate in the LOTD museum.)
+Static displays will activate in the LOTD museum for both of these Elythra 
 
 ## "Can I still get the scrolls and spell tomes to summon generic Golden Saints or Dark Seducers?"
 
@@ -140,7 +140,7 @@ _Sort of_. There is a particular Argonian merchant you'll want to look for anywa
 
 There are a few, so take the time to explore the area. The playspace for the mod isn't terribly large, so it should not take you too much time to find them all. Doing so is recommended, if you want to learn how to do Amber and Madness Smithing.
 
-Tips: look for a shop with a corgi nearby in the Mania portion of the island, and an Argonian merchant in the swamp in Dementia.
+Tips: look for a shop with a corgi nearby in the Mania portion of the island, and an Argonian merchant named Sees-The-Moon in the swamp in Dementia.
 
 ## "That corgi is frigging adorable and I REQUIRE HIM, can I get him as a pet? 😍"
 
@@ -148,12 +148,7 @@ Not in Tuxborn's current load order. Players willing to Rule 11 their load order
 
 ## "The shopkeeper at the Near Corgi Shop is who I think it is, isn't he?"
 
-<details>
-<summary><i>This is a spoiler, but a very tiny one, since it</i> <b>is</b> <i>rather obvious...</i></summary>
-<br>
-
 Yes. Yes he is. You didn't think a mod set in the Shivering Isles wasn't going to have him show up somewhere, did you? 😁
-</details>
 
 ## "There are odd dark brown areas on Staada, is this a texture issue?"
 

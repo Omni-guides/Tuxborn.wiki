@@ -163,3 +163,5 @@ This mod utilizes a _lot_ of the ingredients normally available via the original
 Similarly, look for hollowed stumps to harvest to build up a stock of amber.
 
 For the basic mobs you're likely to encounter (groups of Exiled), note that some of them do melee attacks, but others are mages and will often hit you with Destruction spells. Elemental resistances are therefore recommended. Enchant your gear appropriately, or come in with a stock of appropriate potions.
+
+When you're done exploring the mod space, go back to Staada and her Dark Seducer counterpart, Dylora, to have a final chat with them. They'll both have a few remarks about things you discover!

@@ -124,23 +124,34 @@ And the key for this door is on a table in the chamber where you'll kill the bos
 
 ## "How do I find Shadowrend?"
 
+<details>
+<summary><i>How to find this weapon...</i></summary>
+<br>
+
+The same root tunnel network you can access from Xedex extends all the way to the Drowned Ruins as well. Shadowrend should also be available in this same root network, and will spawn over a pool.
+
+As in the Creation, you will need to fight a doppleganger version of yourself to claim the weapon. It will constantly shift between the greatsword and battleaxe form, so make sure it's in the form you want when you grab it.
+</details>
+
 ## "How do I find the Staff of Sheogorath?"
 
 ## "Can I still get the Manic and Demented Elytra Nymphs as pets?"
 
 Yes! There is a particular Argonian merchant you'll want to look for anyway, for the side quest The Lunatic's Treasure. This merchant has the Elytra Nymphs, and you can buy them from him. Note that he has given them names!
 
-Static displays will activate in the LOTD museum for both of these Elythra 
+Static displays will activate in the LOTD museum for both of these Elytra Nymphs, near the rest of the Saints & Seducers items on the lower floor of the Hall of Wonders. 
 
 ## "Can I still get the scrolls and spell tomes to summon generic Golden Saints or Dark Seducers?"
 
-(TBD: Unknown. We will update when we confirm if these items are available as loot in the mod, and/or whether you can still craft them at the Atronach Forge.)
+These may show up as sale inventory for both "Theodor Gorlash" at the Near Corgi Shop, and for Sees-The-Moon.
+
+We will update this page if we confirm you can still also make them at the Atronach Forge.
 
 ## "What side quests are available in Saints and Seducers Extended Cut?"
 
-There are a few, so take the time to explore the area. The playspace for the mod isn't terribly large, so it should not take you too much time to find them all. Doing so is recommended, if you want to learn how to do Amber and Madness Smithing.
+There are a few, so take the time to explore the area. The playspace for the mod isn't terribly large, so it should not take you too much time to find them all.
 
-Tips: look for a shop with a corgi nearby in the Mania portion of the island, and an Argonian merchant named Sees-The-Moon in the swamp in Dementia.
+More on this below in the recommendations section.
 
 ## "That corgi is frigging adorable and I REQUIRE HIM, can I get him as a pet? 😍"
 
@@ -163,5 +174,7 @@ This mod utilizes a _lot_ of the ingredients normally available via the original
 Similarly, look for hollowed stumps to harvest to build up a stock of amber.
 
 For the basic mobs you're likely to encounter (groups of Exiled), note that some of them do melee attacks, but others are mages and will often hit you with Destruction spells. Elemental resistances are therefore recommended. Enchant your gear appropriately, or come in with a stock of appropriate potions.
+
+We recommend you do all the side quests in this mod _before_ you kill Thoron. There are three different items you'll need to make the Staff of Sheogorath, and the proper staff enchanter you'll need to do this is in Thoron's final lair. You will _not_ be able to return there after you kill him, so you'll have only one shot at making the staff. See the section above about the staff for info on the items you need. 
 
 When you're done exploring the mod space, go back to Staada and her Dark Seducer counterpart, Dylora, to have a final chat with them. They'll both have a few remarks about things you discover!

@@ -102,6 +102,21 @@ No. But it maintains the spell you can acquire from the original Creation, which
 
 The mod does not appear to allow for this without console shenanigans. It _does_ appear, but it is not normally acquirable by the player. We'll update this page if we learn otherwise.
 
+## "How do I find the Fork of Horripilation?"
+
+<details>
+<summary><i>Where to find the Fork...</i></summary>
+<br>
+
+While running this mod's main quest, you'll get an optional objective to go burn down a tree as part of a scheme to turn the two factions of rebels against each other. The Fork should be near that tree.
+</details>
+
+## "How do I find Ruin's Edge?"
+
+## "How do I find Shadowrend?"
+
+## "How do I find the Staff of Sheogorath?"
+
 ## "Can I still get the Manic and Demented Elytra Nymphs as pets?"
 
 _Sort of_. There is a particular Argonian merchant you'll want to look for anyway, for the side quest The Lunatic's Treasure. This merchant has the Elytra Nymphs, and you can buy them from him. Note that he has given them names!

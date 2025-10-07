@@ -142,6 +142,7 @@ Information on how to do this is inconsistent, but this is what we know:
 <details>
 <summary><i>How to find the Staff...</i></summary>
 <br>
+
 Hints gleaned from the mod's page on Nexus suggest that "Theodor Gorlash" has the real staff in his shop. It is _not_ easily accessible. You can _try_ to steal it, but suffice to say, Theodor will not take kindly to this.
 
 You can also make an "Other Staff of Sheogorath", which requires three items:

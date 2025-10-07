@@ -157,6 +157,7 @@ The Branch can be found in the Grove of Reflection.
 The Heart of Disorder is a thing you'll find when running the side quest The Lunatic's Treasure, for Sees-The-Moon.
 
 We will update here if we confirm a way in our load order to get the actual Staff of Sheogorath. Running the CC quest Put a Fork In It may still be required in our load order.
+</details>
 
 ## "Can I still get the Manic and Demented Elytra Nymphs as pets?"
 

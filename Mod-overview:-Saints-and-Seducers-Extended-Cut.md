@@ -96,7 +96,7 @@ No.
 
 No. But it maintains the spell you can acquire from the original Creation, which will let you summon Staada to fight for you if you decide you need her. She will give you this at the end of running the mod's main quest.
 
-(This is another discrepancy between the mod and the original Creation, where you have to use the Sheogorath-Shaped Amber and other items to create the spellbook at the Atronach Forge. You should not need to do this in Tuxborn's load order, and in fact you probably will not be able to do, unless you skip running a certain side quest in the mod and keep the Sheogorath-Shaped Amber for yourself.)
+(This is another discrepancy between the mod and the original Creation, where you have to use the Sheogorath-Shaped Amber and other items to create the spellbook at the Atronach Forge. You should not need to do this in Tuxborn's load order, and in fact you probably will not be able to do this, unless you skip running the side quest The Merchant's Masterpiece in the mod and keep the Sheogorath-Shaped Amber for yourself. Doing this is not recommended, though, if you want to still learn Amber Smithing!)
 
 ## "The original Creation has the Sword of Jyggalag. How do I get that in Saints and Seducers Extended Cut?"
 
@@ -104,11 +104,13 @@ The mod does not appear to allow for this without console shenanigans. It _does_
 
 ## "Can I still get the Manic and Demented Elytra Nymphs as pets?"
 
-Unknown. We'll update here when this is confirmed one way or the other.
+_Sort of_. There is a particular Argonian merchant you'll want to look for anyway, for the side quest The Lunatic's Treasure. This merchant has the Elytra Nymphs, and you can buy them from him. Note that he has given them names!
+
+(TBD: whether the static displays for both Elytra Nymphs will still activate in the LOTD museum.)
 
 ## "Can I still get the scrolls and spell tomes to summon generic Golden Saints or Dark Seducers?"
 
-Again, unknown. Stand by for updates when we can confirm for sure.
+(TBD: Unknown. We will update when we confirm if these items are available as loot in the mod, and/or whether you can still craft them at the Atronach Forge.)
 
 ## "What side quests are available in Saints and Seducers Extended Cut?"
 
@@ -132,6 +134,8 @@ Yes. Yes he is. You didn't think a mod set in the Shivering Isles wasn't going t
 ## "There are odd dark brown areas on Staada, is this a texture issue?"
 
 You may notice a dark brown area along Staada's back. Ouroboros confirms this is a feature, not a bug. Staada is wearing a leather corset under her armor. It just looks very odd in comparison with her general skin tone, as well as her Golden armor.
+
+You'll see the same on any other Golden Saints in the mod, alive or dead.
 
 ## "What are some other recommendations for running Saints and Seducers Extended Cut?"
 

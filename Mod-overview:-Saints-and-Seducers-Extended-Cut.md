@@ -186,6 +186,8 @@ Not in Tuxborn's current load order. Players willing to Rule 11 their load order
 
 Yes. Yes he is. You didn't think a mod set in the Shivering Isles wasn't going to have him show up somewhere, did you? 😁
 
+Tip: both "Theodor Gorlash" and "Near Corgi Shop" are anagrams!
+
 ## "There are odd dark brown areas on Staada, is this a texture issue?"
 
 You may notice a dark brown area along Staada's back. Ouroboros confirms this is a feature, not a bug. Staada is wearing a leather corset under her armor. It just looks very odd in comparison with her general skin tone, as well as her Golden armor.

@@ -108,7 +108,9 @@ The mod does not appear to allow for this without console shenanigans. It _does_
 <summary><i>Where to find the Fork...</i></summary>
 <br>
 
-While running this mod's main quest, you'll get an optional objective to go burn down a tree as part of a scheme to turn the two factions of rebels against each other. The Fork should be near that tree.
+Info available on the mod page suggests that the Fork should be near the tree you're asked to burn down in an optional objective in the mod's main quest. There _is_ a fork sticking into the tree, but it is not accessible by the player.
+
+You may therefore need to follow the CC Put A Fork In It quest to get the Fork. We'll update here with more info when we confirm.
 </details>
 
 ## "How do I find Ruin's Edge?"
@@ -134,6 +136,27 @@ As in the Creation, you will need to fight a doppleganger version of yourself to
 </details>
 
 ## "How do I find the Staff of Sheogorath?"
+
+Information on how to do this is inconsistent, but this is what we know:
+
+<details>
+<summary><i>How to find the Staff...</i></summary>
+<br>
+Hints gleaned from the mod's page on Nexus suggest that "Theodor Gorlash" has the real staff in his shop. It is _not_ easily accessible. You can _try_ to steal it, but suffice to say, Theodor will not take kindly to this.
+
+You can also make an "Other Staff of Sheogorath", which requires three items:
+
+1. The Other Eye of Ciirta
+2. The Branch of the Tree of Shades
+3. A Heart of Disorder
+
+The Eye can be found in Borogrove, in a strongbox, in the same room as the enchanting table.
+
+The Branch can be found in the Grove of Reflection.
+
+The Heart of Disorder is a thing you'll find when running the side quest The Lunatic's Treasure, for Sees-The-Moon.
+
+We will update here if we confirm a way in our load order to get the actual Staff of Sheogorath. Running the CC quest Put a Fork In It may still be required in our load order.
 
 ## "Can I still get the Manic and Demented Elytra Nymphs as pets?"
 

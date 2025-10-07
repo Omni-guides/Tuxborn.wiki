@@ -113,6 +113,15 @@ While running this mod's main quest, you'll get an optional objective to go burn
 
 ## "How do I find Ruin's Edge?"
 
+<details>
+<summary><i>How to find this bow...</i></summary>
+<br>
+
+In Xedex, there is an extensive network of root tunnels. Ruin's Edge can be found in one of the final chambers of this network of tunnels.  In order to reach that room, you will need to unlock a particular door.
+
+And the key for this door is on a table in the chamber where you'll kill the boss required to clear Xedex, so look for it there. It will _not_ have a quest marker.
+</details>
+
 ## "How do I find Shadowrend?"
 
 ## "How do I find the Staff of Sheogorath?"

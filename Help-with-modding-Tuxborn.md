@@ -7,3 +7,9 @@ We will, however, provide this information to try to help you prevent anything g
 * [[Replacing CS with ENB]]: If you prefer running an ENB over Community Shaders, this is Ouroboros' info on how to do that swap for Tuxborn
 * [[Tuxborn in ultra‐wide]]: Tuxborn does not officially support playing on ultra-wide monitors, but we are gathering reports from players who have successfully set up to do that
 * [[Creating a copy of a Tuxborn profile]]: How to make a copy of a profile in MO2
+
+## Additional resources
+
+Anything here is a resource you can consider to either preserve your work on the load order, or learn more about how to do such work in general.
+
+* [Wabbajack NoDelete Automatic Indexer plugin for MO2](https://www.nexusmods.com/site/mods/669): MO2 plugin to consider that can help make sure nothing gets deleted out of the load order, and also to make backups

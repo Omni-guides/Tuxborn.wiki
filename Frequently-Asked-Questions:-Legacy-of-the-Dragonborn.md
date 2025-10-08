@@ -57,6 +57,7 @@ In the meantime, try one or more of these suggested workarounds if you start see
 5. If you start to see issues in the Safehouse in particular, consider avoiding loading up the Sell Cart with too much at once, as that's one of the big performance hits.
 6. Minimize the amount of food you store in the Safehouse, since the dining room and kitchen have dynamic displays that update depending on what food you have in storage.
 7. The smelter in the crafting room has a switch you can toggle on that shows an actual fire. Recommend leaving this off if your Safehouse starts being cranky. Ditto for the lights and fireplace.
+8. Avoid using the Outfit system provided in the Safehouse bedroom, especially the remote access option. The Outfit system does involve scripting.
 </details>
 
 ### "Do I have to run Legacy of the Dragonborn in Tuxborn? What will I miss if I don't?"

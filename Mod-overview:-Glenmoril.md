@@ -510,3 +510,4 @@ Many thanks to the following users on #txbn-general who contributed information 
 
 * Kok0, who confirmed info about the Roadside Ruins
 * Foamimi, who contributed info about her patch for NPC appearances in this mod, and about followers
+* hybridslinky, for confirming you can coc your way out of Glenmoril if you need to

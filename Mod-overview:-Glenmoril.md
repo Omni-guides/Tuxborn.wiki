@@ -14,11 +14,11 @@ Correct. Act 4 is not done yet. If you don't like the idea of playing an unfinis
 
 ## "How can I get back to Skyrim when I'm done playing Glenmoril?"
 
-This is another consequence of Glenmoril not being officially finished yet. There is no actual means to return to Skyrim's main place space, so you're going to have to use other means.
+Look for a music box where you get off the boat ride. This music box should allow you to return to Tamriel.
 
-Methods covered in [[Means of teleportation in Tuxborn]] should work, as long as where you end up in Glenmoril satisfies the conditions for those various methods.
+Methods covered in [[Means of teleportation in Tuxborn]] should also work, as long as where you end up in Glenmoril satisfies the conditions for those various methods.
 
-Worst case scenario is, you can punt to using the `coc` command in the console. You'll need to know a location code for an appropriate location to return to. We recommend `coc DBMDGHallofHeroes` to put yourself back into the Hall of Heroes office in the LOTD museum, which will conveniently put you in a good spot to clear any displayable items out of your inventory.
+Last but not least, if you have trouble finding the music box or if you have no other means of self-teleportation, you can punt to using the `coc` command in the console. You'll need to know a location code for an appropriate location to return to. We recommend `coc DBMDGHallofHeroes` to put yourself back into the Hall of Heroes office in the LOTD museum, which will conveniently put you in a good spot to clear any displayable items out of your inventory.
 
 Any other location code should work with `coc`, though. Refer to the UESP for appropriate other location codes for base game locations.
 
@@ -509,5 +509,5 @@ We also recommend not running Glenmoril until after you've run Vigilant, if you 
 Many thanks to the following users on #txbn-general who contributed information for this page:
 
 * Kok0, who confirmed info about the Roadside Ruins
-* Foamimi, who contributed info about her patch for NPC appearances in this mod, and about followers
+* Foamimi, who contributed info about her patch for NPC appearances in this mod, about followers, and about the music box to use to return to Tamriel
 * hybridslinky, for confirming you can coc your way out of Glenmoril if you need to

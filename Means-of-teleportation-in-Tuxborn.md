@@ -3,7 +3,7 @@ This page covers an assortment of ways provided by the Tuxborn load order that y
 1. You want to do a no-fast-travel playthrough
 2. You're in a bad combat situation and need an immediate escape
 3. You're physically stuck somewhere and can't jump out
-4. You've run into the issue on Wyrmstooth where the fast travel marker back to Skyrim isn't visible unless you use the console to move yourself to where it is (see the [[Frequently Asked Questions: Wyrmstooth]] page for more details)
+4. You've run into the issue on Wyrmstooth where the fast travel marker back to Skyrim isn't visible unless you use the console to move yourself to where it is (see the [[Mod overview: Wyrmstooth]] page for more details)
 
 ## Spells
 

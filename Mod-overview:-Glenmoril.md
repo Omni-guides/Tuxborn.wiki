@@ -12,6 +12,16 @@ The same team that's done English voicing acting for Vigilant and Unslaad has sa
 
 Correct. Act 4 is not done yet. If you don't like the idea of playing an unfinished mod (or a mod that uses AI for its voices), you may want to sit this one out.
 
+## "How can I get back to Skyrim when I'm done playing Glenmoril?"
+
+This is another consequence of Glenmoril not being officially finished yet. There is no actual means to return to Skyrim's main place space, so you're going to have to use other means.
+
+Methods covered in [[Means of teleportation in Tuxborn]] should work, as long as where you end up in Glenmoril satisfies the conditions for those various methods.
+
+Worst case scenario is, you can punt to using the `coc` command in the console. You'll need to know a location code for an appropriate location to return to. We recommend `coc DBMDGHallofHeroes` to put yourself back into the Hall of Heroes office in the LOTD museum, which will conveniently put you in a good spot to clear any displayable items out of your inventory.
+
+Any other location code should work with `coc`, though. Refer to the UESP for appropriate other location codes for base game locations.
+
 ## "Why do children in Glenmoril, like Lalanoah, look so different from other Skyrim children?"
 
 This is by design, it's part of the original mod and how Vicn envisioned them.
@@ -487,6 +497,12 @@ Nostos sits in the center of the ruins, along with his dog. He sells a wide vari
 ## "If I skip running the mod, can I still get items from it?"
 
 Yes. Nostos will be available even if you haven't formally launched the mod, so you can swing by the Roadside Ruins at your convenience to see what he's selling.
+
+## "What other recommendations are there for running Glenmoril?"
+
+Due to Act 4 not being done yet, and there not being a confirmed way to return to Skyrim's main worldspace when you're done with what content does exist in Act 4, we recommend not starting Glenmoril until you have a guaranteed in-game means to teleport yourself back to the location of your choosing.
+
+We also recommend not running Glenmoril until after you've run Vigilant, if you want to go by the recommended narrative order.
 
 ## Credits
 

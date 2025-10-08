@@ -500,7 +500,7 @@ Yes. Nostos will be available even if you haven't formally launched the mod, so 
 
 ## "What other recommendations are there for running Glenmoril?"
 
-Due to Act 4 not being done yet, and there not being a confirmed way to return to Skyrim's main worldspace when you're done with what content does exist in Act 4, we recommend not starting Glenmoril until you have a guaranteed in-game means to teleport yourself back to the location of your choosing.
+Due to Act 4 not being done yet, we recommend not starting Glenmoril until you have a guaranteed in-game means to teleport yourself back to the location of your choosing. This is in case you have trouble finding the music box mentioned above.
 
 We also recommend not running Glenmoril until after you've run Vigilant, if you want to go by the recommended narrative order.
 

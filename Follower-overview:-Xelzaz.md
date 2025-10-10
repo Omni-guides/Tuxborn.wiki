@@ -10,11 +10,11 @@ Plus, he brings several useful support benefits to the player, right out of the 
 
 ## How to summon him
 
-You won't be able to do so immediately; you will need to finish his initial quest, A Lawman's Ambition, first (more on this below). But once he's convinced to continue following you around Skyrim on your adventures, he will give you the gift of a small Dwemer hummingbird automaton, Roovi. This item will let you talk to him from afar, and have him port to you if you need him to do so.
+You won't be able to do so immediately; you will need to finish his initial quest, A Lawman's Ambition, first (more on this below). But once he's convinced to continue following you around Skyrim on your adventures, he will give you the gift of a small Dwemer hummingbird automaton, Roovi. Shortly thereafter, he'll also give you an item called a propylon. These two items together will let you talk to him from afar, and have him port to you if you need him to do so.
 
 ## Best follower use
 
-Xelzaz is multi-talented. But right out of the gate, he's a strong mage _and_ a master alchemist. So those will be the best uses for him initially. His magic focus is on Conjuration, and you'll see him summoning both skeleton minions and flame atronachs. And like Serana in Dawnguard, he will frequently resurrect dead enemies to fight on his behalf.
+Xelzaz is multi-talented, a strong mage _and_ a master alchemist. So those will be the best uses for him initially. His magic focus is on Conjuration, and you'll see him summoning both skeleton minions and flame atronachs. And like Serana in Dawnguard, he will frequently resurrect dead enemies to fight on his behalf.
 
 He is not trainable per se, but he has a wide variety of options to influence his behavior, and he can make certain valuable items for you. 
 
@@ -28,7 +28,7 @@ If he's present when you're working at an alchemy table, and your Alchemy skill 
 
 ## Level of commentary about main quest, side quests, factions, and mods
 
-Xel is so far confirmed to be highly responsive to main quest events, but also to various stages of the quests for the College of Winterhold and the Thieves Guild.
+Xel is so far confirmed to be highly responsive to main quest events, but also to various stages of the quests for the College of Winterhold and the Thieves Guild. In particular, he will even take steps to insert himself into certain main quest events! Be on the lookout for that once you're ready to run Diplomatic Immunity.
 
 Given his connection to House Telvanni in Morrowind, this may also make him interesting to fans of that part of Tamriel. Particularly if you take him to Solstheim while running Dragonborn. He'll interact a _lot_ with Neloth in Tel Mithryn.
 

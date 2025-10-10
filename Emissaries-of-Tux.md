@@ -1,6 +1,6 @@
 Tuxborn is not the only modpack created by Ouroboros. Emissaries of Tux is another, a modpack for Enderal, the total conversion mod that turns Skyrim into an entirely different game.
 
-Github's wiki doesn't really allow for making multiple wikis on the same repo, so this page serves as an index for EoT information. Annathepiper is currently running an EoT playthrough and will add to this index as she gathers more pertinent information.
+Github's wiki doesn't really allow for making multiple wikis on the same repo, so this page serves as an index for EoT information. Annathepiper is currently running an EoT playthrough and will add to this page as she gathers more pertinent information. We will specifically keep this page spoiler-free, since many of our players will not have past familiarity with Enderal.
 
 ## Installing Emissaries of Tux
 

@@ -10,9 +10,9 @@ Once you have the game intalled, then consult Ouro's [Emissaries of Tux readme](
 
 You can also review Omni's [guide to installing Emissaries](https://github.com/Omni-guides/Jackify/wiki/Enderal:-Emissaries-of-Tux) using his Jackify tool.
 
-Steam Deck players in particular, Annathepiper has a guide on her blog for [how installing EoT worked on her Steam Deck](https://skyrim.annathepiper.org/2025/08/30/initial-tips-for-install-of-emissaries-of-tux-on-steam-deck/).
+Steam Deck players in particular, if for some reason you can't get Jackify to work for you, then Annathepiper has a guide on her blog for [how installing EoT worked on her Steam Deck](https://skyrim.annathepiper.org/2025/08/30/initial-tips-for-install-of-emissaries-of-tux-on-steam-deck/).
 
-## Links of interest
+## Other links of interest
 
 * [Enderal's official wiki](https://en.wiki.sureai.net/Enderal): Consult this for in-depth info on how the game works
 * [Emissaries of Tux load order](https://loadorderlibrary.com/lists/emissaries-of-tux): Full list of the EoT load order

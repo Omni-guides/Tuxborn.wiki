@@ -23,3 +23,5 @@
 * [[Quest mod overviews]]: Overviews for all other quest mods in Tuxborn
 
 * [[Upgrading Tuxborn]]: Info on how and if you should upgrade your existing Tuxborn install to a new release
+
+* [[Emissaries of Tux]]: General spoiler-free info on Emissaries of Tux

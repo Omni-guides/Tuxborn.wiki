@@ -38,4 +38,4 @@ We occasionally get asked if we take donations. If you'd like to throw a septim 
 * [Changelog](https://github.com/Omni-guides/Tuxborn/blob/main/Changelog.md)
 * [Mod List & Load Order](https://loadorderlibrary.com/lists/tuxborn)
 * [Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/114206) - Nexus Mods page where you can download the Tuxborn Wabbajack file
-* [[Emissaries of Tux]]: Look here for some very general info on Ouroboros' other modpack, Emissaries of Tux
+* [[Emissaries of Tux]]: Look here for some very general spoiler-free info on Ouroboros' other modpack, Emissaries of Tux

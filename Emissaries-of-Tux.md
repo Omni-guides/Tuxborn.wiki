@@ -21,7 +21,7 @@ Enderal, and by extension Emissaries of Tux, is overall more difficult than Skyr
 
 Enderal uses Skyrim's engine, so it's really easy to assume that how things work in Enderal is the same as how they work in Skyrim. Do not make this assumption! It may be true a lot of the time, but not always, so just doublecheck mechanics to be sure.
 
-It's a good idea to take your time as well, and not rush too quickly through the main story. Explore _everything_. Take the time to do side quests, in no small part because there are achievements you can get by finding certain things in the world, and you never know where those items may show up.
+Do not rush through the main story. Explore _everything_. Take the time to do side quests, in no small part because there are achievements you can get by finding certain things in the world, and you never know where those items may show up. And doing side quests will also help you level up if you reach a point of the main story where you're having trouble proceeding. If that happens, back off from that part of the story, and go do more side quests.
 
 Enderal's leveling system is a notable difference from Skyrim. Look at [the Character Progression](https://en.wiki.sureai.net/Enderal:Character_Progression) page on the Enderal wiki for details on this if you want them. Players familiar with Oblivion or Morrowind may find aspects of Enderal's character progression system familiar, even though it's different from how Skyrim handles it.
 

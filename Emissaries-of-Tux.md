@@ -8,6 +8,8 @@ You will need to install Enderal first if you want to run Emissaries of Tux. It'
 
 Once you have the game intalled, then consult Ouro's [Emissaries of Tux readme](https://github.com/Omni-guides/Tuxborn/blob/main/EmissariesReadMe.md) for installation instructions for the modpack.
 
+You can also review Omni's [guide to installing Emissaries](https://github.com/Omni-guides/Jackify/wiki/Enderal:-Emissaries-of-Tux) using his Jackify tool.
+
 Steam Deck players in particular, Annathepiper has a guide on her blog for [how installing EoT worked on her Steam Deck](https://skyrim.annathepiper.org/2025/08/30/initial-tips-for-install-of-emissaries-of-tux-on-steam-deck/).
 
 ## Links of interest

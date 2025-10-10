@@ -19,7 +19,7 @@ Steam Deck players in particular, Annathepiper has a guide on her blog for [how 
 
 Enderal, and by extension Emissaries of Tux, is overall more difficult than Skyrim, and even a little more difficult than Tuxborn at similar difficulty settings. So if you're totally new to Enderal, you may wish to start a playthrough on Novice difficulty just to give yourself the necessary breathing room to learn Enderal's mechanics.
 
-Enderal uses Skyrim's engine, so it's really easy to assume that how things work in Enderal is the same as how they work in Skyrim. Do not make this assumption! It may be true a lot of the time, but not always, so just doublecheck mechanics to be sure
+Enderal uses Skyrim's engine, so it's really easy to assume that how things work in Enderal is the same as how they work in Skyrim. Do not make this assumption! It may be true a lot of the time, but not always, so just doublecheck mechanics to be sure.
 
 It's a good idea to take your time as well, and not rush too quickly through the main story. Explore _everything_. Take the time to do side quests, in no small part because there are achievements you can get by finding certain things in the world, and you never know where those items may show up.
 

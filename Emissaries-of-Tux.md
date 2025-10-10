@@ -23,7 +23,7 @@ Enderal uses Skyrim's engine, so it's really easy to assume that how things work
 
 Do not rush through the main story. Explore _everything_. Take the time to do side quests, in no small part because there are achievements you can get by finding certain things in the world, and you never know where those items may show up. And doing side quests will also help you level up if you reach a point of the main story where you're having trouble proceeding. If that happens, back off from that part of the story, and go do more side quests.
 
-Enderal's leveling system is a notable difference from Skyrim. Look at [the Character Progression](https://en.wiki.sureai.net/Enderal:Character_Progression) page on the Enderal wiki for details on this if you want them. Players familiar with Oblivion or Morrowind may find aspects of Enderal's character progression system familiar, even though it's different from how Skyrim handles it.
+Enderal's leveling system is a notable difference from Skyrim. Look at [the Character Progression](https://en.wiki.sureai.net/Enderal:Character_Progression) page on the Enderal wiki for details on this if you want them. Players who know Oblivion or Morrowind may find aspects of Enderal's character progression system familiar, even though it's different from how Skyrim handles it.
 
 Take particular note of what Enderal's wiki has to say about how you level your skills. Enderal does _not_ have trainer NPCs like Skyrim does.
 

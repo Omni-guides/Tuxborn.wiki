@@ -24,11 +24,9 @@ You need to fulfill three criteria before Brynjolf will make his pitch to you in
 
 These are adjustable in the mod's MCM if you think these defaults are too stringent.
 
-<details>
-<summary><i>Some tips to meet these requirements...</i></summary>
-<br>
+Some tips to meet these requirements:
 
-1. If you choose to keep Static Skill Leveling on for your playthrough, you may wish to toggle the option that allows you to level skills as you use them. This can let you level your Sneak faster. You could then toggle it back if you prefer to not have your skills leveling on use, as soon as your Sneak is high enough.
+1. If you choose to keep Static Skill Leveling on for your playthrough, you may wish to toggle the option that allows you to level skills as you use them. This can let you level your Sneak faster. You could then toggle it back if you prefer to not have your skills leveling on use, as soon as your Sneak is high enough. You do _not_ have to worry about leveling Security per se, unless it's in service of your being able to pickpocket faster.
 2. Or, you could just turn that mod off entirely. Since it's in the Optionals section of our load order, this is okay for you to do. Just don't do it on an active save. Start a new game if you disable this mod.
 3. If you'd like an in-character excuse to do a bunch of thievery and pickpocketing, consider running Project AHO early-ish in your playthrough. Due to the very nature of that mod's plot, you can make an argument for robbing everybody in Sadrith Kegran blind being almost a moral imperative! Also, running AHO will give you access to the Typewriter machines that can let you create spellbooks. If you have high enough level soul gems, this can let you get the Invisibility and Muffle spells. Which can aid your thieving endeavors!
 4. Consider picking up Xelzaz as an early follower. His potions of Imperception can give you a guaranteed means of invisibility, and that will _also_ significantly help your ability to steal and pickpocket items.
@@ -37,7 +35,6 @@ These are adjustable in the mod's MCM if you think these defaults are too string
 7. Garvey in Markarth is also an option as a Sneak trainer, if your early game puts you within easy range of Markarth, or if you make a point of going there early to pick up Remiel as a follower.
 
 (The third trainer for Sneak in the game is Delvin Mallory, but of course, you won't get access to him until you actually join the Guild.)
-</details>
 
 ## "What are the requirements for launching Dampened Spirits and Scoundrel's Folly?"
 

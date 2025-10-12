@@ -81,6 +81,8 @@ Yes. Here's a list of mods with an impact, either direct or indirect:
 
 ## "What other recommendations are there for running the Thieves Guild?"
 
+Here are some recommendations specific to stages of the main Guild questline:
+
 ### Scoundrel's Folly
 
 If you're running a party of followers, consider either dismissing them or having them wait for you outside, before you enter the East Empire Company Warehouse to shadow Gulum-Ei on his way to Brinewater Grotto. You will make it through the place much more quickly and quietly if you're by yourself, especially if you have the Invisibility and Muffle spells or potions, or gear with a Muffle enchantment.
@@ -95,7 +97,7 @@ Again, if you're running a party of followers, you might want to dismiss them (o
 
 1. Even in vanilla, Mercer Frey has a known issue where if a follower gets in his way<sup>3</sup>, he may never come down the steps to the puzzle door that leads into Snow Veil Sanctum. He has to open the door for you so that you can enter to advance the quest.
 2. If you have a party of followers with you, the big reveal in the final chamber becomes a lot less believable.
-3. Some custom followers have dialogue with you that explicitly describes them not being able to follow you into the ruin, trying to catch up with you, and then intercepting Karliah on her way out with you. So if that follower auto-ported into the place with you, or if you summoned them in, this will break believability of such dialogue if that follower has it.<sup>4</sup>
+3. Some custom followers have dialogue with you that explicitly describes them not being able to follow you into the ruin, trying to catch up with you, and then intercepting an important NPC on her way out. So if that follower auto-ported into the place with you, or if you summoned them in, this will break believability of such dialogue if that follower has it.<sup>4</sup>
 
 ## Footnotes
 

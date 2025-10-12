@@ -81,9 +81,17 @@ Yes. Here's a list of mods with an impact, either direct or indirect:
 
 ## "What other recommendations are there for running the Thieves Guild?"
 
+### Scoundrel's Folly
+
+If you're running a party of followers, consider either dismissing them or having them wait for you outside, before you enter the East Empire Company Warehouse to shadow Gulum-Ei on his way to Brinewater Grotto. You will make it through the place much more quickly and quietly if you're by yourself, especially if you have the Invisibility and Muffle spells or potions, or gear with a Muffle enchantment.
+
+Remember that while you _can_ rampage through the place if you want to, any deaths you cause in the warehouse will count against you, both in terms of bounties and in terms of the Thieves Guild "no killing" ethos.
+
+Once you enter Brinewater Grotto, though, you can safely summon any followers back to you. Any bandits in Brinewater Grotto can be killed with impunity.
+
 ### Speaking With Silence
 
-If you're running a party of followers, you might want to dismiss them (or at have them wait somewhere appropriate) before you run the Speaking With Silence quest at Snow Veil Sanctum. There are a few reasons for this:
+Again, if you're running a party of followers, you might want to dismiss them (or at have them wait somewhere appropriate) before you run the Speaking With Silence quest at Snow Veil Sanctum. There are a few reasons for this:
 
 1. Even in vanilla, Mercer Frey has a known issue where if a follower gets in his way<sup>3</sup>, he may never come down the steps to the puzzle door that leads into Snow Veil Sanctum. He has to open the door for you so that you can enter to advance the quest.
 2. If you have a party of followers with you, the big reveal in the final chamber becomes a lot less believable.

@@ -79,6 +79,19 @@ Yes. Here's a list of mods with an impact, either direct or indirect:
 | Revealing Rune | Rune is an NPC you'll see in the Cistern once you join the Guild. His dialogue in vanilla hints at an interesting backstory--and this mod sets that backstory up for him, and lets you explore it. |
 | Stuff of Shadows | Some bug fixes and tweaks for Nightingale Hall and the Twilight Sepulcher. |
 
-### Notes
+## "What other recommendations are there for running the Thieves Guild?"
+
+### Speaking With Silence
+
+If you're running a party of followers, you might want to dismiss them (or at have them wait somewhere appropriate) before you run the Speaking With Silence quest at Snow Veil Sanctum. There are a few reasons for this:
+
+1. Even in vanilla, Mercer Frey has a known issue where if a follower gets in his way<sup>3</sup>, he may never come down the steps to the puzzle door that leads into Snow Veil Sanctum. He has to open the door for you so that you can enter to advance the quest.
+2. If you have a party of followers with you, the big reveal in the final chamber becomes a lot less believable.
+3. Some custom followers have dialogue with you that explicitly describes them not being able to follow you into the ruin, trying to catch up with you, and then intercepting Karliah on her way out with you. So if that follower auto-ported into the place with you, or if you summoned them in, this will break believability of such dialogue if that follower has it.<sup>4</sup>
+
+## Footnotes
+
 1. The In the Shadows quest would normally give you the Bow of Shadows, but in our load order, you'll get the Bow of Obfuscation instead. RAE's requirement to finish the Thieves Guild quest first still applies, however, unless you turn that off in RAE's MCM.
 2. This addon removes the Lockpicking training option from Vex, and converts Ma'jhad into a Hand to Hand trainer. Silda the Unseen and Vipir the Fleet, the vanilla Skyrim trainers in Pickpocket, have been converted to Security trainers. Get your training from either of these characters.
+3. This can include a horse, if you have a horse in "follow" mode. So either don't bring a horse with you to Snow Veil Sanctum, or if you do, toggle it into "wait" mode a little ways away from the ruin.
+4. Auri and Xelzaz both have lines to this effect. Auri can be summoned in to join you in Snow Veil Sanctum. Xelzaz _cannot_. His automaton, Roovi, will mysteriously not work within the ruin! So his follower code is respecting the "no followers" restriction on the place.

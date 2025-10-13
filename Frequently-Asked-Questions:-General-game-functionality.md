@@ -28,7 +28,9 @@ Then once you have that ID, you can plug that into the following location to fin
 
 `/home/deck/.steam/steam/steamapps/compatdata/YOUR TUXBORN ID GOES HERE/pfx/drive_c/users/steamuser/Documents/My Games/Skyrim Special Edition/Saves`
 
-Copy or move everything you see in that directory into the correct saves location for whatever profile you're playing on. That would be the "saves" subdirectory, underneath your chosen profile's directory. If you don't already see a "saves" directory there, make one, and copy or move your misplaced files into it. Then you should be good to go.
+Copy or move everything you see in that directory into the correct saves location for whatever profile you're playing on. That would be the "saves" subdirectory, underneath your chosen profile's directory. For example, if you are playing on the Tuxborn - Deck profile, then the path you want will be `/profiles/Tuxborn - Deck/saves`.
+
+If you don't already see a "saves" directory there, make one, and copy or move your misplaced files into it. Then you should be good to go.
 
 Until we're able to find a solid fix for this issue, we recommend that all Steam Deck players or PC Linux players do the following:
 

@@ -16,6 +16,7 @@ This list is _not_ exhaustive. Additional overview pages will be added as Annath
 * [[Mod overview: Clockwork]]
 * [[Mod overview: Glenmoril]]
 * [[Mod overview: Gravewind]]
+* [[Mod overview: Konahrik's Accoutrements]]
 * [[Mod overview: Midwood Isle]]
 * [[Mod overview: Project AHO]]
 * [[Mod overview: Saints and Seducers Extended Cut]]

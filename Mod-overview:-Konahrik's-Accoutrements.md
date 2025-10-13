@@ -6,6 +6,8 @@ Konahrik's Accoutrements adds a lot more nuance and depth to your combat encount
 
 There's no overall quest for this, per se. Just start killing dragon priests when you're ready. You will need to take out the standard eight vanilla dragon priests, as they are the ones required to proceed to Bromjunaar Sanctuary. Consult the [Dragon Priest](https://en.uesp.net/wiki/Skyrim:Dragon_Priest) page on the UESP for the full list.
 
+You should encounter Morokei as part of running the College of Winterhold plot. The rest of them you'll need to seek out as side adventures, though you may get miscellaneous quests to visit their locations, either via the Letter From a Friend courier note, or from asking Arngeir at High Hrothgar for additional Shout locations.
+
 ## "What do I do at Bromjunaar Sanctuary?"
 
 Bromjunaar is a vanilla location, so try going there once you acquire the eight dragon priest masks. The mod will most likely have additional things for you to do once you're there.

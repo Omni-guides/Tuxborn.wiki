@@ -4,11 +4,13 @@ Konahrik's Accoutrements adds a lot more nuance and depth to taking out the name
 
 ## "How do I start Konahrik's Accoutrements?"
 
-There's no overall quest for this, per se. Just start killing dragon priests, when you're ready. You will need to take out the standard eight vanilla dragon priests, as they are the ones required to proceed to Bromjunaar Sanctuary. Consult the [Dragon Priest](https://en.uesp.net/wiki/Skyrim:Dragon_Priest) page on the UESP for the full list.
+There's no overall quest for this, per se. Just start killing dragon priests when you're ready. You will need to take out the standard eight vanilla dragon priests, as they are the ones required to proceed to Bromjunaar Sanctuary. Consult the [Dragon Priest](https://en.uesp.net/wiki/Skyrim:Dragon_Priest) page on the UESP for the full list.
 
 ## "What do I do at Bromjunaar Sanctuary?"
 
 Bromjunaar is a vanilla location, so try going there once you acquire the eight dragon priest masks. The mod will most likely have additional things for you to do once you're there.
+
+Note that the dragon priest masks _are_ all displayable items in Legacy of the Dragonborn. So if you happened to put them on display in your museum, you may need to go back and get them before going to Bromjunaar.
 
 ## "What do I need to do to go to Revakheim?"
 

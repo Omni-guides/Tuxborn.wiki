@@ -135,3 +135,22 @@ Not really, because a full list would be too large to compile properly. But here
 
 A fast way to figure out what craftable gear is displayable is to scroll through the menu at a forge. Check all the categories you're able to make things in, and you should see which items are displayable via the symbols provided by the LOTD Curator's Companion mod. (See above for further details on that.)
 
+## "Can I do anything with the cursed items I get off of dragon priests?"
+
+Yes! Those items are coming in from [Konahrik's Accoutrements](https://www.nexusmods.com/skyrimspecialedition/mods/22206), but we're also running the patch that allows compatibility with Legacy of the Dragonborn. So it takes a little work, but you _can_ make those items displayable. Or usable, for that matter, if they happen to be items you'd like to wear.
+
+### Make some Scrolls of Abjuration
+
+First thing you need to do is make sure you have some Scrolls of Abjuration. These require two ingredients: Dragon Priest Ashes and Dragonhide. The ashes should drop off of any dragon priest you kill. Dragonhide can be crafted at a tanning rack, using dragon scales.
+
+The scrolls can also be made at tanning racks.
+
+### Removing the curse off of dragon priest items
+
+When you kill any of the named dragon priests in the game, in addition to their usual masks, they should also drop gloves, greaves, and robes. All three of these items will be cursed. But you can use the Scrolls of Abjuration to fix that problem.
+
+A recommended way to do this is to just drop all three cursed items somewhere near you, in a close pile. Then wield a Scroll of Abjuration in either hand. Use the wielded scroll and hit all three items. One scroll should be adequate to clear the curse on all three, you should _not_ need to use three scrolls to do this.
+
+The gloves, greaves, and robes should all now be displayable, or usable if you wish.
+
+They are _not_ known to have replica recipes, but Konahrik's Accoutrements apparently has a means of getting additional cursed items associated with dragon priests you've already killed if you want them. So plan accordingly.

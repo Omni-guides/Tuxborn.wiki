@@ -180,7 +180,24 @@ You will know this quest has launched if you enter the museum and find everythin
 Once you finish running The Lost Expedition, a few days later in-game, you should get a note from Calcelmo via courier. Read that note to launch the quest.
 
 If you happen to run The Lost Expedition fairly early in your game (for example, if you're going to run Remiel and you pick her up early), we recommend holding off on this quest until after you've run the first excavation, the one at Windcaller Pass.
+
+Much Ado About Snow Elves is a multi-stage quest, and there will be a point at which you'll get three objectives at once, to investigate Alftand, the Sightless Pit, and Irkngthand. We recommend you visit those places in that order, as you will obtain quest items at both Alftand and the Sightless Pit which you will need in Irkngthand.
+
+The LOTD wiki has [a full walkthrough of this quest](https://legacy-of-the-dragonborn.fandom.com/wiki/Much_Ado_About_Snow_Elves) if you need it.
 </details>
+
+## "How do I launch The Visage?"
+
+<details>
+<summary><i>Overview of how to launch The Visage...</i></summary>
+<br>
+
+This one auto-launches once you've fulfilled the following requirements:
+
+* Completed the Excavation of the Ruins of Rkund
+* Completed Much Ado About Snow Elves
+
+You'll want to finish this quest as a requirement for running Trial of Trinimac, the final LOTD quest.
 
 ## "How do I launch Shattered Legacy?"
 

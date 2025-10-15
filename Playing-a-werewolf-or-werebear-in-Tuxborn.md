@@ -12,9 +12,9 @@ We are running three relevant to being werecreatures:
 
 Becoming a werewolf via the Companions questline still works. But in our load order, it is not required, and it is not the only means available. Other means of becoming a werewolf include:
 
-* As soon as you reach level 5, if you sleep anywhere outside, you will have a nightmare that's a vision from Hircine. If you accept the opportunity given as part of the vision, you will become a werecreature.
-* Werebeast Blood is an alchemical ingredient you may occasionally encounter. Ingesting this will let you become a werecreature.
-* You may contract Canis Hysteria from any werebeasts you fight in the wild.
+* As soon as you reach level 5, if you sleep anywhere outside, you will have a nightmare that's a vision from Hircine. If you accept the opportunity given as part of the vision, you will become a werewolf.
+* Werebeast Blood is an alchemical ingredient you may occasionally encounter. Ingesting this will let you become a werewolf.
+* You may contract Canis Hysteria from any werewolves you fight in the wild.
 
 Note that additional Howls available to you by running Aela the Huntress' Totems of Hircine quests are _not_ available outside the context of those quests. Growl does not give you standalone access to them, which is by design of the mod creator. So if you want those additional Howls, joining the Companions is still recommended. If you're already a werewolf when you join, the Companions questline should have new dialogue that accounts for this.
 
@@ -28,13 +28,13 @@ If you were infected with Canis Hysteria, you will need to follow that mod's pat
 
 ## "What do I need to do to become a werebear?"
 
-Our load order includes a patch that disables Growl's route to becoming a werebar, in favor of the route expected by Tales of Skyrim - Berserkyr. If you want to be a werebear specifically, go to the Four Shields tavern in Dragonbridge, and look for an NPC who'll have a job for you. 
+Our load order includes a patch that disables Growl's route to becoming a werebear, in favor of the route expected by Tales of Skyrim - Berserkyr. If you want to be a werebear specifically, go to the Four Shields tavern in Dragonbridge, and look for an NPC who'll have a job for you. 
 
 The patch will, however, still allow for werebear players to have access to some of Growl's quality of life improvements for werecreatures. ([Source](https://www.nexusmods.com/skyrimspecialedition/articles/5932))
 
 ## "What do I need to do if I no longer want to be a werebear?"
 
-So far, the only known means to do this is to accept lycanthropy via the Companions questline, which will lift the Berserkyr's Curse.
+So far, the only known means to do this is to accept lycanthropy via the Companions questline, which will lift the Berserker's Curse.
 
 It is unknown whether becoming a vampire, especially becoming a vampire lord, will also lift the curse. We will update this page if we confirm one way or another.
 

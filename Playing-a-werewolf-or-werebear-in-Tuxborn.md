@@ -1,10 +1,12 @@
 This page is an overview of information relevant to being a vampire in Tuxborn.
 
-## "What werewolf mod is Tuxborn using in its load order?"
+## "What werecreature mods is Tuxborn using in its load order?"
 
-We are running two: [Growl](https://www.nexusmods.com/skyrimspecialedition/mods/31245) from Enairim, and [Canis Hysteria](https://www.nexusmods.com/skyrimspecialedition/mods/52397).
+We are running three relevant to being werecreatures:
 
-The first of these is a general werewolf overhaul. The second adds a transmissible Canis Hysteria disease to the game.
+* [Growl](https://www.nexusmods.com/skyrimspecialedition/mods/31245) from Enairim: general werewolf overhaul
+* [Canis Hysteria](https://www.nexusmods.com/skyrimspecialedition/mods/52397): adds a transmissible Canis Hyssteria disease to the game
+* [Tales of Skyrim - Berserkyr](https://www.nexusmods.com/skyrimspecialedition/mods/103559): overrides Growl's werebear features and makes werebears more competitive with werewolves
 
 ## "What do I need to do to become a werewolf in Tuxborn? Do I still need to join the Companions?"
 
@@ -16,7 +18,7 @@ Becoming a werewolf via the Companions questline still works. But in our load or
 
 Note that additional Howls available to you by running Aela the Huntress' Totems of Hircine quests are _not_ available outside the context of those quests. Growl does not give you standalone access to them, which is by design of the mod creator. So if you want those additional Howls, joining the Companions is still recommended. If you're already a werewolf when you join, the Companions questline should have new dialogue that accounts for this.
 
-## "What do I do if I want to no longer be a werecreature?"
+## "What do I do if I want to no longer be a werewolf?"
 
 If you gained the beastblood via the Companions questline, you will still need to use the vanilla method of throwing a Glenmoril witch head into the flame in Ysgramor's Tomb.
 
@@ -24,12 +26,14 @@ If you were infected with Canis Hysteria, you will need to follow that mod's pat
 
 (TBD: what you must do to give up the beastblood if you accepted it via Hircine's vision, or if you ingested Werebeast Blood.)
 
-## "Wait, you said werecreature. Can I become some other form of were besides werewolf?"
+## "What do I need to do to become a werebear?"
 
-Yes. Growl supports the player being a werebear as well. The Hircine vision and Werebeast Blood methods will give you an opportunity to choose between werewolf and werebear, when invoked.
+Our load order includes a patch that disables Growl's route to becoming a werebar, in favor of the route expected by Tales of Skyrim - Berserkyr. If you want to be a werebear specifically, go to the Four Shields tavern in Dragonbridge, and look for an NPC who'll have a job for you. 
+
+The patch will, however, still allow for werebear players to have access to some of Growl's quality of life improvements for werecreatures. ([Source](https://www.nexusmods.com/skyrimspecialedition/articles/5932))
 
 ## "Can I be a werecreature and a vampire at the same time in Tuxborn?"
 
 Not without taking advantages of glitches in the game to do this, or Rule 11'ing your install.
 
-Players who don't mind doing a Rule 11 may be interested in [Growl and Sacrilege Hybrid](https://www.nexusmods.com/skyrimspecialedition/mods/45939), which is intended to solve this exact problem.
+Players who don't mind doing a Rule 11 may be interested in [Growl and Sacrilege Hybrid](https://www.nexusmods.com/skyrimspecialedition/mods/45939), which is intended to solve this exact problem. The intent of this mod is to cover simultaneous werewolf and vampire, however. So don't expect this to work for werebear/vampire.

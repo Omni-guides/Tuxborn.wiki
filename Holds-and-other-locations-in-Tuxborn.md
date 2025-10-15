@@ -1,0 +1,24 @@
+This page is an overview of the nine holds in Skyrim, and locations that are considered part of those holds. A lot of this info is available on the UESP. But we're covering it here as a quick and easy reference for benefit of Tuxborn players, since the maps we use in our load order don't make it clear where the boundaries between holds are. And the carriage driver mods we're using list the holds first in dialogue with the player, requiring you to drill down into each hold to find the location you want.
+
+Locations listed in this table will include not only places the carriage drivers can take you to, but also locations that are relevant to base game side quests and to mods in our load order.
+
+## Hold locations table
+
+| Hold | Capital | Other included locations |
+| --- | --- | --- |
+| [Eastmarch](https://en.uesp.net/wiki/Skyrim:Eastmarch) | Windhelm | Darkwater Crossing, Kynesgrove, Mixwater Mill, Narzulbur<sup>1</sup>, Sadrith Kegran<sup>2</sup> |
+| [Falkreath Hold](https://en.uesp.net/wiki/Skyrim:Falkreath_Hold) | Falkreath | Angi's Camp, Anise's Cabin, Dark Brotherhood Sanctuary, Helgen, Lakeview Manor, Pinewatch |
+| [Haafingar](https://en.uesp.net/wiki/Skyrim:Haafingar) | Solitude | Dragon Bridge, East Empire Company Warehouse, Ironback Hideout, Katla's Farm, Midwood Isle<sup>3</sup>, Solitude Sawmill, Thalmor Embassy, The Shivering Isles<sup>4</sup>, Wyrmstooth<sup>3</sup> |
+| [Hjaalmarch](https://en.uesp.net/wiki/Skyrim:Hjaalmarch) | Morthal | Meeko's Shack, Stonehills, Windstad Manor, Ustengrav |
+| The Pale | Dawnstar | |
+| The Reach | Markarth | | 
+| The Rift | Riften | Ivarstead | |
+| Whiterun Hold | Whiterun | Riverwood, Rorikstead |
+| Winterhold | Winterhold | College of Winterhold |
+
+## Footnotes
+
+1. Orc stronghold
+2. Location for Project AHO
+3. Accessed via ship at the Solitude docks
+4. Accessed via the Solitude Sewers

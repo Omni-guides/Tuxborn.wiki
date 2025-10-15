@@ -40,9 +40,13 @@ It is unknown whether becoming a vampire, especially becoming a vampire lord, wi
 
 ## "Can I be a werebear and a werewolf at the same time?"
 
-No. As per the mod page for Tales of Skyrim - Berserkyr, these two situations will cancel each other out, similarly to how lycanthropy and vampirism do. So if you want to be a werebear, you should probably avoid running the Companions questline. Or, hold off on becoming a werebear until after the Companions questline is completed.
+It depends on how you get your lycanthropy.
+
+As per the mod page for Tales of Skyrim - Berserkyr, these two situations will cancel each other out, similarly to how lycanthropy and vampirism do. So if you want to be a werebear, you should probably avoid running the Companions questline. Or, hold off on becoming a werebear until after the Companions questline is completed.
 
 Plan wisely. The mod page for Tales of Skyrim - Bersekyr warns that you can do the ritual to become a werebear only once.
+
+‼️ ** Word of caution:** ‼️ Means of becoming a werewolf via Growl _may_ work to allow you to be a werewolf and a werebear at the same time. The most likely means for this scenario would be deliberately ingesting Werebeast Blood. At least one Tuxborn player has confirmed this happening, which resulted in his being able to transform into a werewolf via the appropriate power, and into a werebear when his health got too low.
 
 ## "Can I be a werecreature and a vampire at the same time in Tuxborn?"
 

@@ -6,7 +6,7 @@ Locations listed in this table will include not only places the carriage drivers
 
 | Hold | Capital | Other included locations |
 | --- | --- | --- |
-| [Eastmarch](https://en.uesp.net/wiki/Skyrim:Eastmarch) | Windhelm | Darkwater Crossing, Kynesgrove, Mixwater Mill, Mzulft, Narzulbur<sup>1</sup>, Nchuanthumz<sup>5</sup>, Sadrith Kegran<sup>2</sup> |
+| [Eastmarch](https://en.uesp.net/wiki/Skyrim:Eastmarch) | Windhelm | Darkwater Crossing, Gallows Hall<sup>5</sup>, Kynesgrove, Mixwater Mill, Mzulft, Narzulbur<sup>1</sup>, Nchuanthumz<sup>5</sup>, Sadrith Kegran<sup>2</sup> |
 | [Falkreath Hold](https://en.uesp.net/wiki/Skyrim:Falkreath_Hold) | Falkreath | Angi's Camp, Anise's Cabin, Dark Brotherhood Sanctuary, Helgen, Lakeview Manor<sup>5</sup>, Pinewatch |
 | [Haafingar](https://en.uesp.net/wiki/Skyrim:Haafingar) | Solitude | Dragon Bridge, Dragonborn Gallery<sup>7</sup>, East Empire Company Warehouse, Ironback Hideout, Katla's Farm, Midwood Isle<sup>3</sup>, Solitude Sawmill, Thalmor Embassy, The Shivering Isles<sup>4</sup>, Wyrmstooth<sup>3</sup> |
 | [Hjaalmarch](https://en.uesp.net/wiki/Skyrim:Hjaalmarch) | Morthal | Meeko's Shack, Myrwatch<sup>5</sup>, Stonehills, Windstad Manor<sup>5</sup>, Ustengrav |

@@ -32,6 +32,12 @@ Our load order includes a patch that disables Growl's route to becoming a wereba
 
 The patch will, however, still allow for werebear players to have access to some of Growl's quality of life improvements for werecreatures. ([Source](https://www.nexusmods.com/skyrimspecialedition/articles/5932))
 
+## "Can I be a werebear and a werewolf at the same time?"
+
+No. As per the mod page for Tales of Skyrim - Berserkyr, these two situations will cancel each other out, similarly to how lycanthropy and vampirism do. So if you want to be a werebear, you should probably avoid running the Companions questline. Or, hold off on becoming a werebear until after the Companions questline is completed.
+
+Plan wisely. The mod page for Tales of Skyrim - Bersekyr warns that you can do the ritual to become a werebear only once.
+
 ## "Can I be a werecreature and a vampire at the same time in Tuxborn?"
 
 Not without taking advantages of glitches in the game to do this, or Rule 11'ing your install.

@@ -49,3 +49,9 @@ Plan wisely. The mod page for Tales of Skyrim - Bersekyr warns that you can do t
 Not without taking advantages of glitches in the game to do this, or Rule 11'ing your install.
 
 Players who don't mind doing a Rule 11 may be interested in [Growl and Sacrilege Hybrid](https://www.nexusmods.com/skyrimspecialedition/mods/45939), which is intended to solve this exact problem. The intent of this mod is to cover simultaneous werewolf and vampire, however. So don't expect this to work for werebear/vampire.
+
+## Credits
+
+Thanks to the following players on #txbn-general for information on this page:
+
+* Kok0, for contributing information about Tales of Skyrim - Berserkyr

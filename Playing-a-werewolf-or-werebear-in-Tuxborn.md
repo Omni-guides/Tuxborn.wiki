@@ -50,6 +50,8 @@ Plan wisely. The mod page for Tales of Skyrim - Bersekyr warns that you can do t
 
 Means of becoming a werewolf via Growl _may_ work to allow you to be a werewolf and a werebear at the same time. The most likely means for this scenario would be deliberately ingesting Werebeast Blood. At least one Tuxborn player has confirmed this happening, which resulted in his being able to transform into a werewolf via the appropriate power, and into a werebear when his health got too low.
 
+In this scenario, deliberate werebear transformation could in theory be triggered by consuming Bear's Paw, a blue-tipped mushroom added into the game via the Berserkyr mod. And blocking werebear transformation on low health could be done by wearing an Amulet of Tsun.
+
 ## "Can I be a werecreature and a vampire at the same time in Tuxborn?"
 
 Not without taking advantages of glitches in the game to do this, or Rule 11'ing your install.

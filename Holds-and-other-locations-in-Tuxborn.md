@@ -6,12 +6,12 @@ Locations listed in this table will include not only places the carriage drivers
 
 | Hold | Capital | Other included locations |
 | --- | --- | --- |
-| [Eastmarch](https://en.uesp.net/wiki/Skyrim:Eastmarch) | Windhelm | Darkwater Crossing, Kynesgrove, Mixwater Mill, Narzulbur<sup>1</sup>, Sadrith Kegran<sup>2</sup> |
-| [Falkreath Hold](https://en.uesp.net/wiki/Skyrim:Falkreath_Hold) | Falkreath | Angi's Camp, Anise's Cabin, Dark Brotherhood Sanctuary, Helgen, Lakeview Manor, Pinewatch |
+| [Eastmarch](https://en.uesp.net/wiki/Skyrim:Eastmarch) | Windhelm | Darkwater Crossing, Kynesgrove, Mixwater Mill, Mzulft, Narzulbur<sup>1</sup>, Nchuanthumz<sup>5</sup>, Sadrith Kegran<sup>2</sup> |
+| [Falkreath Hold](https://en.uesp.net/wiki/Skyrim:Falkreath_Hold) | Falkreath | Angi's Camp, Anise's Cabin, Dark Brotherhood Sanctuary, Helgen, Lakeview Manor<sup>5</sup>, Pinewatch |
 | [Haafingar](https://en.uesp.net/wiki/Skyrim:Haafingar) | Solitude | Dragon Bridge, East Empire Company Warehouse, Ironback Hideout, Katla's Farm, Midwood Isle<sup>3</sup>, Solitude Sawmill, Thalmor Embassy, The Shivering Isles<sup>4</sup>, Wyrmstooth<sup>3</sup> |
-| [Hjaalmarch](https://en.uesp.net/wiki/Skyrim:Hjaalmarch) | Morthal | Meeko's Shack, Stonehills, Windstad Manor, Ustengrav |
-| [The Pale](https://en.uesp.net/wiki/Skyrim:The_Pale) | Dawnstar | Anga's Mill, Dawnstar Sanctuary, Heljarchen Hall, Nightgate Inn, Loreius Farm |
-| [The Reach](https://en.uesp.net/wiki/Skyrim:The_Reach) | Markarth | Dushnikh Yal<sup>1</sup>, Hendraheim, Karthspire, Karthwasten, Mor Khazgur<sup>1</sup>, Old Hroldan Inn, Salvius Farm | 
+| [Hjaalmarch](https://en.uesp.net/wiki/Skyrim:Hjaalmarch) | Morthal | Meeko's Shack, Stonehills, Windstad Manor<sup>5</sup>, Ustengrav |
+| [The Pale](https://en.uesp.net/wiki/Skyrim:The_Pale) | Dawnstar | Anga's Mill, Dawnstar Sanctuary, Heljarchen Hall<sup>5</sup>, Nightgate Inn, Loreius Farm |
+| [The Reach](https://en.uesp.net/wiki/Skyrim:The_Reach) | Markarth | Dushnikh Yal<sup>1</sup>, Hendraheim<sup>5</sup>, Karthspire, Karthwasten, Mor Khazgur<sup>1</sup>, Old Hroldan Inn, Salvius Farm | 
 | The Rift | Riften | Ivarstead | |
 | Whiterun Hold | Whiterun | Riverwood, Rorikstead |
 | Winterhold | Winterhold | College of Winterhold |
@@ -22,3 +22,4 @@ Locations listed in this table will include not only places the carriage drivers
 2. Location for Project AHO
 3. Accessed via ship at the Solitude docks
 4. Accessed via the Solitude Sewers
+5. Player home

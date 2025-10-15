@@ -12,7 +12,7 @@ Locations listed in this table will include not only places the carriage drivers
 | [Hjaalmarch](https://en.uesp.net/wiki/Skyrim:Hjaalmarch) | Morthal | Meeko's Shack, Myrwatch<sup>5</sup>, Stonehills, Windstad Manor<sup>5</sup>, Ustengrav |
 | [The Pale](https://en.uesp.net/wiki/Skyrim:The_Pale) | Dawnstar | Anga's Mill, Dawnstar Sanctuary, Heljarchen Hall<sup>5</sup>, Nightgate Inn, Loreius Farm |
 | [The Reach](https://en.uesp.net/wiki/Skyrim:The_Reach) | Markarth | Dushnikh Yal<sup>1</sup>, Hendraheim<sup>5</sup>, Karthspire, Karthwasten, Mor Khazgur<sup>1</sup>, Old Hroldan Inn, Salvius Farm | 
-| [The Rift](https://en.uesp.net/wiki/Skyrim:The_Rift) | Riften | Goldenglow Estate, Heartwood Mill, Heroes Rest Crypt<sup>6</sup>, Ivarstead, Karagas' Tower<sup>5</sup>, Largashbur<sup>1</sup>, Sarethi Farm, Shor's Stone, Ruins of Rkund<sup>8</sup>, Windcaller Pass<sup>8<sup> | |
+| [The Rift](https://en.uesp.net/wiki/Skyrim:The_Rift) | Riften | Abandoned Grotto<sup>9</sup>, Goldenglow Estate, Heartwood Mill, Heroes Rest Crypt<sup>6</sup>, Ivarstead, Karagas' Tower<sup>5</sup>, Largashbur<sup>1</sup>, Sarethi Farm, Shor's Stone, Ruins of Rkund<sup>8</sup>, Windcaller Pass<sup>8<sup> | |
 | [Whiterun Hold](https://en.uesp.net/wiki/Skyrim:Whiterun_Hold) | Whiterun | Goldenhills Plantation<sup>5</sup>, High Hrothgar, Honningbrew Meadery, Riverwood, Rorikstead, Tundra Homestead<sup>5</sup>, Windcaller Pass<sup>8</sup> |
 | [Winterhold](https://en.uesp.net/wiki/Skyrim:Winterhold_(region)) | Winterhold | Bloodchill Cavern<sup>5</sup>, College of Winterhold, Hob's Fall Cave, Japhet's Folly |
 
@@ -26,3 +26,4 @@ Locations listed in this table will include not only places the carriage drivers
 6. Dungeon for the Demon Slayer armor, near Stendarr's Beacon
 7. The museum for Legacy of the Dragonborn
 8. Excavation site for Legacy of the Dragonborn. Windcaller Pass is listed twice because it has an entrance point in Whiterun Hold, and an exit point in the Rift, near Ivarstead
+9. Access point for the House of the Arcane Arts, and the portal to Faceted Stones, location for Carved Brink

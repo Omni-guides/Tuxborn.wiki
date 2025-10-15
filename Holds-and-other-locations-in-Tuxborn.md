@@ -14,7 +14,7 @@ Locations listed in this table will include not only places the carriage drivers
 | [The Reach](https://en.uesp.net/wiki/Skyrim:The_Reach) | Markarth | Dushnikh Yal<sup>1</sup>, Hendraheim<sup>5</sup>, Karthspire, Karthwasten, Mor Khazgur<sup>1</sup>, Old Hroldan Inn, Salvius Farm | 
 | [The Rift](https://en.uesp.net/wiki/Skyrim:The_Rift) | Riften | Goldenglow Estate, Heartwood Mill, Heroes Rest Crypt<sup>6</sup>, Ivarstead, Largashbur<sup>1</sup>, Sarethi Farm, Shor's Stone | |
 | [Whiterun Hold](https://en.uesp.net/wiki/Skyrim:Whiterun_Hold) | Whiterun | Goldenhills Plantation<sup>5</sup>, High Hrothgar, Honningbrew Meadery, Riverwood, Rorikstead, Tundra Homestead<sup>5</sup> |
-| Winterhold | Winterhold | College of Winterhold |
+| [Winterhold](https://en.uesp.net/wiki/Skyrim:Winterhold_(region)) | Winterhold | Bloodchill Cavern<sup>5</sup>, College of Winterhold, Hob's Fall Cave, Japhet's Folly |
 
 ## Footnotes
 

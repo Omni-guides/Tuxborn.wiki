@@ -12,7 +12,7 @@ Locations listed in this table will include not only places the carriage drivers
 | [Hjaalmarch](https://en.uesp.net/wiki/Skyrim:Hjaalmarch) | Morthal | Meeko's Shack, Stonehills, Windstad Manor<sup>5</sup>, Ustengrav |
 | [The Pale](https://en.uesp.net/wiki/Skyrim:The_Pale) | Dawnstar | Anga's Mill, Dawnstar Sanctuary, Heljarchen Hall<sup>5</sup>, Nightgate Inn, Loreius Farm |
 | [The Reach](https://en.uesp.net/wiki/Skyrim:The_Reach) | Markarth | Dushnikh Yal<sup>1</sup>, Hendraheim<sup>5</sup>, Karthspire, Karthwasten, Mor Khazgur<sup>1</sup>, Old Hroldan Inn, Salvius Farm | 
-| The Rift | Riften | Ivarstead | |
+| The Rift | Riften | Goldenglow Estate, Heartwood Mill, Heroes Rest Crypt<sup>6</sup>, Ivarstead, Largashbur<sup>1</sup>, Sarethi Farm, Shor's Stone | |
 | Whiterun Hold | Whiterun | Riverwood, Rorikstead |
 | Winterhold | Winterhold | College of Winterhold |
 
@@ -23,3 +23,4 @@ Locations listed in this table will include not only places the carriage drivers
 3. Accessed via ship at the Solitude docks
 4. Accessed via the Solitude Sewers
 5. Player home
+6. Dungeon for the Demon Slayer armor, near Stendarr's Beacon

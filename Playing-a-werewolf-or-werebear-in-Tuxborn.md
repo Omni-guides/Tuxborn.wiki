@@ -42,13 +42,9 @@ It is unknown whether becoming a vampire, especially becoming a vampire lord, wi
 
 It depends on how you get your lycanthropy.
 
-As per the mod page for Tales of Skyrim - Berserkyr, these two situations will cancel each other out, similarly to how lycanthropy and vampirism do. So if you want to be a werebear, you should probably avoid running the Companions questline. Or, hold off on becoming a werebear until after the Companions questline is completed.
+As per the mod page for Tales of Skyrim - Berserkyr, if you get your lycanthropy via the Companions, if you're a werebear at the time, the Companions' lycanthropy will take precedence. And you would not be able to return to being a werebear after running the Companions questline, so plan wisely. The mod page for Tales of Skyrim - Bersekyr warns that you can do the ritual to become a werebear only once.
 
-Plan wisely. The mod page for Tales of Skyrim - Bersekyr warns that you can do the ritual to become a werebear only once.
-
-### ‼️ Word of caution ‼️
-
-Means of becoming a werewolf via Growl _may_ work to allow you to be a werewolf and a werebear at the same time. The most likely means for this scenario would be deliberately ingesting Werebeast Blood. At least one Tuxborn player has confirmed this happening, which resulted in his being able to transform into a werewolf via the appropriate power, and into a werebear when his health got too low.
+Means of becoming a werewolf via Growl _may_ (we say _may_ here because we have only one known player who's done this) work to allow you to be a werewolf and a werebear at the same time. The most likely means for this scenario would be deliberately ingesting Werebeast Blood. At least one Tuxborn player has confirmed this happening, which resulted in his being able to transform into a werewolf via the appropriate power, and into a werebear when his health got too low.
 
 In this scenario, deliberate werebear transformation could in theory be triggered by consuming Bear's Paw, a blue-tipped mushroom added into the game via the Berserkyr mod. And blocking werebear transformation on low health could be done by wearing an Amulet of Tsun.
 
@@ -62,4 +58,4 @@ Players who don't mind doing a Rule 11 may be interested in [Growl and Sacrilege
 
 Thanks to the following players on #txbn-general for information on this page:
 
-* Kok0, for contributing information about Tales of Skyrim - Berserkyr
+* Kok0, for contributing information about Tales of Skyrim - Berserkyr, and on potential werewolf/werebear play scenarios

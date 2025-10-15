@@ -32,6 +32,12 @@ Our load order includes a patch that disables Growl's route to becoming a wereba
 
 The patch will, however, still allow for werebear players to have access to some of Growl's quality of life improvements for werecreatures. ([Source](https://www.nexusmods.com/skyrimspecialedition/articles/5932))
 
+## "What do I need to do if I no longer want to be a werebear?"
+
+So far, the only known means to do this is to accept lycanthropy via the Companions questline, which will lift the Berserkyr's Curse.
+
+It is unknown whether becoming a vampire, especially becoming a vampire lord, will also lift the curse. We will update this page if we confirm one way or another.
+
 ## "Can I be a werebear and a werewolf at the same time?"
 
 No. As per the mod page for Tales of Skyrim - Berserkyr, these two situations will cancel each other out, similarly to how lycanthropy and vampirism do. So if you want to be a werebear, you should probably avoid running the Companions questline. Or, hold off on becoming a werebear until after the Companions questline is completed.

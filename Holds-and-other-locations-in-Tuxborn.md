@@ -10,8 +10,8 @@ Locations listed in this table will include not only places the carriage drivers
 | [Falkreath Hold](https://en.uesp.net/wiki/Skyrim:Falkreath_Hold) | Falkreath | Angi's Camp, Anise's Cabin, Dark Brotherhood Sanctuary, Helgen, Lakeview Manor, Pinewatch |
 | [Haafingar](https://en.uesp.net/wiki/Skyrim:Haafingar) | Solitude | Dragon Bridge, East Empire Company Warehouse, Ironback Hideout, Katla's Farm, Midwood Isle<sup>3</sup>, Solitude Sawmill, Thalmor Embassy, The Shivering Isles<sup>4</sup>, Wyrmstooth<sup>3</sup> |
 | [Hjaalmarch](https://en.uesp.net/wiki/Skyrim:Hjaalmarch) | Morthal | Meeko's Shack, Stonehills, Windstad Manor, Ustengrav |
-| The Pale | Dawnstar | |
-| The Reach | Markarth | | 
+| [The Pale](https://en.uesp.net/wiki/Skyrim:The_Pale) | Dawnstar | Anga's Mill, Dawnstar Sanctuary, Heljarchen Hall, Nightgate Inn, Loreius Farm |
+| [The Reach](https://en.uesp.net/wiki/Skyrim:The_Reach) | Markarth | Dushnikh Yal<sup>1</sup>, Hendraheim, Karthspire, Karthwasten, Mor Khazgur<sup>1</sup>, Old Hroldan Inn, Salvius Farm | 
 | The Rift | Riften | Ivarstead | |
 | Whiterun Hold | Whiterun | Riverwood, Rorikstead |
 | Winterhold | Winterhold | College of Winterhold |

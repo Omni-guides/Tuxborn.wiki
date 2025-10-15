@@ -4,6 +4,7 @@ Topics include:
 
 * [[Armor and weapons available in Tuxborn]]: A starting place to look if you want to know what armor and weapons Tuxborn adds to the game.
 * [[Carry Weight in Tuxborn]]: An overview of how the player's Carry Weight limit is impacted in Tuxborn
+* [[Holds and other locations in Tuxborn]]: A table overview of Skyrim's holds and what locations appear within their boundaries, including player homes and mod access locations
 * [[How to start various quests in Tuxborn]]: An overview of how to get various quests started.
 * [[Means of teleportation in Tuxborn]]: If you don't like to fast travel, there are a number of in-game ways you can use to teleport yourself around the map.
 * [[Mod player homes available in Tuxborn]]: A review of player homes added by Tuxborn mods.

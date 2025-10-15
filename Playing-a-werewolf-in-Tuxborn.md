@@ -14,6 +14,8 @@ Becoming a werewolf via the Companions questline still works. But in our load or
 * Werebeast Blood is an alchemical ingredient you may occasionally encounter. Ingesting this will let you become a werecreature.
 * You may contract Canis Hysteria from any werebeasts you fight in the wild.
 
+Note that additional Howls available to you by running Aela the Huntress' Totems of Hircine quests are _not_ available outside the context of those quests. Growl does not give you standalone access to them. So if you want those additional Howls, joining the Companions is still recommended. If you're already a werewolf when you join, the Companions questline should have new dialogue that accounts for this.
+
 ## "What do I do if I want to no longer be a werecreature?"
 
 If you gained the beastblood via the Companions questline, you will still need to use the vanilla method of throwing a Glenmoril witch head into the flame in Ysgramor's Tomb.

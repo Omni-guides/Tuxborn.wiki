@@ -6,7 +6,7 @@ We are running three relevant to being werecreatures:
 
 * [Growl](https://www.nexusmods.com/skyrimspecialedition/mods/31245) from Enairim: general werewolf overhaul
 * [Canis Hysteria](https://www.nexusmods.com/skyrimspecialedition/mods/52397): adds a transmissible Canis Hysteria disease to the game
-* [Tales of Skyrim - Berserkyr](https://www.nexusmods.com/skyrimspecialedition/mods/103559): overrides Growl's path to becoming a werebear, and makes werebears more competitive with werewolves
+* [Tales of Skyrim - Berserkyr](https://www.nexusmods.com/skyrimspecialedition/mods/103559): gives the player a path to becoming a werebear, and joining a related faction
 
 ## "What do I need to do to become a werewolf in Tuxborn? Do I still need to join the Companions?"
 

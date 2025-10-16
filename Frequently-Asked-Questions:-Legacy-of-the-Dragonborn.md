@@ -13,9 +13,9 @@ What's covered here are general questions about LOTD. We also have subpages on t
 <details>
 <summary><i>Overview of what LOTD is about...</i></summary>
 <br>
-<p>Legacy of the Dragonborn adds a museum to Solitude, and has the following notable features:</p>
+<p>Legacy of the Dragonborn has the following notable features:</p>
 
-* A museum to Solitude that you can use to display your loot and artifacts acquired through the course of your playthrough, including places to display items from several of the other mods in our load order
+* A museum in Solitude that you can use to display your loot and artifacts acquired through the course of your playthrough, including places to display items from several of the other mods in our load order
 * Its own multi-part questline, which proceeds as you fill your museum with displays
 * Several NPCs you'll work with as the museum develops
 * A player home attached to the museum, with a full suite of crafting stations, as well as its own custom storage system accessible from elsewhere in the game

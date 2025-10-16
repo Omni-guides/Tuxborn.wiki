@@ -35,6 +35,14 @@ Last but not least, finishing the quest Shattered Legacy will get you a full get
 * All items can be enchanted with one extra effect
 </details>
 
+## "Why are there two different Imp Gall alchemy ingredients?"
+
+One of them is [the one from the Anniversary Edition](https://en.uesp.net/wiki/Skyrim:Imp_Gall). The other one is from [Imps and Homonculus](https://www.nexusmods.com/skyrimspecialedition/mods/101380). They have two different assets when viewed in your inventory, and if you happen to have both of them, the AE one is the one that will appear first.
+
+Their properties are almost but _not entirely_ identical. Both will work for potions of Fortify Magicka Regeneration, Damage Health, or Fortify Barter.
+
+However, only the AE version of Imp Gall will work to create a potion of Muffle. The fourth potion type that the Imps and Homonculus version of the ingredient can create is so far unknown, but we will update this page when we identify it.
+
 ## "How can I make the new potions added by the Apothecary mod?"
 
 [Apothecary](https://www.nexusmods.com/skyrimspecialedition/mods/52130), the Simonrim overhaul mod we're using for Alchemy, removes a bunch of potions from the game, but also adds a bunch. As a consequence, this means many of the alchemical ingredients in Tuxborn aren't going to do the same things you expect them to do if you're only familiar with vanilla Skyrim.
@@ -87,4 +95,4 @@ This information can be considered spoilers. But for players who'd like the help
 ### Footnotes
 1. Blue Butterfly Wing + Chaurus Hunter Antennae creates a Potion of Fortify Conjuration, or in this case Fortify Conjuration Power.
 2. Zahilisk Tooth and Zahilisk Eyeball are ingredients available via Moonpath to Elsweyr.
-3. There are two different Imp Gall ingredients in our load order, with different assets that represent them in your inventory. This one is [the one from the Anniversary Edition](https://en.uesp.net/wiki/Skyrim:Imp_Gall).
+3. There are two different Imp Gall ingredients in our load order, with different assets that represent them in your inventory. This one is [the one from the Anniversary Edition](https://en.uesp.net/wiki/Skyrim:Imp_Gall). See previous section.

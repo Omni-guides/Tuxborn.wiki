@@ -1,6 +1,6 @@
 ## "What is this mod about?"
 
-Konahrik's Accoutrements adds a lot more nuance and depth to your combat encounters with the named dragon priests. It adds additional gear for them, and a new location to visit once you've acquired all of the masks, including Konahrik, from [Bromjunaar Sanctuary](https://en.uesp.net/wiki/Skyrim:Bromjunaar_Sanctuary) in Labyrinthian.
+Konahrik's Accoutrements adds a lot more detail to your combat encounters with the named dragon priests. It adds additional gear for them, and a new location to visit once you've acquired all of the masks, including Konahrik, from [Bromjunaar Sanctuary](https://en.uesp.net/wiki/Skyrim:Bromjunaar_Sanctuary) in Labyrinthian.
 
 ## "How do I start Konahrik's Accoutrements?"
 

@@ -37,7 +37,7 @@ Last but not least, finishing the quest Shattered Legacy will get you a full get
 
 ## "Why are there two different Imp Gall alchemy ingredients?"
 
-One of them is [the one from the Anniversary Edition](https://en.uesp.net/wiki/Skyrim:Imp_Gall). The other one is from [Imps and Homonculus](https://www.nexusmods.com/skyrimspecialedition/mods/101380). They have two different assets when viewed in your inventory, and if you happen to have both of them, the AE one is the one that will appear first.
+One of them is [the one from the Anniversary Edition](https://en.uesp.net/wiki/Skyrim:Imp_Gall). The other one is from [Imps and Homonculus](https://www.nexusmods.com/skyrimspecialedition/mods/101380). They have two different assets when viewed in your inventory, and if you happen to have both of them, the AE one is the one that will appear first. Visually, you can also tell them apart by how the graphic for the AE Imp Gall is more yellow, and the Imps and Homonculus Imp Gall is more red.
 
 Their properties are almost but _not entirely_ identical. Both will work for potions of Fortify Magicka Regeneration, Damage Health, or Fortify Barter.
 

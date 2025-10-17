@@ -57,3 +57,4 @@ User @An0n on #txbn-general installed the mod [Complete Widescreen Fix](https://
 Thanks to the following players on #txbn-general for info submitted for this page:
 
 * An0n for the Complete Widescreen Fix configuration
+* Capstone for providing screenshots for Complete Widescreen Fix options

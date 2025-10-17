@@ -6,6 +6,17 @@ These reports are provided as-is, and the Tuxborn team cannot guarantee they wor
 
 We will, however, be happy to document confirmations from other players on what configs work for them. If you'd like to report such a confirmation, or would like to report a working ultra-wide config of your own, talk to Annathepiper to submit your info for this page.
 
+## Configuration from Capstone
+
+Capstone attempted to validate the config provided by An0n (see following), and found that the UI described there appeared to be out of date. If An0n's config does not work, please try setting options in Complete Widescreen Fix as per these provided screenshots from Capstone:
+
+<details>
+<summary><i>First options screen...</i></summary>
+<br>
+
+[[https://github.com/Omni-guides/Tuxborn/blob/main/images/Tux%20Wiki%20Complete%20Widescreen%20Fix%20Options%201.png]]
+</details>
+
 ## Configuration from @An0n
 
 User @An0n on #txbn-general installed the mod [Complete Widescreen Fix](https://www.nexusmods.com/skyrimspecialedition/mods/1778), and reported the following specifics:

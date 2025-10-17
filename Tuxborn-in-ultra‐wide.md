@@ -17,6 +17,13 @@ Capstone attempted to validate the config provided by An0n (see following), and 
 [[https://github.com/Omni-guides/Tuxborn/blob/main/images/Tux%20Wiki%20Complete%20Widescreen%20Fix%20Options%201.png]]
 </details>
 
+<details>
+<summary><i>Second options screen...</i></summary>
+<br>
+
+[[https://github.com/Omni-guides/Tuxborn/blob/main/images/Tux%20Wiki%20Complete%20Widescreen%20Fix%20Options%202.png]]
+</details>
+
 ## Configuration from @An0n
 
 User @An0n on #txbn-general installed the mod [Complete Widescreen Fix](https://www.nexusmods.com/skyrimspecialedition/mods/1778), and reported the following specifics:

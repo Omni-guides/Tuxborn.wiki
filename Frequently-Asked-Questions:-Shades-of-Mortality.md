@@ -8,13 +8,14 @@ This is because Tuxborn includes a death mechanics mod called Shades of Mortalit
 
 This mod is considered optional in the Tuxborn load order. So if you decide you don't like it, it's safe to disable it in MO2. Just make sure you don't have its effect active on you first. Doublecheck your list of active effects to be sure. If you don't see the "Death's Grip" effect, you're clear to disable the mod.
 
-As per what is mentioned in the Readme, if you wish to disable Shades of Mortality, you actually need to disable three things:
+As per what is mentioned in the Readme, if you wish to disable Shades of Mortality, you actually need to disable two things:
 
 * Shades of Mortality itself
-* Resurrection API
 * Resurrection API for Skyrim 1.6
 
-Turn off all three of these things in MO2 to disable the mod completely. 
+If you are running Tuxborn 1.0 or 1.0.1, you will also need to turn this off:
+
+* Resurrection API
 
 ## "How can I get rid of the Death's Grip nerf?"
 

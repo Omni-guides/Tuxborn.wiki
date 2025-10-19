@@ -22,7 +22,9 @@ None of our custom followers are known to have Midwood-specific commentary, so p
 
 ## "Does Midwood Isle have any displayable LOTD artifacts?"
 
-(Pending confirmation of whether Midwood's unofficial patch for LOTD is included in our load order.)
+No. There is an unofficial Midwood Isle patch for LOTD, but that is not included in our load order.
+
+You _will_ receive certain unique named items as part of running this mod. So you might put these in one of the Armory's side wings in the museum if you wish. Or, put them up on the various display locations in Freywyn Hall.
 
 ## "What kinds of weapons and armor are available in Midwood Isle?"
 

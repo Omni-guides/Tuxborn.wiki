@@ -34,9 +34,11 @@ Also, none of the gear in Midwood is known to be craftable.
 
 ## "Does Midwood Isle have a player home?"
 
-Yes. Freywyn Hall is the player home available to you on Midwood. It's similar to the Hearthfire houses in that you have to buy the land it sits on, and then do work to build it out. Like the Hearthfire houses, it has a carpenter's bench on site that you use to build out the various wings of it. It's comparable in price to the Hearthfire houses as well.
+Yes. Freywyn Hall is the player home available to you on Midwood. It's similar to the Hearthfire houses in that you have to buy the land it sits on, and then do work to build it out. Like the Hearthfire houses, it has a carpenter's bench on site that you use to build out the various wings of it. It's slightly more expensive to buy the land for the house than it is to buy the land for the Hearthfire houses, 8,000 septims vs. 5,000.
 
-However, the layout of the house is unique to it, which is neat. It has a decent amount of storage chests and almost all crafting stations, but it does not include a smelter. It's only a short walk away to the nearest town, Florin, which does have a decent complement of merchants, including a blacksmith with a smelter. So the lack of one in the house may or may not be a dealbreaker for you.
+The layout of the house is unique to it, which is neat. You will have choices as to how you build out the house. You may or may not wind up with all crafting stations, depending on which choices you make for the wings of the house. And you will not have a smelter at all, even though there will be a forge in the cellar. That said, it's only a short walk away to the nearest town, Florin, which does have a decent complement of merchants, including a blacksmith with a smelter. So the lack of one in the house may or may not be a dealbreaker for you.
+
+You will be able to buy all critical building materials to work on the house from Sythin, the steward in Florin. 
 
 If a home not actually physically in Skyrim does not appeal to you, its being located on Midwood may be a dealbreaker. On the upside, though, beachfront property! 🏖️
 
@@ -53,6 +55,8 @@ He is not known to be competitive with any of our major custom followers, though
 ## "What other custom content is available in Midwood Isle?"
 
 You can learn two new Shouts, nine new spells, and a new enchantment. There are also a variety of books unique to the mod, which explore the lore behind Midwood's settling, and the Sonmer people. If you're interested in that backstory, take the time to read those books.
+
+There is a dragon priest with a mask you can acquire via one of Midwood's side quests.
 
 There is a brand new Black Book, which is part of one of the quests you'll run when you reach the realm of Lastendell.
 

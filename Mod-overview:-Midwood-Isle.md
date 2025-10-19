@@ -70,7 +70,7 @@ Midwood has a large number of side quests, and several of them have very generou
 
 ## "What are some other recommendations for running Midwood Isle?"
 
-nce you have done your initial visit to Midwood, it'll be up to you how much of its content you play at once. Its main quest is fairly lengthy, as are several of its side quests. As with playing on Solstheim, at least one of those side quests will send you on an errand back to Skyrim! So you may find it worth your while to weave Midwood play in amongst doing other things, as your play preferences dictate.
+Once you have done your initial visit to Midwood, it'll be up to you how much of its content you play at once. Its main quest is fairly lengthy, as are several of its side quests. As with playing on Solstheim, at least one of those side quests will send you on an errand back to Skyrim! So you may find it worth your while to weave Midwood play in amongst doing other things, as your play preferences dictate.
 
 Be advised that when you reach the point in Midwood's main quest where you need to use a shrine to go to Lastendell, you will be told that only you can use that shrine. You'll have the follower Tyrek at the time, and he'll stand down from following you. If you are running any other followers that use vanilla code, they will likely also auto-dismiss.
 

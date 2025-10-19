@@ -64,17 +64,19 @@ Midwood has a large number of side quests, and several of them have very generou
 
 ## "What are some other recommendations for running Midwood Isle?"
 
-As with Wyrmstooth, we had problems in earlier Tuxborn builds with the fast travel marker back to Skyrim not showing up on Midwood until it was manually discovered. This is _hopefully_ not going to reproduce in Tuxborn's current build. If it does, here are the steps to follow to fix the problem:
+nce you have done your initial visit to Midwood, it'll be up to you how much of its content you play at once. Its main quest is fairly lengthy, as are several of its side quests. As with playing on Solstheim, at least one of those side quests will send you on an errand back to Skyrim! So you may find it worth your while to weave Midwood play in amongst doing other things, as your play preferences dictate.
 
-1. Go to the general area of Freywyn Hall, on Midwood's southern shore
-2. Somewhere to the south you should find an undiscovered indicator on your compass, and this will most likely be the Skyrim fast travel marker
-3. Activate your console and enter the command `tcl` to turn off collision
-4. Head out towards that undiscovered marker until you discover it
-5. Return to shore
-6. Use the `tcl` command again in your console to reactivate collision
+Be advised that when you reach the point in Midwood's main quest where you need to use a shrine to go to Lastendell, you will be told that only you can use that shrine. You'll have the follower Tyrek at the time, and he'll stand down from following you. If you are running any other followers that use vanilla code, they will likely also auto-dismiss.
 
-You should then be able to safely fast travel back to Skyrim.
+However, any custom followers you're running may well come with you regardless. This is known so far to occur with Auri, Remiel, and Xelzaz. So if you want to respect the Midwood quest expectation that you proceed to Lastendell alone, you should ask any custom followers to wait for you.
 
-Aside from that, once you have done your initial visit to Midwood, it'll be up to you how much of its content you play at once. Its main quest is fairly lengthy, as are several of its side quests. As with playing on Solstheim, at least one of those side quests will send you on an errand back to Skyrim!
+There is a point in Midwood's main quest where you will likely be exposed to Canis Hysteria, and two points while running one of its side quests. If you're not interested in being a werewolf, make sure you stock up on Cure Disease potions.
 
-So you may find it worth your while to weave Midwood play in amongst doing other things, as your play preferences dictate. With that in mind, make sure on your initial visit that you can fast travel correctly back to Skyrim. This will let you confirm for sure that you can come back in on the Dev Aveza if you so wish.
+Last but not least, regarding fighting the final boss in Midwood's main quest:
+
+<details>
+<summary><i>Word of warning about fighting Zahkris...</i></summary>
+<br>
+
+When you reach the final fight with Zahkris, be sure to use all three words of the Steal Essence Shout on him, otherwise you will _not_ be able to damage him. This could prove problematic if you don't take him out quickly enough. He packs a powerful punch, and can kill you even if you're a fairly high level character. He may also be a major problem for any followers you're running who aren't Essential.
+</details>

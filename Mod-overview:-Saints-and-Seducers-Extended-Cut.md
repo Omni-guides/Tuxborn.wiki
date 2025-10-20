@@ -84,9 +84,9 @@ Grummite gear also appears, as noted above, but there is no known means to be ab
 
 ## "If artifacts from other Creations appear in this mod, does Tuxborn disable those other Creations?"
 
-As of Tuxborn 1.1.3, the Creations for Shadowrend, the Staff of Sheogorath, and Ruin's Edge are _not_ disabled. So players on that build of Tuxborn may find conflicts between those Creations and the content of this mod. There is a good chance that if you run both, you will wind up with two copies of the same artifacts. Consider this a boon of Sheogorath if you like. ;D
+As of Tuxborn 1.1.3, the Creations for Shadowrend, the Staff of Sheogorath, and Ruin's Edge are _not_ disabled. So players on that build of Tuxborn may find conflicts between those Creations and the content of this mod. This discrepancy is expected to be addressed in Tuxborn 1.2.
 
-This discrepancy is expected to be addressed in Tuxborn 1.2.
+Known behavior as of Tuxborn 1.1.3, though, is that the note in the Retching Netch that would normally trigger the quest Put a Fork In It does _not_ appear. So you should definitely play Saints and Seducers Extended Cut to acquire the Fork of Horripilation and the Staff of Sheogorath.
 
 ## "Does Saints and Seducers Extended Cut have a player home?"
 

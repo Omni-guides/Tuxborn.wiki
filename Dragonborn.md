@@ -20,6 +20,10 @@ We are running the [Ghosts of the Tribunal - Reduced Cut](https://www.nexusmods.
 
 We're also running a patch for synergy between Ghosts of the Tribunal and Moon and Star. So when running the quest for the latter, you'll see characters in that mod wearing stuff from Ghosts of the Tribunal.
 
+### Put a Fork In It
+
+This quest is the one that would normally allow you to get the Fork of Horripilation and the Staff of Sheogorath. It is launched by finding a note pinned to one of the kegs just past the door of the Retching Netch. In our load order, that note is _not_ present. This quest is pre-empted in favor of Saints and Seducers Extended Cut. Play that mod to get these items. See [[Mod overview: Saints and Seducers Extended Cut]] for more details.
+
 ## "What other mods make changes relevant to Dragonborn and/or Solstheim?"
 
 ### Ancient Nord Stalhrim

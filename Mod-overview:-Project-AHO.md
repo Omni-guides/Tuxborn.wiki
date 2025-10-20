@@ -59,7 +59,7 @@ This is the primary player home for the mod, and is the most significant reward 
 * Reachwind Eyrie
 * The Tower of Mzark
 
-Note that since the AHO can land at Nchardak on Solstheim, if you run Project AHO before you run Dragonborn, you can then later use the AHO to travel to and from Solstheim as you wish. Which gives you a potential easy way to store stuff on Solstheim prior to getting Severin Manor.
+Note: the AHO can land at Nchardak on Solstheim, but this does _not_ mean you can take it to Nchardak directly. If you try, you will get an error advising you that you have to finish the quest "Dragonborn" first. This is the very first stage of the Dragonborn DLC plot, the one that has you arriving at Raven Rock. Once you do that, though, then this should allow for later travel back to Solstheim via the AHO if you so wish.
 
 While the AHO's landing spots are limited, it does have a large number of features worth considering. It has all expected crafting stations, as well as several custom ones. And since it's a Dwemer construction, several of its stations are in fact Dwemer machines. Two of its most notable ones are:
 

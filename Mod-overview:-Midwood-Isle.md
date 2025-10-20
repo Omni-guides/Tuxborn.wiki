@@ -24,16 +24,15 @@ None of our custom followers are known to have Midwood-specific commentary, so p
 
 Not directly. There is an unofficial Midwood Isle patch for LOTD, but that is not included in our load order.
 
-But that said, certain displayable items may drop on Midwood anyway. Ayleid weapons dropped from undead at Lisindril, an Ayleid ruin on the north shore of Midwood Isle, are normally artifacts from Beyond Skyrim: Bruma. If you get to Midwood before you get to Bruma, though, you may find Ayleid weapons for display this way.
+But that said, certain displayable items can drop on Midwood anyway. Ayleid weapons dropped from undead at Lisindril, an Ayleid ruin on the north shore of Midwood Isle, are normally artifacts from Beyond Skyrim: Bruma. If you get to Midwood before you get to Bruma, though, you may find Ayleid weapons for display this way.
 
 You _will_ receive certain unique named items as part of running this mod. So you might put these in one of the Armory's side wings in the museum if you wish. Or, put them up on the various display locations in Freywyn Hall.
-
 
 ## "What kinds of weapons and armor are available in Midwood Isle?"
 
 As per the mod's description, there are 11 new custom weapons and 3 new custom armor sets. A lot of these items are available as quest rewards for side quests.
 
-None of Midwood's gear is known to be competitive with other mid-to-late game gear available in our load order. So whether you should consider using any of it is purely a matter of your personal preference.
+None of Midwood's gear is known to be competitive with other mid-to-late game gear available in our load order. So whether you should consider using any of it is purely a matter of your personal preference. 
 
 Also, none of the gear in Midwood is known to be craftable.
 

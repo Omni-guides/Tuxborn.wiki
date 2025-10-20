@@ -12,7 +12,7 @@ In Tuxborn, however, the first cultist attack is delayed. You will still need to
 
 ### Ancient Ice
 
-The quest to get the Stalhrim Fur armor, Ancient Ice, is impacted by the mod [On A Crimson Trail](https://www.nexusmods.com/skyrimspecialedition/mods/52647). You will most likely need to speak to Geldis Sadri at the Retching Netch to get the requisite pointer to launch the quest for this armor, if you want it.
+The quest to get the Stalhrim Fur armor, Ancient Ice, is impacted by the mod [On A Crimson Trail](https://www.nexusmods.com/skyrimspecialedition/mods/52647). You will need to speak to Geldis Sadri at the Retching Netch to get the requisite pointer to launch the quest for this armor, if you want it.
 
 ### Ghosts of the Tribunal
 
@@ -78,15 +78,13 @@ This is the main mod we're using to do an overhaul of all settlements on Solsthe
 
 Consider any of the following options.
 
-Gore will react to your being initially attacked by the Miraak cultists. As per his mod page on Nexus, he should also have Dragonborn-specific commentary once you're on Solstheim.
-
-As noted above, Lucien's personal quest involves the Dwemer ruin Dumzbthar. You won't be able to access that ruin without Lucien, so if you're interested in it, bring him. He does not have much in the way of Solstheim-specific commentary otherwise, nor does he comment on Dragonborn events. But the Dwemer ruin is large and has an interesting two-stage plot to explore.
-
-Lydia in vanilla Skyrim was already one of the better housecarls to bring to Solstheim, since she does have Solstheim-specific commentary even in vanilla. If you're still running her by the time you make it to Solstheim, the modded version of her will likely be comparable if not better. We'll update this page with more specifics when we have them.
-
-Remiel should have Dragonborn-specific commentary, as well as commentary on _some_ of the base game side quests, as per her mod page on Nexus.
-
-Xelzaz is a very strong contender for best follower to bring to Solstheim, due to his House Telvanni background. He's known to interact a lot with Neloth at Tel Mithryn.
+| Follower | Notes |
+| --- | --- |
+| Gore | He'll react to your initially being attacked by the Miraak cultists. As per his mod page on Nexus, he should also have relevant commentary once you're on Solstheim. |
+| Lucien | His personal quest involves the Dwemer ruin Dumzbthar. You won't be able to access that ruin without Lucien, so if you're interested in it, bring him. He does not have much in the way of Solstheim-specific commentary otherwise, nor does he comment on Dragonborn events. But the Dwemer ruin is large and has an interesting two-stage plot to explore. |
+| Lydia | She was already one of the better housecarls to bring to Solstheim, since she does have Solstheim-specific commentary even in vanilla. If you're still running her by the time you make it to Solstheim, the modded version of her will likely be comparable if not better. We'll update this page with more specifics when we have them. |
+| Remiel | She has Dragonborn-specific commentary, as well as commentary on some of the base game side quests, as per her mod page on Nexus. If you're also running Xelzaz, she will have conversations with him about the ashy conditions in Morrowind. |
+| Xelzaz | Very strong follower to bring to Solstheim, especially when you get to Tel Mithryn. He'll have conversations with both Talvaz and Neloth, and a side quest will kick off for him as well. |
 
 ## "Does Dragonborn have displayable relics for the LOTD museum?"
 
@@ -142,7 +140,7 @@ Also, when you finish the Dragonborn plot, a Skaal villager will come find you w
 
 If you have an opportunity to go to Solstheim prior to formally launching the Dragonborn DLC, try to do so. If you can pre-discover Raven Rock, this will give you a fast travel marker you can use to come back in on the Dev Aveza. And this, in turn, will give you player home/storage space to use prior to acquiring Severin Manor.
 
-If you run Project AHO prior to running Dragonborn, and you pick up the AHO, you should _not_ need to pre-discover Nchardak to go to that location. The AHO's control cube should let you just send the AHO straight there.
+You will need to finish the first quest stage of the Dragonborn plot, which also happens to be called "Dragonborn", before you can travel to Nchardak via the AHO. Once you fulfill that requirement, the AHO's control cube should let you just send the AHO straight there.
 
 Auryen's random relic fetch quest may possibly send you to Solstheim, as well as the research projects you can launch from the desk in the museum library. Also, if you're running the Thieves Guild, jobs from Delvin or Vex may send you to Raven Rock. Take advantage of any of these options as you like, for excuses to go to Solstheim pre-Dragonborn. Or, even just consider making a preliminary recon mission to find out more about this Miraak guy, and why he wants to kill you! Whatever works best for your character.
 

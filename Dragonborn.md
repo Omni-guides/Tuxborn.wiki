@@ -119,6 +119,7 @@ The following base game items from Solstheim have LOTD displays:
 * The mask and gear dropped by Ahzidal, at the end of running Kolbjorn Barrow
 * The mask and gear dropped by Zahkriisos, at the end of running Raven Rock Mine and Bloodskal Barrow
 * The Ancient Nordic Pickaxe you get back from Crescius, by request of Glover Mallory
+* The [Dagger of Symmachus](https://legacy-of-the-dragonborn.fandom.com/wiki/Dagger_of_Symmachus)
 
 The [Kagrumez Resonance Gems](https://legacy-of-the-dragonborn.fandom.com/wiki/Kagrumez_Resonance_Gem) are displayable, but only manually, and they do not bump up your display count.
 

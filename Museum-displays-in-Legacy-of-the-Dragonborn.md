@@ -134,3 +134,21 @@ Not really, because a full list would be too large to compile properly. But here
 * Armor sets available via the Alternative Armors Creations in the Anniversary Edition should be craftable to get non-enchanted versions, and in several cases, crafting them will be the only way you can get displayable versions since a bunch of the quests for those armors will give you enchanted versions and you can't display those (example: Spell Knight Armor)
 
 A fast way to figure out what craftable gear is displayable is to scroll through the menu at a forge. Check all the categories you're able to make things in, and you should see which items are displayable via the symbols provided by the LOTD Curator's Companion mod. (See above for further details on that.)
+
+## "Is there an easy way I can get a large amount of crafting materials for making museum display items?"
+
+If you want to try crafting a bunch of armor and/or weapons to quickly fill out your displays in the Armory portion of the museum, you may be stymied by lack of materials. Here are a few tips on how to quickly build up your stash of ore, ingots, and leather strips.
+
+In the first several dungeons and/or mod areas you visit, grab _everything_ that drops from slain enemies, or which you find lying around or in containers as loot. A lot of it can be quickly melted down at smelters, especially the one right in the Safehouse. Some of these items may themselves be displayable, which lets you off the hook for crafting those items yourself. Leather items can likewise be broken down into leather strips at a tanning rack.
+
+If you'd rather sell acquired items instead, you can do that, and build up a stock of gold you can then use to purchase mats you need from merchants.
+
+Some notes on good dungeons for this:
+
+* Helgen Keep: in Tuxborn you won't have the original Skyrim start for Helgen, but you _will_ need to visit the place regardless. If you take the Relic Hunter start in LOTD, one of your objectives will bring you to Helgen as well. It is worth your while to consider venturing partway into Helgen Keep, _even though your objective won't require it_. You won't be able to get all the way through, but you'll find a lot of dead Imperials and Stormcloaks that fought with each other. You can nab all of their gear.
+* Bleak Falls Barrow: Grab everything dropped by every draugr you kill.
+* Silent Moons Camp: Both versions of the initial LOTD museum fetch quests will send you here. Gear looted from slain bandits is a source of materials as well, not only iron, but maybe also leather.
+* Carved Brink: If you run Carved Brink early-ish in your game, once you get to Faceted Stones, you'll see Corrupted Shades dropping various types of corrupted weapons. These aren't useful for anything, but they _can_ be smelted down into moonstone. One of the side quests in Carved Brink will also send you to a mine that contains both ebony and gold ore veins, so you can start building up a stock of those there, too.
+* Any Dwemer dungeon will serve as an excellent source of dwarven metal. In general, you'll want to nab each and every scrap metal item you find in Dwemer dungeons, not only for purposes of making displayable armor and weapons, but _also_ because you'll want those items later when you build the Dwemer planetarium inside your museum. So no matter what Dwemer dungeon you enter, _grab everything_. You'll need it.
+
+For best results, turn on the Stash Supplies spell to aid you, because you will of course get overloaded very quickly following this approach.

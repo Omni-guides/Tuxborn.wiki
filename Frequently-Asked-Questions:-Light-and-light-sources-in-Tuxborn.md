@@ -10,6 +10,8 @@ Within Skyrim's settings, there is a brightness slider under Settings > Display.
 
 And within Tuxborn in particular, we include a mod called Azurite. This gives you a power in your powers list called Azurite Meditation. Activating this will open a UI that will allow you to adjust color and lighting levels in a variety of situations. We encourage experimenting with this UI to adjust things to your liking, if you want to avoid using operating system settings which might impact other things you do on your computer or handheld.
 
+The MCM for Legacy of the Dragonborn includes a setting for light levels inside the Dragonborn Gallery in particular. So if you find that the rest of the game looks fine, but your museum seems dark, try setting that setting to the brightest possible value.
+
 ## "What light sources are available in-game in Tuxborn?"
 
 We have a variety of options for light sources your Dragonborn can use:

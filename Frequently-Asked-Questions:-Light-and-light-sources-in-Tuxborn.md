@@ -55,5 +55,3 @@ You can craft any of the three available lantern types at a forge, as long as yo
 * Alchemist's lantern: 2 silver ingots, 1 taproot, 1 hanging moss
 
 Of the three, you will most likely be able to create an iron ingot first. Linen wraps should be freely available in any draugr barrow, and iron ingots can be either bought or created by melting down acquired loot items at a smelter. This leaves only the fire salts, so be on the lookout for those either as loot, or when you're buying items from alchemists.
-
-* 

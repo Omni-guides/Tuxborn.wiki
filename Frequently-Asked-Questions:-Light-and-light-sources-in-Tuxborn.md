@@ -43,3 +43,5 @@ Relevant base game spells are:
 ### Other
 
 If you happen to have a weapon with a Sun enchantment on it, that enchantment's primary purpose is doing damage to the undead. But as long as you have the weapon wielded and unsheathed, it will _also_ cast a modest amount of light. So it can be a sneaky backdoor light source, too.
+
+Notably, this will include Dawnbreaker, since Artificer adjusts Dawnbreaker to do Sun damage.

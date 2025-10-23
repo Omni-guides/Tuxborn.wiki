@@ -21,6 +21,7 @@ We have a variety of options for light sources your Dragonborn can carry:
     * Lootable from some torch sconces in dungeons or other locations, such as Embershard Mine or the East Empire Company Warehouse
 * Base game Staff of Magelight still exists, and you will be guaranteed one as you run the College of Winterhold plot
 * Sands' Torch, an infinite torch available via the Tools of the Trade quest in Legacy of the Dragonborn (see [[Quests in Legacy of the Dragonborn]] for further details)
+* Arden-Sul's Heart from the Identity Crisis mod, which can act as a light source
 
 ### Spells
 

@@ -54,7 +54,7 @@ This mod is a replacer for frost giants in general, and Karstaag in particular. 
 
 Several of the items in the [Tools of the Trade](https://legacy-of-the-dragonborn.fandom.com/wiki/Tools_of_the_Trade) quest are found on Solstheim. Most notable among these are Picky's Beacon and Picky's Resonator, which give you the ability to summon the Dev Aveza to a new position if you wish to do so. So if this sounds fun to you, you may want to prioritize going to Solstheim earlier in your playthrough, so you can get those items.
 
-You should be able to take the Dev Aveza to Solstheim, and then use it while you're there. However, you'll need to go to Solstheim first via the boat at Windhelm's docks first, just so that you can discover Raven Rock and have that available for the airship to reach it. If you want use of the airship on Solstheim, you should make your initial visit to Raven Rock brief. Then return to Skyrim, pick up the airship, and come back at your leisure.
+You should be able to take the Dev Aveza to Solstheim, and then use it while you're there. However, you'll need to go to Solstheim via the boat at Windhelm's docks first, just so that you can discover Raven Rock and have that available for the airship to reach it. If you want use of the airship on Solstheim, you should make your initial visit to Raven Rock brief. Then return to Skyrim, pick up the airship, and come back at your leisure.
 
 ### Lucien
 
@@ -99,7 +99,7 @@ Consider any of the following options.
 | Lucien | His personal quest involves the Dwemer ruin Dumzbthar. You won't be able to access that ruin without Lucien, so if you're interested in it, bring him. He does not have much in the way of Solstheim-specific commentary otherwise, nor does he comment on Dragonborn events. But the Dwemer ruin is large and has an interesting two-stage plot to explore. |
 | Lydia | She was already one of the better housecarls to bring to Solstheim, since she does have Solstheim-specific commentary even in vanilla. If you're still running her by the time you make it to Solstheim, the modded version of her will likely be comparable if not better. We'll update this page with more specifics when we have them. |
 | Remiel | She has Dragonborn-specific commentary, as well as commentary on some of the base game side quests, as per her mod page on Nexus. If you're also running Xelzaz, she will have conversations with him about the ashy conditions in Morrowind. |
-| Xelzaz | Very strong follower to bring to Solstheim, especially when you get to Tel Mithryn. He'll have conversations with both Talvaz and Neloth, and a side quest will kick off for him as well. |
+| Xelzaz | Very strong follower to bring to Solstheim, especially when you get to Tel Mithryn. He'll have conversations with both Talvaz and Neloth, and a side quest will kick off for him there. And he'll be _very_ strongly invested when you go to Ashfallow Citadel as part of the quest Served Cold, with additional commentary to you after. |
 
 ## "Does Dragonborn have displayable relics for the LOTD museum?"
 

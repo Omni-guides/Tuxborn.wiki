@@ -78,6 +78,17 @@ One of the landing pads for the AHO is located at Nchardak.
 
 This is the main mod we're using to do an overhaul of all settlements on Solstheim.
 
+### Trade & Barter
+
+Trade & Barter is known to impact the Dremora Merchant that you can summon if you run the Black Book Untold Legends at Benkongerike, and choose the Black Market power off of that book. This gives you the ability to summon the Dremora Merchant and sell items out of your inventory to him.
+
+In vanilla, he spawns with 2,000 gold. In our load order, however, he spawns with 0 gold due to how Trade & Barter's code for determining how much gold all merchants should have works.
+
+Fortunately, the MCM provides you options for fixing this, on the Merchant Inventory tab:
+
+1. The Merchant Inventory tab includes, in the section with the header Merchant Gold, a bunch of sliders for various merchants. These allow you to set whatever their default gold should be. You should see all of these set to 0, so that Trade & Barter can dynamically determine their gold amounts. The Dremora Merchant is represented in this list of sliders, too. If you select his slider, you can set it as you wish. We recommend setting it to 2,000 gold to match the vanilla behavior, as this will not impact any other aspect of the mod.
+2. On the same tab in the MCM, below all the sliders, there is also a checkbox that reads "Disable Merchant Gold Options". If you activate this, it will reset _all_ merchant gold back to original vanilla values.
+
 ## "What followers are best to bring to Solstheim?"
 
 Consider any of the following options.

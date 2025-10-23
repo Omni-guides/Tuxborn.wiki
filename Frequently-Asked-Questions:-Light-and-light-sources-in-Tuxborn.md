@@ -17,8 +17,12 @@ We have a variety of options for light sources your Dragonborn can carry:
 * Base game torches, which are frequently available in the following scenarios:
     * Lootable off of slain guards or soldiers
     * Lootable from some torch sconces in dungeons or other locations, such as Embershard Mine or the East Empire Company Warehouse
-* The base game spells Candlelight and Magelight still exist in Tuxborn
+* The base game spells Candlelight and Magelight still exist in Tuxborn, as does Stendarr's Aura. Stendarr's Aura is primarily a defensive spell against undead, but it also casts light, so it can be used as a light source in a pinch
 * The base game Staff of Magelight also still exists, and you will be guaranteed one as you run the College of Winterhold plot
 * Craftable lanterns provided by the [Simple Wearable Lanterns](https://www.nexusmods.com/skyrimspecialedition/mods/58464) mod
 * Sands' Torch, an infinite torch available via the Tools of the Trade quest in Legacy of the Dragonborn (see [[Quests in Legacy of the Dragonborn]] for further details)
 * Certain jewelry items will have light enchantments, you may periodically find a Circlet of Light or Necklace of Light as random loot, or sold by vendors. These basically are wearable versions of the Candlelight spell, and unlike the spell, they will _not_ expire, they will be active as long as you're wearing them
+* Potions of Light are craftable at alchemy tables, if you have appropriate ingredients. See the UESP page on [light in Skyrim](https://en.uesp.net/wiki/Skyrim:Light) for a list of relevant ingredients. Generally these will be ones available via the Rare Curios creation, and they can be acquired in the following ways:
+    * Purchased from Khajiit merchants
+    * Freely harvestable in the Shivering Isles as you run Saints and Seducers Extended Cut
+    * Purchasable from the Dremora Merchant if you acquire the Black Market power from the Black Book Untold Legends on Solstheim

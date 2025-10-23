@@ -12,7 +12,7 @@ And within Tuxborn in particular, we include a mod called Azurite. This gives yo
 
 ## "What light sources are available in-game in Tuxborn?"
 
-We have a variety of options for light sources your Dragonborn can carry:
+We have a variety of options for light sources your Dragonborn can use:
 
 ### Carryable items
 

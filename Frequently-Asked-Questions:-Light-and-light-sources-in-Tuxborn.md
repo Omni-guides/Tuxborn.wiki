@@ -38,3 +38,7 @@ Relevant base game spells are:
     * Purchased from Khajiit merchants
     * Freely harvestable in the Shivering Isles as you run Saints and Seducers Extended Cut
     * Purchasable from the Dremora Merchant if you acquire the Black Market power from the Black Book Untold Legends on Solstheim
+
+### Other
+
+If you happen to have a weapon with a Sun enchantment on it, that enchantment's primary purpose is doing damage to the undead. But as long as you have the weapon wielded and unsheathed, it will _also_ cast a modest amount of light. So it can be a sneaky backdoor light source, too.

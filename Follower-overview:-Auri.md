@@ -49,3 +49,11 @@ Also, if you ask her to use daggers in combat, she will _not_ use her bow. She c
 She can be romanced! Although be advised, it is not the wisest choice in the world to ask her to live in a house made of wood. ;D
 
 Lastly, Auri is known to be missing audio on more than a few of her voiced lines. This is an Auri-side issue, not one Tuxborn can fix. So if you want to run her as a follower, you may need to activate subtitles to make sure you won't miss some of the things she'll have to say.
+
+### If you run Auri as a follower on Solstheim
+
+Be advised that Auri's ability to follow you may break if you try to enter Neloth's tower in Tel Mithryn while she's following. This could cause a behavior where instead of following you, Auri will start walking off in some other direction, even if you summon her back to you.
+
+Dismissing her and then returning her to duty does not appear to resolve the problem, nor does the `resetai` command in the console.
+
+So to be on the safe side, if Auri is your follower, ask her to wait outside for you while you go in to speak to Neloth. Then return her to duty as soon as you come back outside.

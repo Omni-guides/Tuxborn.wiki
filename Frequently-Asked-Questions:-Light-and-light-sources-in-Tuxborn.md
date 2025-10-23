@@ -6,7 +6,7 @@ These will vary depending on what platform you're playing on. But in general, ju
 
 ## "What game settings can I adjust for light levels?"
 
-Within Skyrim's own settings, there is also a brightness slider under Settings > Display.
+Within Skyrim's settings, there is a brightness slider under Settings > Display.
 
 And within Tuxborn in particular, we include a mod called Azurite. This gives you a power in your powers list called Azurite Meditation. Activating this will open a UI that will allow you to adjust color and lighting levels in a variety of situations. We encourage experimenting with this UI to adjust things to your liking, if you want to avoid using operating system settings which might impact other things you do on your computer or handheld.
 
@@ -34,7 +34,7 @@ Relevant base game spells are:
 ### Craftable and/or wearable items
 
 * Craftable lanterns provided by the [Simple Wearable Lanterns](https://www.nexusmods.com/skyrimspecialedition/mods/58464) mod
-* Certain jewelry items will have light enchantments. You may periodically find a Circlet of Light or Necklace of Light as random loot, or sold by vendors. These basically are wearable versions of the Candlelight spell, and unlike the spell, they will _not_ expire, they will be active as long as you're wearing them
+* You may periodically find a Circlet of Light or Necklace of Light as random loot, or sold by vendors. These basically are wearable versions of the Candlelight spell, and unlike the spell, they will _not_ expire, they will be active as long as you're wearing them
 * Potions of Light are craftable at alchemy tables, if you have appropriate ingredients. See the UESP page on [light in Skyrim](https://en.uesp.net/wiki/Skyrim:Light) for a list of relevant ingredients. Generally these will be ones available via the Rare Curios creation, and they can be acquired in the following ways:
     * Purchased from Khajiit merchants
     * Freely harvestable in the Shivering Isles as you run Saints and Seducers Extended Cut

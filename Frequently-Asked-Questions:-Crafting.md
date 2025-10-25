@@ -20,7 +20,15 @@ However, a few means exist via Legacy of the Dragonborn that you can still use, 
 
 * The Deck of Builders, which will give you +10 to Smithing, Alchemy, and Enchanting. This is not a huge buff, but it may be enough to bump you up another tier in ability, if you're borderline. And it may even get you a second level of Legendary-level improvement on your gear.
 * The dragon priest mask [Vahlok](https://legacy-of-the-dragonborn.fandom.com/wiki/Vahlok) still works to buff your enchanting. As per the LOTD wiki, it buffs it by 20%. Vahlok is _not_ a vanilla dragon priest mask, it's added in by LOTD, so it's not covered by the changes from Artificer.
+* Ice's Stalhrim Spoon of Assassination, which is a special easter egg in the LOTD museum honoring LOTD's creator. It gives +5 to crafting skills while in your inventory. LOTD's wiki does _not_ say how to find it, and this is on purpose.
 
+<details>
+<summary><i>Hint on how to find the Spoon of Assassination...</i></summary>
+<br>
+
+The spoon is hidden within the museum proper. Look all over the place for raised stones! Triggering those stones in the correct sequence will open up where the spoon is hidden.
+</details>
+ 
 Last but not least, finishing the quest Shattered Legacy will get you a full get of gear with significant buffs to your enchanting:
 
 <details>

@@ -18,9 +18,9 @@ None of the known vanilla means for boosting your crafting skills are known to w
 
 However, a few means exist via Legacy of the Dragonborn that you can still use, as they are not impacted by the Simonrim mods. These include:
 
-* The Deck of Builders, which will give you +10 to Smithing, Alchemy, and Enchanting. This is not a huge buff, but it may be enough to bump you up another tier in ability, if you're borderline. And it may even get you a second level of Legendary-level improvement on your gear.
+* [The Deck of Builders](https://legacy-of-the-dragonborn.fandom.com/wiki/Deck_of_Builders), which will give you +10 to Smithing, Alchemy, and Enchanting. This is not a huge buff, but it may be enough to bump you up another tier in ability, if you're borderline. And it may even get you a second level of Legendary-level improvement on your gear.
 * The dragon priest mask [Vahlok](https://legacy-of-the-dragonborn.fandom.com/wiki/Vahlok) still works to buff your enchanting. As per the LOTD wiki, it buffs it by 20%. Vahlok is _not_ a vanilla dragon priest mask, it's added in by LOTD, so it's not covered by the changes from Artificer.
-* Ice's Stalhrim Spoon of Assassination, which is a special easter egg in the LOTD museum honoring LOTD's creator. It gives +5 to crafting skills while in your inventory. LOTD's wiki does _not_ say how to find it, and this is on purpose.
+* [Ice's Stalhrim Spoon of Assassination](https://legacy-of-the-dragonborn.fandom.com/wiki/Ice%27s_Stalhrim_Spoon_of_Assassination_(SSE)), which is a special easter egg in the LOTD museum honoring LOTD's creator. It gives +5 to crafting skills while in your inventory. LOTD's wiki does _not_ say how to find it, and this is on purpose.
 
 <details>
 <summary><i>Hint on how to find the Spoon of Assassination...</i></summary>

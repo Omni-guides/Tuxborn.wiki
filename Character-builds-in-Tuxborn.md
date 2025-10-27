@@ -28,7 +28,7 @@ Once you reach level 30, the Glenmoril vendor will spawn at the Roadside Ruins, 
 
 ## Heavy Armor build
 
-Demon Slayer (see below under Undead hunter build) is the best contender for a Heavy Armor build. But since Heroes Rest Crypt is _not_ a good dungeon to tackle for lower level characters, you'll want to work your way up to this.
+Demon Slayer (see below under Undead hunter build) is the best contender for a Heavy Armor build. But since Heroes Rest Crypt is _not_ a good dungeon to tackle for lower level characters, you'll want to work your way up to this. See [[Mod overview: Demon Slayer Armor Mashup]] for further details.
 
 Other options for Heavy Armor to consider are:
 

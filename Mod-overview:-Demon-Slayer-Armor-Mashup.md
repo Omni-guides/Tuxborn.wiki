@@ -65,3 +65,9 @@ If you fight with staves, or you have a follower who does so, a staff capable of
 Take the time to evaluate the final boss chamber and set up a strategy. There will be a chokepoint you can take advantage of, where the draugr minions will pile up. But at the same time, try to take out the boss as quickly as possible. He is tanky, and will do serious fireball damage to you if he gets enough of a chance. You may need to let any followers focus on the minion mob while you work on the boss.
 
 Timing-wise, you might consider swinging by Heroes Rest Crypt when you reach the point of running Dawnguard, since access into Dayspring Canyon is within a reasonably short distance of the dungeon. Likewise, if you are running Meridia's Order and get to the point of visiting Fort Justice, that would also put you within quick and easy range of the dungeon.
+
+## Credits
+
+Thanks to the following players for contributing info for this page:
+
+* Mr. Beifersbééfh, for some strategy tips

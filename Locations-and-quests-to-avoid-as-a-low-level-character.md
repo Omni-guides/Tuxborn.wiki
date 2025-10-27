@@ -22,7 +22,7 @@ The Demon Slayer gear is available in Heroes Rest Crypt, along with a sizable pi
 
 However, we'll bump that recommendation up to 30, _especially_ if you're playing on a higher difficulty tier. Remember that Tuxborn is more difficult than regular Skyrim, so you should adjust expectations accordingly.
 
-You may however pull off running this dungeon between levels 20-30 _if_ you are running a large follower squad, or are otherwise armed well to fight the undead.
+You may however pull off running this dungeon between levels 20-30 _if_ you are running a large follower squad, or are otherwise armed well to fight the undead. Weapons enchanted with Sun damage would be useful here, or spells that do Sun damage.
 
 ## Moon and Star
 

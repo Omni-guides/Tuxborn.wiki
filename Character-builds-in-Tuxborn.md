@@ -9,6 +9,8 @@ Some notable points of interest for aspiring archers:
 * If you run Remiel as a follower, you can eventually get her to make you a custom crossbow.
 * The Demon Slayer gear includes a bow, and its arrows are craftable (look for the Last Whisper arrow recipe).
 * The Thane weapon for becoming Thane of Falkreath is a bow that has a chance of doing lightning damage to your targets. This would be a good early weapon for archers.
+* The Bow of Shadows has a quest in the AE, but that quest is altered by Legacy of the Dragonborn, and it will therefore give you a Bow of Obfuscation instead. The enchantment on it will be the same as the AE Bow of Shadows, though.
+* LOTD has its own version of the Bow of Shadows, which will not be available to you until you reach the tail end of the Shattered Legacy quest. You'll need to decide whether the Bow of Obfuscation or the Bow of Shadows is more useful to you.
 
 ## Battlemage build
 

@@ -18,6 +18,8 @@ This isn't really enough to do a whole build on, but we're mentioning it here an
 
 Tuxborn does in fact have some options for actual guns, so if you're interested in this, the first option for this opens up at level 20. You'll want to start running Wheels of Lull at that point, to get access to the harquebus weapons it includes. See [[Mod overview: Wheels of Lull]] for details.
 
+Once you reach level 30, the Glenmoril vendor will spawn at the Roadside Ruins, and you will be able to buy additional guns from that vendor even if you haven't started Glenmoril yet. See [[Mod overview: Glenmoril]] for more on that.
+
 ## Heavy Armor build
 
 Demon Slayer (see below under Undead hunter build) is the best contender for a Heavy Armor build. But since Heroes Rest Crypt is _not_ a good dungeon to tackle for lower level characters, you'll want to work your way up to this.

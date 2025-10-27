@@ -1,0 +1,63 @@
+"Wait," you might be saying, "aren't the mod overviews for quest mods in Tuxborn?"
+
+Correct! However, despite the name, the Demon Slayer Armor Mashup _does_ include a dungeon to run and a small quest, so we're including it in the mod overviews available on this wiki.
+
+## "What is this mod about?"
+
+Demon Slayer Armor Mashup adds a new set of gear to the game, and a dungeon where you can acquire it. Additionally, the final loot in the dungeon includes a large collection of Conjuration spells, potentially of high interest to necromancers.
+
+## "How do I start the quest for this mod?"
+
+The dungeon you need to visit is called Heroes Rest Crypt. It is down in the southeastern corner of the map, very close to Stendarr's Beacon, and to Fort Justice from the Meridia's Order mod.
+
+Simply enter and explore the dungeon when you find it. You'll pick up a couple of minor quest objectives as you do.
+
+## "What's a good level to run Heroes Rest Crypt?"
+
+The creator of the Demon Slayer Armor Mashup mod recommends at least level 20. We recommend at least 30, on the grounds that Tuxborn is more difficult than regular Skyrim. You may or may not get away with a level between 20 and 30, depending on what level of difficulty you're playing at, and if you have a large squad of followers.
+
+## "What followers should I bring to Heroes Rest Crypt?"
+
+There are no constraints against any particular type of follower. Given that you'll be running into a bunch of draugr mobs, at least one tank-type follower would be good. Ranged fighters may also be good. So for best results, consider Gore, Lydia, or Auri.
+
+Mages that can do fire attacks may work against the draugr, but be careful with that, as mage followers do risk hitting other followers in your group by accident. This approach may work best if your only follower is a Destruction mage.
+
+## "What should I bring to run Heroes Rest Crypt?"
+
+See previous recs re: followers.
+
+Weapons enchanted with Sun damage would probably be very helpful, the most obvious example of which in our load order will be Dawnbreaker. So you might wish to run The Break of Dawn prior to visiting this dungeon. Other weapons with Sun damage enchantments, however, should also be suitable.
+
+Likewise, spells that do Sun damage would be useful. You should be able to pick up several from spell vendors, even if you haven't joined the College of Winterhold yet. Which spells you have available may depend upon what spells you're able to find. But consider both direct damage spells (Sunbeam, Radiant Sunbeam, etc.) as well as passive ones (Stendarr's Aura).
+
+## "What armor and weapons are available in Demon Slayer Armor Mashup?"
+
+As you might guess from the mod name, the gear from this mod is primarily an armor set. It's a heavy armor set that gives extra defense against undead. It's designed by default for female characters, but male characters are not blocked from using it. If you have the gear set in your inventory, you can take it to any forge and adjust the pieces to other available options. (This would be why the Demon Slayer pieces show up in your forge menu, even though you can't actually craft them. It's the mechanism to let you choose which form of the gear you want.)
+
+In addition to the armor, there will also be a sword called Silver Fang. This sword comes in two-handed form by default. But like the armor pieces, you can adjust it at a forge if you wish, to make it a one-handed sword instead. Given that the armor set does come with a shield, you might want to do this if you plan to play a one-handed build.
+
+Lastly, there will also be a bow called Last Whisper. This bow's arrows are craftable. You can make the book for them at any tanning rack, and once you have the book, you can use that to learn to make the arrows.
+
+All of the weapons do silver damage, so they're particularly good against undead.
+
+## "Does Demon Slayer Armor Mashup include any player homes?"
+
+No. Not relevant to the mod, since its main point is to give you gear.
+
+## "Does Demon Slayer Armor Mashup include any new followers?"
+
+No. The NPC who was the prior owner of the Demon Slayer gear will be dead by the time you show up at the dungeon.
+
+## "What other custom content is available in Demon Slayer Armor Mashup?"
+
+The final boss loot chest will include a large number of Conjuration spells. These should be _very_ interesting to potential necromancers, especially as some of them will allow you to do summons of large groups of undead.
+
+## "What are some other recommendations for running Demon Slayer Armor Mashup?"
+
+If Heavy Armor is not your thing, you might consider handing the gear off to an appropriate follower. If Lydia is still actively following you by the time you reach this dungeon, consider giving it to her! It would be a good fit for her.
+
+If you run Darkend prior to running Heroes Rest Crypt, you can acquire some gear that would give you an edge in this dungeon.
+
+If you fight with staves, or you have a follower who does so, a staff capable of doing damage to a large group of hostiles would be useful. Especially if you're feeling bold enough to try this dungeon at a lower level.
+
+Take the time to evaluate the final boss chamber and set up a strategy. There will be a chokepoint you can take advantage of, where the draugr minions will pile up. But at the same time, try to take out the boss as quickly as possible. He is tanky, and will do serious damage to you if he gets enough of a chance.

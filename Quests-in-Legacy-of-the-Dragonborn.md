@@ -307,3 +307,13 @@ And while Path to the Heavens is optional, it _is_ recommended. Building this pl
 
 However, you can of course keep filling your museum, if you haven't finished filling it yet! You can keep putting displays in for as long as you like.
 </details>
+
+## "What are some other recommendations for running LOTD quests?"
+
+If you are playing a two-handed build, acquiring Daumbra via the There is No Umbra quest is worth considering when running the Excavation of the Ruins of Rkund. Certain abilities granted you by Daumbra could be very helpful in making your way up to the top of the magma silo you'll need to traverse as part of that quest, if you're feeling bold enough to avoid using the portal shortcut.
+
+## Credits
+
+Thanks to the following players for info on this page:
+
+* Mr. Beifersbééfh, for recommending Daumbra as a means to make it up the magma silo at Rkund

@@ -18,6 +18,14 @@ We also cover a bit about options for robes and staves on the [[College of Winte
 
 ## One-handed build
 
+Silver Fang, the sword in the Demon Slayer gear set (see below), comes in two-handed form by default, but you can change it to a one-handed weapon at a forge if you prefer.
+
+## Two-handed build
+
+Even if you're playing a Heavy Armor build and may not necessarily want to use the armor, note that the Elmlock set includes a craftable greatsword. This has a better swing speed than vanilla greatswords, so it's worth keeping in mind.
+
+Silver Fang, the sword in the Demon Slayer gear set (see below), comes in two-handed form by default.
+
 ## Unarmed build
 
 We're running the [Hand to Hand addon](https://www.nexusmods.com/skyrimspecialedition/mods/59790) for Adamant, which adds an entire skill tree relevant to unarmed builds. If running a weaponless build sounds like fun, definitely read over what that mod does, to take best advantage of it.
@@ -25,3 +33,9 @@ We're running the [Hand to Hand addon](https://www.nexusmods.com/skyrimspecialed
 Unarmed builds would also benefit from any of the Brawler gauntlets available via the AE's [Fearsome Fists](https://en.uesp.net/wiki/Skyrim:Fearsome_Fists) Creation.
 
 Lastly, be on the lookout for any Rings of the Pugilist you may find as random loot.
+
+## Undead hunter build
+
+The [Demon Slayer](https://www.nexusmods.com/skyrimspecialedition/mods/97731) armor available at the Heroes Rest Crypt dungeon would be an excellent choice for anyone wishing to do an undead hunter themed build. The armor is heavy armor, and while it comes designed for female characters by default, you can change this at any forge if you're playing a male Dragonborn.
+
+Demon Slayer gives you extra defense against undead, and its weapons are silver, so they do extra undead damage.

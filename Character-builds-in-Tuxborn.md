@@ -58,6 +58,7 @@ Points of interest for two-handed builds:
 * The Seasoned Traveller gear set includes a craftable two-handed sword. Like the one-handed version, this could be a good starter weapon.
 * Silver Fang, the sword in the Demon Slayer gear set (see below), comes in two-handed form by default.
 * When you become Thane of Whiterun, the Thane weapon Balgruuf gives you may come in either a one-handed or two-handed form. If you get the two-handed version, it could be a good starter weapon until you upgrade it to something better.
+* If you acquire Daumbra via the [There is No Umbra](https://www.nexusmods.com/skyrimspecialedition/mods/89089) mod, this will make a bunch of extra perks available to you. More information on these perks is available at [this article](https://www.nexusmods.com/skyrimspecialedition/articles/5201) on Nexus.
 
 ## Unarmed build
 
@@ -82,3 +83,9 @@ There are a few extra vampire-themed armor options in Tuxborn. Higher level vamp
 ## Werewolf or werebear builds
 
 We're running multiple mods that impact playing a lycanthrope, and in particular, it is possible to play a werebear in our load order. Players who want to try this should look at [[Playing a werewolf or werebear in Tuxborn]].
+
+## Credits
+
+Thanks to the following players for contributing info for this page:
+
+* Mr. Beifersbééfh, for pointing out the perks you can get by using Daumbra as a two-handed weapon

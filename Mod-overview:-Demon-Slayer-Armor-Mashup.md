@@ -24,6 +24,8 @@ Mages that can do fire attacks may work against the draugr, but be careful with 
 
 Xelzaz could also be entertaining here in that he _is_ a necromancer, and could in fact raise a bunch of the draugr to fight for him (and you). So that's a strategy worth considering. Likewise, if you visit this dungeon while running Dawnguard, Serana could pull this off too.
 
+And, if you bring Lydia + a Destruction mage into this dungeon, you might want to use Lydia's mod's MCM to set her Essential to make sure she's not accidentally torched.
+
 ## "What should I bring to run Heroes Rest Crypt?"
 
 See previous recs re: followers.

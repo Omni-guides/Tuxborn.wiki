@@ -1,5 +1,14 @@
 This page is an overview of potential routes to follow if you're interested in a particular build type for your character in Tuxborn.
 
+## Archer build
+
+Since we are after all _running Skyrim_, the traditional Stealth Archer is of course an option in Tuxborn.
+
+Some notable points of interest for aspiring archers:
+
+* If you run Remiel as a follower, you can eventually get her to make you a custom crossbow
+* The Demon Slayer gear includes a bow, and its arrows are craftable (look for the Last Whisper arrow recipe)
+
 ## Bard build
 
 This isn't really enough to do a whole build on, but we're mentioning it here anyway as an option for a side way to round out your RP for your character: we're running [Skyrim's Got Talent](https://www.nexusmods.com/skyrimspecialedition/mods/50357). So if the idea of your Dragonborn being musically inclined appeals to you, then have a look at what that mod does.
@@ -18,13 +27,18 @@ We also cover a bit about options for robes and staves on the [[College of Winte
 
 ## One-handed build
 
-Silver Fang, the sword in the Demon Slayer gear set (see below), comes in two-handed form by default, but you can change it to a one-handed weapon at a forge if you prefer.
+Points of interest for one-handed builds:
+
+* The Seasoned Traveller gear set includes a craftable one-handed sword, which could be a good starter weapon.
+* Silver Fang, the sword in the Demon Slayer gear set (see below), comes in two-handed form by default, but you can change it to a one-handed weapon at a forge if you prefer.
 
 ## Two-handed build
 
-Even if you're playing a Heavy Armor build and may not necessarily want to use the armor, note that the Elmlock set includes a craftable greatsword. This has a better swing speed than vanilla greatswords, so it's worth keeping in mind.
+Points of interest for two-handed builds:
 
-Silver Fang, the sword in the Demon Slayer gear set (see below), comes in two-handed form by default.
+* Even if you're playing a Heavy Armor build and may not necessarily want to use the armor, note that the Elmlock set includes a craftable greatsword. This has a better swing speed than vanilla greatswords, so it's worth keeping in mind.
+* The Seasoned Traveller gear set includes a craftable two-handed sword. Like the one-handed version, this could be a good starter weapon.
+* Silver Fang, the sword in the Demon Slayer gear set (see below), comes in two-handed form by default.
 
 ## Unarmed build
 

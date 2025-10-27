@@ -6,18 +6,29 @@ Since we are after all _running Skyrim_, the traditional Stealth Archer is of co
 
 Some notable points of interest for aspiring archers:
 
-* If you run Remiel as a follower, you can eventually get her to make you a custom crossbow
-* The Demon Slayer gear includes a bow, and its arrows are craftable (look for the Last Whisper arrow recipe)
+* If you run Remiel as a follower, you can eventually get her to make you a custom crossbow.
+* The Demon Slayer gear includes a bow, and its arrows are craftable (look for the Last Whisper arrow recipe).
+* The Thane weapon for becoming Thane of Falkreath is a bow that has a chance of doing lightning damage to your targets. This would be a good early weapon for archers.
 
 ## Bard build
 
 This isn't really enough to do a whole build on, but we're mentioning it here anyway as an option for a side way to round out your RP for your character: we're running [Skyrim's Got Talent](https://www.nexusmods.com/skyrimspecialedition/mods/50357). So if the idea of your Dragonborn being musically inclined appeals to you, then have a look at what that mod does.
 
+## Heavy Armor build
+
+Demon Slayer (see below under Undead hunter build) is the best contender for a Heavy Armor build. But since Heroes Rest Crypt is _not_ a good dungeon to tackle for lower level characters, you'll want to work your way up to this.
+
+Other options for Heavy Armor to consider are:
+
+* Legacy of the Dragonborn, once you found your Explorers Society, will have both Light and Heavy versions of the Explorers Guild armor. So the Heavy version could be good starter Heavy Armor until you're able to upgrade to something sturdier.
+
 ## Light Armor build
 
-A couple of the craftable armor sets in Tuxborn should be of interest to players who want to do a Light Armor build: [Seasoned Traveller](https://www.nexusmods.com/skyrimspecialedition/mods/70222) and [Traveler's Armor Pack](https://www.nexusmods.com/skyrimspecialedition/mods/93138). You can begin crafting these very early in your playthrough.
+Points of interest for Light Armor builds:
 
-Higher level Light Armor types may also be interested in the [Elmlock](https://www.nexusmods.com/skyrimspecialedition/mods/105930) set, also craftable. 
+* A couple of the craftable armor sets in Tuxborn should be of interest to players who want to do a Light Armor build: [Seasoned Traveller](https://www.nexusmods.com/skyrimspecialedition/mods/70222) and [Traveler's Armor Pack](https://www.nexusmods.com/skyrimspecialedition/mods/93138). You can begin crafting these very early in your playthrough.
+* Higher level Light Armor types may also be interested in the [Elmlock](https://www.nexusmods.com/skyrimspecialedition/mods/105930) set, also craftable. 
+* Legacy of the Dragonborn, once you found your Explorers Society, will have both Light and Heavy versions of the Explorers Guild armor. So the Light version could be good starter Heavy Armor until you're able to upgrade to something sturdier.
 
 ## Mage build
 

@@ -19,3 +19,11 @@ If you find yourself wanting more or less of a challenge then include options gi
 ## Compass
 
 If you miss the old compass icon, you can change that within the CompassNavigationOverhaul.ini that can be found Tuxborn - Settings. Set UndiscoveredMeansUnknownMarkers from =1 to =0. 
+
+## Configuring Steam shortcut to launch Tuxborn directly
+
+If you want to bypass having to click on the Run button in MO2 to load Tuxborn, and instead just load Tuxborn directly as soon as you click Play from your Steam, then you need to add the following string to your Tuxborn Steam shortcut's launch arguments:
+
+`moshortcut://Tuxborn`
+
+Place this at the end of the launch arguments string, after whatever else you have in that field.

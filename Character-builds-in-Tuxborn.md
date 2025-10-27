@@ -59,7 +59,7 @@ Points of interest for two-handed builds:
 * The Seasoned Traveller gear set includes a craftable two-handed sword. Like the one-handed version, this could be a good starter weapon.
 * Silver Fang, the sword in the Demon Slayer gear set (see below), comes in two-handed form by default.
 * When you become Thane of Whiterun, the Thane weapon Balgruuf gives you may come in either a one-handed or two-handed form. If you get the two-handed version, it could be a good starter weapon until you upgrade it to something better.
-* If you acquire Daumbra via the [There is No Umbra](https://www.nexusmods.com/skyrimspecialedition/mods/89089) mod, this will make a bunch of extra perks available to you. More information on these perks is available at [this article](https://www.nexusmods.com/skyrimspecialedition/articles/5201) on Nexus.
+* If you acquire Daumbra via the [There is No Umbra](https://www.nexusmods.com/skyrimspecialedition/mods/89089) mod, this will make a bunch of extra perks available to you. More information on these perks is available at [this article](https://www.nexusmods.com/skyrimspecialedition/articles/5201) on Nexus. Daumbra is a two-handed weapon, so players interested in playing a two-handed build should definitely check that mod out.
 
 ## Unarmed build
 

@@ -14,6 +14,10 @@ Some notable points of interest for aspiring archers:
 
 This isn't really enough to do a whole build on, but we're mentioning it here anyway as an option for a side way to round out your RP for your character: we're running [Skyrim's Got Talent](https://www.nexusmods.com/skyrimspecialedition/mods/50357). So if the idea of your Dragonborn being musically inclined appeals to you, then have a look at what that mod does.
 
+## Gunslinger build
+
+Tuxborn does in fact have some options for actual guns, so if you're interested in this, the first option for this opens up at level 20. You'll want to start running Wheels of Lull at that point, to get access to the harquebus weapons it includes. See [[Mod overview: Wheels of Lull]] for details.
+
 ## Heavy Armor build
 
 Demon Slayer (see below under Undead hunter build) is the best contender for a Heavy Armor build. But since Heroes Rest Crypt is _not_ a good dungeon to tackle for lower level characters, you'll want to work your way up to this.

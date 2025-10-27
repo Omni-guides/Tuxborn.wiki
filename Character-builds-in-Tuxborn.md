@@ -10,7 +10,7 @@ Some notable points of interest for aspiring archers:
 * The Demon Slayer gear includes a bow, and its arrows are craftable (look for the Last Whisper arrow recipe).
 * The Thane weapon for becoming Thane of Falkreath is a bow that has a chance of doing lightning damage to your targets. This would be a good early weapon for archers.
 
-## Battlemage builds
+## Battlemage build
 
 Battlemages are essentially armored magic users. So a battlemage build could be a combo of Heavy Armor and Mage, possibly with an emphasis on using Destruction staves. As per information on what [Hand to Hand](https://www.nexusmods.com/skyrimspecialedition/mods/59790) does to the Alteration tree, a potential battlemage build should include robes for the chest piece, and heavy armor on all other armor slots, to be able to take advantage of Mage Armor perks.
 
@@ -54,6 +54,7 @@ Points of interest for one-handed builds:
 * The Seasoned Traveller gear set includes a craftable one-handed sword, which could be a good starter weapon.
 * Silver Fang, the sword in the Demon Slayer gear set (see below), comes in two-handed form by default, but you can change it to a one-handed weapon at a forge if you prefer.
 * When you become Thane of Whiterun, the sword Balgruuf gives you should come in either a one-handed or two-handed form. If you get the one-handed version, it could be a good starter weapon until you upgrade it to something better.
+* You should review the weapons you are awarded by Auryen, as you fill out your displays in Legacy of the Dragonborn. Several of the weapons he gives you are of interest to one-handed builds, especially the Sword of Ancient Tongues, which you will receive from him when you have 550 displays.
 
 ## Spellsword build
 
@@ -68,6 +69,7 @@ Points of interest for two-handed builds:
 * Silver Fang, the sword in the Demon Slayer gear set (see below), comes in two-handed form by default.
 * When you become Thane of Whiterun, the Thane weapon Balgruuf gives you may come in either a one-handed or two-handed form. If you get the two-handed version, it could be a good starter weapon until you upgrade it to something better.
 * If you acquire Daumbra via the [There is No Umbra](https://www.nexusmods.com/skyrimspecialedition/mods/89089) mod, this will make a bunch of extra perks available to you. More information on these perks is available at [this article](https://www.nexusmods.com/skyrimspecialedition/articles/5201) on Nexus. Daumbra is a two-handed weapon, so players interested in playing a two-handed build should definitely check that mod out. Note also that since you can actually use Daumbra as a means to propel yourself, this could come in handy in certain parts of Legacy of the Dragonborn and Wheels of Lull.
+* You should review the weapons you are awarded by Auryen, as you fill out your displays in Legacy of the Dragonborn. Several of the weapons he gives you are of interest to two-handed builds.
 
 ## Unarmed build
 

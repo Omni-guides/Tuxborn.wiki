@@ -20,7 +20,9 @@ The creator of the Demon Slayer Armor Mashup mod recommends at least level 20. W
 
 There are no constraints against any particular type of follower. Given that you'll be running into a bunch of draugr mobs, at least one tank-type follower would be good. Ranged fighters may also be good. So for best results, consider Gore, Lydia, or Auri.
 
-Mages that can do fire attacks may work against the draugr, but be careful with that, as mage followers do risk hitting other followers in your group by accident. This approach may work best if your only follower is a Destruction mage.
+Mages that can do fire attacks may work against the draugr, but be careful with that, as mage followers do risk hitting other followers in your group by accident. This approach may work best if your only follower is a Destruction mage. Lucien could work for this, but also Xelzaz.
+
+Xelzaz could also be entertaining here in that he _is_ a necromancer, and could in fact raise a bunch of the draugr to fight for him (and you). So that's a strategy worth considering. Likewise, if you visit this dungeon while running Dawnguard, Serana could pull this off too.
 
 ## "What should I bring to run Heroes Rest Crypt?"
 

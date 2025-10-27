@@ -27,6 +27,7 @@ Demon Slayer (see below under Undead hunter build) is the best contender for a H
 Other options for Heavy Armor to consider are:
 
 * Legacy of the Dragonborn, once you found your Explorers Society, will have both Light and Heavy versions of the Explorers Guild armor. So the Heavy version could be good starter Heavy Armor until you're able to upgrade to something sturdier.
+* Several Heavy Armor sets are available via [Immersive Armors](https://www.nexusmods.com/skyrimspecialedition/mods/3479), and these should be craftable, as well as dropping as random loot on opponents you kill in combat. Review that mod to see what options it includes.
 
 ## Light Armor build
 

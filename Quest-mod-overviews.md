@@ -14,6 +14,7 @@ This list is _not_ exhaustive. Additional overview pages will be added as Annath
 * [[Mod overview: Beyond Skyrim: Bruma]]
 * [[Mod overview: Carved Brink]]
 * [[Mod overview: Clockwork]]
+* [[Mod overview: Demon Slayer Armor Mashup]]
 * [[Mod overview: Glenmoril]]
 * [[Mod overview: Gravewind]]
 * [[Mod overview: Konahrik's Accoutrements]]

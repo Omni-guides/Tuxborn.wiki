@@ -59,3 +59,7 @@ Demon Slayer gives you extra defense against undead, and its weapons are silver,
 If you want to run a vampire, have a look at [[Playing a vampire in Tuxborn]].
 
 There are a few extra vampire-themed armor options in Tuxborn. Higher level vampire enemies will be wearing this gear, and you should also be able to craft it if you have Ebony Smithing unlocked.
+
+## Werewolf or werebear builds
+
+We're running multiple mods that impact playing a lycanthrope, and in particular, it is possible to play a werebear in our load order. Players who want to try this should look at [[Playing a werewolf or werebear in Tuxborn]].

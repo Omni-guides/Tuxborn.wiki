@@ -38,6 +38,8 @@ In addition to the armor, there will also be a sword called Silver Fang. This sw
 
 Lastly, there will also be a bow called Last Whisper. This bow's arrows are craftable. You can make the book for them at any tanning rack, and once you have the book, you can use that to learn to make the arrows.
 
+Have a look at [the mod page](https://www.nexusmods.com/skyrimspecialedition/mods/97731) on Nexus, to see several screenshots of the armor on both female and male characters.
+
 All of the weapons do silver damage, so they're particularly good against undead.
 
 ## "Does Demon Slayer Armor Mashup include any player homes?"

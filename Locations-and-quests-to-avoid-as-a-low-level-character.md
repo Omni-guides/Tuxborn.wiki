@@ -16,6 +16,14 @@ However, doing so at that point is _not_ recommended. Clockwork will lock you in
 
 And advance your Smithing at least far enough to be able to craft Dwarven items. This will help you a _lot_ in Clockwork.
 
+## Heroes Rest Crypt
+
+The Demon Slayer gear is available in Heroes Rest Crypt, along with a sizable pile of spellbooks of interest to necromancers. However, we strongly recommend _not_ going in there too quickly. The mod creator recommends that you be at least level 20 before you attempt this dungeon.
+
+However, we'll bump that recommendation up to 30, _especially_ if you're playing on a higher difficulty tier. Remember that Tuxborn is more difficult than regular Skyrim, so you should adjust expectations accordingly.
+
+You may however pull off running this dungeon between levels 20-30 _if_ you are running a large follower squad, or are otherwise armed well to fight the undead.
+
 ## Moon and Star
 
 Moon and Star can be launched as early as level 10. However, we recommend a later start on this mod, or at the very least, pacing your progress through it so that you finish it at a higher level. The final boss you'll fight in this mod would be very challenging for lower level characters.

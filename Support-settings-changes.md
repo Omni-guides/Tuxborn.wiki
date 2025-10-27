@@ -1,21 +1,21 @@
 To make the boundaries clear of where Rule 11 starts and stops within this document we will make a list of setting changes we support. Things we tell you to do will also be supported, unless we say so.
 
-# Setting resolution and framerate
+## Setting resolution and framerate
 
 For both of these you need to edit the SSEDisplayTweaks.ini that can be found in two places; Lower Render Resolution and Tuxborn - Settings. For most people this can best be done with Tuxborn - Settings, unless you want to have two options for resolution. Then it’s better to use Lower Render Resolution, but you will also want to change the render scale in there in the same place as your resolution.
 
-# FOV 
+## FOV 
 
 FOV is handled by the mcm from Improved Alternate Conversation Camera, this can be found with the in game settings menu. To take effect you need to talk to somebody and then exit the conversation.
 
-# Sneak stamina cost
+## Sneak stamina cost
 
 This is part of Blade and Blunt. You can disable this feature by adding the following line to the Bladeandblunt.ini file contained within the Tuxborn - Settings mod entry under the "Patcher Output" section in MO2: bEnableSneakStaminaCost = false.
 
-# Difficulty
+## Difficulty
 
 If you find yourself wanting more or less of a challenge then include options give you there is the Custom Difficulty UI mcm, this can be found with the in game settings menu. Here you can both increase and decrease the settings to fit your taste. 
 
-# Compass
+## Compass
 
 If you miss the old compass icon, you can change that within the CompassNavigationOverhaul.ini that can be found Tuxborn - Settings. Set UndiscoveredMeansUnknownMarkers from =1 to =0. 

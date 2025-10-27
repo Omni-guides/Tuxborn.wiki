@@ -96,7 +96,7 @@ This information can be considered spoilers. But for players who'd like the help
 | Ravage Stamina | Command | Bee, Berit's Ashes, Deathbell, Scathecraw, Spawn Ash, Thistle Branch |
 | **Resist Fire** | Fortify Carry Weight | Dragon's Tongue |
 | **Resist Magic** | Fortify Armor Rating | Aster Bloom Core, Lavender |
-| Slow | Burden | Bloodgrass, Elytra Ichor, Green Butterfly Wing, Large Antlers, River Betty, Rot Scale, Salt, Trama Root, Worm's Head Cap |
+| Slow | Burden | Bloodgrass, Elytra Ichor, Grahl Tusk, Grave Tar, Green Butterfly Wing, Large Antlers, River Betty, Rot Scale, Salt, Trama Root, Worm's Head Cap |
 | Slow | Fortify Speed | Abecean Longfin, Deathbell, Giant Lichen |
 | **Weakness to Magic** | Reflect Damage | Creep Cluster, Dreugh Wax, Dwarven Oil, Jazbay Grapes, Rock Warbler Egg, Salt Pile, Taproot |
 | **Weakness to Poison** | Fortify Speed | Abecean Longfin, Bleeding Crown, Deathbell, Giant Lichen, Pine Thrush Egg |

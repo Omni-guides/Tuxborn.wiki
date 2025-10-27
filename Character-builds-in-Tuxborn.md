@@ -47,6 +47,14 @@ Tuxborn includes a lot more spells than vanilla, which offers a lot more to work
 
 We also cover a bit about options for robes and staves on the [[College of Winterhold]] page.
 
+## Necromancer build
+
+Some points of interest for potential necromancers:
+
+* Even if you're not necessarily interested in the Demon Slayer armor and weapons, running Heroes Rest Crypt is of high interest to potential necromancers. The final loot for that dungeon _also_ includes a lot of Conjuration spells, including summoning of large groups of undead.
+* Running a certain side quest in Project AHO can get you a perk that will triple how many summons you can have active at once. See [[Mod overview: Project AHO]] for further info.
+* Necromancer players may want to review the spells available via the [Necromantic Grimoire](https://en.uesp.net/wiki/Skyrim:Necromantic_Grimoire) AE Creation, and the [Gallows Hall](https://en.uesp.net/wiki/Skyrim:Gallows_Hall) player home.
+
 ## One-handed build
 
 Points of interest for one-handed builds:
@@ -55,6 +63,7 @@ Points of interest for one-handed builds:
 * Silver Fang, the sword in the Demon Slayer gear set (see below), comes in two-handed form by default, but you can change it to a one-handed weapon at a forge if you prefer.
 * When you become Thane of Whiterun, the sword Balgruuf gives you should come in either a one-handed or two-handed form. If you get the one-handed version, it could be a good starter weapon until you upgrade it to something better.
 * You should review the weapons you are awarded by Auryen, as you fill out your displays in Legacy of the Dragonborn. Several of the weapons he gives you are of interest to one-handed builds, especially the Sword of Ancient Tongues, which you will receive from him when you have 550 displays.
+* The Thane weapons for both Morthal and Windhelm can come in one-handed or two-handed forms.
 
 ## Spellsword build
 
@@ -70,6 +79,7 @@ Points of interest for two-handed builds:
 * When you become Thane of Whiterun, the Thane weapon Balgruuf gives you may come in either a one-handed or two-handed form. If you get the two-handed version, it could be a good starter weapon until you upgrade it to something better.
 * If you acquire Daumbra via the [There is No Umbra](https://www.nexusmods.com/skyrimspecialedition/mods/89089) mod, this will make a bunch of extra perks available to you. More information on these perks is available at [this article](https://www.nexusmods.com/skyrimspecialedition/articles/5201) on Nexus. Daumbra is a two-handed weapon, so players interested in playing a two-handed build should definitely check that mod out. Note also that since you can actually use Daumbra as a means to propel yourself, this could come in handy in certain parts of Legacy of the Dragonborn and Wheels of Lull.
 * You should review the weapons you are awarded by Auryen, as you fill out your displays in Legacy of the Dragonborn. Several of the weapons he gives you are of interest to two-handed builds.
+* The Thane weapons for both Morthal and Windhelm can come in one-handed and two-handed forms.
 
 ## Unarmed build
 
@@ -84,6 +94,8 @@ Lastly, be on the lookout for any Rings of the Pugilist you may find as random l
 The [Demon Slayer](https://www.nexusmods.com/skyrimspecialedition/mods/97731) armor available at the Heroes Rest Crypt dungeon would be an excellent choice for anyone wishing to do an undead hunter themed build. The armor is heavy armor, and while it comes designed for female characters by default, you can change this at any forge if you're playing a male Dragonborn.
 
 Demon Slayer gives you extra defense against undead, and its weapons are silver, so they do extra undead damage.
+
+The Thane weapon for Morthal deals additional damage to vampires, and increases your disease resistance.
 
 ## Vampire builds
 

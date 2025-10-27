@@ -10,6 +10,10 @@ Some notable points of interest for aspiring archers:
 * The Demon Slayer gear includes a bow, and its arrows are craftable (look for the Last Whisper arrow recipe).
 * The Thane weapon for becoming Thane of Falkreath is a bow that has a chance of doing lightning damage to your targets. This would be a good early weapon for archers.
 
+## Battlemage builds
+
+Battlemages are essentially armored magic users. So a battlemage build could be a combo of Heavy Armor and Mage, possibly with an emphasis on using Destruction staves. As per information on what [Hand to Hand](https://www.nexusmods.com/skyrimspecialedition/mods/59790) does to the Alteration tree, a potential battlemage build should include robes for the chest piece, and heavy armor on all other armor slots, to be able to take advantage of Mage Armor perks.
+
 ## Bard build
 
 This isn't really enough to do a whole build on, but we're mentioning it here anyway as an option for a side way to round out your RP for your character: we're running [Skyrim's Got Talent](https://www.nexusmods.com/skyrimspecialedition/mods/50357). So if the idea of your Dragonborn being musically inclined appeals to you, then have a look at what that mod does.
@@ -50,6 +54,10 @@ Points of interest for one-handed builds:
 * The Seasoned Traveller gear set includes a craftable one-handed sword, which could be a good starter weapon.
 * Silver Fang, the sword in the Demon Slayer gear set (see below), comes in two-handed form by default, but you can change it to a one-handed weapon at a forge if you prefer.
 * When you become Thane of Whiterun, the sword Balgruuf gives you should come in either a one-handed or two-handed form. If you get the one-handed version, it could be a good starter weapon until you upgrade it to something better.
+
+## Spellsword build
+
+Spellsword builds are essentially a combo of One-handed and Mage. Aspiring spellswords should review options for both of those build types, as described above.
 
 ## Two-handed build
 

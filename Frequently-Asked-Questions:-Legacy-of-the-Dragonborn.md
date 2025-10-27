@@ -6,9 +6,7 @@ What's covered here are general questions about LOTD. We also have subpages on t
 * [[Player homes in Legacy of the Dragonborn]]
 * [[Quests in Legacy of the Dragonborn]]
 
-## General
-
-### "I've never run Legacy of the Dragonborn before. What's this mod about?"
+## "I've never run Legacy of the Dragonborn before. What's this mod about?"
 
 <details>
 <summary><i>Overview of what LOTD is about...</i></summary>
@@ -24,7 +22,7 @@ What's covered here are general questions about LOTD. We also have subpages on t
 * A wide variety of artifacts brought in from previous Elder Scrolls games
 </details>
 
-### "I want to run Legacy of the Dragonborn, but I'm concerned about its performance. How does it perform in Tuxborn?"
+## "I want to run Legacy of the Dragonborn, but I'm concerned about its performance. How does it perform in Tuxborn?"
 
 <details>
 <summary><i>What you need to know about LOTD performance, especially if you play on Steam Deck...</i></summary>
@@ -60,7 +58,7 @@ In the meantime, try one or more of these suggested workarounds if you start see
 8. Avoid using the Outfit system provided in the Safehouse bedroom, especially the remote access option. The Outfit system does involve scripting.
 </details>
 
-### "Do I have to run Legacy of the Dragonborn in Tuxborn? What will I miss if I don't?"
+## "Do I have to run Legacy of the Dragonborn in Tuxborn? What will I miss if I don't?"
 
 <details>
 <summary><i>What you'd miss by not running LOTD...</i></summary>

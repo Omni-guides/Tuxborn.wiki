@@ -42,6 +42,7 @@ Points of interest for one-handed builds:
 
 * The Seasoned Traveller gear set includes a craftable one-handed sword, which could be a good starter weapon.
 * Silver Fang, the sword in the Demon Slayer gear set (see below), comes in two-handed form by default, but you can change it to a one-handed weapon at a forge if you prefer.
+* When you become Thane of Whiterun, the sword Balgruuf gives you should come in either a one-handed or two-handed form. If you get the one-handed version, it could be a good starter weapon until you upgrade it to something better.
 
 ## Two-handed build
 
@@ -50,6 +51,7 @@ Points of interest for two-handed builds:
 * Even if you're playing a Heavy Armor build and may not necessarily want to use the armor, note that the Elmlock set includes a craftable greatsword. This has a better swing speed than vanilla greatswords, so it's worth keeping in mind.
 * The Seasoned Traveller gear set includes a craftable two-handed sword. Like the one-handed version, this could be a good starter weapon.
 * Silver Fang, the sword in the Demon Slayer gear set (see below), comes in two-handed form by default.
+* When you become Thane of Whiterun, the Thane weapon Balgruuf gives you may come in either a one-handed or two-handed form. If you get the two-handed version, it could be a good starter weapon until you upgrade it to something better.
 
 ## Unarmed build
 

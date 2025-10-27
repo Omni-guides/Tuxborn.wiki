@@ -53,3 +53,9 @@ Lastly, be on the lookout for any Rings of the Pugilist you may find as random l
 The [Demon Slayer](https://www.nexusmods.com/skyrimspecialedition/mods/97731) armor available at the Heroes Rest Crypt dungeon would be an excellent choice for anyone wishing to do an undead hunter themed build. The armor is heavy armor, and while it comes designed for female characters by default, you can change this at any forge if you're playing a male Dragonborn.
 
 Demon Slayer gives you extra defense against undead, and its weapons are silver, so they do extra undead damage.
+
+## Vampire builds
+
+If you want to run a vampire, have a look at [[Playing a vampire in Tuxborn]].
+
+There are a few extra vampire-themed armor options in Tuxborn. Higher level vampire enemies will be wearing this gear, and you should also be able to craft it if you have Ebony Smithing unlocked.

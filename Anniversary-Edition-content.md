@@ -18,3 +18,13 @@ Certain additional items involved with the various armor quests have been adjust
 | The Crimson Dirks, v9 | Dwarven Plate | Sold by Urag at the College of Winterhold |
 | The Crimson Dirks, v1 | Ebony Plate | Sold by Urag at the College of Winterhold |
 | The Crimson Dirks, v8 | Dwarven Mail | Sold by Urag at the College of Winterhold |
+
+## Crossbows
+
+## Goldenhills Plantation
+
+Goldenhills Plantation, the farm provided via the Farming Creation, is heavily impacted in our load order by the CC Farming mod. See [[Goldenhills Plantation]] for details.
+
+## Survival Mode
+
+Survival Mode in the AE has notable impacts via Starfrost and other mods in our load order. See [[Survival mode]] for details.

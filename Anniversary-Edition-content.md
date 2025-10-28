@@ -27,6 +27,10 @@ Certain additional items involved with the various armor quests have been adjust
 | The Crimson Dirks, v1 | Ebony Plate | Sold by Urag at the College of Winterhold |
 | The Crimson Dirks, v8 | Dwarven Mail | Sold by Urag at the College of Winterhold |
 
+## Divine Crusader
+
+This Creation is impacted by two different mods in our load order: Legacy of the Dragonborn, and Knight of the North. Both mods alter the acquisition of the armor pieces in this Creation, turning the quest into more of a scavenger hunt. In theory, both mods should play well together in the search for these pieces, and you should be able to use either LOTD's version of the hunt or Knight of the North's.
+
 ## Elite Crossbows
 
 The Elite Crossbows creation is impacted by the mod Thwack! in our load order. See the Crossbows section of [[Armor and weapons available in Tuxborn]] for more information.

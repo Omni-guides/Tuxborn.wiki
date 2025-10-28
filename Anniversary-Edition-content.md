@@ -53,12 +53,17 @@ We include [Saints and Seducers Extended Cut](https://www.nexusmods.com/skyrimsp
 
 | Creation | Changes |
 | --- | --- |
-| Ruin's Edge | This artifact weeapon is now acquired in the Shivering Isles. |
+| Rare Curios | Ingredients available for purchase from Khajiit traders can also now be harvested in the Shivering Isles. |
+| Ruin's Edge | This artifact weapon is now acquired in the Shivering Isles. |
 | Saints and Seducers | The quest from this mod is completely removed, and most of its content is reworked by the Extended Cut mod. |
 | Shadowrend | This artifact weapon is now acquired in the Shivering Isles. |
 | Staff of Sheogorath | The quest Put a Fork In it, on Solstheim, is removed. The Fork of Horripilation and the Staff of Sheogorath are now acquired when you visit the Shivering Isles. |
 
 See [[Mod overview: Saints and Seducers Extended Cut]] for more details.
+
+## Stendarr's Hammer
+
+In the vanilla AE, this weapon would be obtainable by stealing it from the Dwemer museum in Markarth. In our load order, you will receive it from Auryen as a reward for reaching 350 displays in your museum.
 
 ## Survival Mode
 

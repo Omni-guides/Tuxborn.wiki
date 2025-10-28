@@ -42,6 +42,8 @@ We include [Saints and Seducers Extended Cut](https://www.nexusmods.com/skyrimsp
 | Shadowrend | This artifact weapon is now acquired in the Shivering Isles. |
 | Staff of Sheogorath | The quest Put a Fork In it, on Solstheim, is removed. The Fork of Horripilation and the Staff of Sheogorath are now acquired when you visit the Shivering Isles. |
 
+See [[Mod overview: Saints and Seducers Extended Cut]] for more details.
+
 ## Survival Mode
 
 Survival Mode in the AE has notable impacts via Starfrost and other mods in our load order. See [[Survival mode]] for details.

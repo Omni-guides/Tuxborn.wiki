@@ -4,13 +4,13 @@ This page is an overview of how content added to Skyrim by the Anniversary Editi
 
 We are running a mod called Rebalancing Anniversary Edition, which alters the requirements for many of the quests added by the various Creations. We have removed the quests related to the Alternative Armors (see next section), but RAE will still impact other quests, such as the ones involved with certain player homes, or acquiring certain weapons.
 
-If a quest you're familiar with is not launching when you think it should, RAE is probably why. Consult its MCM to see what its default settings are, and adjust any of them that you don't like.
+If a quest you're familiar with is not launching when you think it should, RAE is usually why. Consult its MCM to see what its default settings are, and adjust any of them that you don't like.
 
 RAE, however, is _not_ the only mod in our load order impacting AE content. See following sections.
 
 ## Alternative Armors
 
-We have removed all of the quests involved with acquiring the various Alternative Armors. All armors in question _are_ still in the game, but they can now simply be acquired by creating them at any forge. Even if you don't intend to actually _use_ the armors, we recommend making at least one set of each, as they should be displayable in the LOTD museum.
+We have removed all of the quests involved with acquiring the various Alternative Armors. All armors in question _are_ still in the game, but they can now simply be acquired by creating them at any forge. Even if you don't intend to actually _use_ the armors, we recommend making at least one set of each, as they should be displayable in the LOTD museum. Relevant Smithing perks to make the items should still apply.
 
 Certain additional items involved with the various armor quests have been adjusted so that you can still get them. This is important since these items are displayable in the LOTD museum as well. Here is a table of impacted items and the locations where you can get them:
 

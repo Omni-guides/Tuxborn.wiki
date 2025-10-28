@@ -1,5 +1,11 @@
 This page is an overview of how content added to Skyrim by the Anniversary Edition, a.k.a. Creation Club, has been altered by Tuxborn's load order. We are still utilizing all of the Creations included in the AE, but our load order does make some significant changes, so we are documenting those changes here.
 
+## General
+
+We are running a mod called Rebalancing Anniversary Edition, which alters the requirements for many of the quests added by the various Creations. We have removed the quests related to the Alternative Armors (see next section), but RAE will still impact other quests, such as the ones involved with certain player homes, or acquiring certain weapons.
+
+If a quest you're familiar with is not launching when you think it should, RAE is probably why. Consult its MCM to see what its default settings are, and adjust any of them that you don't like.
+
 ## Alternative Armors
 
 We have removed all of the quests involved with acquiring the various Alternative Armors. All armors in question _are_ still in the game, but they can now simply be acquired by creating them at any forge. Even if you don't intend to actually _use_ the armors, we encourage you to make at least one set of each, as they should be displayable for the LOTD museum.
@@ -18,8 +24,6 @@ Certain additional items involved with the various armor quests have been adjust
 | The Crimson Dirks, v9 | Dwarven Plate | Sold by Urag at the College of Winterhold |
 | The Crimson Dirks, v1 | Ebony Plate | Sold by Urag at the College of Winterhold |
 | The Crimson Dirks, v8 | Dwarven Mail | Sold by Urag at the College of Winterhold |
-
-## Crossbows
 
 ## Goldenhills Plantation
 

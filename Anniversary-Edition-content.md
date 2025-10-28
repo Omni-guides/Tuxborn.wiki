@@ -73,6 +73,10 @@ See [[Mod overview: Saints and Seducers Extended Cut]] for more details.
 
 In the vanilla AE, this weapon would be obtainable by stealing it from the Dwemer museum in Markarth. In our load order, you will receive it from Auryen as a reward for reaching 350 displays in your museum.
 
+## Sunder & Wraithguard
+
+This Creation's quest has been superseded by The Tools of Kagrenac mod in our load order. See [[Mod overview: Tools of Kagrenac]] for more details.
+
 ## Survival Mode
 
 Survival Mode in the AE has notable impacts via Starfrost and other mods in our load order. See [[Survival mode]] for details.

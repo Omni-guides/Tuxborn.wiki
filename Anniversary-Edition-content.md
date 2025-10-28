@@ -27,6 +27,10 @@ Certain additional items involved with the various armor quests have been adjust
 | The Crimson Dirks, v1 | Ebony Plate | Sold by Urag at the College of Winterhold |
 | The Crimson Dirks, v8 | Dwarven Mail | Sold by Urag at the College of Winterhold |
 
+## Elite Crossbows
+
+The Elite Crossbows creation is impacted by the mod Thwack! in our load order. See the Crossbows section of [[Armor and weapons available in Tuxborn]] for more information.
+
 ## Goldenhills Plantation
 
 Goldenhills Plantation, the farm provided via the Farming Creation, is heavily impacted in our load order by the CC Farming mod. See [[Goldenhills Plantation]] for details.

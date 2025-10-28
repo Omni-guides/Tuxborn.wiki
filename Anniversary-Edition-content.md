@@ -27,6 +27,14 @@ Certain additional items involved with the various armor quests have been adjust
 | The Crimson Dirks, v1 | Ebony Plate | Sold by Urag at the College of Winterhold |
 | The Crimson Dirks, v8 | Dwarven Mail | Sold by Urag at the College of Winterhold |
 
+## Bow of Shadows
+
+The AE quest In the Shadows is impacted by two mods: Legacy of the Dragonborn, and Rebalancing Anniversary Edition.
+
+You can still run the quest, but the bow you receive as a result will be the Bow of Obfuscation. Legacy of the Dragonborn has its own version of the Bow of Shadows, so its patches swap out the AE version for a renamed weapon. The renamed weapon still has the same enchantment as it does in the AE. The Bow of Shadows provided by LOTD has a different enchantment, and you get it at the tail end of running Shattered Legacy. You will need to decide which version of the bow you prefer. See [[Quests in Legacy of the Dragonborn]] for details.
+
+Additionally, RAE puts in a level requirement for this weapon, as well as a requirement of finishing the Thieves Guild plotline first. Both of these are configurable in the RAE MCM.
+
 ## Divine Crusader
 
 This Creation is impacted by two different mods in our load order: Legacy of the Dragonborn, and Knight of the North. Both mods alter the acquisition of the armor pieces in this Creation, turning the quest into more of a scavenger hunt. In theory, both mods should play well together in the search for these pieces, and you should be able to use either LOTD's version of the hunt or Knight of the North's.

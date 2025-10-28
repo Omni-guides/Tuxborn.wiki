@@ -31,6 +31,17 @@ Certain additional items involved with the various armor quests have been adjust
 
 Goldenhills Plantation, the farm provided via the Farming Creation, is heavily impacted in our load order by the CC Farming mod. See [[Goldenhills Plantation]] for details.
 
+## Saints and Seducers Extended Cut changes
+
+We include [Saints and Seducers Extended Cut](https://www.nexusmods.com/skyrimspecialedition/mods/72772) in our load order, and this impacts multiple Creations as follows:
+
+| Creation | Changes |
+| --- | --- |
+| Ruin's Edge | This artifact weeapon is now acquired in the Shivering Isles. |
+| Saints and Seducers | The quest from this mod is completely removed, and most of its content is reworked by the Extended Cut mod. |
+| Shadowrend | This artifact weapon is now acquired in the Shivering Isles. |
+| Staff of Sheogorath | The quest Put a Fork In it, on Solstheim, is removed. The Fork of Horripilation and the Staff of Sheogorath are now acquired when you visit the Shivering Isles. |
+
 ## Survival Mode
 
 Survival Mode in the AE has notable impacts via Starfrost and other mods in our load order. See [[Survival mode]] for details.

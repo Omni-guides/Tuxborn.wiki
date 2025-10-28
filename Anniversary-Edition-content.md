@@ -1,0 +1,20 @@
+This page is an overview of how content added to Skyrim by the Anniversary Edition, a.k.a. Creation Club, has been altered by Tuxborn's load order. We are still utilizing all of the Creations included in the AE, but our load order does make some significant changes, so we are documenting those changes here.
+
+## Alternative Armors
+
+We have removed all of the quests involved with acquiring the various Alternative Armors. All armors in question _are_ still in the game, but they can now simply be acquired by creating them at any forge. Even if you don't intend to actually _use_ the armors, we encourage you to make at least one set of each, as they should be displayable for the LOTD museum.
+
+Certain additional items involved with the various armor quests have been adjusted so that you can still get them. This is important since these items are displayable in the LOTD museum as well. Here is a table of impacted items and the locations where you can get them:
+
+| Item | Related Creation | How to acquire |
+| --- | --- | --- |
+| Ring of Masser | Daedric Mail | Sold by Falion in Morthal |
+| The Crimson Dirks, v5 | Daedric Mail | Sold by Falion in Morthal |
+| The Crimson Dirks, v3 | Daedric Plate | Sold by Madenas in Dawnstar |
+| The Crimson Dirks, v7 | Elven Hunter | Sold by Sybille in Solitude |
+| The Crimson Dirks, v2 | Silver | Sold by Farengar in Whiterun |
+| The Crimson Dirks, v6 | Orcish Scaled | Sold by Urag at the College of Winterhold |
+| The Crimson Dirks, v4 | Studded Dragonscale | Sold by Urag at the College of Winterhold |
+| The Crimson Dirks, v9 | Dwarven Plate | Sold by Urag at the College of Winterhold |
+| The Crimson Dirks, v1 | Ebony Plate | Sold by Urag at the College of Winterhold |
+| The Crimson Dirks, v8 | Dwarven Mail | Sold by Urag at the College of Winterhold |

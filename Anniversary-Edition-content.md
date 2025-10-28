@@ -35,6 +35,10 @@ You can still run the quest, but the bow you receive as a result will be the Bow
 
 Additionally, RAE puts in a level requirement for this weapon, as well as a requirement of finishing the Thieves Guild plotline first. Both of these are configurable in the RAE MCM.
 
+## Civil War Champions
+
+You will not be able to play the quest for this Creation in our load order unless you choose to take a side in Skyrim's civil war. If you do not wish to play the war, you will still have options for how to get the related armor pieces for display in your museum. See the [[Museum displays in Legacy of the Dragonborn]] page for details.
+
 ## Divine Crusader
 
 This Creation is impacted by two different mods in our load order: Legacy of the Dragonborn, and Knight of the North. Both mods alter the acquisition of the armor pieces in this Creation, turning the quest into more of a scavenger hunt. In theory, both mods should play well together in the search for these pieces, and you should be able to use either LOTD's version of the hunt or Knight of the North's.
@@ -46,6 +50,10 @@ The Elite Crossbows creation is impacted by the mod Thwack! in our load order. S
 ## Goldenhills Plantation
 
 Goldenhills Plantation, the farm provided via the Farming Creation, is heavily impacted in our load order by the CC Farming mod. See [[Goldenhills Plantation]] for details.
+
+## Lord's Mail
+
+This artifact cuirass is normally obtainable via the AE quest Gift of Kynareth. In our load order, that quest is superseded by Legacy of the Dragonborn. The Lord's Mail is one of several artifacts important to running Shattered Legacy, so LOTD's quest takes precedence over the AE one.
 
 ## Saints and Seducers Extended Cut changes
 

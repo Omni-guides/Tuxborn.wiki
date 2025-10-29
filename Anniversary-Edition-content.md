@@ -37,6 +37,8 @@ You can still run the quest, but the bow you receive as a result will be the Bow
 
 Additionally, RAE puts in a level requirement for this weapon, as well as a requirement of finishing the Thieves Guild plotline first. Both of these are configurable in the RAE MCM.
 
+Note that _both_ bows are displayable LOTD artifacts. So no matter which bow you prefer, you may wish to acquire both of them for museum purposes.
+
 ## Civil War Champions
 
 You will not be able to play the quest for this Creation in our load order unless you choose to take a side in Skyrim's civil war. If you do not wish to play the war, you will still have options for how to get the related armor pieces for display in your museum. See the [[Museum displays in Legacy of the Dragonborn]] page for details.

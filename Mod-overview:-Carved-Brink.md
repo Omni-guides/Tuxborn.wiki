@@ -103,7 +103,9 @@ However, if you do want that Ancient Falmer set, explore down to the bottom of t
 You need to use the True Path spell a lot more in the alcazar to make it to the throne room. If you find that hard to navigate, [this YouTube video](https://www.youtube.com/watch?v=hsXJxUjpAzc) gives a visual walkthrough for how to get there.
 
 <details>
-<summary>Textual summary of what's shown in the video...</summary>
+<summary><i>Textual summary of what's shown in the video...</i></summary>
+<br>
+
 <ol>
 <li>From starting point, turn east
 <li>Port up to the next platform from there
@@ -133,14 +135,18 @@ You have two options:
 ### Go back out the long way
 
 <details>
-<summary>Getting out the long way...</summary>
+<summary><i>Getting out the long way...</i></summary>
+<br>
+
 The long way is to go back out the way you came, using the True Path spell to navigate the various levels of Faceted Stones. You'd need to go back through the Abamath Atrium to get out of the part where the Blue Horn goblins live, and back into the part where the Lasting Bones goblins live. Once you're back in Lasting Bones' part of Faceted Stones, you can continue to use True Path to finally get back to the original portal you opened to get into Faceted Stones in the first place.
 </details>
 
 ### Go out through a maze
 
 <details>
-<summary>Getting out through a maze...</summary>
+<summary><i>Getting out through a maze...</i></summary>
+<br>
+
 <p>When you finish Carved Brink's main quest, you'll be punted back out into the Borderland Pits area. There are more ways out of there than are immediately obvious, if you just came in following quest markers. One of the ways out leads to an area called Seeker's Path, and this contains a maze you can traverse to get a staff that can port you back to Skyrim.</p>
 
 Be warned: this maze is full of jangling black clouds that <i>will kill you if they hit you</i>, so you need to navigate this maze with care. Listen for the audio cue of one of these clouds heading your way, and avoid it at all costs.
@@ -150,7 +156,9 @@ If you don't like mazes, or if you feel like the added pressure of having to avo
 If however you do want to tackle the maze, [this YouTube video]( https://www.youtube.com/watch?v=lcBVIEoEQPg) gives a walkthrough of how to get through it.
 
 <details>
-<summary>Textual summary of what's in the video...</summary>
+<summary><i>Textual summary of what's in the video...</i></summary>
+<br>
+
 <ol>
 <li>Down the stairs
 <li>East

@@ -55,7 +55,7 @@ Players interested in pursuing the Fishing quests should be aware that some of t
 
 ## Ghosts of the Tribunal
 
-We are running [Ghosts of the Tribunal - Reduced Cut](https://www.nexusmods.com/skyrimspecialedition/mods/67019), but we're running the version that keeps the quest. So the main changes you should see with this Creation involve distributing several of its items out across the game, and making a few tweaks to related armor items.
+We are running [Ghosts of the Tribunal - Reduced Cut](https://www.nexusmods.com/skyrimspecialedition/mods/67019), but we're running the version that keeps the quest. So the main changes you should see with this Creation involve distributing several of its items out across the game, and renaming a couple of armor and weapon items.
 
 Also, some of the artifacts normally available via this Creation are superseded by two mods: Legacy of the Dragonborn, and Moon and Star. Impacted artifacts include:
 

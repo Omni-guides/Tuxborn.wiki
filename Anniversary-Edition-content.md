@@ -8,6 +8,8 @@ If a quest you're familiar with is not launching when you think it should, RAE i
 
 RAE, however, is _not_ the only mod in our load order impacting AE content. See following sections.
 
+Many of the AE quests where NPCs normally throw the infamous "It's all in this note" line will now have better dialogue for those NPCs, as we are running mods that improve on the dialogue for these quests. So those conversations should hopefully feel more natural to players.
+
 ## Alternative Armors
 
 We have removed all of the quests involved with acquiring the various Alternative Armors. All armors in question _are_ still in the game, but they can now simply be acquired by creating them at any forge. Even if you don't intend to actually _use_ the armors, we recommend making at least one set of each, as they should be displayable in the LOTD museum. Relevant Smithing perks to make the items should still apply.

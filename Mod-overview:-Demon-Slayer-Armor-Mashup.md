@@ -58,7 +58,7 @@ No. The NPC who was the prior owner of the Demon Slayer gear is dead by the time
 
 ## "What other custom content is available in Demon Slayer Armor Mashup?"
 
-The final boss loot chest includes a large number of Conjuration spells. These should be _very_ interesting to potential necromancers, especially as some of them allow you to do summons of large groups of undead.
+The final boss loot chest includes a large number of Conjuration spells. These should be _very_ interesting to potential necromancers, especially as some of them allow you to summon large groups of undead.
 
 ## "What are some other recommendations for running Demon Slayer Armor Mashup?"
 

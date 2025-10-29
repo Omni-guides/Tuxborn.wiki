@@ -47,6 +47,12 @@ This Creation is impacted by two different mods in our load order: Legacy of the
 
 The Elite Crossbows creation is impacted by the mod Thwack! in our load order. See the Crossbows section of [[Armor and weapons available in Tuxborn]] for more information.
 
+## Fishing
+
+We are running the [Simple Fishing Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/103440) mod, which makes assorted changes to fishing animations and adds in some dialogue lines for the Fishing-related quests. It also creates a requirement for you to use bait when fishing, although this can be turned off in the MCM.
+
+Players interested in pursuing the Fishing quests should be aware that some of the fishing spots may be impacted by the mod we're using that adds ferry operators to the game, Carriage and Ferry Travel Overhaul. The fishing spot at the dock next to Honeyside's back stairs in Riften is an example of this, where the boat operator NPC is sitting right smack in the middle of the fishing supplies! The other three fishing spots in Riften may be problematic as well. So if you want to do the Fishing quest lines, we recommend avoiding Riften's fishing spots. All other fishing spots in the game should work as expected.
+
 ## Goldenhills Plantation
 
 Goldenhills Plantation, the farm provided via the Farming Creation, is heavily impacted in our load order by the CC Farming mod. See [[Goldenhills Plantation]] for details.

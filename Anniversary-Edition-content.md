@@ -61,8 +61,10 @@ Also, some of the artifacts normally available via this Creation are superseded 
 
 | Artifact | Change in our load order |
 | --- | --- |
-| Light of Day | Removed from the armory at Ashfall's Tear, and now given by Auryen as a reward for 400 museum displays |
+| Cleaver of St. Felms | Given by Auryen as a reward for 150 displays |
+| Light of Day | Removed from the armory at Ashfall's Tear, and now given by Auryen as a reward for 400 displays |
 | Magebane | Replaced in the Ashfall's Tear armory by Breathtaker, and acquired either as a reward in Moon and Star _or_ found in Ancestor Glade while running Dawnguard |
+| Skull Crusher | Given by Auryen as a reward for 50 displays |
 
 ## Goldenhills Plantation
 

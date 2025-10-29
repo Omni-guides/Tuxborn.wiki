@@ -53,13 +53,30 @@ We are running the [Simple Fishing Overhaul](https://www.nexusmods.com/skyrimspe
 
 Players interested in pursuing the Fishing quests should be aware that some of the fishing spots may be impacted by the mod we're using that adds ferry operators to the game, Carriage and Ferry Travel Overhaul. The fishing spot at the dock next to Honeyside's back stairs in Riften is an example of this, where the boat operator NPC is sitting right smack in the middle of the fishing supplies! The other three fishing spots in Riften may be problematic as well. So if you want to do the Fishing quest lines, we recommend avoiding Riften's fishing spots. All other fishing spots in the game should work as expected.
 
+## Ghosts of the Tribunal
+
+We are running [Ghosts of the Tribunal - Reduced Cut](https://www.nexusmods.com/skyrimspecialedition/mods/67019), but we're running the version that keeps the quest. So the main changes you should see with this Creation involve distributing several of its items out across the game, and making a few tweaks to related armor items.
+
+Also, some of the artifacts normally available via this Creation are superseded by two mods: Legacy of the Dragonborn, and Moon and Star. Impacted artifacts include:
+
+| Artifact | Change in our load order |
+| --- | --- |
+| Light of Day | Removed from the armory at Ashfall's Tear, and now given by Auryen as a reward for 400 museum displays |
+| Magebane | Replaced in the Ashfall's Tear armory by Breathtaker, and acquired either as a reward in Moon and Star _or_ found in Ancestor Glade while running Dawnguard |
+
 ## Goldenhills Plantation
 
 Goldenhills Plantation, the farm provided via the Farming Creation, is heavily impacted in our load order by the CC Farming mod. See [[Goldenhills Plantation]] for details.
 
+## The Gray Cowl Returns!
+
+This Creation is disabled in our load order in favor of acquiring the Gray Cowl via the 10th Anniversary version of the Gray Cowl of Nocturnal mod.
+
 ## Lord's Mail
 
 This artifact cuirass is normally obtainable via the AE quest Gift of Kynareth. In our load order, that quest is superseded by Legacy of the Dragonborn. The Lord's Mail is one of several artifacts important to running Shattered Legacy, so LOTD's quest takes precedence over the AE one.
+
+Additionally, the mod Morihaus' Refuge _also_ has a version of the Lord's Mail. This is likely to result in a duplicate copy of the armor. We will have more information on this soon.
 
 ## Saints and Seducers Extended Cut changes
 

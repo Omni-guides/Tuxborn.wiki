@@ -24,6 +24,8 @@ However, we'll bump that recommendation up to 30, _especially_ if you're playing
 
 You may however pull off running this dungeon between levels 20-30 _if_ you are running a large follower squad, or are otherwise armed well to fight the undead. Weapons enchanted with Sun damage would be useful here, or spells that do Sun damage.
 
+See [[Mod overview: Demon Slayer Armor Mashup]] for more details.
+
 ## Moon and Star
 
 Moon and Star can be launched as early as level 10. However, we recommend a later start on this mod, or at the very least, pacing your progress through it so that you finish it at a higher level. The final boss you'll fight in this mod would be very challenging for lower level characters.

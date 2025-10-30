@@ -39,6 +39,13 @@ Additionally, RAE puts in a level requirement for this weapon, as well as a requ
 
 Note that _both_ bows are displayable LOTD artifacts. So no matter which bow you prefer, you may wish to acquire both of them for museum purposes.
 
+## The Cause
+
+There are a couple of changes of note to this Creation:
+
+1. When you are in the ruin of Rielle near Arcwind Point, there is an additional cave system connecting that part of the ruin to the Rielle accessible via Beyond Skyrim: Bruma. This unifies both versions of the ruin and turns it into one great big ruined city. And yes, this means Rielle is a backdoor way into Cyrodiil.
+2. When you reach the Deadlands, the spell you can acquire to summon the Daedric Horse has been renamed to Conjure Nightmare Courser.
+
 ## Civil War Champions
 
 You will not be able to play the quest for this Creation in our load order unless you choose to take a side in Skyrim's civil war. If you do not wish to play the war, you will still have options for how to get the related armor pieces for display in your museum. See the [[Museum displays in Legacy of the Dragonborn]] page for details.

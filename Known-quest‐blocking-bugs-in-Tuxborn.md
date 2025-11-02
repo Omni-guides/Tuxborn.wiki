@@ -8,7 +8,7 @@ Here's the running list of issues we know about so far.
 
 ### QuickLoot may interfere with certain vanilla side quests
 
-There are several side quests in the base game that require you to harves† items out of corpses. Some examples of these are:
+There are several side quests in the base game that require you to harvest items off of corpses. Some examples of these are:
 
 1. Harvesting elf blood samples for Septimus during Discerning the Transmundane in the main quest
 2. Harvesting a briar heart, from a Forsworn Briarheart, for Neloth during the Dragonborn DLC side quest Briarheart Necropsy

@@ -139,6 +139,8 @@ The [Kagrumez Resonance Gems](https://legacy-of-the-dragonborn.fandom.com/wiki/K
 
 Many of the armor, weapons, and clothing items covered in [Ghosts of the Tribunal](https://en.uesp.net/wiki/Skyrim:Ghosts_of_the_Tribunal) will have displays in the Hall of Wonders. There's an entire side area of the lower floor of that hall for Ghosts of the Tribunal content.
 
+Ghosts of the Tribunal - Reduced Cut allows the Dremora Merchant to sell Hopesfire, Trueflame, the Mask of Dagoth Ur, and the Masks of the Tribunal. Which means that, since our load order keeps the Ghosts of the Tribunal quest, you could in fact wind up with duplicate, _displayable_ copies of these artifacts.
+
 Armor items covered in other CC content will also be displayable, though you may need to specifically craft armor pieces first to get displayable versions. CC content known to have displayable items includes:
 
 * [Alternative Armors - Stalhrim Fur](https://en.uesp.net/wiki/Skyrim:Alternative_Armors_-_Stalhrim_Fur): all four armor pieces

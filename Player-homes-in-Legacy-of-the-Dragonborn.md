@@ -7,7 +7,12 @@ Legacy of the Dragonborn has several options available as player homes: two actu
 <details>
 <summary><i>Overview of the Safehouse...</i></summary>
 <br>
+
 <p>The Safehouse is by far the most important of the player homes available in LOTD. It's the player home space built into the Dragonborn Gallery, the main museum building added by the mod. It has a large variety of crafting stations, not only vanilla ones but additional custom ones as well. It has a very thorough storage system for many types of items, a storage system you can access from the Dev Aveza, from Rains' Shelter, from Explorer's Society outposts, and from the Stash Supplies spell. And it has a Sell Cart you can use to sell off excess loot that you don't want to have to personally haul to a merchant. It's also very customizable! In short, it's extremely worth getting.</p>
+
+To make use of the Sell Cart, you need to have a minimum of 100 displays in your museum. This will activate a dialogue option with Auryen where you can tell him you have too much stuff. Take this option, and he will offer to arrange to sell unneeded items for you. At that point, you can place anything you don't want in the Sell Cart. Every in-game day, the cart will sell off a portion of what it contains. The gold from those sales will go into the strongbox on the shelves just around the corner.
+
+Using the Sell Cart won't make as much money as selling directly to merchants. But it's an excellent way to get rid of unwanted loot/clutter!
 
 See [the page for the Safehouse](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Safehouse_(SSE)) on the Legacy of the Dragonborn wiki for more information.
 

@@ -6,6 +6,25 @@ Here's the running list of issues we know about so far.
 
 ## Vanilla and AE content
 
+### QuickLoot may interfere with certain vanilla side quests
+
+There are several side quests in the base game that require you to harves† items out of corpses. Some examples of these are:
+
+1. Harvesting elf blood samples for Septimus during Discerning the Transmundane in the main quest
+2. Harvesting a briar heart, from a Forsworn Briarheart, for Neloth during the Dragonborn DLC side quest Briarheart Necropsy
+3. Taking an ash sample from an ash spawn, also for Neloth, during the Dragonborn DLC side quest Telvanni Research
+
+In all cases, the base game behavior is that you would activate the corpse as per usual, but get an extra prompt, asking you if you want to harvest what you're looking for, or search the corpse as per usual.
+
+QuickLoot is confirmed to interfere with this functionality in the case of the Briarheart Necropsy quest, and may also do so with the other two. The usual key or button to activate a corpse is used by QuickLoot to let you simply take items off the corpse one at a time. And this blocks you from getting the necessary prompt to continue your quest.
+
+Fortunately, this is easily addressed. You have two options, settings within QuickLoot's MCM:
+
+1. On the General tab, you can disable QuickLoot for corpses in particular while leaving it on for other types of containers
+2. On the Controls tab, you can set the two hotkeys for toggling QuickLoot off and on again, and then use those hotkeys to temporarily disable the mod long enough for you to proceed with the quest
+
+Either of these should work to let you proceed.
+
 ### Pillars for control cubes in Nchardak may not let you activate them
 
 This is a known bug in vanilla Skyrim that can reproduce in Tuxborn. When you are running Nchardak on Solstheim with Neloth the wizard, you will need to activate several pillars for the control cubes you're tasked with getting in that ruin. Sometimes these pillars may not actually have an activator on them.

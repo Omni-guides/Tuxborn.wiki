@@ -176,6 +176,8 @@ Once you've reopened Raven Rock Mine, then you can proceed to find Captain Velet
 
 If you're feeling ambitious enough to try to take out Karstaag the ghost frost giant, we are running a mod that modifies him, but you should absolutely still consider him an end-game level boss. Vanilla tactics for fighting Karstaag are still applicable here. He's a level 90 monster and will do brutal frost attacks. Frost resistance is pretty much mandatory. Weapons that do fire damage should also be critical.
 
+And if you want to take the time to run Neloth's side quests in Tel Mithryn, be advised that the quests Briarheart Necropsy and Telvanni Research can be blocked by QuickLoot, which can keep you from properly harvesting the samples Neloth sends you to look for. This can be addressed by adjusting QuickLoot's MCM settings. See the [[Known quest-breaking bugs in Tuxborn]] page for further details.
+
 ## Credits
 
 Thank you to the following players on #txbn-general for contributing information for this page:

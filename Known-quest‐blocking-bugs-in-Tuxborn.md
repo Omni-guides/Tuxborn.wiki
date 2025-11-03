@@ -167,6 +167,16 @@ This should mark the location as cleared for you, and let you return to Jorrvask
 
 ## Legacy of the Dragonborn
 
+### Side quest for Auryen's Notes: The Tools of Kagrenac doesn't finish even if you've completed The Tools of Kagrenac mod
+
+We have a small issue with the side quest you get off of the book Auryen's Notes: The Tools of Kagrenac. It will not properly finish even if you conclude running the Tools of Kagrenac mod, and it will expect you to still find Wraithguard.
+
+This appears to be a known issue with the Creation Club patches for Legacy of the Dragonborn, and it has in fact been fixed as of version 6.0.10 of those patches. We are currently running 6.0.9 as of Tuxborn build 1.1.3. We should therefore pick up the fix for this when the 1.2 version of Tuxborn is released.
+
+Until Tuxborn 1.2 is released, players should be able to resolve the quest via this console command:
+
+`setstage DBM_AMJournalQST10 50`
+
 ### Cannot talk to the Khajiit in Falkreath to launch Moonpath to Elsweyr
 
 We've had a couple of players report an issue with not being able to launch Moonpath to Elsweyr, even if they meet the known requirements for doing so (at least level 18, The Way of the Voice completed, 70+ displays). They were blocked by not being able to talk to either Verina or Ku'rana, by their wagon in Falkreath.

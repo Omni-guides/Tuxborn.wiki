@@ -32,11 +32,16 @@ Either of these should work to let you proceed.
 
 ### Pillars for control cubes in Nchardak may not let you activate them
 
+<details>
+<summary><i>What to do if the control cube pillars don't work...</i></summary>
+<br>
+
 This is a known bug in vanilla Skyrim that can reproduce in Tuxborn. When you are running Nchardak on Solstheim with Neloth the wizard, you will need to activate several pillars for the control cubes you're tasked with getting in that ruin. Sometimes these pillars may not actually have an activator on them.
 
 The issue is described on [the UESP page for Nchardak](https://en.uesp.net/wiki/Skyrim:Nchardak), down in the Bugs section. We can confirm that the proposed solution there, leaving the cell and then coming back in, does appear to fix the problem in our load order. So if you see this happen, try that solution. Nchardak has multiple zones, so you should be able to move between cells fairly quickly.
 
 If that does _not_ work for you, additional solutions are available on the UESP page for the associated quest, [The Path of Knowledge](https://en.uesp.net/wiki/Skyrim:The_Path_of_Knowledge#Bugs).
+</details>
 
 ### Boss doesn't spawn and Word Wall doesn't work in final room when running Bleak Falls Barrow
 

@@ -8,6 +8,10 @@ Here's the running list of issues we know about so far.
 
 ### QuickLoot may interfere with certain vanilla side quests
 
+<details>
+<summary><i>QuickLoot blocking quests issue...</i></summary>
+<br>
+
 There are several side quests in the base game that require you to harvest items off of corpses. Some examples of these are:
 
 1. Harvesting elf blood samples for Septimus during Discerning the Transmundane in the main quest
@@ -24,6 +28,7 @@ Fortunately, this is easily addressed. You have two options, settings within Qui
 2. On the Controls tab, you can set the two hotkeys for toggling QuickLoot off and on again, and then use those hotkeys to temporarily disable the mod long enough for you to proceed with the quest
 
 Either of these should work to let you proceed.
+</details>
 
 ### Pillars for control cubes in Nchardak may not let you activate them
 

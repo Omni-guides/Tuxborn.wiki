@@ -16,7 +16,11 @@ The following are known means you can still use to fortify your crafting skills.
 
 None of the known vanilla means for boosting your crafting skills are known to work in our load order. This is due to changes from the Simonrim mods Thaumaturgy (which impacts Enchanting), Apothecary (which impacts Alchemy), Adamant (which impacts perks), and Artificer (which impacts unique artifacts).
 
-However, a few means exist via Legacy of the Dragonborn that you can still use, as they are not impacted by the Simonrim mods. These include:
+However, some of our mods are _not_ impacted by the Simonrim mods, and provide ways you can still fortify your crafting.
+
+### Legacy of the Dragonborn methods
+
+The methods you can use via Legacy of the Dragonborn include:
 
 * [The Deck of Builders](https://legacy-of-the-dragonborn.fandom.com/wiki/Deck_of_Builders), which will give you +10 to Smithing, Alchemy, and Enchanting. This is not a huge buff, but it may be enough to bump you up another tier in ability, if you're borderline. And it may even get you a second level of Legendary-level improvement on your gear.
 * The dragon priest mask [Vahlok](https://legacy-of-the-dragonborn.fandom.com/wiki/Vahlok) still works to buff your enchanting. As per the LOTD wiki, it buffs it by 20%. Vahlok is _not_ a vanilla dragon priest mask, it's added in by LOTD, so it's not covered by the changes from Artificer.
@@ -43,6 +47,10 @@ Last but not least, finishing the quest Shattered Legacy will get you a full get
 * All items can be enchanted with one extra effect
 </details>
 
+### Tools of Kagrenac
+
+The [Aetherial Amulet](https://legacy-of-the-dragonborn.fandom.com/wiki/Aetherial_Amulet_(Tools_of_Kagrenac)) provided by Tools of Kagrenac mod will buff improving weapons and armor by 25 percent _if_ you are wearing a full set of the mod's Aetherial gear. So the amulet by itself won't do it, you have to be wearing the full set of gear, Similar to the Visage of the Dragonborn set from LOTD.
+ 
 ## "Why are there two different Imp Gall alchemy ingredients?"
 
 One of them is [the one from the Anniversary Edition](https://en.uesp.net/wiki/Skyrim:Imp_Gall). The other one is from [Imps and Homonculus](https://www.nexusmods.com/skyrimspecialedition/mods/101380). They have two different assets when viewed in your inventory, and if you happen to have both of them, the AE one is the one that will appear first. Visually, you can also tell them apart by how the graphic for the AE Imp Gall is more yellow, and the Imps and Homonculus Imp Gall is more red.

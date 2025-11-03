@@ -279,3 +279,4 @@ Thanks to the following players on #txbn-general:
 * Kyaralys for reporting the issue with the Companions quests
 * Vengerq for reporting the issue with the Battle of the Champions quest
 * Millie for the tip about the workaround to unblock talking to the Khajiit for Moonpath to Elsweyr
+* Mr. Beifersbééfh for reporting the issue with the side quest for Auryen's Notes: The Tools of Kagrenac

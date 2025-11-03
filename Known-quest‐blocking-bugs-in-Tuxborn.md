@@ -213,6 +213,10 @@ A known workaround for this is to temporarily shift to first person instead. Pla
 
 ## OLD FIXES, issues resolved in current build or in a upcoming update
 
+<details>
+<summary><i>Archive of older fixes...</i></summary>
+<br>
+
 ### Bards College Burning of King Olaf Festival doesn't stop
 
 This is a known issue on PC builds of Skyrim, as documented on the UESP. What happens with this is that when you run the Bards College, and successfully help Viarmo present King Olaf's Verse to Elisif, you can then proceed to the Burning of King Olaf's Festival, where you are officially proclaimed a bard. The bug kicks in with how this festival never actually stops, and NPCs will stand around in festival mode.
@@ -270,6 +274,7 @@ If the bug occurs, and the sarcophagus doesn't open, then you'll be blocked from
 3. Type `disable`
 
 This should remove the lid so that you can proceed on through. You may also see the inert draugr that was supposed to attack you. If you do, go ahead and attack it. Once you take out the draugr, you should be clear to proceed with the quest.
+</details>
 
 ## Credits
 Thanks to the following players on #txbn-general:

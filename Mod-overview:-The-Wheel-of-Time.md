@@ -2,7 +2,9 @@ This page is the overview for [The Wheel of Time](https://www.nexusmods.com/skyr
 
 ## "What is this mod about?"
 
-As you might guess from its title, it is related to the Wheel of Time books by Robert Jordan. The mod provides a follower, Aviendha, based on a character from those books. It also provides an entire questline to run, which will feature several additional characters from the books, as well as enemies to fight.
+As you might guess from its title, it is related to the Wheel of Time books by Robert Jordan. It sets up a crossover between the world of those books, and the world of Nirn.
+
+The mod provides a follower, Aviendha, based on a character from those books. It also provides an entire questline to run, which will feature several additional characters from the books, as well as enemies to fight.
 
 ## "Does the mod include spoilers for the books?"
 

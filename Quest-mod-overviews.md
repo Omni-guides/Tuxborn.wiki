@@ -22,6 +22,7 @@ This list is _not_ exhaustive. Additional overview pages will be added as Annath
 * [[Mod overview: Project AHO]]
 * [[Mod overview: Saints and Seducers Extended Cut]]
 * [[Mod overview: The Forgotten City]]
+* [[Mod overview: The Wheel of Time]]
 * [[Mod overview: Tools of Kagrenac]]
 * [[Mod overview: Wheels of Lull]]
 * [[Mod overview: Wyrmstooth]]

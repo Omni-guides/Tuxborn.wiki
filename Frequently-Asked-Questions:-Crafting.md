@@ -96,6 +96,7 @@ This information can be considered spoilers. But for players who'd like the help
 | Fortify Light Armor | Fortify Shouts | Silverside Perch, Skeever Tail |
 | Fortify Smithing | Fortify Armor Rating | Blisterwort, Glowing Mushroom, Zahilisk Tooth<sup>2</sup> |
 | Fortify Smithing | Fortify Unarmed | Dreugh Wax, Zahilisk Tooth<sup>2</sup>
+| **Frenzy** | Fortify Stamina | Fly Amanita, Garlic |
 | Ravage Health | Calm | Cyrodilic Spadetail, Eye of Sabre Cat, Giant Lichen, Jazbay Grapes, Scathecraw, Silverside Perch, Skeever Tail |
 | Ravage Health | Damage Weapon | Chokeberry, Congealed Putrescence |
 | Ravage Health | Fortify Unarmed | Gold Kanet |

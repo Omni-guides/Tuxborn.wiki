@@ -20,6 +20,8 @@ If you find yourself wanting more or less of a challenge then include options gi
 
 If you miss the old compass icon, you can change that within the CompassNavigationOverhaul.ini that can be found Tuxborn - Settings. Set UndiscoveredMeansUnknownMarkers from =1 to =0. 
 
+If you wish to adjust the positioning of the quest list widget provided by the same mod, you can do so with the first two settings in the [QuestList] section of the file. Look for the `fPositionX` and `fPositionY` values. Use the first one if you simply want to move the widget from the left to the right side of your screen. If you also want to change how it appears vertically, use the second value.
+
 ## Configuring Steam shortcut to launch Tuxborn directly
 
 If you want to bypass having to click on the Run button in MO2 to load Tuxborn, and instead just load Tuxborn directly as soon as you click Play from your Steam, then you need to add the following string to your Tuxborn Steam shortcut's launch arguments:

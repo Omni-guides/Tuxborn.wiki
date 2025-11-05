@@ -6,11 +6,11 @@ For both of these you need to edit the SSEDisplayTweaks.ini that can be found in
 
 ## FOV 
 
-FOV is handled by the mcm from Improved Alternate Conversation Camera, this can be found with the in game settings menu. To take effect you need to talk to somebody and then exit the conversation.
+FOV is handled by the MCM from Improved Alternate Conversation Camera, this can be found with the in game settings menu. To take effect you need to talk to somebody and then exit the conversation.
 
 ## Sneak stamina cost
 
-This is part of Blade and Blunt. You can disable this feature by adding the following line to the Bladeandblunt.ini file contained within the Tuxborn - Settings mod entry under the "Patcher Output" section in MO2: bEnableSneakStaminaCost = false.
+This is part of Blade and Blunt. You can disable this feature by adding the following line to the Bladeandblunt.ini file contained within the Tuxborn - Settings mod entry under the "Patcher Output" section in MO2: `bEnableSneakStaminaCost = false`.
 
 ## Difficulty
 

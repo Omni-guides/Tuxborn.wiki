@@ -1,10 +1,10 @@
 ## "Why can't I find or craft potions or create enchantments to fortify Blacksmithing, Alchemy, or Enchanting?"
 
-You can't. These are removed by the Simonrim mods we're running.
+These are removed by the Simonrim mods we're running.
 
 ## "Carved Brink has powders that are named like they're supposed to fortify crafting, but they don't, why is that?"
 
-Carved Brink's powders did have their abilities changed by the Simonrim mods, because their various abilities are vanilla, so they were indirectly impacted. But their names were _not_ changed, since that would involve a more direct patch. So just note that any powders from Carved Brink, even if their names suggest otherwise, will not be able to fortify your crafting skills either.
+Simonrim changed the abilities of the Carved Brink powders, but only indirectly, because their abilities _are_ vanilla. But their names were _not_ changed, because that would have required a direct patch. So just note that any powders from Carved Brink, even if their names suggest otherwise, will not be able to fortify your crafting skills either.
 
 ## "Does this mean I can't improve my gear up to Legendary?"
 

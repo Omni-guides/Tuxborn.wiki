@@ -20,7 +20,7 @@ If you find yourself wanting more or less of a challenge then include options gi
 
 If you miss the old compass icon, you can change that within the CompassNavigationOverhaul.ini that can be found Tuxborn - Settings. Set `UndiscoveredMeansUnknownMarkers` from =1 to =0. 
 
-If you wish to adjust the positioning of the quest list widget provided by the same mod, you can do so with the first two settings in the `[QuestList]` section of the file. Look for the `fPositionX` and `fPositionY` values. Use the first one if you simply want to move the widget from the left to the right side of your screen. If you also want to change how it appears vertically, use the second value. What specific values you should set will depend upon your screen resolution, so experiment _carefully_ until you find values that look appropriate.
+If you wish to adjust the positioning of the quest list widget provided by the same mod, you can do so with the first two settings in the `[QuestList]` section of the file. Look for the `fPositionX` and `fPositionY` values. Use the first one if you simply want to move the widget from the left to the right side of your screen. If you also want to change vertical placement, use the second value. What specific values you should set will depend upon your screen resolution, so experiment _carefully_ until you find values that look appropriate.
 
 ## Configuring Steam shortcut to launch Tuxborn directly
 

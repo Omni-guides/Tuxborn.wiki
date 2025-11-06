@@ -22,6 +22,8 @@ If you miss the old compass icon, you can change that within the CompassNavigati
 
 If you wish to adjust the positioning of the quest list widget provided by the same mod, you can do so with the first two settings in the `[QuestList]` section of the file. Look for the `fPositionX` and `fPositionY` values. Use the first one if you simply want to move the widget from the left to the right side of your screen. If you also want to change vertical placement, use the second value. What specific values you should set will depend upon your screen resolution, so experiment _carefully_ until you find values that look appropriate.
 
+If you don't actually like the quest list widget and would like to turn it off without impacting the changes to the compass, then set both `bShowInExteriors` and `bShowInInteriors` to 0.
+
 ## Configuring Steam shortcut to launch Tuxborn directly
 
 If you want to bypass having to click on the Run button in MO2 to load Tuxborn, and instead just load Tuxborn directly as soon as you click Play from your Steam, then you need to add the following string to your Tuxborn Steam shortcut's launch arguments:

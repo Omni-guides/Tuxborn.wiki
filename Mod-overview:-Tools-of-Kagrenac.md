@@ -59,6 +59,8 @@ All of the items listed in the linked article should also be displayable in the 
 
 Players should take note of the enchantments on the mod's items, to determine which of them you want to keep for active use vs. putting on display in the museum. Notably, the Aetherial Amulet has an enchantment on it to buff improving armor and weapons by 25%, if you're wearing a full set of the Aetherial armor.
 
+‼️ **The smithing buff on the Aetherial Amulet is pending confirmation in our load order. Player reports have indicated that the buff may not actually be working, possibly due to interference from Simonrim. We will update this page when we have a confirmation.** ‼️
+
 ## "I found aetherium ingots as part of this mod, what do I do with them?"
 
 You use them to make some of the items from the mod at the Aetherium Forge, and to improve the armor items.

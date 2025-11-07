@@ -85,12 +85,13 @@ No other locations are known to have aetherium ore at this time, but we'll updat
 
 The part of the mod that involves getting Sunder is the most difficult part of it, so we have several recommendations specific to that part of the mod.
 
-The two biggest recommendations we have are;
+The three biggest recommendations we have are;
 
 1. Temporarily turn off Shades of Mortality if you're running it for your playthrough
 2. Make sure you have a current save before you try to solve the Sunder puzzle
+3. Get the Telekinesis spell before doing this puzzle, as noted above
 
-More details on both of these under the "How to solve the Rkulftzul puzzle" block.
+More details on all of these under the "How to solve the Rkulftzul puzzle" block.
 
 <details>
 <summary><i>How to get to Rkulftzul...</i></summary>

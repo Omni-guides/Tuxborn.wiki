@@ -116,7 +116,11 @@ Once you're inside Rkulftzul, you will find yourself at a walkway across a wide 
 
 All three stanzas are within the same chamber and you should have quest markers for them. This is where Telekinesis comes in. Two of the stanzas are situated in spots that will be very difficult to reach if you're not good at jumping. And if you're _not_ good at jumping, the risk of yeeting yourself straight into the lava is high.
 
-Get the stanzas. The third one should be back in the lift.
+If you _are_ good at jumping, you can of course try to get to the stanzas that way. Whirlwind Sprint or the Shadow Step spell _may_ also work here, but would require precise control to make sure you don't overshoot or undershoot the target spots. 
+
+‼️ **If you want to try any method besides Telekinesis to get the stanzas, save at this point.** ‼️
+
+Via whatever means works for you, get the stanzas. The third one should be back in the lift.
 
 ‼️ **At this point, we strongly recommend:**
 

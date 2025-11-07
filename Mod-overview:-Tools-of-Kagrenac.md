@@ -70,7 +70,7 @@ No other locations are known to have aetherium ore at this time, but we'll updat
 
 ## "What other recommendations are there for running Tools of Kagrenac?"
 
-We have a known issue with this mod interacting with Legacy of the Dragonborn's side quest "Auryen's Notes: The Tools of Kagrenac". The quest does not properly resolve even if you finish the Tools of Kagrenac mod, and it expects you to still find Wraithguard. We expect a fix for this in the next Tuxborn build. See [[Known quest-blocking bugs in Tuxborn]] for more details.
+We have a known issue with this mod interacting with Legacy of the Dragonborn's side quest "Auryen's Notes: The Tools of Kagrenac". The quest does not properly resolve even if you finish the Tools of Kagrenac mod, and it expects you to still find Wraithguard. We expect a fix for this in the next Tuxborn build. See [[Known quest‐blocking bugs in Tuxborn]] for more details.
 
 ## Credits
 

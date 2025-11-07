@@ -106,10 +106,10 @@ Get the stanzas. The third one should be back in the lift.
 
 ‼️ **At this point, we strongly recommend:**
 
-**1. If you are running Shades of Mortality for your playthrough, make sure that you are not currently afflicted by the Death's Grip nerf**
-**2. Save and exit the game**
-**3. Temporarily disable Shades of Mortality in MO2**
-**4. Relaunch**
+1. **If you are running Shades of Mortality for your playthrough, make sure that you are not currently afflicted by the Death's Grip nerf**
+2. **Save and exit the game**
+3. **Temporarily disable Shades of Mortality in MO2**
+4. **Relaunch**
 
 **If you are _not_ running Shades of Mortality for your playthrough, save anyway. Seriously, SAVE YOUR GAME.** ‼️
 

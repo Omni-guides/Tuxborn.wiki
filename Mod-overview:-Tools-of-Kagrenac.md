@@ -176,7 +176,7 @@ If you enter the puzzle wrong and the chamber fills with lava, then if Shades is
 
 You _can_ make it back to the lift, but it will be partially blocked with rubble at this point and you would have to clip through it. You can still use the lift as well, but even when you get back to the surface, the world will be lava-colored and you won't have a way to fix this. At which point you'd have to revert to a previous save anyway!
 
-Once you're safely out of Rkulftzul, then you can turn Shades of Mortality back on.
+Once you're safely out of Rkulftzul, take another save, then exit the game again so you can turn Shades of Mortality back on. Then you should be clear to proceed with the rest of the quest.
 </details>
 
 ## Credits

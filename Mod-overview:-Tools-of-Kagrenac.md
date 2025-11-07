@@ -44,9 +44,9 @@ The mod has no specific level requirement. But in addition to the requirements l
 
 1. Visiting the [Ruins of Bthalft](https://en.uesp.net/wiki/Skyrim:Ruins_of_Bthalft) is recommended, just to have the fast travel marker to use during Tools of Kagrenac. Running "Lost to the Ages", which lets you help the ghost of Katria and find the Aetherium Forge, is one good way of going there. But if you just happen to be passing nearby the spot, you can run over there and mark the location for later reference. 
 2. Consider overlapping this quest with any other one that gives you a guaranteed means of access into Blackreach. Options to consider include:
-    a. Elder Knowledge, in the main quest, which will send you to Alftand
-    b. Again, Lost to the Ages, which will send you to Raldbthar for one of the aetherium shards
-    c. Running the side quest to recover Grimsever for Mjoll the Lioness, which will send you to Mzinchaleft
+    * Elder Knowledge, in the main quest, which will send you to Alftand
+    * Again, Lost to the Ages, which will send you to Raldbthar for one of the aetherium shards
+    * Running the side quest to recover Grimsever for Mjoll the Lioness, which will send you to Mzinchaleft
 
 Given these, we recommend targeting Tools of Kagrenac as a mid-game quest to run.
 

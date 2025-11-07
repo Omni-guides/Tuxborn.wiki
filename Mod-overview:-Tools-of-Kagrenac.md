@@ -104,7 +104,32 @@ All three stanzas are within the same chamber and you should have quest markers 
 
 Get the stanzas. The third one should be back in the lift.
 
-‼️ **Save your game at this point. Seriously, SAVE YOUR GAME.** ‼️
+‼️ At this point, we strongly recommend:
+
+1. If you are running Shades of Mortality for your playthrough, make sure that you are not currently afflicted by the Death's Grip nerf
+2. Save and exit the game
+3. Temporarily disable Shades of Mortality in MO2
+4. Relaunch
+
+If you are _not_ running Shades of Mortality for your playthrough, save anyway. Seriously, SAVE YOUR GAME. ‼️
+
+Once you reload, you can proceed to solve the puzzle.
+
+The mod really, _really_ wants you to use copies of the Sermons of Vivec that are provided at the entrance to the vault, and to count words within them to reach the appropriate combination to take down the forcefield and get Sunder.
+
+If you want to actually follow the mod's intention, we do not recommend trying to count words in the books in-game. Instead, here are the transcriptions of the Sermons you want to refer to, from the UESP:
+
+* [Sermon 1](https://en.uesp.net/wiki/Online:The_36_Lessons:_Sermon_1)
+* [Sermon 13](https://en.uesp.net/wiki/Online:The_36_Lessons:_Sermon_13)
+* [Sermon 29](https://en.uesp.net/wiki/Online:The_36_Lessons:_Sermon_29)
+
+We, however, are going to cut straight to the chase and give you the combination: 
+
+Hint #1: Find the book at the end of the walkway by the three receptacles. There's a note inside. First, read the journal to start the miscellaneous quest, then read the note after you have placed the three Stanzas on the receptacles.
+Hint #2: The titles in the note correspond with the numbers 1, 13, and 29. These are not the numbers needed to unlock Sunder, but what do they mean? And what do the numbers behind each title mean?
+Hint #3: At the entrance to the Vault, you'll find multiple volumes of the Sermons of Vivec. What are the numbers of these volumes?
+Hint #4 Find numbers 1, 13, and 29 of the Sermons. Then look for the 349th word in the 1st Sermon, the 129th word in the 13th Sermon, and the 56th Word in the 29th Sermon.
+Hint #5: You can obtain Sunder with the following combination: 348
 
 ## Credits
 

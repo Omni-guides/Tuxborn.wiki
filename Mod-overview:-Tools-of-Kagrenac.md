@@ -199,3 +199,5 @@ Shoutout to the following players on #txbn-general for contributing to this info
 
 * Kok0 for confirming info on aetherium ingots and armor
 * Dinosaurusbaby for confirming the presence of the MCM toggle
+* Mr. Beifersbééfh for reporting in on behavior of the Aetherial Amulet, and also on the Rkulftzul puzzle
+* Danshov | Kida for additional confirmation on the Rkulftzul puzzle, as well as use of Telekinesis to get the stanzas

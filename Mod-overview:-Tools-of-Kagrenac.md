@@ -166,7 +166,9 @@ The final hint provides the correct combination for you to use to solve the puzz
 
 This is the reason we recommend turning off Shades of Mortality for this puzzle, so that if you do enter the puzzle incorrectly, you will at least return to your last save. Which, if you followed the above recommendation, should be just after you retrieved the stanzas.
 
-If you enter the puzzle wrong and the chamber fills with lava, then if Shades is still active, you will be thrown into the ghost state with no way to get out of it. You _can_ make it back to the lift, but it will be partially blocked with rubble at this point and you would have to clip through it. You can still use the lift as well, but even when you get back to the surface, the world will be lava-colored and you won't have a way to fix this. At which point you'd have to revert to a previous save anyway!
+If you enter the puzzle wrong and the chamber fills with lava, then if Shades is still active, you will be thrown into the ghost state with no way to get out of it. The ghost state will _try_ to expire, but since you'll still be drowning in lava, you'll keep dying.
+
+You _can_ make it back to the lift, but it will be partially blocked with rubble at this point and you would have to clip through it. You can still use the lift as well, but even when you get back to the surface, the world will be lava-colored and you won't have a way to fix this. At which point you'd have to revert to a previous save anyway!
 
 ## Credits
 

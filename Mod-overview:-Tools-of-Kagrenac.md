@@ -190,7 +190,7 @@ If Shades of Mortality is active and the chamber fills up with lava, you will be
 
 You _can_ make it back to the lift, but it will be partially blocked with rubble at this point and you would have to clip through it. You can still use the lift as well, but even when you get back to the surface, the world will be lava-colored and you won't have a way to fix this. At which point you'd have to revert to a previous save anyway!
 
-Once you're safely out of Rkulftzul, take another save, then exit the game again so you can turn Shades of Mortality back on if you need to. Then you should be clear to proceed with the rest of the quest.
+Once you're safely out of Rkulftzul with Sunder, take another save. Then exit the game again so you can turn Shades of Mortality back on if you need to. Then you should be clear to proceed with the rest of the quest.
 </details>
 
 ## Credits

@@ -79,15 +79,14 @@ No other locations are known to have aetherium ore at this time, but we'll updat
 
 ### Timing of when to start Tools of Kagrenac, and when to run specific parts of it
 
-But in addition to the requirements listed above, players may wish to do the following prior to kicking off this quest:
+But in addition to the requirements listed above, players may wish to consider the following suggestions for how to time when you launch this quest, and when you do specific parts of it:
 
-1. Visiting the [Ruins of Bthalft](https://en.uesp.net/wiki/Skyrim:Ruins_of_Bthalft) is recommended, just to have the fast travel marker to use during Tools of Kagrenac. Running "Lost to the Ages", which lets you help the ghost of Katria and find the Aetherium Forge, is one good way of going there. But if you just happen to be passing nearby the spot, you can run over there and mark the location for later reference. 
-2. Consider overlapping this quest with any other one that gives you a guaranteed means of access into Blackreach. Options to consider include:
-    * Elder Knowledge, in the main quest, which will send you to Alftand
-    * Again, Lost to the Ages, which will send you to Raldbthar for one of the aetherium shards
-    * Running the side quest to recover Grimsever for Mjoll the Lioness, which will send you to Mzinchaleft
-
-Once Tools of Kagrenac is launched, going after Wraithguard will require you to visit Nchardak on Solstheim. So you may wish to overlap this with running Dragonborn, since the Dragonborn main quest will send you to Nchardak as well.
+1. If you have a chance to visit the [Ruins of Bthalft](https://en.uesp.net/wiki/Skyrim:Ruins_of_Bthalft) beforehand, that can give you a fast travel marker to use during Tools of Kagrenac. Running Lost to the Ages which lets you help the ghost of Katria and find the Aetherium Forge, is one good way of going there. But if you just happen to be passing nearby the spot, you can run over there and mark the location for later reference. 
+2. You may wish to overlap the part of Tools of Kagrenac that requires you to enter Blackreach with other quests that require this as well. Your options are:
+    * Running Raldbthar as part of Lost to the Ages
+    * The Elder Knowledge portion of the main quest, which sends you to Alftand
+    * Running the side quest to recover Grimserver for Mjoll the Lioness, which will send you to Mzinchaleft
+3. Since acquiring Wraithguard requires you to go to Nchardak on Solstheim, you may wish to overlap that with running Nchardak as part of the main Dragonborn quest.
 
 ### Acquiring Sunder
 

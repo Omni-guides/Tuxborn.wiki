@@ -20,6 +20,8 @@ LOTD normally has its own versions of Sunder and Wraithguard. As with the AE's v
 
 The book "Auryen's Notes on the Tools of Kagrenac", which should eventually spawn on Auryen's desk in the office of the Hall of Heroes, should still work to give you an unmarked quest to find the tools.
 
+However, please note: we have a known issue with this mod interacting with the quest "Auryen's Notes: The Tools of Kagrenac", which launches when you read the book in question. The quest does not properly resolve even if you finish the Tools of Kagrenac mod, and it expects you to still find Wraithguard. We expect a fix for this in the next Tuxborn build. See [[Known quest‐blocking bugs in Tuxborn]] for more details.
+
 ## "How do I start The Tools of Kagrenac?"
 
 ### The intended way
@@ -36,12 +38,21 @@ A couple of days in-game after finishing "Arniel's Endeavor", you should get a c
 
 On the MCM for this mod, you should be able to find an Alternate Start toggle which will allow you to bypass the starting requirements and kick off the quest immediately. Players who wish to avoid putting off the main quest as long as possible might want to consider this option, if nothing else to bypass the requirement to complete The Way of the Voice. If you toggle the alternate start on, as per the description given on the toggle, the quest will commence as soon as you pick up any item.
 
-### Additional suggestions
+## "What level is recommended to begin Tools of Kagrenac?"
 
-In addition to the requirements listed above, players may wish to do the following prior to kicking off this quest:
+The mod has no specific level requirement. But in addition to the requirements listed above, players may wish to do the following prior to kicking off this quest:
 
-1. Running "Lost to the Ages", which lets you help the ghost of Katria and find the Aetherium Forge, will give you a guaranteed fast travel marker for getting into the forge later
-2. Overlapping Tools of Kagrenac with the portion of the main quest that requires you to get the Elder Scroll out of Mzark will give you a guaranteed means to get down into Blackreach
+1. Visiting the [Ruins of Bthalft](https://en.uesp.net/wiki/Skyrim:Ruins_of_Bthalft) is recommended, just to have the fast travel marker to use during Tools of Kagrenac. Running "Lost to the Ages", which lets you help the ghost of Katria and find the Aetherium Forge, is one good way of going there. But if you just happen to be passing nearby the spot, you can run over there and mark the location for later reference. 
+2. Consider overlapping this quest with any other one that gives you a guaranteed means of access into Blackreach. Options to consider include:
+    a. Elder Knowledge, in the main quest, which will send you to Alftand
+    b. Again, Lost to the Ages, which will send you to Raldbthar for one of the aetherium shards
+    c. Running the side quest to recover Grimsever for Mjoll the Lioness, which will send you to Mzinchaleft
+
+Given these, we recommend targeting Tools of Kagrenac as a mid-game quest to run.
+
+## "What should I bring to run Tools of Kagrenac?"
+
+We _strongly_ recommend having the Telekinesis spell beforehand. This will make acquiring Sunder significantly easier. See the recommendations section below for more details.
 
 ## "What custom items are in The Tools of Kagrenac?"
 
@@ -70,7 +81,20 @@ No other locations are known to have aetherium ore at this time, but we'll updat
 
 ## "What other recommendations are there for running Tools of Kagrenac?"
 
-We have a known issue with this mod interacting with Legacy of the Dragonborn's side quest "Auryen's Notes: The Tools of Kagrenac". The quest does not properly resolve even if you finish the Tools of Kagrenac mod, and it expects you to still find Wraithguard. We expect a fix for this in the next Tuxborn build. See [[Known quest‐blocking bugs in Tuxborn]] for more details.
+### Acquiring Sunder
+
+The part of the mod that involves getting Sunder is the most difficult part of it, so we have several recommendations specific to that part of the mod.
+
+<details>
+<summary><i>How to get to Rkulftzul...</i></summary>
+<br>
+
+Rkulftzul, the location you need to reach to get Sunder, can be tricky to get to. The best possible access will be via Ironbind Overlook, which is only accessible by going through Ironbind Barrow. If you haven't visited Ironbind Barrow already by the time you run Tools of Kagrenac, this would be a good opportunity for you to do so.
+
+Second best possible access will be going to Mount Anthor. There is no direct path from that dragon lair to the lift that goes down into Rkulftzul, but you'll be close enough that you can climb over a bit of mountain to get there.
+</details>
+
+Once you're inside Rkulftzul, you will find yourself at a walkway across a wide lava-filled chasm. At the end of the walkway you'll see a quest marker behind a forcefield, and three pillars in front of that. Go to those. You should find
 
 ## Credits
 

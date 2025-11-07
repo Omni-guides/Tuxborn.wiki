@@ -123,8 +123,6 @@ Get the stanzas. The third one should be back in the lift.
 
 Once you reload, you can proceed to solve the puzzle.
 
-The mod really, _really_ wants you to use copies of the Sermons of Vivec that are provided at the entrance to the vault, and to count words within them to reach the appropriate combination to take down the forcefield and get Sunder.
-
 Here are the hints offered by the mod page, which recommends you try the hints in order and only proceed to the next one if you feel like you need it. Skip straight to hint #5 to bypass this entire process.
 
 <details>

@@ -44,7 +44,9 @@ We have info on what to do if you can't kick off Tools of Kagrenac on the [[Know
 
 ## "What level is recommended to begin Tools of Kagrenac?"
 
-The mod has no specific level requirement. See recommendations section, though, on some ideas on how to time the parts of this quest along with the rest of your playthrough.
+The mod has no specific level requirement. However, given that it does require you to finish the College of Winterhold and Arniel's Endeavor, and that it also requires you to visit Nchardak on Solstheim, we recommend level 30 or higher. This should give you plenty of time to meet the quest requirements, and also to be able to visit Solstheim reasonably safely.
+
+See recommendations section below for additional suggestions re: timing of when to launch Tools of Kagrenac as a whole, and parts of it in particular.
 
 ## "What custom items are in The Tools of Kagrenac?"
 

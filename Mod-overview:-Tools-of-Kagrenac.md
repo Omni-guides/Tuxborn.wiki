@@ -94,7 +94,17 @@ Rkulftzul, the location you need to reach to get Sunder, can be tricky to get to
 Second best possible access will be going to Mount Anthor. There is no direct path from that dragon lair to the lift that goes down into Rkulftzul, but you'll be close enough that you can climb over a bit of mountain to get there.
 </details>
 
-Once you're inside Rkulftzul, you will find yourself at a walkway across a wide lava-filled chasm. At the end of the walkway you'll see a quest marker behind a forcefield, and three pillars in front of that. Go to those. You should find
+<details>
+<summary><i>How to solve the Rkulftzul puzzle...</i></summary>
+<br>
+
+Once you're inside Rkulftzul, you will find yourself at a walkway across a wide lava-filled chasm. At the end of the walkway you'll see a quest marker behind a forcefield, and three pillars in front of that. Go to those. You should find a skeleton lying nearby, a note, and a journal. Read the note and journal. They are intended to give you clues to solve the puzzle. But for our purposes, just read them to get the small XP boost off of them, and the mini-quest to find three objects called stanzas.
+
+All three stanzas are within the same chamber and you should have quest markers for them. This is where Telekinesis comes in. Two of the stanzas are situated in spots that will be very difficult to reach if you're not good at jumping. And if you're _not_ good at jumping, the risk of yeeting yourself straight into the lava is high.
+
+Get the stanzas. The third one should be back in the lift.
+
+‼️ **Save your game at this point. Seriously, SAVE YOUR GAME.** ‼️
 
 ## Credits
 

@@ -160,6 +160,10 @@ If you want to actually follow the mod's intention, we do not recommend trying t
 Hint #5: You can obtain Sunder with the following combination: 348
 </details>
 
+The final hint provides the correct combination for you to use to solve the puzzle.
+
+‼️ **Enter this with extreme caution. Take the time to get it right. You will be hit with shock damage if you enter two wrong numbers. If you enter three, you will fail the puzzle. At which point the chamber will fill completely with lava, and this WILL KILL YOU. This is the reason we recommend turning off Shades of Mortality for this puzzle, so that if you do enter the puzzle incorrectly, you will at least return to your last save. Which, if you followed the above recommendation, should be just after you retrieved the stanzas.** ‼️
+
 ## Credits
 
 Shoutout to the following players on #txbn-general for contributing to this information:

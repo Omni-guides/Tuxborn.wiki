@@ -38,7 +38,7 @@ A couple of days in-game after finishing "Arniel's Endeavor", you should get a c
 
 On the MCM for this mod, you should be able to find an Alternate Start toggle which will allow you to bypass the starting requirements and kick off the quest immediately. Players who wish to avoid putting off the main quest as long as possible might want to consider this option, if nothing else to bypass the requirement to complete The Way of the Voice. If you toggle the alternate start on, as per the description given on the toggle, the quest will commence as soon as you pick up any item.
 
-## If neither of these work for you
+### If neither of these work for you
 
 We have info on what to do if you can't kick off Tools of Kagrenac on the [[Known quest‐blocking bugs in Tuxborn]] page, too.
 

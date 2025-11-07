@@ -163,7 +163,7 @@ If you want to actually follow the mod's intention, we do not recommend trying t
 <summary><i>Hint #5...</i></summary>
 <br>
 
-Hint #5: You can obtain Sunder with the following combination: 348
+>Hint #5: You can obtain Sunder with the following combination: 348
 </details>
 
 The final hint provides the correct combination for you to use to solve the puzzle.

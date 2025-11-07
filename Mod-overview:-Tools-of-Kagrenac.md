@@ -38,21 +38,13 @@ A couple of days in-game after finishing "Arniel's Endeavor", you should get a c
 
 On the MCM for this mod, you should be able to find an Alternate Start toggle which will allow you to bypass the starting requirements and kick off the quest immediately. Players who wish to avoid putting off the main quest as long as possible might want to consider this option, if nothing else to bypass the requirement to complete The Way of the Voice. If you toggle the alternate start on, as per the description given on the toggle, the quest will commence as soon as you pick up any item.
 
+## If neither of these work for you
+
+We have info on what to do if you can't kick off Tools of Kagrenac on the [[Known quest‐blocking bugs in Tuxborn]] page, too.
+
 ## "What level is recommended to begin Tools of Kagrenac?"
 
-The mod has no specific level requirement. But in addition to the requirements listed above, players may wish to do the following prior to kicking off this quest:
-
-1. Visiting the [Ruins of Bthalft](https://en.uesp.net/wiki/Skyrim:Ruins_of_Bthalft) is recommended, just to have the fast travel marker to use during Tools of Kagrenac. Running "Lost to the Ages", which lets you help the ghost of Katria and find the Aetherium Forge, is one good way of going there. But if you just happen to be passing nearby the spot, you can run over there and mark the location for later reference. 
-2. Consider overlapping this quest with any other one that gives you a guaranteed means of access into Blackreach. Options to consider include:
-    * Elder Knowledge, in the main quest, which will send you to Alftand
-    * Again, Lost to the Ages, which will send you to Raldbthar for one of the aetherium shards
-    * Running the side quest to recover Grimsever for Mjoll the Lioness, which will send you to Mzinchaleft
-
-Given these, we recommend targeting Tools of Kagrenac as a mid-game quest to run.
-
-## "What should I bring to run Tools of Kagrenac?"
-
-We _strongly_ recommend having the Telekinesis spell beforehand. This will make acquiring Sunder significantly easier. See the recommendations section below for more details.
+The mod has no specific level requirement. See recommendations section, though, on some ideas on how to time the parts of this quest along with the rest of your playthrough.
 
 ## "What custom items are in The Tools of Kagrenac?"
 
@@ -80,6 +72,20 @@ Smelting this ore into ingots should be done at the Aetherium Forge as well.
 No other locations are known to have aetherium ore at this time, but we'll update this page if players report additional ones.
 
 ## "What other recommendations are there for running Tools of Kagrenac?"
+
+### Timing of when to start Tools of Kagrenac, and when to run specific parts of it
+
+But in addition to the requirements listed above, players may wish to do the following prior to kicking off this quest:
+
+1. Visiting the [Ruins of Bthalft](https://en.uesp.net/wiki/Skyrim:Ruins_of_Bthalft) is recommended, just to have the fast travel marker to use during Tools of Kagrenac. Running "Lost to the Ages", which lets you help the ghost of Katria and find the Aetherium Forge, is one good way of going there. But if you just happen to be passing nearby the spot, you can run over there and mark the location for later reference. 
+2. Consider overlapping this quest with any other one that gives you a guaranteed means of access into Blackreach. Options to consider include:
+    * Elder Knowledge, in the main quest, which will send you to Alftand
+    * Again, Lost to the Ages, which will send you to Raldbthar for one of the aetherium shards
+    * Running the side quest to recover Grimsever for Mjoll the Lioness, which will send you to Mzinchaleft
+
+Given these, we recommend targeting Tools of Kagrenac as a mid-game quest to run.
+
+Going after Wraithguard will require you to visit Nchardak on Solstheim. So you may wish to overlap this with running Dragonborn, since the Dragonborn main quest will send you to Nchardak as well.
 
 ### Acquiring Sunder
 

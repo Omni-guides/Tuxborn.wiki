@@ -99,8 +99,6 @@ The three biggest recommendations we have are;
 
 More details on all of these under the "How to solve the Rkulftzul puzzle" block.
 
-Bonus recommendation: any of the means to teleport yourself described on [[Means of teleportation in Tuxborn]] could be very helpful here as well.
-
 <details>
 <summary><i>How to get to Rkulftzul...</i></summary>
 <br>
@@ -184,9 +182,9 @@ The final hint provides the correct combination for you to use to solve the puzz
 
 This is the reason we recommend turning off Shades of Mortality for this puzzle, so that if you do enter the puzzle incorrectly, you will at least return to your last save. Which, if you followed the above recommendation, should be just after you retrieved the stanzas.
 
-If you enter the puzzle wrong and the chamber fills with lava, you will have a couple of seconds before the chamber fills completely. You may--emphasis on _may_--have time to port yourself out of there if you have appropriate means to do so. Any of the spells mentioned on [[Means of teleportation in Tuxborn]] page should work, or any physical objects that don't require you to be outside when using them. You would need to use your escape means instantly, though, as soon as you see the chamber start to fill. (We do _not_ have confirmation yet that any of the teleportation spells or objects are guaranteed to work here, but we will update the page appropriately when we do.)
+If you enter the puzzle wrong and the chamber fills with lava, you will have a couple of seconds before the chamber fills completely. You could _maybe_ escape the chamber via any means of teleportation described on the [[Means of teleportation in Tuxborn]] page. However, even if you do that, there is no known way to actually reset the puzzle if you fail it. So even if you escape the chamber, you won't have a way to come back and re-do the puzzle. So the best strategy here is still to revert to previous save.
 
-If you don't have a means to escape the chamber, then if Shades is still active and the chamber fills up with lava, you will be thrown into the ghost state with no way to get out of it. The ghost state will _try_ to expire, but since you'll still be drowning in lava, you'll keep dying.
+If Shades of Mortality is active and the chamber fills up with lava, you will be thrown into the ghost state with no way to get out of it. The ghost state will _try_ to expire, but since you'll still be drowning in lava, you'll keep dying.
 
 You _can_ make it back to the lift, but it will be partially blocked with rubble at this point and you would have to clip through it. You can still use the lift as well, but even when you get back to the surface, the world will be lava-colored and you won't have a way to fix this. At which point you'd have to revert to a previous save anyway!
 

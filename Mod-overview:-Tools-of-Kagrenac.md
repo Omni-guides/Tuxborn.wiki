@@ -97,7 +97,7 @@ The three biggest recommendations we have are;
 
 1. Temporarily turn off Shades of Mortality if you're running it for your playthrough
 2. Make sure you have a current save before you try to solve the Sunder puzzle
-3. Get the Telekinesis spell before doing this puzzle, as noted above
+3. Get the Telekinesis spell before doing this puzzle
 
 More details on all of these under the "How to solve the Rkulftzul puzzle" block.
 

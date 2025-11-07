@@ -99,6 +99,8 @@ The three biggest recommendations we have are;
 
 More details on all of these under the "How to solve the Rkulftzul puzzle" block.
 
+Bonus recommendation: any of the means to teleport yourself described on [[Means of teleportation in Tuxborn]] could be very helpful here as well.
+
 <details>
 <summary><i>How to get to Rkulftzul...</i></summary>
 <br>
@@ -182,7 +184,7 @@ The final hint provides the correct combination for you to use to solve the puzz
 
 This is the reason we recommend turning off Shades of Mortality for this puzzle, so that if you do enter the puzzle incorrectly, you will at least return to your last save. Which, if you followed the above recommendation, should be just after you retrieved the stanzas.
 
-If you enter the puzzle wrong and the chamber fills with lava, you will have a couple of seconds before the chamber fills completely. You may--emphasis on _may_--have time to port yourself out of there if you have appropriate means to do so. Any of the spells mentioned on [[Means of teleportation in Tuxborn]] page should work, or any physical objects that don't require you to be outside when using them. You would need to use your escape means instantly, though, as soon as you see the chamber start to fill.
+If you enter the puzzle wrong and the chamber fills with lava, you will have a couple of seconds before the chamber fills completely. You may--emphasis on _may_--have time to port yourself out of there if you have appropriate means to do so. Any of the spells mentioned on [[Means of teleportation in Tuxborn]] page should work, or any physical objects that don't require you to be outside when using them. You would need to use your escape means instantly, though, as soon as you see the chamber start to fill. (We do _not_ have confirmation yet that any of the teleportation spells or objects are guaranteed to work here, but we will update the page appropriately when we do.)
 
 If you don't have a means to escape the chamber, then if Shades is still active and the chamber fills up with lava, you will be thrown into the ghost state with no way to get out of it. The ghost state will _try_ to expire, but since you'll still be drowning in lava, you'll keep dying.
 

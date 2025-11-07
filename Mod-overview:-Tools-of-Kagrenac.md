@@ -87,9 +87,7 @@ But in addition to the requirements listed above, players may wish to do the fol
     * Again, Lost to the Ages, which will send you to Raldbthar for one of the aetherium shards
     * Running the side quest to recover Grimsever for Mjoll the Lioness, which will send you to Mzinchaleft
 
-Given these, we recommend targeting Tools of Kagrenac as a mid-game quest to run.
-
-Going after Wraithguard will require you to visit Nchardak on Solstheim. So you may wish to overlap this with running Dragonborn, since the Dragonborn main quest will send you to Nchardak as well.
+Once Tools of Kagrenac is launched, going after Wraithguard will require you to visit Nchardak on Solstheim. So you may wish to overlap this with running Dragonborn, since the Dragonborn main quest will send you to Nchardak as well.
 
 ### Acquiring Sunder
 

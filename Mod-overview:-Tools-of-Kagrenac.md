@@ -177,7 +177,7 @@ If you want to actually follow the mod's intention, we do not recommend trying t
 >Hint #5: You can obtain Sunder with the following combination: 348
 </details>
 
-The final hint provides the correct combination for you to use to solve the puzzle.
+The final hint provides the correct combination for you to use to solve the puzzle. You need to look at each of the three stanzas in sequence, and enter the corresponding digit in the combination.
 
 ‼️ **Enter this with extreme caution. Take the time to get it right. You will be hit with shock damage if you enter two wrong numbers. If you enter three wrong numbers, you will fail the puzzle. At which point the chamber will fill completely with lava, and this WILL KILL YOU.** ‼️
 
@@ -188,6 +188,8 @@ If you enter the puzzle wrong and the chamber fills with lava, you will have a c
 If Shades of Mortality is active and the chamber fills up with lava, you will be thrown into the ghost state with no way to get out of it. The ghost state will _try_ to expire, but since you'll still be drowning in lava, you'll keep dying.
 
 You _can_ make it back to the lift, but it will be partially blocked with rubble at this point and you would have to clip through it. You can still use the lift as well, but even when you get back to the surface, the world will be lava-colored and you won't have a way to fix this. At which point you'd have to revert to a previous save anyway!
+
+Before you exit the dungeon, if you didn't grab them already, check the copies of the Sermons of Vivec near the lift lever. Some of them may be displayable in your museum if you haven't acquired those specific volumes already.
 
 Once you're safely out of Rkulftzul with Sunder, take another save. Then exit the game again so you can turn Shades of Mortality back on if you need to. Then you should be clear to proceed with the rest of the quest.
 </details>

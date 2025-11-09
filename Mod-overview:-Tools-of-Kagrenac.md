@@ -50,7 +50,7 @@ See recommendations section below for additional suggestions re: timing of when 
 
 ## "What custom items are in The Tools of Kagrenac?"
 
-In addition to the actual tools themselves, the mod includes a full set of Aetherial gear, including armor, jewelry, and one spell. A list of known items can be found in [this article on Nexus](https://www.nexusmods.com/skyrim/articles/51203).
+In addition to the actual tools themselves, the mod includes a full set of Aetherial gear, including armor, jewelry, and one spell. A list of several items can be found in [this article on Nexus](https://www.nexusmods.com/skyrim/articles/51203).
 
 All of the items listed in the linked article should also be displayable in the LOTD museum. However, only the following items are known to have replica recipes, so plan accordingly depending on which of the items you actually might want to use:
 
@@ -58,6 +58,10 @@ All of the items listed in the linked article should also be displayable in the 
 * Ring of the Wind
 * Sunder
 * Wraithguard
+
+In addition to these items, the following items also appear in the mod and are displayable at the museum:
+
+* Ayleid Staff of Chain Lightning
 
 Players should take note of the enchantments on the mod's items, to determine which of them you want to keep for active use vs. putting on display in the museum. Notably, the Aetherial Amulet has an enchantment on it to buff improving armor and weapons by 25%, if you're wearing a full set of the Aetherial armor.
 
@@ -94,7 +98,7 @@ The part of the mod that involves getting Sunder is the most difficult part of i
 
 The three biggest recommendations we have are;
 
-1. Temporarily turn off Shades of Mortality if you're running it for your playthrough
+1. Temporarily turn off Shades of Mortality if you' re running it for your playthrough
 2. Make sure you have a current save before you try to solve the Sunder puzzle
 3. Get the Telekinesis spell before doing this puzzle
 

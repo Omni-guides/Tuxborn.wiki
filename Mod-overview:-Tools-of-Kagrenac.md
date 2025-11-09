@@ -262,6 +262,8 @@ The armor set is in the large area prior to the final chamber. The ring and the 
 
 Once you find everything, you can return to the Silent Ruin. The mod will provide you a portal to do so, and also a reminder to grab any loot or reward items you missed before you go. So be sure to do that.
 
+Remember as well that Silent Ruin is the place you need to be to find the components for Delrune's Dwemer Compass. The portal you would have entered will have obscured your view of Delrune's skeleton, but once you're back out again, you'll be right on top of the skeleton and the other items. So be sure to nab those and Delrune's other items before you leave the ruin completely.
+
 ## Credits
 
 Shoutout to the following players on #txbn-general for contributing to this information:

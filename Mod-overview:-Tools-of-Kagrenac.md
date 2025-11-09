@@ -211,7 +211,9 @@ Once you're safely out of Rkulftzul with Sunder, take another save. Then exit th
 
 ### Acquiring the stones to purify the Tools
 
-Once you get the Tools, you will also need to acquire three special stones that will allow you to return the Tools to their uncorrupted forms. Getting these stones will require you to visit three different Ayleid ruins: Aba-Malatar, Oio-XX, and Atalatar. Aba-Malatar and Oio-XX are the difficult ones.
+Once you get the Tools, you will also need to acquire three special stones that will allow you to return the Tools to their uncorrupted forms. Getting these stones will require you to visit three different Ayleid ruins: Aba-Malatar, Oio-XX, and Atalatar. All three of these ruins are along the bottom edge of the map, and Aba-Malatar and Oio-XX are the difficult ones.
+
+#### Aba-Malatar
 
 Aba-Malatar is basically a large sequence of traps you'll have to solve to make to the stone. Expect to do a lot of side corridors where you'll have to press various buttons to deactivate traps and/or bring down gates that block access to the next chamber you need to reach.
 

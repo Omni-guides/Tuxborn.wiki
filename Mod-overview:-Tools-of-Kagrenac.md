@@ -67,6 +67,17 @@ Players should take note of the enchantments on the mod's items, to determine wh
 
 ‼️ **The smithing buff on the Aetherial Amulet is pending confirmation in our load order. Player reports have indicated that the buff may not actually be working, possibly due to interference from Simonrim. We will update this page when we have a confirmation.** ‼️
 
+## "What should I bring to run Tools of Kagrenac?"
+
+The following spells will make things a lot easier while you're looking for Sunder:
+
+* Telekinesis
+* Greater Healing or any other higher-tier Restoration spell that you can constantly cast on yourself
+
+You may also wish to bring:
+
+* A reliable constant light source
+
 ## "I found aetherium ingots as part of this mod, what do I do with them?"
 
 You use them to make some of the items from the mod at the Aetherium Forge, and to improve the armor items.
@@ -196,6 +207,23 @@ You _can_ make it back to the lift, but it will be partially blocked with rubble
 Before you exit the dungeon, if you didn't grab them already, check the copies of the Sermons of Vivec near the lift lever. Some of them may be displayable in your museum if you haven't acquired those specific volumes already.
 
 Once you're safely out of Rkulftzul with Sunder, take another save. Then exit the game again so you can turn Shades of Mortality back on if you need to. Then you should be clear to proceed with the rest of the quest.
+</details>
+
+### Acquiring the stones to purify the Tools
+
+Once you get the Tools, you will also need to acquire three special stones that will allow you to return the Tools to their uncorrupted forms. Getting these stones will require you to visit three different Ayleid ruins: Aba-Malatar, Oio-XX, and Atalatar. Aba-Malatar and Oio-XX are the difficult ones.
+
+Aba-Malatar is basically a large sequence of traps you'll have to solve to make to the stone. Expect to do a lot of side corridors where you'll have to press various buttons to deactivate traps and/or bring down gates that block access to the next chamber you need to reach.
+
+Be warned that part of this dungeon will also require you to go through an area full of poison gas that will do constant damage to you. This part is where you need a reliable high-level means of constantly healing yourself until you deactivate the poison gas.
+
+<details>
+<summary><i>How to turn off the gas...</i></summary>
+<br>
+
+Down a side corridor in the area with the gas, you should see a pillar with an Ayleid skull on top of it. Take that skull off the pillar. This will deactivate the gas so you can go through the area freely.
+
+The button is necessary to open up gates. You may need to hit the button multiple times, then go up the stairs back to where you previously were, to confirm which gates have been lowered so you can proceed.
 </details>
 
 ## Credits

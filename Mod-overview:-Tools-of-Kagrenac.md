@@ -213,9 +213,13 @@ Once you're safely out of Rkulftzul with Sunder, take another save. Then exit th
 
 Once you get the Tools, you will also need to acquire three special stones that will allow you to return the Tools to their uncorrupted forms. Getting these stones will require you to visit three different Ayleid ruins: Aba-Malatar, Oio-XX, and Atalatar. All three of these ruins are along the bottom edge of the map, and Aba-Malatar and Oio-XX are the difficult ones.
 
+We suggest you start with Aba-Malatar and work your way westward, since acquiring the three stones will then require you to go to Markarth to meet your original contact in the Silver-Blood Inn.
+
 #### Aba-Malatar
 
-Aba-Malatar is basically a large sequence of traps you'll have to solve to make to the stone. Expect to do a lot of side corridors where you'll have to press various buttons to deactivate traps and/or bring down gates that block access to the next chamber you need to reach.
+Aba-Malatar is located in the bottom right corner of the map, very near to Stendarr's Beacon, Fort Justice, and Heroes Rest Crypt. If you've found any of those three locations, you can use them as fast travel markers. If you're standing by Fort Justice, the ruin should be within easy visual range.
+
+This ruin is basically a large sequence of traps you'll have to solve to make to the stone. Expect to do a lot of side corridors where you'll have to press various buttons to deactivate traps and/or bring down gates that block access to the next chamber you need to reach. There are also a couple of side corridors that may look impassable to you on first glance. You should however be able to find activators to duck under or squeeze past blockages.
 
 Be warned that part of this dungeon will also require you to go through an area full of poison gas that will do constant damage to you. This part is where you need a reliable high-level means of constantly healing yourself until you deactivate the poison gas.
 

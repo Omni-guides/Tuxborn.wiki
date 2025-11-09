@@ -76,15 +76,14 @@ The following spells will make things a lot easier while you're looking for Sund
 
 You may also wish to bring:
 
-* A reliable constant light source
+* A reliable constant light source, which will be helpful in Oio-Lalor
+* The Locate Relic power from Legacy of the Dragonborn, which will help you find the reward items in Silent Halls
 
-## "I found aetherium ingots as part of this mod, what do I do with them?"
+## "I found aetherium ore as part of running this mod, what do I do with it?"
 
-You use them to make some of the items from the mod at the Aetherium Forge, and to improve the armor items.
+As per LOTD's wiki items on various gear pieces from this mod, loose aetherium ore pieces should be findable in Silent Halls in Blackreach.
 
-## "How do I find aetherium ore to make ingots?"
-
-As per LOTD's wiki items on various gear pieces from this mod, loose aetherium ore pieces should be findable in the Silent Ruins in Blackreach, while you are running this quest. Only one known location includes the ore, which is the same place you get the Aetherial gear from, through a portal that's available only while you're running the quest.
+Silent Halls is accessible via a portal in the Silent Ruins in Blackreach, while you are running this quest. You should be able to find a total of 12 pieces of ore, 10 in the same chest that contains the Aetherial armor set, and two more on the same table where you find the Aetherial Ring.
 
 Smelting this ore into ingots should be done at the Aetherium Forge as well.
 
@@ -246,6 +245,22 @@ Sands' Torch, available via Legacy of the Dragonborn, could also be a useful lig
 This ruin is the easiest of the three, and you won't even have to go inside, as the stone is located at an Ayleid well accessible partway up a hill.
 
 Atalatar is very near Halldir's Cairn and Cracked Tusk Keep.
+
+### Silent Halls in Blackreach
+
+Once you reach Silent Ruin in Blackreach, you'll find a portal there that will take you to the final phase of this quest. It will take you to a large outside area, Silent Passage, that leads you to Silent Halls.
+
+This area contains mountain flowers, including Yellow Mountain Flowers. So if you enjoy alchemy, you might consider harvesting those while you're here.
+
+You may also be attacked by a dragon while in this area, since it counts as outside. You'll also be attacked by assorted dwarven automatons en route.
+
+Entering the final ruin will require you to jump into a chasm that'll land you in water. If you have followers with you, they should be able to jump down with you.
+
+Once you enter the final ruin, this is the part where LOTD's Locate Relic power will come in handy, if you've unlocked it via LOTD's Archaeology system. Silent Halls is quite large, and if you have trouble navigating it, use the power to get quest markers to the items you'll want to find: the Aetherial armor set, the Aetherial Amulet, and the Aetherial Ring. Just remember that this power can be fired off only once per in-game day, so you may have to wait 24 hours in-game before you cast it again.
+
+The armor set is in the large area prior to the final chamber. The ring and the amulet can be found in that final chamber.
+
+Once you find everything, you can return to the Silent Ruin. The mod will provide you a portal to do so, and also a reminder to grab any loot or reward items you missed before you go. So be sure to do that.
 
 ## Credits
 

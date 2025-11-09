@@ -211,7 +211,7 @@ Once you're safely out of Rkulftzul with Sunder, take another save. Then exit th
 
 ### Acquiring the stones to purify the Tools
 
-Once you get the Tools, you will also need to acquire three special stones that will allow you to return the Tools to their uncorrupted forms. Getting these stones will require you to visit three different Ayleid ruins: Aba-Malatar, Oio-XX, and Atalatar. All three of these ruins are along the bottom edge of the map, and Aba-Malatar and Oio-XX are the difficult ones.
+Once you get the Tools, you will also need to acquire three special stones that will allow you to return the Tools to their uncorrupted forms. Getting these stones will require you to visit three different Ayleid ruins: Aba-Malatar, Oio-XX, and Atalatar. All three of these ruins are along the bottom edge of the map, and Aba-Malatar and Oio-Lalor are the difficult ones.
 
 We suggest you start with Aba-Malatar and work your way westward, since acquiring the three stones will then require you to go to Markarth to meet your original contact in the Silver-Blood Inn.
 
@@ -227,10 +227,25 @@ Be warned that part of this dungeon will also require you to go through an area 
 <summary><i>How to turn off the gas...</i></summary>
 <br>
 
-Down a side corridor in the area with the gas, you should see a pillar with an Ayleid skull on top of it. Take that skull off the pillar. This will deactivate the gas so you can go through the area freely.
+Down a side corridor in the area with the gas, you should see a pillar with a button, and an Ayleid skull on top of it. Take that skull off the pillar. This will deactivate the gas so you can go through the area freely.
 
 The button is necessary to open up gates. You may need to hit the button multiple times, then go up the stairs back to where you previously were, to confirm which gates have been lowered so you can proceed.
 </details>
+
+#### Oio-Lalor
+
+This ruin is about midway along the bottom of the map, close to Englemann's Rest, the Thalmor Prison, and Pale Pass Cave. You'll visit Englemann's Rest as part of running the Legacy of the Dragonborn quest Shadows of One's Past.
+
+Oio-Lalor is _very_ dark, and here is where you'll want a good light source. If you have crafted lanterns, the Magic Lantern will probably work better here than the Iron Lantern. And if you have a Circlet of Light or Necklace of Light, that'll help as well.
+
+Sands' Torch, available via Legacy of the Dragonborn, could also be a useful light source here since it never goes out. However, you'll have to always hold it, which might be a problem if you fight with two-handed weapons or bows.
+
+
+#### Atalatar
+
+This ruin is the easiest of the three, and you won't even have to go inside, as the stone is located at an Ayleid well accessible partway up a hill.
+
+Atalatar is very near Halldir's Cairn and Cracked Tusk Keep.
 
 ## Credits
 

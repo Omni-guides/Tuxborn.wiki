@@ -111,6 +111,8 @@ Captain Aldis in Castle Dour wears the Imperial Dragon armor, and he is _not_ se
 
 One other likely bet is to run the plot When The Cat's Away, in the AE content. This is the plot to get the Silver Armor at Lund's Hut, and it will end by you being attacked by an Imperial captain and two East Empire Company guards as soon as you come out of the hut. The captain will probably have Imperial Dragon armor on, although he may not have all of the required pieces.
 
+Sulla, who you will have to fight just before entering Blackreach in Alftand, should be wearing the Imperial Dragon pieces.
+
 The Stormcloak pieces would take a bit more luck and work. You may find officers spawning, alive or dead, as part of the following world encounters:
 
 * Imperials vs. Stormcloaks

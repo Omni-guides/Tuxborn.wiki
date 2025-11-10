@@ -63,9 +63,15 @@ In addition to these items, the following items also appear in the mod and are d
 
 * Ayleid Staff of Chain Lightning
 
-Players should take note of the enchantments on the mod's items, to determine which of them you want to keep for active use vs. putting on display in the museum. Notably, the Aetherial Amulet has an enchantment on it to buff improving armor and weapons by 25%, if you're wearing a full set of the Aetherial armor.
+Players should take note of the enchantments on the mod's items, to determine which of them you want to keep for active use vs. putting on display in the museum. 
 
-‼️ **The smithing buff on the Aetherial Amulet is pending confirmation in our load order. Player reports have indicated that the buff may not actually be working, possibly due to interference from Simonrim. We will update this page when we have a confirmation.** ‼️
+### ‼️ Important note about the Aetherial Amulet ‼️
+
+Normally, the Aetherial Amulet is supposed to have a buff on it that will boost your Smithing by 25% if you're wearing the full set of Aetherial armor. However, this buff is confirmed to not be present in our load order. Instead, the Amulet will boost your Armor Rating by 25. 
+
+This change is likely due to the Simonrim mod Thaumaturgy, which controls changes to Enchanting.
+
+The description on the amulet has _not_ been changed, which is misleading. But the amulet has _not_ been directly edited by Simonrim. Rather, it is most likely using the vanilla Fortify Smithing enchantment, and since _that_ is removed by Thaumaturgy, the Amulet is indirectly impacted. And since it's an indirect change, the description is not affected.
 
 ## "What should I bring to run Tools of Kagrenac?"
 

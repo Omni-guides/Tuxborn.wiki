@@ -47,10 +47,6 @@ Last but not least, finishing the quest Shattered Legacy will get you a full get
 * All items can be enchanted with one extra effect
 </details>
 
-### Tools of Kagrenac method
-
-The [Aetherial Amulet](https://legacy-of-the-dragonborn.fandom.com/wiki/Aetherial_Amulet_(Tools_of_Kagrenac)) provided by Tools of Kagrenac mod will buff improving weapons and armor by 25 percent _if_ you are wearing a full set of the mod's Aetherial gear. So the amulet by itself won't do it, you have to be wearing the full set of gear, Similar to the Visage of the Dragonborn set from LOTD.
-
 ### Wheel of Time mod method
 
 The Wheel of Time crossover mod we're running includes a spell called Aligning the Matrix. This is an Alteration spell which will temporarily boost your Smithing and Enchanting by 20%.

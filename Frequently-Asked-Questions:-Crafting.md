@@ -6,6 +6,10 @@ These are removed by the Simonrim mods we're running.
 
 Simonrim changed the abilities of the Carved Brink powders, but only indirectly, because their abilities _are_ vanilla. But their names were _not_ changed, because that would have required a direct patch. So just note that any powders from Carved Brink, even if their names suggest otherwise, will not be able to fortify your crafting skills either.
 
+## "The Aetherial Amulet in Tools of Kagrenac says it's supposed to give me a Smithing buff, but it's not doing that, why is that?"
+
+Same reason as with the powders: Simonrim. The Amulet most likely normally has the vanilla Fortify Smithing enchantment, which has been removed by the mod Thaumaturgy. So in our load order, the Amulet will fortify your Armor Rating instead.
+
 ## "Does this mean I can't improve my gear up to Legendary?"
 
 It does not mean that. You should still be able to reasonably improve all your gear as long as you unlock all relevant perks in Smithing and Enchanting. You may not be able to do multiple iterations of Legendary as you would in vanilla, but Legendary in general, yes.

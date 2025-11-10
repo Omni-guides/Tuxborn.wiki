@@ -20,14 +20,14 @@ The following are known means you can still use to fortify your crafting skills.
 
 None of the known vanilla means for boosting your crafting skills are known to work in our load order. This is due to changes from the Simonrim mods Thaumaturgy (which impacts Enchanting), Apothecary (which impacts Alchemy), Adamant (which impacts perks), and Artificer (which impacts unique artifacts).
 
-However, some of our mods are _not_ impacted by the Simonrim mods, and provide ways you can still fortify your crafting.
+However, some of our mods are _not_ impacted by the Simonrim mods, because the methods they're using to fortify abilities are not based on vanilla potions or enchantments. Thus, they aren't impacted by Simonrim, and still provide ways you can fortify your crafting.
 
 ### Legacy of the Dragonborn methods
 
 The methods you can use via Legacy of the Dragonborn include:
 
 * [The Deck of Builders](https://legacy-of-the-dragonborn.fandom.com/wiki/Deck_of_Builders), which will give you +10 to Smithing, Alchemy, and Enchanting. This is not a huge buff, but it may be enough to bump you up another tier in ability, if you're borderline. And it may even get you a second level of Legendary-level improvement on your gear.
-* The dragon priest mask [Vahlok](https://legacy-of-the-dragonborn.fandom.com/wiki/Vahlok) still works to buff your enchanting. As per the LOTD wiki, it buffs it by 20%. Vahlok is _not_ a vanilla dragon priest mask, it's added in by LOTD, so it's not covered by the changes from Artificer.
+* The dragon priest mask [Vahlok](https://legacy-of-the-dragonborn.fandom.com/wiki/Vahlok) still works to buff your enchanting. As per the LOTD wiki, it buffs it by 20%. Vahlok is _not_ a vanilla dragon priest mask, it's added in by LOTD.
 * [Ice's Stalhrim Spoon of Assassination](https://legacy-of-the-dragonborn.fandom.com/wiki/Ice%27s_Stalhrim_Spoon_of_Assassination_(SSE)), which is a special easter egg in the LOTD museum honoring LOTD's creator. It gives +5 to crafting skills while in your inventory. LOTD's wiki does _not_ say how to find it, and this is on purpose.
 
 <details>

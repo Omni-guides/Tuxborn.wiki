@@ -1,12 +1,14 @@
 This page goes over changes made by Tuxborn's various mods to Blackreach.
 
-## General changes
+## General changes and recommendations
 
 A bunch of mods in the Tuxborn load order change overall environmental details of Blackreach, such as the sound ambiance, the appearance of the giant mushrooms, etc. It will still fundamentally look the same, but with a lot more detail than how it looks in the vanilla base game.
 
 You should find Falmer settlements a bit more numerous, and you may even find little details you can discover by examining such areas closely.
 
 Falmer servants will be a lot more numerous in Tuxborn than in the base game, particularly down in Blackreach. They will also have a lot more lines! So you may want to think about whether this will change your plans on where you want to go in Blackreach, if combat with the Falmer servants seems inappropriate to you for your character.
+
+Given that there are multiple mods that send you down to Blackreach, we recommend that you overlap the relevant stages of those mods' quests with the section of the main quest that sends you there, or else arrange to do them after that part of the main quest. That way you'll have a guaranteed attunement sphere to enter Blackreach at your convenience.
 
 ## Blackreach Paper Map for FWMF
 

@@ -28,7 +28,7 @@ Nonetheless, museum completists should consider doing it anyway. Killing Vulthur
 
 ## Multiple followers
 
-Several of our custom followers have considerable commentary about Blackreach. Gore, Remiel, Lucien, and Xelzaz are all notable examples of this, and Xel even has a custom side quest. (See below for more on this.)
+Several of our custom followers have considerable commentary about Blackreach. Gore, Remiel, Lucien, Lydia, and Xelzaz are all notable examples of this, and Xel even has a custom side quest. (See below for more on this.)
 
 ## Skyrim Sewers 4
 

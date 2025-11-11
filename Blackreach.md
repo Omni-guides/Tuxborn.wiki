@@ -12,6 +12,12 @@ Falmer servants will be a lot more numerous in Tuxborn than in the base game, pa
 
 Blackreach, like everywhere else in the game, has a different map in Tuxborn. Most notably, the paper map we're using _marks locations of crimson nirnroot_. So it should be a lot easier in Tuxborn to run around and grab all of the crimson nirnroot you need for the side quest A Return To Your Roots.
 
+## Interesting NPCs
+
+One of the quests available in Interesting NPCs, The Teleportation Machine, has action in Blackreach. Partway through this quest, you'll need to visit the War Quarters to find a couple of necessary items.
+
+There is a separate Interesting NPCs side quest in the War Quarters as well, where you can attempt to repair a Dwemer relic.
+
 ## JK's Sinderion's Field Laboratory
 
 Assuming that your first access to Blackreach is via Alftand, Sinderion's Field Laboratory is likely to be the very first thing you'll visit in the zone. JK's Sinderion's Field Laboratory overhauls this building, making it larger, and adding some extra amenities.

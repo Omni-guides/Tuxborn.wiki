@@ -26,6 +26,8 @@ Tuxborn still has the base game thing that if you use Unrelenting Force on the h
 
 Nonetheless, museum completists should consider doing it anyway. Killing Vulthuryol will drop some scales you can use to make a display in the Gallery of Natural Science in your museum.
 
+LOTD also adds an important item you'll want to look for in the Silent Ruin. This is "Complex Dwemer Components", an item you'll need to create Delrune's Dwemer Compass, one of the various [[Means of teleportation in Tuxborn]].
+
 ## Multiple followers
 
 Several of our custom followers have considerable commentary about Blackreach. Gore, Remiel, Lucien, Lydia, and Xelzaz are all notable examples of this, and Xel even has a custom side quest. (See below for more on this.)

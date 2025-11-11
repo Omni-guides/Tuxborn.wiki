@@ -51,6 +51,14 @@ And one more important note about this: if you haven't come down the Tunnels of 
 
 We will be investigating a fix for this in Tuxborn's next build.
 
+## Tools of Kagrenac
+
+When you're running the quest for Tools of Kagrenac, Silent Ruin is important here as well. With that quest active, upon entry into this ruin, you should immediately see a portal. Enter that portal to proceed to the final location for the quest.
+
+The portal should _not_ be present if you're not currently running Tools of Kagrenac.
+
+Note also that this portal sits right on top of Delrune's remains and the Complex Dwemer Components added in by LOTD. So you might want to go through the portal and finish up running Tools of Kagrenac first, then come back out and get the components, as well as Delrune's journal and other items out of the backpack.
+
 ## Xelzaz
 
 Xelzaz has a side quest involving crimson nirnroot and mushroom samples in Blackreach. Look for him to have relevant dialogue about this if you bring him down to Blackreach with you, as soon as you start gathering crimson nirnroot.

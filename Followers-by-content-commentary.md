@@ -36,9 +36,10 @@ Here's the breakdown on which followers can respond to content in the original S
 |                         | Lydia | Lydia will likewise have different reactions to this quest's end, depending on how you play it. |
 | The House of Horrors | Gore | Gore will actively freak out at you about Molag Bal, if he's with you when you run this quest. |
 |                      | Lydia | Depending on how you choose to play this quest, you may provoke an extremely strong reaction out of Lydia, up to and including her outright attacking you if she thinks you've decided to serve Molag Bal. |
-| Thieves Guild | Auri | Auri is not terribly impressed with the opening tasks of the Thieves Guild, but perks up when you launch the plot to raid Goldenglow Estates. And she has a nice little dialogue option available just after you intimidate the shopkeepers. |
+| Thieves Guild | Auri | Auri has extensive commentary on the Thieves Guild plot, although some of it is only available if you talk directly to her. She considers herself to join the guild along with you, and is very much in favor of a Robin-Hood-style approach, and not beating up on shopkeepers to get their money. |
 | | Lydia | Unless you turn off the option in her MCM that allows her to react to your joining factions, Lydia will not be happy if you join the Thieves Guild. |
-| | Xelzaz | Xel is not actively hostile to you joining the Thieves Guild, but he is not terribly impressed by the initial Thieves Guild tasks, or the state of the Guild. He'll have snarky commentary about your relationship to Nocturnal once you become a Nightingale. |
+| | Remiel | Remiel is pro-thievery, as she engages in it herself. She has extensive commentary on Thieves Guild plot events. |
+| | Xelzaz | Xel is not actively hostile to you joining the Thieves Guild, but he is not terribly impressed by the initial Thieves Guild tasks, or the state of the Guild. He does however participate in Guild actions with you, and reacts to them. He'll have very strong commentary about your relationship to Nocturnal once you become a Nightingale. |
 </details>
 
 ## Skyrim DLCs
@@ -55,7 +56,8 @@ These followers are known to have commentary related to Dawnguard, Dragonborn, a
 | | Xelzaz | Xelzaz is known to be hostile to your joining the Volkihar vampires, if you play Dawnguard on the vampires' side. |
 | Dragonborn | Gore | Gore will react to your initially being attacked by Miraak's cultists, and will want to know if you and he are going to Solstheim once this happens. |
 |            | Lucien | In general Lucien does not have much general Dragonborn/Solstheim commentary. He does have a couple of general remarks that appear to be in response to Solstheim content, but nothing specific to the Dragonborn quest. Most of Lucien's Solstheim-related commentary is centered around his personal quest, which will eventually take you to a location on that island. |
-| | Xelzaz | As he is a member of House Telvanni, Xelzaz will interact quite a bit with Neloth in Tel Mithryn. |
+| | Remiel | Remiel has considerable commentary during the entirety of the Dragonborn plot. |
+| | Xelzaz | As he is a member of House Telvanni, Xelzaz will interact quite a bit with Neloth in Tel Mithryn, and some with his apprentice Talvas as well. He reacts strongly to the presence of the Morag Tong on the island, as this ties in with his own personal backstory. |
 | Hearthfire | Lydia | Unlike vanilla Lydia, modded Lydia explicitly will not agree to be steward of any of the Hearthfire houses, and she'll give you her reasons why not if you ask her if she wants to do this. |
 </details>
 
@@ -188,6 +190,8 @@ These followers have commentary on things not specifically related to quests, mo
 | Magic | Remiel | Remiel has commentary on what schools of magic she's good at. |
 |       | Xelzaz | Xel has some _opinions_ about the Empire outlawing levitation, and also about the foolishness of people who refuse to use magic. |
 | Mills | Auri | As a devout follower of the Green Pact, Auri is _really_ not a fan of being anywhere near a mill. |
+| Netches | Auri | Auri loves netches on Solstheim, and makes admiring comments about their wobbly legs. |
+| | Remiel | Remiel says she'd like to start a netch ranch if she were to settle on Solstheim. |
 | Politics | Gore | Gore has remarks about Imperial and Thalmor politics if you're anywhere in Haafingar. He's also highly contemptuous of Ulfric Stormcloak, and of Siddgeir in Falkreath. |
 |          | Lydia | Lydia has critical commentary about court politics in Whiterun when you first meet her, about the war, and about how the Jarls are honoring merchants rather than the men and women fighting for Skyrim. She has supportive commentary about General Tullius, and some side-eying of Elisif. She's not necessarily directly hostile to Ulfric Stormcloak, but she worries about how the people of Eastmarch are managing under his rule. |
 |          | Remiel | Remiel also side-eyes Elisif, and wonders if she's a puppet ruler. |

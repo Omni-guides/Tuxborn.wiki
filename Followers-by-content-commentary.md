@@ -192,6 +192,7 @@ These followers have commentary on things not specifically related to quests, mo
 | Mills | Auri | As a devout follower of the Green Pact, Auri is _really_ not a fan of being anywhere near a mill. |
 | Netches | Auri | Auri loves netches on Solstheim, and makes admiring comments about their wobbly legs. |
 | | Remiel | Remiel says she'd like to start a netch ranch if she were to settle on Solstheim. |
+| | Xelzaz | Xelzaz is not a fan of the idea of hunting netches for sport. |
 | Politics | Gore | Gore has remarks about Imperial and Thalmor politics if you're anywhere in Haafingar. He's also highly contemptuous of Ulfric Stormcloak, and of Siddgeir in Falkreath. |
 |          | Lydia | Lydia has critical commentary about court politics in Whiterun when you first meet her, about the war, and about how the Jarls are honoring merchants rather than the men and women fighting for Skyrim. She has supportive commentary about General Tullius, and some side-eying of Elisif. She's not necessarily directly hostile to Ulfric Stormcloak, but she worries about how the people of Eastmarch are managing under his rule. |
 |          | Remiel | Remiel also side-eyes Elisif, and wonders if she's a puppet ruler. |

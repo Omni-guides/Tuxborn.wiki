@@ -63,6 +63,7 @@ Yes. _Many_. You will encounter displayable artifacts in just about all stages o
 * [Vampire items](https://legacy-of-the-dragonborn.fandom.com/wiki/Hall_of_Secrets_(SSE)#Vampire_display) for the quest [Ancient Power](https://en.uesp.net/wiki/Skyrim:Ancient_Power). This is normally only a quest you run on the vampire side, but [LOTD adds a version](https://legacy-of-the-dragonborn.fandom.com/wiki/Ancient_Power) you can run on the Dawnguard side as well
 * [Amulet of the Gargoyle](https://legacy-of-the-dragonborn.fandom.com/wiki/Amulet_of_the_Gargoyle)
 * [Amulet of Bats](https://legacy-of-the-dragonborn.fandom.com/wiki/Amulet_of_Bats)
+* [Bloodstone Chalice](https://legacy-of-the-dragonborn.fandom.com/wiki/Bloodstone_Chalice): Normally a thing you'd only get if you play on the side of the vampires, but LOTD allows for acquiring it if you play on the side of the Dawnguard. Note: if you do play on the side of the Dawnguard, taking this item out of Castle Volkihar does count as stealing
 * [Ring of the Erudite](https://legacy-of-the-dragonborn.fandom.com/wiki/Ring_of_the_Erudite)
 * [Ring of the Beast](https://legacy-of-the-dragonborn.fandom.com/wiki/Ring_of_the_Beast)
 * [Harkon's Sword](https://legacy-of-the-dragonborn.fandom.com/wiki/Harkon's_Sword)

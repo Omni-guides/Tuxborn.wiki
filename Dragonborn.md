@@ -135,6 +135,12 @@ The following base game items from Solstheim have LOTD displays:
 
 The [Kagrumez Resonance Gems](https://legacy-of-the-dragonborn.fandom.com/wiki/Kagrumez_Resonance_Gem) are displayable, but only manually, and they do not bump up your display count.
 
+#### ‼️ Advisory about Miraak's mask in Tuxborn 1.1.3 ‼️
+
+There is a known issue with Miraak's mask in Tuxborn 1.1.3 not being properly displayable in the LOTD museum, and also not having the correct description on it. You can, however, still create a replica of the mask and display it.
+
+This will be fixed in Tuxborn 1.2.
+
 ### CC content
 
 Many of the armor, weapons, and clothing items covered in [Ghosts of the Tribunal](https://en.uesp.net/wiki/Skyrim:Ghosts_of_the_Tribunal) will have displays in the Hall of Wonders. There's an entire side area of the lower floor of that hall for Ghosts of the Tribunal content.

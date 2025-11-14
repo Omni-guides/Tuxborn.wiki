@@ -77,7 +77,7 @@ Players familiar with vanilla Survival Mode will know that it has a Hunger mecha
 
 In our load order, this behavior has been altered by the combo of Starfrost and Gourmet. (See provided links to those mods' pages on Nexus, above.) Gourmet makes a lot of changes to food recipes, and brings in a greater variety of them, with a variety of useful buffs. Starfrost interacts with this, lessening the duration of the buffs provided by Gourmet foods. If you go without eating long enough, you will receive debuffs that will have scaled impacts on how fast your Health, Stamina, and Magicka regenerate, getting worse at each stage. So it does remain in your best interests to eat something on a regular basis. The debuffs are the main difference between how vanilla Survival Mode handles Hunger, and how Starfrost does.
 
-Note also that Starfrost essentially turns off your base Health regeneration. So stocking up on food that boosts your Health regen is a very good idea.
+Note also that Starfrost lowers your base Health regeneration by 100%. So stocking up on food that boosts your Health regen back up is a very good idea.
 
 If you want to take advantage of the Gourmet functionality, try to collect as many recipes as you can. Various merchants will sell them. And once you read them, you can make any of those items at a cooking fire or oven, as appropriate. Read up on the mod to get a sense of what buffs the various recipes can provide.
 

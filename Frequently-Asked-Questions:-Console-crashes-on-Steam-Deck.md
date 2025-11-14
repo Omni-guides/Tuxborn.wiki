@@ -1,5 +1,7 @@
 Tuxborn has a known issue with the console crashing if you try to use it on Steam Deck with the on-screen keyboard. This is unfortunately a SteamOS-level bug, and not something Tuxborn can fix.
 
+This issue is known to happen regardless of how you actually interact with the console: whether by typing directly on the touchscreen, or by using your sticks and trigger button to select characters that way. Once you actually try to enter a console command, that's the point of failure that invokes the crash.
+
 However, fortunately, there are various ways Tuxborn Steam Deck players can solve this problem.
 
 ## Use a physical keyboard
@@ -40,3 +42,9 @@ If you don't mind playing Tuxborn in Desktop mode, the KDE Connect app should wo
 5. The app's "Remote Input" functionality should now be available to send mouse _or_ keyboard input to your Deck
 
 When you launch Tuxborn in Desktop mode, you should then be able to use the app on your phone to send input to the console if you need to!
+
+## Workarounds to try in-game
+
+If the above solutions don't work for you, then as a last resort, there are also some known workarounds are described in [this YouTube video](https://www.youtube.com/watch?v=Km5ZJ2fAzC8) and on [this Reddit thread](https://www.reddit.com/r/SteamDeck/comments/18cyrzt/skyrim_console_commands_steam_deck_keyboard/).
+
+The Reddit thread also links to [this Steam Community post](https://steamcommunity.com/app/489830/discussions/0/4034726433734168392/) that describes an enchanter table workaround. This workaround has been confirmed as working by Tuxborn players, so try that one first. Note that you will need to do this at the start of every play session, because the workaround will not persist across sessions! Or at the very least, you should do this workaround before trying to open your console.

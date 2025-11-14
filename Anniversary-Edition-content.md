@@ -1,3 +1,5 @@
+‼️ **THIS PAGE IS A DRAFT IN PROGRESS FOR THE TUXBORN 1.2 RELEASE AND DOES NOT APPLY TO 1.1.3 OR ANY EARLIER BUILD** ‼️
+
 This page is an overview of how content added to Skyrim by the Anniversary Edition, a.k.a. Creation Club, has been altered by Tuxborn's load order. We disable several of the Creations for various reasons, and many of the ones we're retaining have had significant changes. So here we provide a rundown on what changes you can expect with AE content in Tuxborn.
 
 ## General

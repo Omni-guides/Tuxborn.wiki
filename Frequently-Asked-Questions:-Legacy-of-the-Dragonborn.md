@@ -174,6 +174,14 @@ Also, be advised that this feature has been known to occasionally _not_ activate
 
 If you decide you don't want this feature active even in LOTD spaces, you can toggle it off in the LOTD Settings MCM.
 
+## "Can I turn on CraftLoot in Legacy of the Dragonborn?"
+
+No. This feature cannot coexist with The Curator's Companion, and since we're using that mod in our load order, TCC explicitly turns CraftLoot off. So while the UI still exists in our load order to activate that feature, TCC disallows actually doing so.
+
+The reason for this, as per the LOTD dev team, is that it can cause major performance issues since it has to be constantly monitoring potentially thousands of items. This is known to cause issues with TCC, hence, TCC turning it off.
+
+You can get close to the same idea by activating the Stash Supplies spell on the LOTD MCM. This will allow you to pull whatever crafting mats you might need out of storage, if you're not at the Safehouse or on board the Dev Aveza, and want to craft something.
+
 ## Credits
 
 Many thanks to the following players on #txbn-general for contributions to this page:

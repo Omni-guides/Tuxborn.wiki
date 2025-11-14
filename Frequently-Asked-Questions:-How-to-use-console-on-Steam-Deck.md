@@ -48,3 +48,10 @@ When you launch Tuxborn in Desktop mode, you should then be able to use the app 
 If the above solutions don't work for you, then as a last resort, there are also some known workarounds are described in [this YouTube video](https://www.youtube.com/watch?v=Km5ZJ2fAzC8) and on [this Reddit thread](https://www.reddit.com/r/SteamDeck/comments/18cyrzt/skyrim_console_commands_steam_deck_keyboard/).
 
 The Reddit thread also links to [this Steam Community post](https://steamcommunity.com/app/489830/discussions/0/4034726433734168392/) that describes an enchanter table workaround. This workaround has been confirmed as working by Tuxborn players, so try that one first. Note that you will need to do this at the start of every play session, because the workaround will not persist across sessions! Or at the very least, you should do this workaround before trying to open your console.
+
+## Credits
+
+Many thanks to the following players on #txbn-general for info for this page:
+
+* Danshov | Kida for the info on the BTKBD app
+* SLURMP for the info on the Bluetooth Keyboard & Mouse app

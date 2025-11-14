@@ -31,6 +31,10 @@ The [Bluetooth Keyboard & Mouse](https://play.google.com/store/apps/details?id=i
 
 ## If you are an iPhone _or_ an Android user
 
+### Use the KDE plugin available via Decky
+
+If you use Decky on your Steam Deck, there is a KDE plugin for it. As of this time this is known to function only in Desktop mode. We'll add instructions on how to do this once we confirm them.
+
 ### Use the KDE Connect app in Desktop mode
 
 If you don't mind playing Tuxborn in Desktop mode, the KDE Connect app should work for you. This app is available on both iOS and Android phones, and it can be used to connect to a Steam Deck as long as the Deck is in Desktop mode. Instructions to do this would be:

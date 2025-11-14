@@ -29,15 +29,17 @@ You should now be able to use your phone to both launch and type into the consol
 
 The [Bluetooth Keyboard & Mouse](https://play.google.com/store/apps/details?id=io.appground.blek&hl=en-US) app for Android may be a viable solution for the problem. We need Steam Deck players with Android phones to confirm! If you are such a player, please test and check back with Annathepiper.
 
-## If you are an iPhone _or_ an Android user
+## Options that work only in Desktop mode
+
+Some options available only work if you're willing to play Tuxborn in Desktop mode on your Deck. These options, at least, should work for both iPhone and Android users.
 
 ### Use the KDE plugin available via Decky
 
-If you use Decky on your Steam Deck, there is a KDE plugin for it. As of this time this is known to function only in Desktop mode. We'll add instructions on how to do this once we confirm them.
+If you use Decky on your Steam Deck, there is a KDE plugin for it. We'll add instructions on how to do this once we confirm them.
 
 ### Use the KDE Connect app
 
-If you don't mind playing Tuxborn in Desktop mode, the KDE Connect app should work for you. This app is available on both iOS and Android phones, and it can be used to connect to a Steam Deck as long as the Deck is in Desktop mode. Instructions to do this would be:
+This app is available on both iOS and Android phones, and it can be used to connect to a Steam Deck as long as the Deck is in Desktop mode. Instructions to do this would be:
 
 1. Install the app on your phone
 2. When it asks for permission to detect devices on your local network, allow it to do so

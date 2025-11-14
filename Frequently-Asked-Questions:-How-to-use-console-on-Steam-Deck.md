@@ -51,7 +51,7 @@ When you launch Tuxborn in Desktop mode, you should then be able to use the app 
 
 #### If you use this app as an iPhone user
 
-Note that the on-screen iPhone keyboard does not immediately show a tilde key, which _is_ necessary for accessing the Skyrim console. To get to the tilde key:
+The on-screen iPhone keyboard does not immediately show a tilde key, which _is_ necessary for accessing the Skyrim console. To get to the tilde key:
 
 1. Tap the 123 button on the keyboard to put it into numeric mode
 2. Then tap the #+= button to bring up symbols

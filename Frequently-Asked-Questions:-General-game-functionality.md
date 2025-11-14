@@ -176,24 +176,7 @@ We will update this entry with a workaround if we identify one.
 
 ### "My game keeps crashing every time I use the console on the Steam Deck! What can I do about this?"
 
-<details>
-<summary><i>Console is a major problem on the Steam Deck...</i></summary>
-<br>
-
-Unfortunately, this is a known issue with Skyrim in general on the Deck, and is not specific to Tuxborn. This is a thing that Bethesda will have to fix, there is very little Tuxborn can do about this.
-
-This issue is known to happen regardless of how you actually interact with the console: whether by typing directly on the touchscreen, or by using your sticks and trigger button to select characters that way. Once you actually try to enter a console command, that's the point of failure that invokes the crash.
-
-Some known workarounds are described in [this YouTube video](https://www.youtube.com/watch?v=Km5ZJ2fAzC8) and on [this Reddit thread](https://www.reddit.com/r/SteamDeck/comments/18cyrzt/skyrim_console_commands_steam_deck_keyboard/).
-
-The Reddit thread also links to [this Steam Community post](https://steamcommunity.com/app/489830/discussions/0/4034726433734168392/) that describes an enchanter table workaround. This workaround has been confirmed as working by Tuxborn players, so try that one first. Note that you will need to do this at the start of every play session, because the workaround will _not_ persist across sessions! Or at the very least, you should do this workaround before trying to open your console.
-
-But honestly, your best solution for this as of this time is going to be to get a keyboard for use with your Deck. You should be able to connect one via USB, _or_ via Bluetooth, whatever is most convenient for you.
-
-If you're going to mod at all on a Deck, having an actual keyboard will make it much easier. Even if the console doesn't crash your game, it's really awkward to try to type things into it with the on-screen keyboard taking up half the screen. And never mind trying to use the additional console features to scroll back through long command output! If you have a physical keyboard, that will free up your entire screen for your review when doing console work.
-
-Talk to Annathepiper if you'd like recommendations for a keyboard to look for.
-</details>
+This is unfortunately a known SteamOS-level problem, but there are a few solutions available to work around it. See [[Frequently Asked Questions: How to use console on Steam Deck]] for more details.
 
 ### "Can I run FrameGen on the Steam Deck?"
 

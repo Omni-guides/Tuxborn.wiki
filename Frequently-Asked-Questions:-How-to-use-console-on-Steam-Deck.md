@@ -1,4 +1,4 @@
-Tuxborn has a known issue with the console crashing if you try to use it on Steam Deck with the on-screen keyboard. This is unfortunately a SteamOS-level bug, and not something Tuxborn can fix.
+Tuxborn has a known issue with the console crashing if you try to use it on Steam Deck with the on-screen keyboard. This is unfortunately a SteamOS-level bug with Skyrim in general, and not something Tuxborn can fix.
 
 This issue is known to happen regardless of how you actually interact with the console: whether by typing directly on the touchscreen, or by using your sticks and trigger button to select characters that way. Once you actually try to enter a console command, that's the point of failure that invokes the crash.
 

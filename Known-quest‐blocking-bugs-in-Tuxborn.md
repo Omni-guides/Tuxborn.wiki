@@ -27,7 +27,8 @@ Fortunately, this is easily addressed. You have two options, settings within Qui
 1. On the General tab, you can disable QuickLoot for corpses in particular while leaving it on for other types of containers
 2. On the Controls tab, you can set the two hotkeys for toggling QuickLoot off and on again, and then use those hotkeys to temporarily disable the mod long enough for you to proceed with the quest
 
-Either of these should work to let you proceed.
+Also, you can hit the button that would normally let you search via QuickLoot, which should then bring up the expected prompt.
+
 </details>
 
 ### Pillars for control cubes in Nchardak may not let you activate them
@@ -295,3 +296,4 @@ Thanks to the following players on #txbn-general:
 * Vengerq for reporting the issue with the Battle of the Champions quest
 * Millie for the tip about the workaround to unblock talking to the Khajiit for Moonpath to Elsweyr
 * Mr. Beifersbééfh for reporting the issue with the side quest for Auryen's Notes: The Tools of Kagrenac
+* Feenie for confirming the search button as a means of bringing up the prompt that QuickLoot interferes with on some vanilla quests

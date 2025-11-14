@@ -47,7 +47,7 @@ If you don't mind playing Tuxborn in Desktop mode, the KDE Connect app should wo
 
 When you launch Tuxborn in Desktop mode, you should then be able to use the app on your phone to send input to the console if you need to!
 
-### If you use this app as an iPhone user
+#### If you use this app as an iPhone user
 
 Note that the on-screen iPhone keyboard does not immediately show a tilde key, which _is_ rather necessary for accessing the Skyrim console. To get to the tilde key:
 

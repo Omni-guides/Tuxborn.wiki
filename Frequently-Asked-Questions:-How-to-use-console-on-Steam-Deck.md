@@ -6,7 +6,7 @@ However, fortunately, there are various ways Tuxborn Steam Deck players can solv
 
 ## Use a physical keyboard
 
-If you have a Bluetooth keyboard available, you can pair it with your Deck and use for console purposes. There are multiple types of Bluetooth keyboards available, so if you don't have one and your budget allows for it, shop around for one that appeals to you. Some specific models used and recommended by Tuxborn players include iClever and ProtoArc.
+If you have a Bluetooth keyboard available, you can pair it with your Deck and use for console purposes. There are all kinds of Bluetooth keyboards available, so if you don't have one and your budget allows for it, shop around for one that appeals to you. Some specific models used and recommended by Tuxborn players include iClever and ProtoArc.
 
 If your only available physical keyboard is one with a USB connector, you should be able to make that work just by plugging it into the Deck's one USB-C port as well. (Your Deck will need to be off power, of course.)
 

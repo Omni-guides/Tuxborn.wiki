@@ -4,13 +4,12 @@ This page is an overview of how content added to Skyrim by the Anniversary Editi
 
 ## General
 
-We are running a mod called Rebalancing Anniversary Edition, which alters the requirements for many of the quests added by the various Creations. We have removed the quests related to the Alternative Armors (see next section), but RAE will still impact other quests, such as the ones involved with certain player homes, or acquiring certain weapons.
+Major changes to the AE in Tuxborn 1.2 can be summarized as follows:
 
-If a quest you're familiar with is not launching when you think it should, RAE is usually why. Consult its MCM to see what its default settings are, and adjust any of them that you don't like.
-
-RAE, however, is _not_ the only mod in our load order impacting AE content. See following sections.
-
-Many of the AE quests where NPCs normally throw the infamous "It's all in this note" line will now have better dialogue for those NPCs, as we are running mods that improve on the dialogue for these quests. So those conversations should hopefully feel more natural to players.
+1. We have removed the quests related to the Alternative Armors (see next section).
+2. CC Farming overhauls how you acquire Goldenhills Plantation.
+3. Many of the AE quests where NPCs normally throw the infamous "It's all in this note" line will now have better dialogue for those NPCs, as we are running mods that improve on the dialogue for these quests. So those conversations should hopefully feel more natural to players.
+4. Several other AE quests have also been removed, to maintain compatibility with LOTD or other mods that have alternative ways to get the same artifacts. More details below.
 
 ## Alternative Armors
 

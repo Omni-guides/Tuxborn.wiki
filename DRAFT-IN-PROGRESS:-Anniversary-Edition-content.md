@@ -32,11 +32,9 @@ Certain additional items involved with the various armor quests have been adjust
 
 ## Bow of Shadows
 
-The AE quest In the Shadows is impacted by two mods: Legacy of the Dragonborn, and Rebalancing Anniversary Edition.
+The AE quest In the Shadows is impacted by Legacy of the Dragonborn.
 
 You can still run the quest, but the bow you receive as a result will be the Bow of Obfuscation. Legacy of the Dragonborn has its own version of the Bow of Shadows, so its patches swap out the AE version for a renamed weapon. The renamed weapon still has the same enchantment as it does in the AE. The Bow of Shadows provided by LOTD has a different enchantment, and you get it at the tail end of running Shattered Legacy. You will need to decide which version of the bow you prefer. See [[Quests in Legacy of the Dragonborn]] for details.
-
-Additionally, RAE puts in a level requirement for this weapon, as well as a requirement of finishing the Thieves Guild plotline first. Both of these are configurable in the RAE MCM.
 
 Note that _both_ bows are displayable LOTD artifacts. So no matter which bow you prefer, you may wish to acquire both of them for museum purposes.
 
@@ -47,13 +45,9 @@ There are a couple of changes of note to this Creation:
 1. When you are in the ruin of Rielle near Arcwind Point, there is an additional cave system connecting that part of the ruin to the Rielle accessible via Beyond Skyrim: Bruma. This unifies both versions of the ruin and turns it into one great big ruined city. And yes, this means Rielle is a backdoor way into Cyrodiil.
 2. When you reach the Deadlands, the spell you can acquire to summon the Daedric Horse has been renamed to Conjure Nightmare Courser.
 
-## Civil War Champions
-
-You will not be able to play the quest for this Creation in our load order unless you choose to take a side in Skyrim's civil war. If you do not wish to play the war, you will still have options for how to get the related armor pieces for display in your museum. See the [[Museum displays in Legacy of the Dragonborn]] page for details.
-
 ## Divine Crusader
 
-This Creation is impacted by two different mods in our load order: Legacy of the Dragonborn, and Knight of the North. Both mods alter the acquisition of the armor pieces in this Creation, turning the quest into more of a scavenger hunt. In theory, both mods should play well together in the search for these pieces, and you should be able to use either LOTD's version of the hunt or Knight of the North's.
+This Creation is also impacted by Legacy of the Dragonborn. LOTD alters the acquisition of the armor pieces in this Creation, turning the quest into more of a scavenger hunt.
 
 ## Elite Crossbows
 

@@ -39,7 +39,7 @@ If you use Decky on your Steam Deck, there is a KDE plugin for it. We'll add ins
 
 ### Use the KDE Connect app
 
-This app is available on both iOS and Android phones. Instructions to use it would be:
+Instructions to use this app would be:
 
 1. Install the app on your phone
 2. When it asks for permission to detect devices on your local network, allow it to do so

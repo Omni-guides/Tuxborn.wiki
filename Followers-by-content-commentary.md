@@ -23,7 +23,7 @@ Here's the breakdown on which followers can respond to content in the original S
 |                                                    | Remiel | Remiel will enter the mine with you, and react to the situation. She will not deal well with being underground. |
 | In My Time of Need | Lydia | Lydia has differing reactions to this quest, depending on how you play it. |
 | Laid to Rest | Lydia | As soon as you enter Morthal for the first time, Lydia will comment about whether you and she should investigate the burned down house situation. (Which raises the question of how, exactly, she knew about it before you got there.) |
-| Main quest | Auri | Not as much commentary as others, but will react to your fighting Mirmulnir at the watchtower, and also has opinions about the Greybeards and about Delphine. |
+| Main quest | Auri | Not as much commentary as others, but will react to your fighting Mirmulnir at the watchtower, and also has opinions about the Greybeards and about Delphine. She has a couple of passive lines while traveling, a dialogue box before riding Odahviing, and another dialogue speech after defeating Alduin. Her dialogue is easy to miss unless you have subtitles on, especially if you're running more talktative followers alongside her. |
 |            | Gore | Gore has main quest commentary, but not usually thrown off as random remarks. You'll need to talk to him directly for him to give those comments. |
 |            | Katana | Does not call you Dragonborn at any point, but she does react to main quest events, and remarks upon your impact and your power. |
 |            | Lucien | Highly reactive to main quest events, including your becoming thane in Whiterun, as well as your first few dragon fights with him as your follower. He also has very strong reactions once you get to the point of meeting Paarthurnax, and acquiring the Elder Scroll. |
@@ -221,3 +221,4 @@ Many thanks to the following players from the #txbn-general who contributed to t
 
 * Kok0, whose detailed checklist spreadsheet for Tuxborn provided several items for the tables on this page
 * Arlemy, who provided some details about how Auri and Inigo interact; pointed out that Xelzaz has lines when he sings to himself; and pointed out Remiel's antagonism to Calcelmo
+* Zander, for contributing info on how Auri reacts to main quest content

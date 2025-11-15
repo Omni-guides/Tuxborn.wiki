@@ -11,7 +11,7 @@ Here's the breakdown on which followers can respond to content in the original S
 
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |
-| The Bards College | Auri | Auri, like Lucien, is confused as to why the Bards College wants me to go find an artifact for them rather than, say, perform a song |
+| The Bards College | Auri | Auri, like Lucien, is confused as to why the Bards College wants you to go find an artifact for them rather than, say, perform a song |
 | | Gore | Gore is not a fan of bards, and will not hesitate to say so if he sets foot in the Bards College with you. |
 |                   | Lucien | Lucien has some admittedly justified points about why exactly a prospective bard is being asked to venture into a dangerous ruin for an artifact. |
 |                   | Lydia | Lydia teases you about your motivations for joining the Bards College. |

@@ -8,7 +8,7 @@ However, fortunately, there are various ways Tuxborn Steam Deck players can solv
 
 If you have a Bluetooth keyboard, you can pair it with your Deck and use it to access the console. There are all kinds of Bluetooth keyboards available, so if you don't have one and your budget allows for it, shop around for one that appeals to you. Some specific brands used and recommended by Tuxborn players include iClever and ProtoArc.
 
-If your only physical keyboard is one with a USB-C connector, you should be able to make that work just by plugging it into the Deck's one USB-C port as well. (Your Deck will need to be off power, of course.) If your keyboard does not have a USB-C connector specifically, you can still make this work if you have an appropriate adapter (USB-A to USB-C, most likely, unless you have a very unusual keyboard).
+If your only physical keyboard is one with a USB-C connector, you should be able to make that work just by plugging it into the Deck's one USB-C port as well if your Deck is not plugged in. If your keyboard does not have a USB-C connector specifically, you can still make this work if you have an appropriate adapter (USB-A to USB-C, most likely, unless you have a very unusual keyboard).
 
 If you have a dock for your Steam Deck, and that dock has more than one USB-C port, then that would also work. This would let you use the console via physical keyboard while the Deck stays plugged in.
 
@@ -49,7 +49,7 @@ Instructions to use this app would be:
 4. Send the pairing request, and on your Steam Deck, accept it
 5. The app's "Remote Input" functionality should now be available to send mouse _or_ keyboard input to your Deck
 
-When you launch Tuxborn in Desktop mode, you should then be able to use the app on your phone to send input to the console if you need to!
+When you launch Tuxborn in Desktop mode, you should then be able to use the app on your phone to send input to the console if you need to.
 
 #### If you use this app as an iPhone user
 

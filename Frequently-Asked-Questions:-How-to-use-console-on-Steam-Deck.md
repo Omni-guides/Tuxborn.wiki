@@ -10,7 +10,7 @@ If you have a Bluetooth keyboard, you can pair it with your Deck and use it to a
 
 If your only physical keyboard is one with a USB-C connector, you should be able to make that work just by plugging it into the Deck's one USB-C port as well. (Your Deck will need to be off power, of course.) If your keyboard does not have a USB-C connector specifically, you can still make this work if you have an appropriate adapter (USB-A to USB-C, most likely, unless you have a very unusual keyboard).
 
-If you have a dock for your Steam Deck, and that dock has more than one USB-C port, then that would also be a way you can use the console via physical keyboard. This would also let you do so with the Deck plugged in.
+If you have a dock for your Steam Deck, and that dock has more than one USB-C port, then that would also work. This would let you use the console via physical keyboard while the Deck stays plugged in.
 
 ## If you are an iPhone user
 

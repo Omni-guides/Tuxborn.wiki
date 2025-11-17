@@ -96,7 +96,7 @@ Many players may look at how Iriel claims to be connected with you and immediate
 </details>
 
 <details>
-<summary><i>Can I actually help all four of the villages...?</i></summary>
+<summary><i>Can I help all four of the villages on the island...?</i></summary>
 <br>
 
 The Warden is going to ask you to help the people on the island you get stranded on, as a condition to help you leave. The problem with this is, the villages on this island hate each other. There are conflicts between two pairs of villages, and the only way to resolve these conflicts will result in your either having to kill a village elder _or_ wipe out an entire village. There is no known way to resolve these conflicts peacefully.

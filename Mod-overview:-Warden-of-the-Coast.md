@@ -79,7 +79,9 @@ There are also small bounty quests you can run for the four villages in the mod'
 
 ## "What are some other recommendations for running Warden of the Coast?"
 
-Players running this mod will likely have several large questions arise during the course of its plot. Here are some very short spoiler-y answers to those questions:
+Players running this mod will likely have several large questions arise during the course of its plot. Here are some very short spoiler-y answers to those questions.
+
+‼️ Repeat: these are spoilers. Click on each to expand and see the answer to each question, but do not do that if you want to go into this mod spoiler-free! ‼️
 
 <details>
 <summary><i>Does the prologue in Dawnstar have any connection to the rest of the plot...?</i></summary>

@@ -64,3 +64,12 @@ Players running this mod will likely have several large questions arise during t
 
 Many players may look at how Iriel claims to be connected with you and immediately go, "WTF, my backstory does not allow for this." Hang in there. The mod _will_ give you an explanation towards its end which should hopefully satisfy that concern.
 </details>
+
+<details>
+<summary><i>Can I actually help all four of the villages...?</i></summary>
+<br>
+
+The Warden is going to ask you to help the people on the island you get stranded on, as a condition to help you leave. The problem with this is, the villages on this island hate each other. There are conflicts between two pairs of villages, and the only way to resolve these conflicts will result in your either having to kill a village elder _or_ wipe out an entire village. There is no known way to resolve these conflicts peacefully.
+
+So you're going to have to make a judgment call on how to handle this as best fits your character and their moral compass. You may find it beneficial to speak to all nine of your comrades to get their takes on the situation, and then decide which of them should be actively following you once you act on your decision.
+</details>

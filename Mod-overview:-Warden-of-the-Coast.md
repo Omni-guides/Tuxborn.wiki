@@ -18,6 +18,8 @@ The mod recommends _no_ followers, actually. And while it allows you to only run
 
 But that said, as with other mods that prefer you to play them alone, some of our custom followers may port into Warden's main playspace. And certainly, for some players, it may be narratively appropriate for them to come with you. Just be mindful that none of our custom followers have any commentary relevant to the Warden of the Coast plot.
 
+So you may wish to dismiss any active followers of your own before launching the main part of this plot. Or, if their code allows for them to do so, ask them to relax in one of your player homes.
+
 ## "Does Warden of the Coast have any displayable LOTD artifacts?"
 
 None known at this time.

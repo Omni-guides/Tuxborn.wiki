@@ -71,6 +71,8 @@ Killing certain types of hostile creatures will drop custom ingredients. Some of
 
 Several known ingredients from the main Skyrim worldspace grow on the island where most of this mod takes place, including Yellow Mountain Flowers. So if you find that particular ingredient useful, you might stock up.
 
+If you choose to pursue romancing any of Warden of the Coast's followers, you will get an opportunity to acquire a custom outfit to go on dates.
+
 ## "What side quests are available in Warden of the Coast?"
 
 See previous section re: side quests for all nine of the followers. Running these will bump up their regard for you.

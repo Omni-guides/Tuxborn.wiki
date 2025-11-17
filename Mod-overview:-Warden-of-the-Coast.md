@@ -48,7 +48,7 @@ Each and every one of these characters will have a personal side quest you can r
 
 The mod will also allow you to romance all of these NPCs. Early in the mod's quest line, you will get a prompt asking you to set your choice for how you want to handle this: to disable romance interactions completely, allow them only for male or female NPCs, or allow them for all. 
 
-What followers survive the ending of the plot will return with you to Skyrim, at which point you should be able to manage them via Skyrim's own follower system, and with UMF in our load order. (And yes, this means that not all of these followers will survive the plot. More on this below.)
+You will not be able to take _all_ of the followers in this mod with you back to Skyrim. But those that do come with you should shift from Warden of the Coast's custom system to Skyrim's own vanilla follower code. At that point, you should be able to manage them via UMF.
 
 ## "What side quests are available in Warden of the Coast?"
 
@@ -77,8 +77,8 @@ So you're going to have to make a judgment call on how to handle this as best fi
 </details>
 
 <details>
-<summary><i>What do you mean, not all of the followers will survive the plot...?!</i> 😢</summary>
+<summary><i>Will all of the followers in this mod survive the plot...?</summary>
 <br>
 
-Yeaaah, brace yourself, because that's going to happen. One character is guaranteed to die. Whether other characters also die is going to depend very heavily upon your plot choices. So don't rush through those decisions.
+Uh, no, not so much. One person is guaranteed to die. We're not saying who, because major spoiler. Who else also dies will depend very much upon your plot choices. So do not rush through those decisions.
 </details>

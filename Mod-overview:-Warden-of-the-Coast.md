@@ -79,11 +79,14 @@ There are also small bounty quests you can run for the four villages in the mod'
 
 ## "What are some other recommendations for running Warden of the Coast?"
 
-Non-spoiler recommendations first.
-
-### Spoiler info
-
 Players running this mod will likely have several large questions arise during the course of its plot. Here are some very short spoiler-y answers to those questions:
+
+<details>
+<summary><i>Does the prologue in Dawnstar have any connection to the rest of the plot...?</i></summary>
+<br>
+
+Not really. It's mostly there to introduce you to Iriel, and a couple of the other NPCs. It will also drop some foreshadowing on you as to what's to come.
+</details>
 
 <details>
 <summary><i>What's the deal with Iriel...?</i></summary>

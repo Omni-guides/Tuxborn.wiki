@@ -30,7 +30,7 @@ None known at this time, as custom gear is not within the scope of what this mod
 
 ## "Does Warden of the Coast have a player home?"
 
-No.
+No. But the ship you use to reach the mod's main play space is still _mostly_ inhabitable. You can use it as a place to sleep, and it should also have safe storage.
 
 ## "Are there any new followers in Warden of the Coast?"
 

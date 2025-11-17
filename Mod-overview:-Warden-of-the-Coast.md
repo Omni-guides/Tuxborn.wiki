@@ -77,7 +77,7 @@ So you're going to have to make a judgment call on how to handle this as best fi
 </details>
 
 <details>
-<summary><i>What do you mean, not all of the followers will survive the plot...?! 😢</i></summary>
+<summary><i>What do you mean, not all of the followers will survive the plot...?!</i> 😢</summary>
 <br>
 
 Yeaaah, brace yourself, because that's going to happen. One character is guaranteed to die. Whether other characters also die is going to depend very heavily upon your plot choices. So don't rush through those decisions.

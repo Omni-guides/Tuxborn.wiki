@@ -1,0 +1,66 @@
+## "What is this mod about?"
+
+Warden of the Coast introduces you to a character who claims to have a very close tie to you, and takes you on a quest with her to a remote island you'll have to save from Daedric invasion. It features nine total custom followers with their own backstories and a custom XP and regard system, and multiple endings to the main plot depending on your plot choices.
+
+## "How do I start Warden of the Coast?"
+
+This is one of the mods that requires you to have finished The Way of the Voice, because its narrative very much depends upon your being known to be the Dragonborn.
+
+Once you've cleared that quest, Warden of the Coast will auto-launch once you reach level 25. A trio of bounty hunters will intercept you upon your entry to any city, and accuse you of terrorizing the people of Dawnstar. Dispatching the bounty hunters will give you an objective to investigate what's going on in Dawnstar.
+
+## "What level is recommended to begin Warden of the Coast?"
+
+The mod's page it should level with you from level 5 to level 50. So you should be fine starting it at any point past level 25. Past level 50, the mod page recommends adjusting your Difficulty if you want it to continue matching you.
+
+## "What followers are best to bring to Warden of the Coast?"
+
+The mod recommends _no_ followers, actually. And while it allows you to only run three of its own set of followers at a time, Warden does hand you nine different followers of its own to choose from. Bringing in any other current followers of your own may make your group unmanageably large.
+
+But that said, as with other mods that prefer you to play them alone, some of our custom followers may port into Warden's main playspace. And certainly, for some players, it may be narratively appropriate for them to come with you. Just be mindful that none of our custom followers have any commentary relevant to the Warden of the Coast plot.
+
+## "Does Warden of the Coast have any displayable LOTD artifacts?"
+
+None known at this time.
+
+## "What kind of weapons and armor are available in Warden of the Coast?"
+
+None known at this time, as custom gear is not within the scope of what this mod wants to do.
+
+## "Does Warden of the Coast have a player home?"
+
+No.
+
+## "Are there any new followers in Warden of the Coast?"
+
+There are a total of nine followers in this mod, all of whom can act as your direct support through the course of its plot, but only in groups of three:
+
+* Iriel, the main NPC, who claims to have a very personal connection with you
+* Brynn, a half-Orc/half-Breton naturalist
+* Haden, a Nord, and a former member of the Imperial legion
+* Jade, a member of the Dark Brotherhood
+* Katri, a Dunmer member of the Vigilants of Stendarr
+* Roland, a knight of the Order of the Thorn
+* Tasius, a priest of Arkay
+* Tia, a writer
+* Zavok, a Dremora
+
+Each and every one of these characters will have a personal side quest you can run with them, and differing opinions on what choices you will have to make at certain plot points. So it's a good idea to regularly talk to them, not only to pick up their side quests, but also to gauge how they'll react to your plot decisions.
+
+The mod will also allow you to romance all of these NPCs. Early in the mod's quest line, you will get a prompt asking you to set your choice for how you want to handle this: to disable romance interactions completely, allow them only for male or female NPCs, or allow them for all. 
+
+## "What side quests are available in Warden of the Coast?"
+
+See previous section re: side quests for all nine of the followers. Running these will bump up their regard for you.
+
+There are also small bounty quests you can run for the four villages in the mod's main play space.
+
+## "What are some other recommendations for running Warden of the Coast?"
+
+Players running this mod will likely have several large questions arise during the course of its plot. Here are some very short spoiler-y answers to those questions:
+
+<details>
+<summary><i>What's the deal with Iriel...?</i></summary>
+<br>
+
+Many players may look at how Iriel claims to be connected with you and immediately go, "WTF, my backstory does not allow for this." Hang in there. The mod _will_ give you an explanation towards its end which should hopefully satisfy that concern.
+</details>

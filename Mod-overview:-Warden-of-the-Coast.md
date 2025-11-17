@@ -20,6 +20,14 @@ But that said, as with other mods that prefer you to play them alone, some of ou
 
 So you may wish to dismiss any active followers of your own before launching the main part of this plot. Or, if their code allows for them to do so, ask them to relax in one of your player homes.
 
+## "What should I bring to run Warden of the Coast?"
+
+You will spend most of this mod's plot stranded on a remote island. As the plot plays out, you will wind up fighting a lot of large, hostile mobs. The amount of loot you'll get from this will very quickly overload you. So if you don't have it on already, you might want to activate the Stash Supplies spell via the LOTD Settings MCM.
+
+If you've already run Dragonborn and you took the Black Market Black Book power, regularly summoning the Dremora Merchant will help you out with getting rid of excess loot.
+
+You might also consider temporarily lifting the "relics only" restriction on the Relic Container you can summon via the Summon Relic Container spell, if you have it. This will let you have an easily summonable chest to stash stuff. Likewise, if you've been fortunate enough to find the Phantasmal Chest as part of your playthrough, you can take advantage of that in this scenario.
+
 ## "Does Warden of the Coast have any displayable LOTD artifacts?"
 
 None known at this time. There is a merchant on the island that serves as the mod's main play space, and that merchant may have displayable objects in his inventory. But there are none specific to the mod.

@@ -88,7 +88,14 @@ So you're going to have to make a judgment call on how to handle this as best fi
 </details>
 
 <details>
-<summary><i>Will all of the followers in this mod survive the plot...?</summary>
+<summary><i>Which followers are not romanceable...?</i></summary>
+<br>
+
+Iriel, for what will be generally obvious plot-related reasons, and Zavok. Which you may or may not find disappointing, depending on your preferences re: Dremora.
+</details>
+
+<details>
+<summary><i>Will all of the followers in this mod survive the plot...?</i></summary>
 <br>
 
 Uh, no, not so much. One person is guaranteed to die. We're not saying who, because major spoiler. Who else also dies will depend very much upon your plot choices. So do not rush through those decisions.

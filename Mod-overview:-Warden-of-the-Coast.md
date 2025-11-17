@@ -30,6 +30,10 @@ If you've already run Dragonborn and you took the Black Market Black Book power,
 
 You might also consider temporarily lifting the "relics only" restriction on the Relic Container you can summon via the Summon Relic Container spell, if you have it. This will let you have an easily summonable chest to stash stuff. Likewise, if you've been fortunate enough to find the Phantasmal Chest as part of your playthrough, you can take advantage of that in this scenario.
 
+Last but not least, fun fact: if you have Picky's Beacon, you _can_ summon the Dev Aveza to the island. However, you still can't _leave_ with it. There is no fast travel marker back to Skyrim, and since the airship relies on fast travel to work, you won't be able to escape that way, sorry! Summoning the airship to you would get you another guaranteed place to sleep and access to all its crafting stations and storage, so even if you can't use it to escape the island, you may still find it useful to have it around. If you like, work this into your personal narrative for what goes on during the plot. 
+</details>
+
+
 ## "Does Warden of the Coast have any displayable LOTD artifacts?"
 
 None known at this time. There is a merchant on the island that serves as the mod's main play space, and that merchant may have displayable objects in his inventory. But there are none specific to the mod.
@@ -83,15 +87,6 @@ Players running this mod will likely have several large questions arise during t
 <br>
 
 Many players may look at how Iriel claims to be connected with you and immediately go, "WTF, my backstory does not allow for this." Hang in there. The mod _will_ give you an explanation towards its end which should hopefully satisfy that concern.
-</details>
-
-<details>
-<summary><i>If I'm shipwrecked on this island, can I escape with the Dev Aveza...?</i></summary>
-<br>
-
-Fun fact: if you have Picky's Beacon, you _can_ summon the Dev Aveza to the island. However, you still can't _leave_ with it. There is no fast travel marker back to Skyrim, and since the airship relies on fast travel to work, you won't be able to escape that way, sorry!
-
-If you like, work this into your personal narrative for what goes on during the plot.
 </details>
 
 <details>

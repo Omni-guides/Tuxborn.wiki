@@ -22,7 +22,7 @@ So you may wish to dismiss any active followers of your own before launching the
 
 ## "Does Warden of the Coast have any displayable LOTD artifacts?"
 
-None known at this time.
+None known at this time. There is a merchant on the island that serves as the mod's main play space, and that merchant may have displayable objects in his inventory. But there are none specific to the mod.
 
 ## "What kind of weapons and armor are available in Warden of the Coast?"
 

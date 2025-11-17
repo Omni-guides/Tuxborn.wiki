@@ -73,11 +73,13 @@ Several known ingredients from the main Skyrim worldspace grow on the island whe
 
 If you choose to pursue romancing any of Warden of the Coast's followers, you will get an opportunity to acquire a custom outfit to go on dates.
 
+The island's inhabitants use seashells as currency. You can get seashells by killing village outcasts, or by running contracts for the villages.
+
 ## "What side quests are available in Warden of the Coast?"
 
 See previous section re: side quests for all nine of the followers. Running these will bump up their regard for you.
 
-There are also small bounty quests you can run for the four villages in the mod's main play space. It'll be a good idea to run these, as you'll amass some local currency that can be put to good use.
+There are also small bounty quests you can run for the four villages in the mod's main play space. It'll be a good idea to run these, as you'll amass some local currency that can be put to good use. (See previous.)
 
 ## "What are some other recommendations for running Warden of the Coast?"
 
@@ -106,6 +108,13 @@ Many players may look at how Iriel claims to be connected with you and immediate
 The Warden is going to ask you to help the people on the island you get stranded on, as a condition to help you leave. The problem with this is, the villages on this island hate each other. There are conflicts between two pairs of villages, and the only way to resolve these conflicts will result in your either having to kill a village elder _or_ wipe out an entire village. There is no known way to resolve these conflicts peacefully.
 
 So you're going to have to make a judgment call on how to handle this as best fits your character and their moral compass. You may find it beneficial to speak to all nine of your comrades to get their takes on the situation, and then decide which of them should be actively following you once you act on your decision.
+</details>
+
+<details>
+<summary><i>What are the custom workbench and materials chest in the hold of the ship for...?</i></summary>
+<br>
+
+They are for making defensive materials, weapons, and armor for the villages on the island to better protect themselves from the Daedra. Making these items will require the custom ingredients dropped by killing random monsters on the island. You can also get those same ingredients by buying them out of the chest by the workbench in the ship's hold, or from similar chests located in the villages. You will need to spend seashells on those items.
 </details>
 
 <details>

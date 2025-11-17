@@ -52,6 +52,12 @@ The mod will also allow you to romance most of these NPCs. Early in the mod's qu
 
 You will not be able to take _all_ of the followers in this mod with you back to Skyrim. But those that do come with you should shift from Warden of the Coast's custom system to Skyrim's own vanilla follower code. At that point, you should be able to manage them via UMF.
 
+## "What other custom items are in Warden of the Coast?"
+
+Killing certain types of hostile creatures will drop custom ingredients. Some of these are useful to make defensive materials and weapons you'll need as part of a side quest.
+
+Several known ingredients from the main Skyrim worldspace grow on the island where most of this mod takes place, including Yellow Mountain Flowers. So if you find that particular ingredient useful, you might stock up.
+
 ## "What side quests are available in Warden of the Coast?"
 
 See previous section re: side quests for all nine of the followers. Running these will bump up their regard for you.

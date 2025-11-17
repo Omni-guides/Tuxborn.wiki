@@ -54,7 +54,7 @@ You will not be able to take _all_ of the followers in this mod with you back to
 
 See previous section re: side quests for all nine of the followers. Running these will bump up their regard for you.
 
-There are also small bounty quests you can run for the four villages in the mod's main play space.
+There are also small bounty quests you can run for the four villages in the mod's main play space. It'll be a good idea to run these, as you'll amass some local currency that can be put to good use.
 
 ## "What are some other recommendations for running Warden of the Coast?"
 
@@ -65,6 +65,15 @@ Players running this mod will likely have several large questions arise during t
 <br>
 
 Many players may look at how Iriel claims to be connected with you and immediately go, "WTF, my backstory does not allow for this." Hang in there. The mod _will_ give you an explanation towards its end which should hopefully satisfy that concern.
+</details>
+
+<details>
+<summary><i>If I'm shipwrecked on this island, can I escape with the Dev Aveza...?</i></summary>
+<br>
+
+Fun fact: if you have Picky's Beacon, you _can_ summon the Dev Aveza to the island. However, you still can't _leave_ with it. There is no fast travel marker back to Skyrim, and since the airship relies on fast travel to work, you won't be able to escape that way, sorry!
+
+If you like, work this into your personal narrative for what goes on during the plot.
 </details>
 
 <details>

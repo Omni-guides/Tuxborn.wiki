@@ -24,5 +24,6 @@ This list is _not_ exhaustive. Additional overview pages will be added as Annath
 * [[Mod overview: The Forgotten City]]
 * [[Mod overview: The Wheel of Time]]
 * [[Mod overview: Tools of Kagrenac]]
+* [[Mod overview: Warden of the Coast]]
 * [[Mod overview: Wheels of Lull]]
 * [[Mod overview: Wyrmstooth]]

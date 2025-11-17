@@ -97,7 +97,12 @@ Slyboots is involved with the side quest [Be Aware of Darkness](https://tes-mods
 
 ## "What other custom content is available in Project AHO?"
 
-There are a number of new spells you can get, the most notable of which is a Cure Disease spell. You will also get access to two different Typewriter machines which will let you create spell tomes for any spells you don't know yet. This will include not only vanilla spells, but also ones included in Apocalypse and Mysticism. It will require you to have filled soul gems of various sizes, as well as sealed spell cubes you can find around the mod's worldspace as loot. So be on the lookout for those.
+There are a number of new spells you can get, the most notable two of which are:
+
+* Time Break, which basically acts as a spell version of the Slow Time Shout, and which is extremely useful to plow through large mobs
+* A Cure Disease spell
+
+You will also get access to two different Typewriter machines which will let you create spell tomes for any spells you don't know yet. This will include not only vanilla spells, but also ones included in Apocalypse and Mysticism. It will require you to have filled soul gems of various sizes, as well as sealed spell cubes you can find around the mod's worldspace as loot. So be on the lookout for those.
 
 You will also find a number of Dwemer statuettes which, when you pick them up, will bump each and every one of your skills up by a point. So definitely look for those. They should be scattered all over Bkhalzarf, the Dwemer ruin involved with the plot.
 

@@ -33,7 +33,6 @@ You might also consider temporarily lifting the "relics only" restriction on the
 Last but not least, fun fact: if you have Picky's Beacon, you _can_ summon the Dev Aveza to the island. However, you still can't _leave_ with it. There is no fast travel marker back to Skyrim, and since the airship relies on fast travel to work, you won't be able to escape that way, sorry! Summoning the airship to you would get you another guaranteed place to sleep and access to all its crafting stations and storage, so even if you can't use it to escape the island, you may still find it useful to have it around. If you like, work this into your personal narrative for what goes on during the plot. 
 </details>
 
-
 ## "Does Warden of the Coast have any displayable LOTD artifacts?"
 
 None known at this time. There is a merchant on the island that serves as the mod's main play space, and that merchant may have displayable objects in his inventory. But there are none specific to the mod.
@@ -80,6 +79,10 @@ There are also small bounty quests you can run for the four villages in the mod'
 
 ## "What are some other recommendations for running Warden of the Coast?"
 
+Non-spoiler recommendations first.
+
+### Spoiler info
+
 Players running this mod will likely have several large questions arise during the course of its plot. Here are some very short spoiler-y answers to those questions:
 
 <details>
@@ -110,4 +113,11 @@ Iriel, for what will be generally obvious plot-related reasons, and Zavok. Which
 <br>
 
 Uh, no, not so much. One person is guaranteed to die. We're not saying who, because major spoiler. Who else also dies will depend very much upon your plot choices. So do not rush through those decisions.
+</details>
+
+<details>
+<summary><i>When should I run Warden of the Coast in my playthrough...?</i></summary>
+<br>
+
+Because of the previous spoiler in this list, we recommend you run Warden of the Coast before you finish up the main Skyrim quest. Specifically, before you trap Odahviing in Dragonsreach and head to Skuldafn. Because once you do that, you're committed all the way through running Sovngarde. And if you've run Warden of the Coast before that point, Sovngarde will have a bit of extra content to make it more meaningful.
 </details>

@@ -32,6 +32,14 @@ The reason you might want to consider setting those hotkeys is, something about 
 
 And if you stock up on moonstone and leather strips beforehand, you'll find that useful at Auriel's Forge. (See below on why.)
 
+## "What followers are good to bring to Carved Brink?"
+
+Player's choice on this. None of our custom followers have commentary related to this mod.
+
+We do, however, advise being cautious on how big a group you bring in, particularly once you start navigating through Faceted Stones. Tuxborn has a way of pushing you farther along than you expect if you go through doors to a new zone and you have a lot of followers with you. In some parts of Faceted Stones, this can in fact push you through closed doors and into areas you might not actually be ready to handle yet, depending on your level.
+
+So consider bringing no more than three followers at most.
+
 ## "What armor and weapons are available in Carved Brink?"
 
 While Carved Brink is primarily of interest as an exploration/quest mod, there are a few named weapons in it, as well as a few armor sets.

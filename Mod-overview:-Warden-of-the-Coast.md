@@ -48,7 +48,7 @@ Each and every one of these characters will have a personal side quest you can r
 
 The mod will also allow you to romance all of these NPCs. Early in the mod's quest line, you will get a prompt asking you to set your choice for how you want to handle this: to disable romance interactions completely, allow them only for male or female NPCs, or allow them for all. 
 
-What followers survive the ending of the plot will return with you to Skyrim, at which point you should be able to manage them via Skyrim's own follower system, and with UMF in our load order. (And yes, this means that not all of these followers will survive the plot. We won't say who, because spoilers.)
+What followers survive the ending of the plot will return with you to Skyrim, at which point you should be able to manage them via Skyrim's own follower system, and with UMF in our load order. (And yes, this means that not all of these followers will survive the plot. More on this below.)
 
 ## "What side quests are available in Warden of the Coast?"
 
@@ -74,4 +74,11 @@ Many players may look at how Iriel claims to be connected with you and immediate
 The Warden is going to ask you to help the people on the island you get stranded on, as a condition to help you leave. The problem with this is, the villages on this island hate each other. There are conflicts between two pairs of villages, and the only way to resolve these conflicts will result in your either having to kill a village elder _or_ wipe out an entire village. There is no known way to resolve these conflicts peacefully.
 
 So you're going to have to make a judgment call on how to handle this as best fits your character and their moral compass. You may find it beneficial to speak to all nine of your comrades to get their takes on the situation, and then decide which of them should be actively following you once you act on your decision.
+</details>
+
+<details>
+<summary><i>What do you mean, not all of the followers will survive the plot...?! 😢</i></summary>
+<br>
+
+Yeaaah, brace yourself, because that's going to happen. One character is guaranteed to die. Whether other characters also die is going to depend very heavily upon your plot choices. So don't rush through those decisions.
 </details>

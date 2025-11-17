@@ -48,7 +48,7 @@ There are a total of nine followers in this mod, all of whom can act as your dir
 
 Each and every one of these characters will have a personal side quest you can run with them, and differing opinions on what choices you will have to make at certain plot points. So it's a good idea to regularly talk to them, not only to pick up their side quests, but also to gauge how they'll react to your plot decisions.
 
-The mod will also allow you to romance all of these NPCs. Early in the mod's quest line, you will get a prompt asking you to set your choice for how you want to handle this: to disable romance interactions completely, allow them only for male or female NPCs, or allow them for all. 
+The mod will also allow you to romance most of these NPCs. Early in the mod's quest line, you will get a prompt asking you to set your choice for how you want to handle this: to disable romance interactions completely, allow them only for male or female NPCs, or allow them for all. 
 
 You will not be able to take _all_ of the followers in this mod with you back to Skyrim. But those that do come with you should shift from Warden of the Coast's custom system to Skyrim's own vanilla follower code. At that point, you should be able to manage them via UMF.
 

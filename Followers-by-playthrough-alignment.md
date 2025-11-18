@@ -22,7 +22,6 @@ Truly good playthroughs would be ones where you're going out of your way to try 
 
 | Follower | Morality | Alignment | Notes |
 | --- | --- | --- | --- |
-| Aela the Huntress | 3 | Chaotic Good | Giving Aela a different alignment from the rest of the Companions, on the grounds that of the ones in the inner circle, she's the only one not interested in giving up being a werewolf. |
 | Any housecarl besides Lydia | 0 | Neutral Good | All other housecarls besides Lydia in our game are still the original Skyrim versions. Classing them as "Neutral Good" on the grounds that they're willing to commit crimes for you, and that their oaths to protect you and all you own with their lives takes precedence over everything else. But they're still more or less leaning in the Good direction, as part of upholding Skyrim societal expectations by sticking to their duties as your housecarls. |
 | Any follower from the Companions besides Aela | 3 | Lawful Good | None of the Companions followers will commit crimes for you, as is suitable for a guild of warriors who are all about the honor. |
 | Brelyna, J'zargo, or Onmund from the College of Winterhold | 0 | Neutral Good | The three apprentices from the College are all Morality 0, so they won't commit crimes for you. Mostly, their main interest is mastering their magic. |
@@ -42,6 +41,7 @@ You can make a real good argument for the vast majority of Skyrim playthroughs l
 
 | Follower | Morality | Alignment | Notes |
 | --- | --- | --- | --- |
+| Aela the Huntress | 3 | Chaotic Good | Giving Aela a different alignment from the rest of the Companions, on the grounds that of the ones in the inner circle, she's the only one not interested in giving up being a werewolf. |
 | Ralis Sedarys | 3 | Chaotic Neutral | Whether Ralis is actively evil or just shady AF is very open to interpretation, given how the Kolbjorn Barrow plot on Solstheim plays out. We're classing him as Chaotic Neutral here based on how he presents to the player at the beginning of the plot, as well as at the end if you take the plot path that allows him to live<sup>1</sup>. So Ralis could work in a morally gray playthrough _or_ an evil one. |
 
 ### Custom followers

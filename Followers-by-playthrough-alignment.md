@@ -25,6 +25,7 @@ Truly good playthroughs would be ones where you're going out of your way to try 
 | Any housecarl besides Lydia | 0 | Neutral Good | All other housecarls besides Lydia in our game are still the original Skyrim versions. Classing them as "Neutral Good" on the grounds that they're willing to commit crimes for you, and that their oaths to protect you and all you own with their lives takes precedence over everything else. But they're still more or less leaning in the Good direction, as part of upholding Skyrim societal expectations by sticking to their duties as your housecarls. |
 | Any follower from the Companions besides Aela | 3 | Lawful Good | None of the Companions followers will commit crimes for you, as is suitable for a guild of warriors who are all about the honor. |
 | Brelyna, J'zargo, or Onmund from the College of Winterhold | 0 | Neutral Good | The three apprentices from the College are all Morality 0, so they won't commit crimes for you. Mostly, their main interest is mastering their magic. |
+| Celann, Durak, or Ingjard from the Dawnguard | 3 | Lawful Good | The Dawnguard in general has heavy ties to the Vigil of Stendarr, who are very much Lawful Good<sup>2</sup>. These specific followers have Morality 3 so will not commit crimes for you. |
 
 ### Custom followers
 
@@ -50,6 +51,7 @@ A majority of our available custom followers likewise fall into this area in ter
 
 | Follower | Morality | Alignment | Notes |
 | --- | --- | --- | --- |
+| Agmaer or Beleval | 0 | Chaotic Good | These two Dawnguard followers in particular are willing to commit crimes for you, so we're putting them in Chaotic Good rather than Lawful. |
 | Auri | ?? | Chaotic Good | Auri is very much pro-thievery, but also disapproves of the Guild's tactics in extorting money from shopkeepers. |
 | Gore | ?? | Chaotic Good | Gore does not appear to be against thievery, but he definitely has a moral code, demonstrated by his outright rage-quitting you if you join the Dark Brotherhood. |
 | Lucien | ?? | Chaotic Good | Lucien is also a cinnamon roll, but we're putting him in Chaotic Good territory because he won't object to your joining the Thieves Guild _or_ the Dark Brotherhood, and he'll sometimes joke about being your partner in crime. But based on his reactions to in-game events such as how you choose to play out The Blessings of Nature, he clearly leans in the Good direction, rather than Neutral or Evil. |
@@ -78,3 +80,4 @@ There are too many followers available via Interesting NPCs to really go into de
 ## Notes
 
 1. Which you are presumably going to do, if you want to consider Ralis as a follower.
+2. The Dawnguard arguably has a strong streak of Chaotic Good due to their willingness to bypass local authorities if it means they can take out a vampire before it can cut a swath through the population. Mostly, though, they're Lawful Good.

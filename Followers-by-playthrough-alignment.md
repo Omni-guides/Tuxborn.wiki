@@ -16,6 +16,8 @@ For purposes of this page, we'll offer Morality stats where known for given char
 
 ## Good playthroughs
 
+Truly good playthroughs would be ones where you're going out of your way to try to uphold law and order as much as you can. This would include not joining any unlawful guilds, avoiding stealing and maybe even lockpicking, not engaging in necromantic arts, etc. You may be playing a paladin of some kind, or just a warrior staunchly sticking to your honor.
+
 ### Base game followers
 
 | Follower | Morality | Alignment | Notes |
@@ -55,6 +57,8 @@ A majority of our available custom followers likewise fall into this area in ter
 | Xelzaz | ?? | Lawful Neutral | We're classing Xelzaz as Lawful Neutral on the grounds that while he is not actively pro-thievery, he doesn't object to your being in the Thieves Guild. He's also a practicing necromancer. On the other hand, he has very strong anti-Daedric-Prince morals, though, and will object to your serving Nocturnal. He'll also abandon you if you join the Volkihar vampires. So all in all he has a moral code and he sticks to it, even if his moral code doesn't really align with Skyrim society at large. |
 
 ## Evil playthroughs
+
+Skyrim leans mostly in the Chaotic Good direction, but certain paths of play are definitely more evil. These playthroughs might include joining the Dark Brotherhood or the Volkihar vampires, or Thieves Guild if you're specifically a thief for nothing but the profit and don't care who you're robbing.
 
 There aren't too many followers that are suitable for a truly evil playthrough. Some options to consider though are:
 

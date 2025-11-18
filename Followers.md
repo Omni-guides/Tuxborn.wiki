@@ -4,6 +4,7 @@ Additional follower overviews are on the way, as Annathepiper continues to explo
 
 * [[Followers available in Tuxborn]]: Main overview page for Tuxborn followers
 * [[Followers by content commentary]]: A list of tables calling out which followers have commentary on a wide variety of topics
+* [[Followers by playthrough alignment]]: Some suggestions as to which followers would best match good, morally gray, or evil playthroughs
 * [[Follower overview: Auri]]: An in-depth look at Auri, Bosmer archer
 * [[Follower overview: Aviendha]]: An in-depth look at Aviendha, the follower included in the Wheel of Time quest mod
 * [[Follower overview: Gore]]: An in-depth look at Gore, a mercenary with a traumatic past

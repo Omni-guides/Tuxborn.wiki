@@ -36,7 +36,7 @@ Truly good playthroughs would be ones where you're going out of your way to try 
 
 ## Morally gray playthroughs
 
-You can make a real good argument for the vast majority of Skyrim playthroughs landing in morally gray territory, even if they lean in the Chaotic Good direction. You are, after all, playing a hero trying to save the world--but at the same time, you're often doing some highly morally dubious things, even if you're more or less a good guy. Such as consorting with Daedric Princes, necromancy, breaking and entering, lycanthropy, vampirism, thievery, and even assassination.
+You can make a real good argument for the vast majority of Skyrim playthroughs landing in morally gray territory, even if they lean in the Chaotic Good direction. You are, after all, playing a hero trying to save the world--but at the same time, you're often doing some highly morally dubious things, even if you're more or less a good guy. Such as consorting with Daedric Princes, necromancy, breaking and entering, lycanthropy, vampirism, thievery, and even assassination<sup>3</sup>.
 
 ### Base game followers
 
@@ -81,3 +81,4 @@ There are too many followers available via Interesting NPCs to really go into de
 
 1. Which you are presumably going to do, if you want to consider Ralis as a follower.
 2. The Dawnguard arguably has a strong streak of Chaotic Good due to their willingness to bypass local authorities if it means they can take out a vampire before it can cut a swath through the population. Mostly, though, they're Lawful Good.
+3. Also, killing chickens. And lollygagging. You're not lollygagging, _right_?

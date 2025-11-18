@@ -1,0 +1,69 @@
+Tuxborn players periodically ask which followers would be best for good or evil playthroughs. 
+
+For a lot of NPCs in Skyrim, it will be fairly self-evident about whether they can be considered "good" or "evil". But in some cases it could be open to interpretation, especially for custom followers. So this page attempts to recommendations on that front.
+
+## Some ways to approach this
+
+Here are some ways you can approach this question:
+
+1. The [Morality](https://en.uesp.net/wiki/Skyrim:NPCs#Morality) stat in Skyrim: All NPCs in vanilla Skyrim have a Morality stat that measures their willingness to commit crimes for you.
+2. The D&D concept of [alignment](https://en.wikipedia.org/wiki/Alignment_(Dungeons_%26_Dragons)): Alignment in D&D tracks along two axes, Good > Neutral > Evil, and Lawful > Neutral > Chaotic. It's intended as an RP guide for player choices.
+3. Your own personal sense of whether a character can believably match what kind of playthrough you want to run.
+
+Note that Morality as a stat only tracks whether the character is willing to commit crimes for you, and may or may not line up with other indicators about whether they're good, morally gray, evil, etc. So you might try a mix of any or all of these approaches, keeping in mind that ultimately, this is a subjective question. So don't be afraid to go with your own instincts if that seems most enjoyable to you to play.
+
+For purposes of this page, we'll offer Morality stats where known for given characters, and proposed alignments as well. Our proposed alignments here are subjective, based on a mix of Morality stat when known and the character's behavior in-game. Feel free to disagree with them and apply your own interpretations to your playthrough.
+
+## Good playthroughs
+
+### Base game followers
+
+| Follower | Morality | Alignment | Notes |
+| --- | --- | --- | --- |
+| Any housecarl besides Lydia | 3 | Neutral Good | All other housecarls besides Lydia in our game are still the original Skyrim versions. Classing them as "Neutral Good" on the grounds that they're willing to commit crimes for you, and that their oaths to protect you and all you own with their lives takes precedence over everything else. But they're still more or less leaning in the Good direction, as part of upholding Skyrim societal expectations by sticking to their duties as your housecarls. |
+
+### Custom followers
+
+| Follower | Morality | Alignment | Notes |
+| --- | --- | --- | --- |
+| Jesper the Guard | ?? | Lawful Good | This custom follower _is_ a Whiterun guard, so by definition, he's all about the law and order. He's also a very cinnamon roll type of character, and therefore most likely not suited for any morally gray or evil playthrough. |
+| Lydia | 3 | Lawful Good | All housecarls in Skyrim have Morality 3. But the modded version of Lydia we're running is explicitly designed for "good guy" playthroughs, as per the mod author. She has a moral objection system that will have her react very strongly to your joining the Thieves Guild, the Dark Brotherhood, or the Volkihar vampires. And she'll also react very strongly and may even outright attack you, if she thinks you've become a Daedra worshipper. So we're classing her as Lawful Good. If you want her for a differently aligned playthrough, you should turn off her moral objection system in her MCM. |
+
+## Morally gray playthroughs
+
+You can make a real good argument for the vast majority of Skyrim playthroughs landing in morally gray territory, even if they lean in the Chaotic Good direction. You are, after all, playing a hero trying to save the world--but at the same time, you're often doing some highly morally dubious things, even if you're more or less a good guy. Such as consorting with Daedric Princes, necromancy, breaking and entering, lycanthropy, vampirism, thievery, and even assassination.
+
+### Base game followers
+
+| Follower | Morality | Alignment | Notes |
+| --- | --- | --- | --- |
+| Ralis Sedarys | 0 | Chaotic Neutral | Whether Ralis is actively evil or just shady AF is very open to interpretation, given how the Kolbjorn Barrow plot on Solstheim plays out. We're classing him as Chaotic Neutral here based on how he presents to the player at the beginning of the plot, as well as at the end if you take the plot path that allows him to live. So Ralis could work in a morally gray playthrough _or_ an evil one. |
+
+### Custom followers
+
+A majority of our available custom followers likewise fall into this area in terms of their individual moral compasses. So based on how they present themselves in dialogue to the player, here are proposed alignments for major custom followers:
+
+| Follower | Morality | Alignment | Notes |
+| --- | --- | --- | --- |
+| Auri | ?? | Chaotic Good | Auri is very much pro-thievery, but also disapproves of the Guild's tactics in extorting money from shopkeepers. |
+| Gore | ?? | Chaotic Good | Gore does not appear to be against thievery, but he definitely has a moral code, demonstrated by his outright rage-quitting you if you join the Dark Brotherhood. |
+| Lucien | ?? | Chaotic Good | Lucien is also a cinnamon roll, but we're putting him in Chaotic Good territory because he won't object to your joining the Thieves Guild _or_ the Dark Brotherhood, and he'll sometimes joke about being your partner in crime. But based on his reactions to in-game events such as how you choose to play out The Blessings of Nature, he clearly leans in the Good direction, rather than Neutral or Evil. |
+| Remiel | ?? | Chaotic Good | Remiel, like Auri, is very much pro-thievery. She also has dialogue to the player indicating her belief that you should do what you think is right, no matter what others think. |
+| Xelzaz | ?? | Lawful Neutral | We're classing Xelzaz as Lawful Neutral on the grounds that while he is not actively pro-thievery, he doesn't object to your being in the Thieves Guild. He's also a practicing necromancer. On the other hand, he has very strong anti-Daedric-Prince morals, though, and will object to your serving Nocturnal. He'll also abandon you if you join the Volkihar vampires. So all in all he has a moral code and he sticks to it, even if his moral code doesn't really align with Skyrim society at large. |
+
+## Evil playthroughs
+
+There aren't too many followers that are suitable for a truly evil playthrough. Some options to consider though are:
+
+### Base game followers
+
+| Follower | Morality | Alignment | Notes |
+| --- | --- | --- | --- |
+| Cicero | 3 | Chaotic Evil | You could argue that Cicerco is Lawful Evil due to his faithful adherence to the Tenets of the Brotherhood and to the Night Mother. But since he's also stark raving bonkers, we're filing him under Chaotic Evil. |
+| Dark Brotherhood Initiates | 3 | Lawful Evil | You are able to recruit a couple of generic Dark Brotherhood Initiates as followers once you finish the Brotherhood's plot. Since they are both very generic characters, and there is no evidence to the contrary, we're assuming they are faithfully following the Tenets. Accordingly, we're filing them under Lawful Evil. And despite their being generic characters, they also level with the player, so could be good followers at higher levels. |
+| Eola | 3 | Chaotic Evil | Cannibal and worshipper of Namira. |
+| Serana | 0 | Lawful Evil | On the one hand, Serana's a vampire, a practicing powerful necromancer, and from a family that actively worshipped Molag Bal. At no point in the game does she ever repudiate worshipping that Daedric Prince. On the other hand, she is very willing to overthrow her own father, regardless of what side you play in Dawnguard. And you can talk her out of her vampirism through the correct dialogue choices, although she takes it as a "because this messed up my family" matter, not a matter of whether vampirism is objectively good or evil. Nor will she commit crimes for you. So since she does demonstrate a moral code that she sticks to, we're filing her under Lawful Evil. |
+
+### Interesting NPCs followers
+
+There are too many followers available via Interesting NPCs to really go into detail on all their alignments on this page. However, [this Reddit thread](https://www.reddit.com/r/skyrimmods/comments/vb5tih/are_there_any_really_evil_followers/) has some suggestions on that front.

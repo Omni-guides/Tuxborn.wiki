@@ -39,7 +39,7 @@ You can make a real good argument for the vast majority of Skyrim playthroughs l
 
 | Follower | Morality | Alignment | Notes |
 | --- | --- | --- | --- |
-| Ralis Sedarys | 3 | Chaotic Neutral | Whether Ralis is actively evil or just shady AF is very open to interpretation, given how the Kolbjorn Barrow plot on Solstheim plays out. We're classing him as Chaotic Neutral here based on how he presents to the player at the beginning of the plot, as well as at the end if you take the plot path that allows him to live. So Ralis could work in a morally gray playthrough _or_ an evil one. |
+| Ralis Sedarys | 3 | Chaotic Neutral | Whether Ralis is actively evil or just shady AF is very open to interpretation, given how the Kolbjorn Barrow plot on Solstheim plays out. We're classing him as Chaotic Neutral here based on how he presents to the player at the beginning of the plot, as well as at the end if you take the plot path that allows him to live<sup>1</sup>. So Ralis could work in a morally gray playthrough _or_ an evil one. |
 
 ### Custom followers
 
@@ -69,3 +69,7 @@ There aren't too many followers that are suitable for a truly evil playthrough. 
 ### Interesting NPCs followers
 
 There are too many followers available via Interesting NPCs to really go into detail on all their alignments on this page. However, [this Reddit thread](https://www.reddit.com/r/skyrimmods/comments/vb5tih/are_there_any_really_evil_followers/) has some suggestions on that front.
+
+## Notes
+
+1. Which you are presumably going to do, if you want to consider Ralis as a follower.

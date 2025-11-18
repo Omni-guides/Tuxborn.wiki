@@ -43,6 +43,7 @@ You can make a real good argument for the vast majority of Skyrim playthroughs l
 | Follower | Morality | Alignment | Notes |
 | --- | --- | --- | --- |
 | Aela the Huntress | 3 | Chaotic Good | Giving Aela a different alignment from the rest of the Companions, on the grounds that of the ones in the inner circle, she's the only one not interested in giving up being a werewolf. |
+| Agmaer or Beleval | 0 | Chaotic Good | These two Dawnguard followers in particular are willing to commit crimes for you, so we're putting them in Chaotic Good rather than Lawful. |
 | Ralis Sedarys | 3 | Chaotic Neutral | Whether Ralis is actively evil or just shady AF is very open to interpretation, given how the Kolbjorn Barrow plot on Solstheim plays out. We're classing him as Chaotic Neutral here based on how he presents to the player at the beginning of the plot, as well as at the end if you take the plot path that allows him to live<sup>1</sup>. So Ralis could work in a morally gray playthrough _or_ an evil one. |
 
 ### Custom followers
@@ -51,7 +52,6 @@ A majority of our available custom followers likewise fall into this area in ter
 
 | Follower | Morality | Alignment | Notes |
 | --- | --- | --- | --- |
-| Agmaer or Beleval | 0 | Chaotic Good | These two Dawnguard followers in particular are willing to commit crimes for you, so we're putting them in Chaotic Good rather than Lawful. |
 | Auri | ?? | Chaotic Good | Auri is very much pro-thievery, but also disapproves of the Guild's tactics in extorting money from shopkeepers. |
 | Gore | ?? | Chaotic Good | Gore does not appear to be against thievery, but he definitely has a moral code, demonstrated by his outright rage-quitting you if you join the Dark Brotherhood. |
 | Lucien | ?? | Chaotic Good | Lucien is also a cinnamon roll, but we're putting him in Chaotic Good territory because he won't object to your joining the Thieves Guild _or_ the Dark Brotherhood, and he'll sometimes joke about being your partner in crime. But based on his reactions to in-game events such as how you choose to play out The Blessings of Nature, he clearly leans in the Good direction, rather than Neutral or Evil. |

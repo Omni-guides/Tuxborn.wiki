@@ -20,14 +20,16 @@ For purposes of this page, we'll offer Morality stats where known for given char
 
 | Follower | Morality | Alignment | Notes |
 | --- | --- | --- | --- |
-| Any housecarl besides Lydia | 3 | Neutral Good | All other housecarls besides Lydia in our game are still the original Skyrim versions. Classing them as "Neutral Good" on the grounds that they're willing to commit crimes for you, and that their oaths to protect you and all you own with their lives takes precedence over everything else. But they're still more or less leaning in the Good direction, as part of upholding Skyrim societal expectations by sticking to their duties as your housecarls. |
+| Any housecarl besides Lydia | 0 | Neutral Good | All other housecarls besides Lydia in our game are still the original Skyrim versions. Classing them as "Neutral Good" on the grounds that they're willing to commit crimes for you, and that their oaths to protect you and all you own with their lives takes precedence over everything else. But they're still more or less leaning in the Good direction, as part of upholding Skyrim societal expectations by sticking to their duties as your housecarls. |
+| Brelyna, J'zargo, or Onmund from the College of Winterhold | 0 | Neutral Good | The three apprentices from the College are all Morality 0, so they won't commit crimes for you. Mostly, their main interest is mastering their magic. |
+
 
 ### Custom followers
 
 | Follower | Morality | Alignment | Notes |
 | --- | --- | --- | --- |
 | Jesper the Guard | ?? | Lawful Good | This custom follower _is_ a Whiterun guard, so by definition, he's all about the law and order. He's also a very cinnamon roll type of character, and therefore most likely not suited for any morally gray or evil playthrough. |
-| Lydia | 3 | Lawful Good | All housecarls in Skyrim have Morality 3. But the modded version of Lydia we're running is explicitly designed for "good guy" playthroughs, as per the mod author. She has a moral objection system that will have her react very strongly to your joining the Thieves Guild, the Dark Brotherhood, or the Volkihar vampires. And she'll also react very strongly and may even outright attack you, if she thinks you've become a Daedra worshipper. So we're classing her as Lawful Good. If you want her for a differently aligned playthrough, you should turn off her moral objection system in her MCM. |
+| Lydia | 0 | Lawful Good | All housecarls in Skyrim have Morality 3. But the modded version of Lydia we're running is explicitly designed for "good guy" playthroughs, as per the mod author. She has a moral objection system that will have her react very strongly to your joining the Thieves Guild, the Dark Brotherhood, or the Volkihar vampires. And she'll also react very strongly and may even outright attack you, if she thinks you've become a Daedra worshipper. So we're classing her as Lawful Good. If you want her for a differently aligned playthrough, you should turn off her moral objection system in her MCM. |
 
 ## Morally gray playthroughs
 
@@ -37,7 +39,7 @@ You can make a real good argument for the vast majority of Skyrim playthroughs l
 
 | Follower | Morality | Alignment | Notes |
 | --- | --- | --- | --- |
-| Ralis Sedarys | 0 | Chaotic Neutral | Whether Ralis is actively evil or just shady AF is very open to interpretation, given how the Kolbjorn Barrow plot on Solstheim plays out. We're classing him as Chaotic Neutral here based on how he presents to the player at the beginning of the plot, as well as at the end if you take the plot path that allows him to live. So Ralis could work in a morally gray playthrough _or_ an evil one. |
+| Ralis Sedarys | 3 | Chaotic Neutral | Whether Ralis is actively evil or just shady AF is very open to interpretation, given how the Kolbjorn Barrow plot on Solstheim plays out. We're classing him as Chaotic Neutral here based on how he presents to the player at the beginning of the plot, as well as at the end if you take the plot path that allows him to live. So Ralis could work in a morally gray playthrough _or_ an evil one. |
 
 ### Custom followers
 
@@ -59,10 +61,10 @@ There aren't too many followers that are suitable for a truly evil playthrough. 
 
 | Follower | Morality | Alignment | Notes |
 | --- | --- | --- | --- |
-| Cicero | 3 | Chaotic Evil | You could argue that Cicerco is Lawful Evil due to his faithful adherence to the Tenets of the Brotherhood and to the Night Mother. But since he's also stark raving bonkers, we're filing him under Chaotic Evil. |
-| Dark Brotherhood Initiates | 3 | Lawful Evil | You are able to recruit a couple of generic Dark Brotherhood Initiates as followers once you finish the Brotherhood's plot. Since they are both very generic characters, and there is no evidence to the contrary, we're assuming they are faithfully following the Tenets. Accordingly, we're filing them under Lawful Evil. And despite their being generic characters, they also level with the player, so could be good followers at higher levels. |
-| Eola | 3 | Chaotic Evil | Cannibal and worshipper of Namira. |
-| Serana | 0 | Lawful Evil or Neutral Evil | Serana is a bit difficult to class. On the one hand, she is a vampire, a powerful practicing necromancer, and a member of a family that actively worships Molag Bal, and at no point does she show any indication that she finds any of these morally wrong. She is willing to overthrow her own father, but less because "he wants to destroy the world" and more "if we let him do this, it'll turn everybody in Skyrim against all vampires". And while you can talk her out of her vampirism, she's willing to consider it only as a matter of "because this destroyed my family", rather than one of "because this is morally wrong". On the other hand, she will _not_ commit crimes for you. So while her moral code _very much_ does not align with Skyrim society at large, she does actually have one. |
+| Cicero | 0 | Chaotic Evil | You could argue that Cicerco is Lawful Evil due to his faithful adherence to the Tenets of the Brotherhood and to the Night Mother. But since he's also stark raving bonkers, we're filing him under Chaotic Evil. |
+| Dark Brotherhood Initiates | 0 | Lawful Evil | You are able to recruit a couple of generic Dark Brotherhood Initiates as followers once you finish the Brotherhood's plot. Since they are both very generic characters, and there is no evidence to the contrary, we're assuming they are faithfully following the Tenets. Accordingly, we're filing them under Lawful Evil. And despite their being generic characters, they also level with the player, so could be good followers at higher levels. |
+| Eola | 0 | Chaotic Evil | Cannibal and worshipper of Namira. |
+| Serana | 3 | Lawful Evil or Neutral Evil | Serana is a bit difficult to class. On the one hand, she is a vampire, a powerful practicing necromancer, and a member of a family that actively worships Molag Bal, and at no point does she show any indication that she finds any of these morally wrong. She is willing to overthrow her own father, but less because "he wants to destroy the world" and more "if we let him do this, it'll turn everybody in Skyrim against all vampires". And while you can talk her out of her vampirism, she's willing to consider it only as a matter of "because this destroyed my family", rather than one of "because this is morally wrong". On the other hand, she will _not_ commit crimes for you. So while her moral code _very much_ does not align with Skyrim society at large, she does actually have one. |
 
 ### Interesting NPCs followers
 

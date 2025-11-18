@@ -32,7 +32,7 @@ Truly good playthroughs would be ones where you're going out of your way to try 
 | Follower | Morality | Alignment | Notes |
 | --- | --- | --- | --- |
 | Jesper the Guard | ?? | Lawful Good | This custom follower _is_ a Whiterun guard, so by definition, he's all about the law and order. He's also a very cinnamon roll type of character, and therefore most likely not suited for any morally gray or evil playthrough. |
-| Lydia | 0 | Lawful Good | All housecarls in Skyrim have Morality 3. But the modded version of Lydia we're running is explicitly designed for "good guy" playthroughs, as per the mod author. She has a moral objection system that will have her react very strongly to your joining the Thieves Guild, the Dark Brotherhood, or the Volkihar vampires. And she'll also react very strongly and may even outright attack you, if she thinks you've become a Daedra worshipper. So we're classing her as Lawful Good. If you want her for a differently aligned playthrough, you should turn off her moral objection system in her MCM. |
+| Lydia | 3 | Lawful Good | All housecarls in Skyrim have Morality 3. But the modded version of Lydia we're running is explicitly designed for "good guy" playthroughs, as per the mod author. She has a moral objection system that will have her react very strongly to your joining the Thieves Guild, the Dark Brotherhood, or the Volkihar vampires. And she'll also react very strongly and may even outright attack you, if she thinks you've become a Daedra worshipper. So we're classing her as Lawful Good. If you want her for a differently aligned playthrough, you should turn off her moral objection system in her MCM. |
 
 ## Morally gray playthroughs
 

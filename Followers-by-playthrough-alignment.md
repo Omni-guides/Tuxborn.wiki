@@ -20,9 +20,10 @@ For purposes of this page, we'll offer Morality stats where known for given char
 
 | Follower | Morality | Alignment | Notes |
 | --- | --- | --- | --- |
+| Aela the Huntress | 3 | Chaotic Good | Giving Aela a different alignment from the rest of the Companions, on the grounds that of the ones in the inner circle, she's the only one not interested in giving up being a werewolf. |
 | Any housecarl besides Lydia | 0 | Neutral Good | All other housecarls besides Lydia in our game are still the original Skyrim versions. Classing them as "Neutral Good" on the grounds that they're willing to commit crimes for you, and that their oaths to protect you and all you own with their lives takes precedence over everything else. But they're still more or less leaning in the Good direction, as part of upholding Skyrim societal expectations by sticking to their duties as your housecarls. |
+| Any follower from the Companions besides Aela | 3 | Lawful Good | None of the Companions followers will commit crimes for you, as is suitable for a guild of warriors who are all about the honor. |
 | Brelyna, J'zargo, or Onmund from the College of Winterhold | 0 | Neutral Good | The three apprentices from the College are all Morality 0, so they won't commit crimes for you. Mostly, their main interest is mastering their magic. |
-
 
 ### Custom followers
 

@@ -43,6 +43,13 @@ None known at this time. There is a merchant on the island that serves as the mo
 
 None known at this time, as custom gear is not within the scope of what this mod wants to do.
 
+Players have sometimes asked the mod author if the armor worn by Tasius or Roland can be acquired. The official answer to this is no, as this was a condition of the permissions to use those assets in Warden of the Coast.
+
+However, if you like either of those gear sets, you can acquire them on Nexus at the following links, for either Rule 11'ing your Tuxborn install or using them in custom load orders of your own:
+
+* [Redguard Noble Armor SE](https://www.nexusmods.com/skyrimspecialedition/mods/59396)
+* [Elite Knight for SE](https://www.nexusmods.com/skyrimspecialedition/mods/7904)
+
 ## "Does Warden of the Coast have a player home?"
 
 No. But the ship you use to reach the mod's main play space is still _mostly_ inhabitable. You can use it as a place to sleep, and it should also have safe storage and crafting stations.

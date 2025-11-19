@@ -77,7 +77,7 @@ Several known ingredients from the main Skyrim worldspace grow on the island whe
 
 If you choose to pursue romancing any of Warden of the Coast's followers, you will get an opportunity to acquire a custom outfit to go on dates.
 
-The island's inhabitants use seashells as currency. You can get seashells by killing village outcasts, or by running contracts for the villages.
+The island's inhabitants use seashells as currency. You can get seashells by killing village outcasts, or by running contracts for the villages. Seashells can be spent at merchant chests in the villages, or a similar chest in the hold of your ship. You can buy gift items with them, a "romantic outfit" if you choose to romance any of the mod's followers, or materials to make defensive structures, armor, or weapons.
 
 ## "What side quests are available in Warden of the Coast?"
 

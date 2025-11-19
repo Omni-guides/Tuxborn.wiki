@@ -59,9 +59,11 @@ There are a total of nine followers in this mod, all of whom can act as your dir
 * Tia, a writer
 * Zavok, a Dremora
 
-Each and every one of these characters will have a personal side quest you can run with them, and differing opinions on what choices you will have to make at certain plot points. So it's a good idea to regularly talk to them, not only to pick up their side quests, but also to gauge how they'll react to your plot decisions.
+Each and every one of these characters will have a personal side quest you can run with them. We _highly_ recommend that you take the time to run all of the follower side quests. Some of them will give you important details relevant to the mod's main plot. All of them will give you in-depth character background on all of these people, and they will further your relationships with the NPCs. It will all feed into what happens with the ending of the primary plot.
 
-The mod will also allow you to romance most of these NPCs. Early in the mod's quest line, you will get a prompt asking you to set your choice for how you want to handle this: to disable romance interactions completely, allow them only for male or female NPCs, or allow them for all. 
+We also highly recommend talking with all followers to get their opinions on the conflicts between the villages. You should try to have your active follower party in accord with your decisions on those conflicts if you can, because these decisions can impact your regard status with those followers.
+
+The mod will allow you to romance most of these NPCs. Early in the mod's quest line, you will get a prompt asking you to set your choice for how you want to handle this: to disable romance interactions completely, allow them only for male or female NPCs, or allow them for all. 
 
 You will not be able to take _all_ of the followers in this mod with you back to Skyrim. But those that do come with you should shift from Warden of the Coast's custom system to Skyrim's own vanilla follower code. At that point, you should be able to manage them via UMF.
 

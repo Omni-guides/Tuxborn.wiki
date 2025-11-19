@@ -14,7 +14,7 @@ The mod's page it should level with you from level 5 to level 50. So you should 
 
 ## "What followers are best to bring to Warden of the Coast?"
 
-The mod recommends _no_ followers, actually. And while it allows you to only run three of its own set of followers at a time, Warden does hand you nine different followers of its own to choose from. Bringing in any other current followers of your own may make your group unmanageably large.
+The mod recommends _no_ followers, actually. And while it allows you to only run three of its own set of followers at a time, Warden does hand you nine different characters to choose from. Bringing in any other current followers of your own may make your group unmanageably large.
 
 But that said, as with other mods that prefer you to play them alone, some of our custom followers may port into Warden's main playspace. And certainly, for some players, it may be narratively appropriate for them to come with you. Just be mindful that none of our custom followers have any commentary relevant to the Warden of the Coast plot.
 
@@ -127,6 +127,13 @@ So you're going to have to make a judgment call on how to handle this as best fi
 <br>
 
 They are for making defensive materials, weapons, and armor for the villages on the island to better protect themselves from the Daedra. Making these items will require the custom ingredients dropped by killing random monsters on the island. You can also get those same ingredients by buying them out of the chest by the workbench in the ship's hold, or from similar chests located in the villages. You will need to spend seashells on those items.
+</details>
+
+<details>
+<summary><i>How do I find Zavok the dremora...?</i></summary>
+<br>
+
+Zavok should spawn one hour, game time, after you assist the first village during the quest Hero of the People. There is not a specific location on the island where this happens, he'll come through a portal to find you.
 </details>
 
 <details>

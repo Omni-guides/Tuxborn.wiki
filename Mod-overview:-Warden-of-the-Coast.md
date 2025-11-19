@@ -125,6 +125,15 @@ Iriel, for what will be generally obvious plot-related reasons, and Zavok. Which
 </details>
 
 <details>
+<summary><i>Why can't I advance Tasius' personal quest...?</i></summary>
+<br>
+
+If you can't progress Tasius' quest past the point of his telling you he needs to get a torpor, then try proceeding on the quest Hero of the People and finishing with providing "assistance" to the island's villages. Shortly after that, you should see Tasius' quest advance and be able to get the necessary potion from him.
+
+If you're familiar with the nightmares plot in Dawnstar, the torpor he gives you will be similar to that. And make sure Tasius is part of your active follower party before you drink it.
+</details>
+
+<details>
 <summary><i>Will all of the followers in this mod survive the plot...?</i></summary>
 <br>
 

@@ -87,6 +87,14 @@ There are also small bounty quests you can run for the four villages in the mod'
 
 ## "What are some other recommendations for running Warden of the Coast?"
 
+### Non-spoiler recommendations
+
+It is possible for the leader of the initial hired hugs to waylay you inside the Safehouse. This appears to repro if you fast travel straight to the Dragonborn Gallery, and enter the Safehouse from the exterior door. If he _does_ spawn inside the Safehouse, you may find that his body keeps respawning in different rooms long after you kill him. You may need to hit the corpse with the `disable` command in the console to get rid of it, though of course you can loot everything off of it first.
+
+When proceeding to Dawnstar to do the initial part of this plot, you will need to go to Snowdrift Estate, on an island roughly north-west-ish of Dawnstar. There is no known boat to take you to this island; you will have to swim or water-walk to get to it. If you swim, be careful of what route you take, because there are slaughterfish in the water.
+
+### Spoiler recommendations
+
 Players running this mod will likely have several large questions arise during the course of its plot. Here are some very short spoiler-y answers to those questions.
 
 ‼️ **Repeat: these are spoilers. Click on each to expand and see the answer to each question, but do not do that if you want to go into this mod spoiler-free!** ‼️

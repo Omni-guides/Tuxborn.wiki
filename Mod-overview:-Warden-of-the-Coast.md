@@ -48,7 +48,7 @@ Warden of the Coast does use several other mods to give gear sets to the followe
 * [Redguard Noble Armor SE](https://www.nexusmods.com/skyrimspecialedition/mods/59396): Worn by Tasius
 * [Elite Knight for SE](https://www.nexusmods.com/skyrimspecialedition/mods/7904): Worn by Roland
 * [Rogue Armor HD](https://www.nexusmods.com/skyrimspecialedition/mods/14311): Worn by Brynn
-* [Triss Armor Retextured](https://www.nexusmods.com/skyrimspecialedition/mods/14311): Worn by Tia
+* [Triss Armor Retextured](https://www.nexusmods.com/skyrimspecialedition/mods/23745): Worn by Tia
 
 ## "Does Warden of the Coast have a player home?"
 

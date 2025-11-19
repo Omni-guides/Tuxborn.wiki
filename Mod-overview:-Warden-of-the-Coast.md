@@ -91,7 +91,7 @@ Players running this mod will likely have several large questions arise during t
 <summary><i>Does the prologue in Dawnstar have any connection to the rest of the plot...?</i></summary>
 <br>
 
-Not really. It's mostly there to introduce you to Iriel, and a couple of the other NPCs. It will also drop some foreshadowing on you as to what's to come.
+Sort of. That part is mostly there to introduce you to Iriel, Roland, and Haden. The incident _is_ referenced later in the plot, but just enough for you to give a bit of pushback to certain NPCs that approach you when you conclude the quest Hero of the People.
 </details>
 
 <details>

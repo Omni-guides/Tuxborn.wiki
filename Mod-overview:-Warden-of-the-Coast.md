@@ -130,7 +130,7 @@ They are for making defensive materials, weapons, and armor for the villages on 
 </details>
 
 <details>
-<summary><i>How do I find Zavok the dremora...?</i></summary>
+<summary><i>How do I find Zavok the Dremora...?</i></summary>
 <br>
 
 Zavok should spawn one hour, game time, after you assist the first village during the quest Hero of the People. There is not a specific location on the island where this happens, he'll come through a portal to find you.

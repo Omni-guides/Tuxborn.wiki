@@ -17,6 +17,7 @@ This list is _not_ exhaustive. Additional overview pages will be added as Annath
 * [[Mod overview: Demon Slayer Armor Mashup]]
 * [[Mod overview: Glenmoril]]
 * [[Mod overview: Gravewind]]
+* [[Mod overview: Helgen Reborn]]
 * [[Mod overview: Konahrik's Accoutrements]]
 * [[Mod overview: Midwood Isle]]
 * [[Mod overview: Project AHO]]

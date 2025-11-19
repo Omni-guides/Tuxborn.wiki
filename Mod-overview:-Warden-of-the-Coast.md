@@ -50,6 +50,8 @@ Warden of the Coast does use several other mods to give gear sets to the followe
 * [Rogue Armor HD](https://www.nexusmods.com/skyrimspecialedition/mods/14311): Worn by Brynn
 * [Triss Armor Retextured](https://www.nexusmods.com/skyrimspecialedition/mods/23745): Worn by Tia
 
+So you can Rule 11 those into your Tuxborn playthrough if you wish, or use them in a personal load order of your own.
+
 ## "Does Warden of the Coast have a player home?"
 
 No. But the ship you use to reach the mod's main play space is still _mostly_ inhabitable. You can use it as a place to sleep, and it should also have safe storage and crafting stations.

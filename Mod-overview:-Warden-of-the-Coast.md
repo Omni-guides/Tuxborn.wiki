@@ -31,6 +31,8 @@ If you've already run Dragonborn and you took the Black Market Black Book power,
 You might also consider temporarily lifting the "relics only" restriction on the Relic Container you can summon via the Summon Relic Container spell, if you have it. This will let you have an easily summonable chest to stash stuff. Likewise, if you've been fortunate enough to find the Phantasmal Chest as part of your playthrough, you can take advantage of that in this scenario.
 
 Last but not least, fun fact: if you have Picky's Beacon, you _can_ summon the Dev Aveza to the island. However, you still can't _leave_ with it. There is no fast travel marker back to Skyrim, and since the airship relies on fast travel to work, you won't be able to escape that way, sorry! Summoning the airship to you would get you another guaranteed place to sleep and access to all its crafting stations and storage, so even if you can't use it to escape the island, you may still find it useful to have it around. If you like, work this into your personal narrative for what goes on during the plot. 
+
+If you _do_ summon the Dev Aveza to the island, be mindful you'll have to summon it again to get it back to the main Skyrim worldspace. You should be able to either use the beacon again, or use the ship in a bottle on the hearth in the Safehouse to get it to come back to the museum.
 </details>
 
 ## "Does Warden of the Coast have any displayable LOTD artifacts?"

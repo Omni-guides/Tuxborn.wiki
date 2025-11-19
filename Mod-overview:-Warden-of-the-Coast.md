@@ -43,12 +43,12 @@ None known at this time. There is a merchant on the island that serves as the mo
 
 None known at this time, as custom gear is not within the scope of what this mod wants to do.
 
-Players have sometimes asked the mod author if the armor worn by Tasius or Roland can be acquired. The official answer to this is no, as this was a condition of the permissions to use those assets in Warden of the Coast.
+Warden of the Coast does use several other mods to give gear sets to the follower NPCs. The author has said on Nexus that these gear sets are _not_ acquirable by the player, as part of gaining permission to use those assets in the mod. However, the following are the known gear sets used, as cited in [Warden of the Coast's official credits doc](https://docs.google.com/document/d/1_YfDaNL3cDbPQDAfauErWTZzfaqO291EF2e8k9TtQx4/edit?tab=t.0):
 
-However, if you like either of those gear sets, you can acquire them on Nexus at the following links, for either Rule 11'ing your Tuxborn install or using them in custom load orders of your own:
-
-* [Redguard Noble Armor SE](https://www.nexusmods.com/skyrimspecialedition/mods/59396)
-* [Elite Knight for SE](https://www.nexusmods.com/skyrimspecialedition/mods/7904)
+* [Redguard Noble Armor SE](https://www.nexusmods.com/skyrimspecialedition/mods/59396): Worn by Tasius
+* [Elite Knight for SE](https://www.nexusmods.com/skyrimspecialedition/mods/7904): Worn by Roland
+* [Rogue Armor HD](https://www.nexusmods.com/skyrimspecialedition/mods/14311): Worn by Brynn
+* [Triss Armor Retextured](https://www.nexusmods.com/skyrimspecialedition/mods/14311): Worn by Tia
 
 ## "Does Warden of the Coast have a player home?"
 
@@ -82,7 +82,7 @@ Killing certain types of hostile creatures will drop custom ingredients. Some of
 
 Several known ingredients from the main Skyrim worldspace grow on the island where most of this mod takes place, including Yellow Mountain Flowers. So if you find that particular ingredient useful, you might stock up.
 
-If you choose to pursue romancing any of Warden of the Coast's followers, you will get an opportunity to acquire a custom outfit to go on dates.
+If you choose to pursue romancing any of Warden of the Coast's followers, you will get an opportunity to acquire a custom outfit to go on dates. This outfit comes from the [Ashara Romantic Outfit](https://www.nexusmods.com/skyrim/mods/5577) mod.
 
 The island's inhabitants use seashells as currency. You can get seashells by killing village outcasts, or by running contracts for the villages. Seashells can be spent at merchant chests in the villages, or a similar chest in the hold of your ship. You can buy gift items with them, a "romantic outfit" if you choose to romance any of the mod's followers, or materials to make defensive structures, armor, or weapons.
 

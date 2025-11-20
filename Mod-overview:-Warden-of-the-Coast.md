@@ -10,11 +10,11 @@ Once you've cleared that quest, Warden of the Coast will auto-launch once you re
 
 ## "What level is recommended to begin Warden of the Coast?"
 
-The mod's page it should level with you from level 5 to level 50. So you should be fine starting it at any point past level 25. Past level 50, the mod page recommends adjusting your Difficulty if you want it to continue matching you.
+The mod's page says it should level with you from level 5 to level 50. So you should be fine starting it at any point past level 25. Past level 50, the mod page recommends adjusting your Difficulty if you want it to continue matching you.
 
 ## "What followers are best to bring to Warden of the Coast?"
 
-The mod recommends _no_ followers, actually. And while it allows you to only run three of its own set of followers at a time, Warden does hand you nine different characters to choose from. Bringing in any other current followers of your own may make your group unmanageably large.
+The mod recommends _no_ followers. And while it allows you to only run three of its own set of followers at a time, Warden does hand you nine different characters to choose from. Bringing in any other current followers of your own may make your group unmanageably large.
 
 But that said, as with other mods that prefer you to play them alone, some of our custom followers may port into Warden's main playspace. And certainly, for some players, it may be narratively appropriate for them to come with you. Just be mindful that none of our custom followers have any commentary relevant to the Warden of the Coast plot.
 
@@ -29,7 +29,6 @@ Due to the aforementioned mobs, the Slow Time Shout or the Time Break spell from
 Last but not least, fun fact: if you have Picky's Beacon, you _can_ summon the Dev Aveza to the island. However, you still can't _leave_ with it. There is no fast travel marker back to Skyrim, and since the airship relies on fast travel to work, you won't be able to escape that way, sorry! Summoning the airship to you would get you another guaranteed place to sleep and access to all its crafting stations and storage, so even if you can't use it to escape the island, you may still find it useful to have it around. If you like, work this into your personal narrative for what goes on during the plot. 
 
 If you _do_ summon the Dev Aveza to the island, be mindful you'll have to summon it again to get it back to the main Skyrim worldspace. You should be able to either use the beacon again, or use the ship in a bottle on the hearth in the Safehouse to get it to come back to the museum.
-</details>
 
 ## "Is there safe storage on the island where Warden of the Coast takes place?"
 
@@ -44,13 +43,13 @@ That said, you can also use whatever other means you have at your disposal to ge
 
 ## "Are there any merchants in Warden of the Coast?"
 
-Yes. There's one in one of the villages, who will have a very generous allotment of gold, and he's the only person on the island who actually trades in septims. So you can sell unneeded items to him.
+Yes. There's one in one of the villages, who will have a very generous allotment of gold, and he's the only person on the island who trades in septims. So you can sell unneeded items to him.
 
 If you've already run Dragonborn and you took the Black Market Black Book power, regularly summoning the Dremora Merchant will help you out with getting rid of excess loot as well.
 
 ## "Does Warden of the Coast have any displayable LOTD artifacts?"
 
-None known at this time. There is a merchant on the island that serves as the mod's main play space, and that merchant may have displayable objects in his inventory. But there are none specific to the mod.
+None known at this time. The aforementioned merchant may have displayable objects in his inventory, but there are none specific to the mod.
 
 ## "What kind of weapons and armor are available in Warden of the Coast?"
 
@@ -67,7 +66,7 @@ So you can Rule 11 those into your Tuxborn playthrough if you wish, or use them 
 
 ## "Does Warden of the Coast have a player home?"
 
-No. But the ship you use to reach the mod's main play space is still _mostly_ inhabitable. You can use it as a place to sleep, and it should also have safe storage and crafting stations.
+No. But the ship you use to reach the mod's main play space is still _mostly_ inhabitable, and serves as your headquarters for the plot's duration. In addition to a chest being present for safe storage, you can sleep there, and certain objectives for side quests will need you to return to the ship periodically for plot purposes.
 
 ## "Are there any new followers in Warden of the Coast?"
 
@@ -88,6 +87,13 @@ Each and every one of these characters will have a personal side quest you can r
 We also highly recommend talking with all followers to get their opinions on the conflicts between the villages. You should try to have your active follower party in accord with your decisions on those conflicts if you can, because these decisions can impact your regard status with those followers.
 
 The mod will allow you to romance most of these NPCs. Early in the mod's quest line, you will get a prompt asking you to set your choice for how you want to handle this: to disable romance interactions completely, allow them only for male or female NPCs, or allow them for all.
+
+<details>
+<summary><i>Which followers are not romanceable...?</i></summary>
+<br>
+
+Iriel, for what will be generally obvious plot-related reasons, and Zavok. Which you may or may not find disappointing, depending on your preferences re: Dremora.
+</details>
 
 <details>
 <summary><i>Important note about the fate of whoever you romance...</i></summary>
@@ -173,13 +179,6 @@ They are for making defensive materials, weapons, and armor for the villages on 
 <br>
 
 Zavok should spawn one hour, game time, after you assist the first village during the quest Hero of the People. There is not a specific location on the island where this happens, he'll come through a portal to find you.
-</details>
-
-<details>
-<summary><i>Which followers are not romanceable...?</i></summary>
-<br>
-
-Iriel, for what will be generally obvious plot-related reasons, and Zavok. Which you may or may not find disappointing, depending on your preferences re: Dremora.
 </details>
 
 <details>

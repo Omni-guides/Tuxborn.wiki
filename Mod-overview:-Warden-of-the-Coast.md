@@ -228,6 +228,15 @@ Once you enter, there will be an ambush by a couple of Xivilai up on platforms a
 </details>
 
 <details>
+<summary><i>How do I escape Oblivion after putting back the sigil stone...?</i></summary>
+<br>
+
+In the Jaws of Oblivion quest, once Mehrunes Dagon goes HA HA FOOLISH MORTAL and you have no choice but to put the sigil stone back, you'll find you can't get out of the immediate area you're in because the bridge you used is now up.
+
+Your only course of action is to go up a short ramp and jump off of it. You may wish to err on the side of caution and use the Become Ethereal Shout at this point, though you should safely land in a pool below, regardless. Then you can run back to the gate you used to get into this part of the plot to begin with.
+</details>
+
+<details>
 <summary><i>Will all of the followers in this mod survive the plot...?</i></summary>
 <br>
 

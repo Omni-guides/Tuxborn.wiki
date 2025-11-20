@@ -102,6 +102,12 @@ It is possible for the leader of the initial hired hugs to waylay you inside the
 
 When proceeding to Dawnstar to do the initial part of this plot, you will need to go to Snowdrift Estate, on an island roughly north-west-ish of Dawnstar. There is no known boat to take you to this island; you will have to swim or water-walk to get to it. If you swim, be careful of what route you take, because there are slaughterfish in the water.
 
+You may find that some of the hostiles during your fights in this mod don't render properly, basically pitting you against invisible opponents. This is caused by Community Shaders. We do not yet have a known fix for this, unfortunately. Some workarounds you might try are:
+
+1. Let your followers fight the opponents if possible. Augment your party with any summoned atronachs or undead you can call in, especially higher-tier summons like storm atronachs. Your followers and/or summons won't be affected by this problem, and if they kill the hostiles for you, you don't have to worry about not being able to see them.
+2. The Detect Life spell or Aura Whisper Shout may help you find the opponents during combat.
+3. Once combat is over, if you have the Detect Dead spell, you can use it to locate bodies to loot.
+
 ### Spoiler recommendations
 
 Players running this mod will likely have several large questions arise during the course of its plot. Here are some very short spoiler-y answers to those questions.

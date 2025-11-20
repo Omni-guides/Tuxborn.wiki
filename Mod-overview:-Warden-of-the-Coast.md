@@ -162,6 +162,34 @@ If you're familiar with the nightmares plot in Dawnstar, the torpor he gives you
 </details>
 
 <details>
+<summary><i>I'm stuck on visiting a crime scene in Roland's quest, how can I fix this...?</i></summary>
+<br>
+
+Roland's personal quest seems to bug out a bit if you take a dialogue option with him to investigate a crime scene first, before proceeding to the point of attacking a bandit encampment. The bug is that you cannot progress to the next stage of the quest.
+
+The crime scene you investigate has the corpse of a Starving Naga Bandit, but nothing actually of note is carried on the corpse, and nothing happens when you loot it.
+
+You will need to use this console command to advance the quest: `setstage WCLQ06Roland 90`
+</details>
+
+<details>
+<summary><i>I'm stuck in the middle of getting the sigil stone for the Jaws of Oblivion quest, what do I do...?</i></summary>
+<br>
+
+We have a known issue with this quest, where one of our other patches places a Daedric pillar in a problematic spot. This pillar blocks access to a necessary lever to lift a gate.
+
+The chamber in question is one you enter by flipping a different lever to raise two other gates. It also has a pool of lava in the middle, and two large silos to either side of that. On either side of the chamber, there are passages leading up to spiral stairs, but those stairs don't lead anywhere immediately useful.
+
+Once you enter, there will be an ambush by a couple of Xivilai up on platforms above you. You and your companions will need to fight through that ambush. When that's sorted, then you'll need to fix the problem with the gates. Steps as follows:
+
+1. There should be two more gates leading out of the chamber. Position yourself so you're facing those.
+2. Go to the left side of the gate on the left.
+3. Open your console and click on the pillar immediately to the left of the gate.
+4. Type `disable` in the console to disable the pillar.
+5. You should now see a lever you can use to open the gates and proceed.
+</details>
+
+<details>
 <summary><i>Will all of the followers in this mod survive the plot...?</i></summary>
 <br>
 

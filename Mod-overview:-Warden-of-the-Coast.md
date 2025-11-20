@@ -202,3 +202,9 @@ Uh, no, not so much. One person is guaranteed to die. We're not saying who, beca
 
 Because of the previous spoiler in this list, we recommend you run Warden of the Coast before you finish up the main Skyrim quest. Specifically, before you trap Odahviing in Dragonsreach and head to Skuldafn. Because once you do that, you're committed all the way through running Sovngarde. And if you've run Warden of the Coast before that point, Sovngarde will have a bit of extra content to make it more meaningful.
 </details>
+
+## Credits
+
+Many thanks to the following players on #txbn-general who contributed into to this page:
+
+* Mr. Beifersbééfh, for info about the fix for the blocking Daedric pillar

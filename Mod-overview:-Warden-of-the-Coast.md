@@ -22,7 +22,7 @@ So you may wish to dismiss any active followers of your own before launching the
 
 ## "What should I bring to run Warden of the Coast?"
 
-You will spend most of this mod's plot stranded on a remote island. As the plot plays out, you will wind up fighting a lot of large, hostile mobs. The amount of loot you'll get from this will very quickly overload you. So if you don't have it on already, you might want to activate the Stash Supplies spell via the LOTD Settings MCM.
+You will spend most of this mod's plot stranded on a remote island. As the plot plays out, you will wind up fighting a lot of large, hostile mobs. The amount of loot you'll get from this will very quickly overload you. You do, however, have options to manage your storage. See next section.
 
 Due to the aforementioned mobs, the Slow Time Shout or the Time Break spell from Project AHO may be very helpful.
 

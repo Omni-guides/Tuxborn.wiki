@@ -155,7 +155,7 @@ Sort of. That part is mostly there to introduce you to Iriel, Roland, and Haden.
 <summary><i>What's the deal with Iriel...?</i></summary>
 <br>
 
-Many players may look at how Iriel claims to be connected with you and immediately go, "WTF, my backstory does not allow for this." Hang in there. The mod _will_ start dropping hints about this partway through its main plot, as well as while you run Iriel's and Tasius' side plots, that you should pay attention to. This should hopefully alleviate any concern about conflict with whatever you've set up as your own backstory.
+Many players may look at how Iriel claims to be connected with you and immediately go, "WTF, my backstory does not allow for this." Hang in there. The mod _will_ start dropping hints about this partway through its main plot, as well as while you run Iriel's and Tasius' side plots, that you should pay attention to. Eventually, all will be revealed. This should hopefully alleviate any concern about conflict with whatever you've set up as your own backstory.
 </details>
 
 <details>

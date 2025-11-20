@@ -202,6 +202,10 @@ This should hopefully make you able to talk to the Khajiit and successfully laun
 
 ## Known issues with other mods
 
+### Daedric pillar blocks access to a lever to open a gate in Jaws of Oblivion quest in Warden of the Coast
+
+We have a known issue with a Daedric pillar blocking access to a locked gate while running this quest. More details, and steps for a fix, on the [[Mod overview: Warden of the Coast]] page.
+
 ### The opening quest for The Tools of Kagrenac may not launch even if you've met the requirements
 
 As per the info given by the Nexus page for the Tools of Kagrenac mod, you need to complete the side quest Arniel's Endeavor at the College of Winterhold. (And by extension, this means you also need to play the entire College of Winterhold plotline, because you can't finish Arniel's Endeavor until you do.)

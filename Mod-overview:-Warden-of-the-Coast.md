@@ -128,6 +128,10 @@ You may find that some of the hostiles during your fights in this mod don't rend
 2. The Detect Life spell or Aura Whisper Shout may help you find the opponents during combat.
 3. Once combat is over, if you have the Detect Dead spell, you can use it to locate bodies to loot.
 
+Last but not least, the mod author provides an [official doc covering quest IDs and their various stages](https://docs.google.com/document/d/1s_xAojaoQwYxb826S0X0MFiIfElybZyekHR2AWo6evA/edit?pli=1&tab=t.0#heading=h.d8lltp9m3ij2). If you run into issues with any of the quests in this mod, and you can't find a way to resolve it by waiting or taking any other action, refer to that doc for tips on how to find the correct quest ID and stage number to give to a `setstage` command.
+
+We cover specific examples of this below, where known.
+
 ### Spoiler recommendations
 
 Players running this mod will likely have several large questions arise during the course of its plot. Here are some very short spoiler-y answers to those questions.

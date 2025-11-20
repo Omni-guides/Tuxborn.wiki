@@ -203,6 +203,15 @@ You will need to use this console command to advance the quest: `setstage WCLQ06
 </details>
 
 <details>
+<summary><i>I can't get an objective to find the slaver camp in Roland's quest, how can I fix this...?</i></summary>
+<br>
+
+When you take Roland back to see Sir Aldus in his plot, you will find Aldus killed by slavers who proceed to attack you. You and your party will need to fight them, and there will be one survivor you can question. You get an option as to whether or not to spare the survivor's life. If you promise to let him live, Roland himself is supposed to kill him. It is apparently possible however to stop the fight (perhaps by sheathing your own weapon, which would make your followers all do so as well). This will block you from proceeding, since you can't get the necessary next dialogue option off of Roland.
+
+If this happens, you can just kill the survivor yourself. He is non-hostile at this point, so you may need to kill him via the console if you'd like to avoid it counting as a murder.
+</details>
+
+<details>
 <summary><i>I'm stuck in the middle of getting the sigil stone for the Jaws of Oblivion quest, what do I do...?</i></summary>
 <br>
 
@@ -223,7 +232,7 @@ Once you enter, there will be an ambush by a couple of Xivilai up on platforms a
 <summary><i>Will all of the followers in this mod survive the plot...?</i></summary>
 <br>
 
-Uh, no, not so much. One person is guaranteed to die. We're not saying who, because major spoiler. Who else also dies will depend very much upon your plot choices, including whether you choose to romance anyone. So do not rush through those decisions.
+Not so much. One person is guaranteed to die. We're not saying who, because major spoiler. Who else also dies will depend very much upon your plot choices, including whether you choose to romance anyone. So do not rush through those decisions.
 </details>
 
 <details>

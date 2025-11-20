@@ -87,9 +87,16 @@ Each and every one of these characters will have a personal side quest you can r
 
 We also highly recommend talking with all followers to get their opinions on the conflicts between the villages. You should try to have your active follower party in accord with your decisions on those conflicts if you can, because these decisions can impact your regard status with those followers.
 
-The mod will allow you to romance most of these NPCs. Early in the mod's quest line, you will get a prompt asking you to set your choice for how you want to handle this: to disable romance interactions completely, allow them only for male or female NPCs, or allow them for all. 
+The mod will allow you to romance most of these NPCs. Early in the mod's quest line, you will get a prompt asking you to set your choice for how you want to handle this: to disable romance interactions completely, allow them only for male or female NPCs, or allow them for all.
 
-You will not be able to take _all_ of the followers in this mod with you back to Skyrim. But those that do come with you should shift from Warden of the Coast's custom system to Skyrim's own vanilla follower code. At that point, you should be able to manage them via UMF.
+<details>
+<summary><i>Important note about the fate of whoever you romance...</i></summary>
+<br>
+
+Whoever you choose to romance _will_ survive the plot, regardless of whatever other choices you make to reach the ending. You will also be able to marry them via Skyrim's usual means, i.e., wearing an Amulet of Mara.
+</details>
+ 
+You will not be able to take _all_ of the followers in this mod with you back to Skyrim (see below in the spoilers section for more on this). But those that do come with you should shift from Warden of the Coast's custom system to Skyrim's own vanilla follower code. At that point, you should be able to manage them via UMF.
 
 ## "What other custom items are in Warden of the Coast?"
 
@@ -212,7 +219,7 @@ Once you enter, there will be an ambush by a couple of Xivilai up on platforms a
 <summary><i>Will all of the followers in this mod survive the plot...?</i></summary>
 <br>
 
-Uh, no, not so much. One person is guaranteed to die. We're not saying who, because major spoiler. Who else also dies will depend very much upon your plot choices. So do not rush through those decisions.
+Uh, no, not so much. One person is guaranteed to die. We're not saying who, because major spoiler. Who else also dies will depend very much upon your plot choices, including whether you choose to romance anyone. So do not rush through those decisions.
 </details>
 
 <details>
@@ -226,4 +233,4 @@ Because of the previous spoiler in this list, we recommend you run Warden of the
 
 Many thanks to the following players on #txbn-general who contributed into to this page:
 
-* Mr. Beifersbééfh, for info about the fix for the blocking Daedric pillar
+* Mr. Beifersbééfh, for a great deal of info on various parts of playing this mod

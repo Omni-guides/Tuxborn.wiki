@@ -26,14 +26,27 @@ You will spend most of this mod's plot stranded on a remote island. As the plot 
 
 Due to the aforementioned mobs, the Slow Time Shout or the Time Break spell from Project AHO may be very helpful.
 
-If you've already run Dragonborn and you took the Black Market Black Book power, regularly summoning the Dremora Merchant will help you out with getting rid of excess loot.
-
-You might also consider temporarily lifting the "relics only" restriction on the Relic Container you can summon via the Summon Relic Container spell, if you have it. This will let you have an easily summonable chest to stash stuff. Likewise, if you've been fortunate enough to find the Phantasmal Chest as part of your playthrough, you can take advantage of that in this scenario.
-
 Last but not least, fun fact: if you have Picky's Beacon, you _can_ summon the Dev Aveza to the island. However, you still can't _leave_ with it. There is no fast travel marker back to Skyrim, and since the airship relies on fast travel to work, you won't be able to escape that way, sorry! Summoning the airship to you would get you another guaranteed place to sleep and access to all its crafting stations and storage, so even if you can't use it to escape the island, you may still find it useful to have it around. If you like, work this into your personal narrative for what goes on during the plot. 
 
 If you _do_ summon the Dev Aveza to the island, be mindful you'll have to summon it again to get it back to the main Skyrim worldspace. You should be able to either use the beacon again, or use the ship in a bottle on the hearth in the Safehouse to get it to come back to the museum.
 </details>
+
+## "Is there safe storage on the island where Warden of the Coast takes place?"
+
+Yes. There's a storage in your cabin on your ship, and all followers in your party will have access to that storage. So if you need to, you can unload excess loot onto them every so often. It'll get sent into that storage.
+
+That said, you can also use whatever other means you have at your disposal to get at storage, of course. These include any or all of the following:
+
+1. The Stash Supplies spell if you're using it
+2. The relic container you can summon via the Summon Relic Container spell, if you want to separately store any relics you have for the museum
+3. The Phantasmal Chest, if you've been lucky enough to find it during your playthrough
+4. The Deep Storage spell, if you have that one and your Alteration is high enough to cast it
+
+## "Are there any merchants in Warden of the Coast?"
+
+Yes. There's one in one of the villages, who will have a very generous allotment of gold, and he's the only person on the island who actually trades in septims. So you can sell unneeded items to him.
+
+If you've already run Dragonborn and you took the Black Market Black Book power, regularly summoning the Dremora Merchant will help you out with getting rid of excess loot as well.
 
 ## "Does Warden of the Coast have any displayable LOTD artifacts?"
 

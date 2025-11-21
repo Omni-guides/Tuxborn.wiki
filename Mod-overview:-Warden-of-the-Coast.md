@@ -174,6 +174,13 @@ So you're going to have to make a judgment call on how to handle this as best fi
 </details>
 
 <details>
+<summary><i>Should I run the contract quests for the villages...?</i></summary>
+<br>
+
+Yes. Do at least one for all four villages, more if you have the time and inclination. Running those will get you a quick infusion of seashells, _and_ will build up regard for you in all four villages. This will help considerably when the time comes for you to recruit fighters in the final phase of the plot.
+</details>
+
+<details>
 <summary><i>What are the custom workbench and materials chest in the hold of the ship for...?</i></summary>
 <br>
 
@@ -242,6 +249,13 @@ Once you enter, there will be an ambush by a couple of Xivilai up on platforms a
 In the Jaws of Oblivion quest, once Mehrunes Dagon goes HA HA FOOLISH MORTAL and you have no choice but to put the sigil stone back, you'll find you can't get out of the immediate area you're in because the bridge you used is now up.
 
 Your only course of action is to go up a short ramp and jump off of it. You may wish to err on the side of caution and use the Become Ethereal Shout at this point, though you should safely land in a pool below, regardless. Then you can run back to the gate you used to get into this part of the plot to begin with.
+</details>
+
+<details>
+<summary><i>Why can't I recruit from all four villages to build up an army...?</i></summary>
+<br>
+
+This is very much dependent upon how you chose the assist villages earlier. In particular, if you burn down the walls around Eliona, that village will be a lot less inclined to be helpful to you. Even if you did it while sneaking.
 </details>
 
 <details>

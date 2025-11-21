@@ -97,7 +97,7 @@ And as with Finder's Keepers, verify the quest description in your journal to se
 <br>
 <p>When you hit 150 displays in your museum, this should activate a new dialogue option with Auryen. The dialogue option you'll want to look for is "Anything new happening?"</p>
 
-Auryen will then pitch his idea for starting a guild with you. You'll get an objective to build a guildhouse, which you should do first. Once you finish that and show it to Auryen, he will then describe a proposed charter, and give you a list of contacts to find to recruit to the guild. You'll get additional objectives to go find those contacts.
+Auryen will then pitch his idea for starting a guild with you. You'll get an objective to build a guildhouse, which you should do first. Once you finish that and show it to Auryen, he will then describe a proposed charter, and give you a list of contacts to find to recruit to the guild. Note: this list will not be given directly to you, Auryen will place it on the table in the main room of the guildhouse, where you're having that conversation with him. Read the list off the table, and that will give you additional objectives to go find those contacts.
 </details>
 
 ## "How do I launch Tools of the Trade?"

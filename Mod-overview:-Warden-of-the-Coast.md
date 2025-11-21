@@ -186,6 +186,8 @@ Yes. Do at least one for all four villages, more if you have the time and inclin
 
 They are for making defensive materials, weapons, and armor for the villages on the island to better protect themselves from the Daedra. Making these items will require the custom ingredients dropped by killing random monsters on the island. You can also get those same ingredients by buying them out of the chest by the workbench in the ship's hold, or from similar chests located in the villages. You will need to spend seashells on those items.
 
+Note that you will not actually need to do this until you reach the appropriate point in the plot to do so, where you need to rally all the villages against the Reaping. What defensive materials, armor, and weapons you create won't show up for the villages and villagers until you hit that point of the plot.
+
 You will use the same workbench to repair your ship, once you finally reach the appropriate place in the plot to do so.
 </details>
 

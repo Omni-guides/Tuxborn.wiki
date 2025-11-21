@@ -28,6 +28,8 @@ You will spend most of this mod's plot stranded on a remote island. As the plot 
 
 Due to the aforementioned mobs, the Slow Time Shout or the Time Break spell from Project AHO may be very helpful.
 
+The Detect Life spell or the Aura Whisper Shout would be good, for reasons covered in the recommendations section below. Also the Detect Dead spell.
+
 At the very end of the mod, the Whirlwind Sprint Shout will also be helpful. Make sure to have at least two words of it, and all three if possible.
 
 Last but not least, fun fact: if you have Picky's Beacon, you _can_ summon the Dev Aveza to the island. However, you still can't _leave_ with it. There is no fast travel marker back to Skyrim, and since the airship relies on fast travel to work, you won't be able to escape that way, sorry! Summoning the airship to you would get you another guaranteed place to sleep and access to all its crafting stations and storage, so even if you can't use it to escape the island, you may still find it useful to have it around. If you like, work this into your personal narrative for what goes on during the plot. 

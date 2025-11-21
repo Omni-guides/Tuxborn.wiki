@@ -110,7 +110,7 @@ You will not be able to take _all_ of the followers in this mod with you back to
 
 ## "What other custom items are in Warden of the Coast?"
 
-Killing certain types of hostile creatures will drop custom ingredients. Some of these are useful to make defensive materials and weapons you'll need as part of a side quest.
+Killing certain types of hostile creatures will drop custom ingredients. Some of these are useful to make defensive materials and weapons you'll need as part of the latter stages of the mod's main quest.
 
 Several known ingredients from the main Skyrim worldspace grow on the island where most of this mod takes place, including Yellow Mountain Flowers. So if you find that particular ingredient useful, you might stock up.
 

@@ -256,6 +256,8 @@ Your only course of action is to go up a short ramp and jump off of it. You may 
 <br>
 
 This is very much dependent upon how you chose the assist villages earlier. In particular, if you burn down the walls around Eliona, that village will be a lot less inclined to be helpful to you. Even if you did it while sneaking.
+
+You may be able to counterbalance this by doing multiple contract quests for the villages (see above question on that), _especially_ the villages you have to harm as a result of the earlier objective in the plot.
 </details>
 
 <details>

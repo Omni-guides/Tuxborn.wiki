@@ -57,6 +57,8 @@ If you've already run Dragonborn and you took the Black Market Black Book power,
 
 None known at this time. The aforementioned merchant may have displayable objects in his inventory, but there are none specific to the mod.
 
+Also, you may find that Dremora you kill as part of this mod's plot will frequently have Fate Cards as loot. Sometimes one, maybe even two! So this mod may well be an excellent source of cards for you to build up your stock, and maybe even get a full deck or two.
+
 ## "What kind of weapons and armor are available in Warden of the Coast?"
 
 None known at this time, as custom gear is not within the scope of what this mod wants to do.

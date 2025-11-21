@@ -176,6 +176,8 @@ So you're going to have to make a judgment call on how to handle this as best fi
 <br>
 
 They are for making defensive materials, weapons, and armor for the villages on the island to better protect themselves from the Daedra. Making these items will require the custom ingredients dropped by killing random monsters on the island. You can also get those same ingredients by buying them out of the chest by the workbench in the ship's hold, or from similar chests located in the villages. You will need to spend seashells on those items.
+
+You will use the same workbench to repair your ship, once you finally reach the appropriate place in the plot to do so.
 </details>
 
 <details>

@@ -26,6 +26,8 @@ You will spend most of this mod's plot stranded on a remote island. As the plot 
 
 Due to the aforementioned mobs, the Slow Time Shout or the Time Break spell from Project AHO may be very helpful.
 
+At the very end of the mod, the Whirlwind Sprint Shout will also be helpful. Make sure to have at least two words of it, and all three if possible.
+
 Last but not least, fun fact: if you have Picky's Beacon, you _can_ summon the Dev Aveza to the island. However, you still can't _leave_ with it. There is no fast travel marker back to Skyrim, and since the airship relies on fast travel to work, you won't be able to escape that way, sorry! Summoning the airship to you would get you another guaranteed place to sleep and access to all its crafting stations and storage, so even if you can't use it to escape the island, you may still find it useful to have it around. If you like, work this into your personal narrative for what goes on during the plot. 
 
 If you _do_ summon the Dev Aveza to the island, be mindful you'll have to summon it again to get it back to the main Skyrim worldspace. You should be able to either use the beacon again, or use the ship in a bottle on the hearth in the Safehouse to get it to come back to the museum.
@@ -250,6 +252,27 @@ Not so much. One person is guaranteed to die. We're not saying who, because majo
 Because of the previous spoiler in this list, we recommend you run Warden of the Coast before you finish up the main Skyrim quest. Specifically, before you trap Odahviing in Dragonsreach and head to Skuldafn. Because once you do that, you're committed all the way through running Sovngarde. And if you've run Warden of the Coast before that point, Sovngarde will have a bit of extra content to make it more meaningful.
 </details>
 
+<details>
+<summary><i>I'm stuck at the "Make it count" objective at the very end of the mod...!</i></summary>
+<br>
+
+In the big finale, right after Iriel Shouts you through the Oblivion gate back to the island, you'll find yourself in the Warden's lair in the depths of Mount Andor. You'll get an objective to "Make it count". And you'll also see that the volcano is starting to erupt. Which is a _problem_, given that you now need to get out of there.
+
+Your objective is to now get out of the place as fast as possible. This is where the above recommendation to have the Whirlwind Sprint Shout comes in.
+
+When working through this, if at any point you screw up and fall into the lava, you _will_ die and it'll instantly throw you back to your last save even if you have Shades of Mortality active. So you may need to invoke emergency saves at key points as you progress through this escape, just so you don't have to keep doing the same bits over and over again.
+
+Facing away from the Warden's chair, look immediately down to your right. You should see a stretch of pathway leading up to where you are, still intact. Use Whirlwind Sprint to move yourself down there. This will get you past a couple of dremora who want to fight with you, and at this point, you need to fight as few dremora as possible.
+
+The next immediate stretch of the path will be tricky, as it'll start crumbling, and if you don't time it right, you'll fall into the lava. But if you judge the angles correctly, you can jump up onto the next safe stretch of path.
+
+This bit of path will get you a couple more dremora you'll have no choice but to fight. And once you're past those, there will be two more out on little rock islands in the lava. Use ranged attacks to take them out. DO NOT JUMP ONTO WHERE THEY WERE STANDING, you'll die from lava if you do.
+
+Instead, focus a few more ranged attacks on a couple more dremora in the final spot you need to get to. Take them out. Then one more Whirlwind Sprint should get you over to where they were standing. Judging the angle here is critical, you need to aim yourself so you'll land correctly on solid ground and _not_ in the lava. Once you make it there, you're good, you can hurry to the water and swim your way out to the exit. Whichever surviving companions you had will spawn there with you once you're out.
+
+At that point you should see that the island is basically on fire. Run like mad for the village of Wes. Your repaired ship will now be there rather than its previous location. Get onto the ship and you're home free.
+</details>
+ 
 ## Credits
 
 Many thanks to the following players on #txbn-general who contributed into to this page:

@@ -258,7 +258,7 @@ Because of the previous spoiler in this list, we recommend you run Warden of the
 
 In the big finale, right after Iriel Shouts you through the Oblivion gate back to the island, you'll find yourself in the Warden's lair in the depths of Mount Andor. You'll get an objective to "Make it count". And you'll also see that the volcano is starting to erupt. Which is a _problem_, given that you now need to get out of there.
 
-Your objective is to now get out of the place as fast as possible. This is where the above recommendation to have the Whirlwind Sprint Shout comes in.
+Your objective is to now get out of the place as fast as possible. This is where the above recommendation to have the Whirlwind Sprint Shout comes in. A couple other things you may find helpful here, if you have them, are the Shadow Step spell available via the Abyss Darennii mod, or the Time Break spell from Project AHO.
 
 When working through this, if at any point you screw up and fall into the lava, you _will_ die and it'll instantly throw you back to your last save even if you have Shades of Mortality active. So you may need to invoke emergency saves at key points as you progress through this escape, just so you don't have to keep doing the same bits over and over again.
 

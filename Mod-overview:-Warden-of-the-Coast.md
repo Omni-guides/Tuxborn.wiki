@@ -280,7 +280,7 @@ Because of the previous spoiler in this list, we recommend you run Warden of the
 <summary><i>I'm stuck at the "Make it count" objective at the very end of the mod...!</i></summary>
 <br>
 
-In the big finale, right after Iriel Shouts you through the Oblivion gate back to the island, you'll find yourself in the Warden's lair in the depths of Mount Andor. You'll get an objective to "Make it count". And you'll also see that the volcano is starting to erupt. Which is a _problem_, given that you now need to get out of there.
+In the big finale, right after Iriel Shouts you through the Oblivion gate back to the island, you'll find yourself in the Warden's lair in the depths of Mount Andor. You'll get an objective to "Make it count". And you'll also see that the volcano is starting to erupt.
 
 Your objective is to now get out of the place as fast as possible. This is where the above recommendation to have the Whirlwind Sprint Shout comes in. A couple other things you may find helpful here, if you have them, are the Shadow Step spell available via the Abyss Darenii mod, or the Time Break spell from Project AHO.
 

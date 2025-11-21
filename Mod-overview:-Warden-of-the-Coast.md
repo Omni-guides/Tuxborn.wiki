@@ -36,7 +36,7 @@ If you _do_ summon the Dev Aveza to the island, be mindful you'll have to summon
 
 ## "Is there safe storage on the island where Warden of the Coast takes place?"
 
-Yes. There's a storage in your cabin on your ship, and all followers in your party will have access to that storage. So if you need to, you can unload excess loot onto them every so often. It'll get sent into that storage.
+Yes. There's a chest in your cabin on your ship, and all followers in your party will have access to that storage. So if you need to, you can unload excess loot onto them every so often. It'll get sent into that storage.
 
 That said, you can also use whatever other means you have at your disposal to get at storage, of course. These include any or all of the following:
 

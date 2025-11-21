@@ -262,7 +262,7 @@ Because of the previous spoiler in this list, we recommend you run Warden of the
 
 In the big finale, right after Iriel Shouts you through the Oblivion gate back to the island, you'll find yourself in the Warden's lair in the depths of Mount Andor. You'll get an objective to "Make it count". And you'll also see that the volcano is starting to erupt. Which is a _problem_, given that you now need to get out of there.
 
-Your objective is to now get out of the place as fast as possible. This is where the above recommendation to have the Whirlwind Sprint Shout comes in. A couple other things you may find helpful here, if you have them, are the Shadow Step spell available via the Abyss Darennii mod, or the Time Break spell from Project AHO.
+Your objective is to now get out of the place as fast as possible. This is where the above recommendation to have the Whirlwind Sprint Shout comes in. A couple other things you may find helpful here, if you have them, are the Shadow Step spell available via the Abyss Darenii mod, or the Time Break spell from Project AHO.
 
 When working through this, if at any point you screw up and fall into the lava, you _will_ die and it'll instantly throw you back to your last save even if you have Shades of Mortality active. So you may need to invoke emergency saves at key points as you progress through this escape, just so you don't have to keep doing the same bits over and over again.
 
@@ -272,16 +272,16 @@ The next immediate stretch of the path will be tricky, as it'll start crumbling,
 
 This bit of path will get you a couple more dremora you'll have no choice but to fight. And once you're past those, there will be two more out on little rock islands in the lava. Use ranged attacks to take them out. DO NOT JUMP ONTO WHERE THEY WERE STANDING, you'll die from lava if you do.
 
-Instead, focus a few more ranged attacks on a couple more dremora in the final spot you need to get to. Take them out. Then one more Whirlwind Sprint should get you over to where they were standing. Judging the angle here is critical, you need to aim yourself so you'll land correctly on solid ground and _not_ in the lava. Once you make it there, you're good, you can hurry to the water and swim your way out to the exit. Whichever surviving companions you had will spawn there with you once you're out.
+Instead, focus a few more ranged attacks on a couple more dremora in the final spot you need to get to. Take them out. Then one more Whirlwind Sprint should get you over to where they were standing. Judging the angle here is critical, you need to aim yourself so you'll land correctly on solid ground and _not_ in the lava. Once you make it there, you're good, you can hurry to the water and swim to the exit. Whichever surviving companions you had will spawn there with you once you're out.
 
-At that point you should see that the island is basically on fire. Run like mad for the village of Wes. Your repaired ship will now be there rather than its previous location. Get onto the ship and you're home free.
+At that point you should see that the island is on fire. Run like mad for the village of Wes. Your repaired ship will now be there rather than its previous location. Get onto the ship and you're home free.
 </details>
 
 <details>
 <summary><i>Where can I find the surviving followers once I'm done with the mod...?</i></summary>
 <br>
 
-They should be at Shadowdrift Estate, the same place you visited at the very beginning of the story. And at this point, you should be able to recruit them as active followers again if you want, via Skyrim's usual follower system.
+They should be at Snowdrift Estate, the same place you visited at the very beginning of the story. And at this point, you should be able to recruit them as active followers again if you want, via Skyrim's usual follower system.
 </details>
  
 ## Credits

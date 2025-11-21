@@ -18,7 +18,9 @@ The mod recommends _no_ followers. And while it allows you to only run three of 
 
 But that said, as with other mods that prefer you to play them alone, some of our custom followers may port into Warden's main playspace. And certainly, for some players, it may be narratively appropriate for them to come with you. Just be mindful that none of our custom followers have any commentary relevant to the Warden of the Coast plot.
 
-So you may wish to dismiss any active followers of your own before launching the main part of this plot. Or, if their code allows for them to do so, ask them to relax in one of your player homes.
+And indeed, it may strike you as narratively weird to have any outside followers along with you, especially any followers that _should_ have something to say about events in the mod. (Example: Xelzaz, who is documentedly very hostile to all of the Daedric Princes, should in theory have a _lot_ to say about what goes on in Warden of the Coast.
+
+So in general, we recommend abiding by the mod's expectations. You may wish to dismiss any active followers of your own before launching the main part of this plot. Or, if their code allows for them to do so, ask them to relax in one of your player homes.
 
 ## "What should I bring to run Warden of the Coast?"
 

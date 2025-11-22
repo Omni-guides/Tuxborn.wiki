@@ -9,7 +9,7 @@ Here's the breakdown on which followers can respond to content in the original S
 <details>
 <summary><i>Guide to followers that comment on vanilla Skyrim content...</i></summary>
 
-| Content | Followers that can comment on it | Type of commentary |
+| Content | Followers that can comment | Type of commentary |
 | --- | --- | --- |
 | The Bards College | Auri | Auri, like Lucien, is confused as to why the Bards College wants you to go find an artifact for them rather than, say, perform a song |
 | | Gore | Gore is not a fan of bards, and will not hesitate to say so if he sets foot in the Bards College with you. |

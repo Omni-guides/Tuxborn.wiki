@@ -223,3 +223,4 @@ Many thanks to the following players from the #txbn-general who contributed to t
 * Kok0, whose detailed checklist spreadsheet for Tuxborn provided several items for the tables on this page
 * Arlemy, who provided some details about how Auri and Inigo interact; pointed out that Xelzaz has lines when he sings to himself; and pointed out Remiel's antagonism to Calcelmo
 * Zander, for contributing info on how Auri reacts to main quest content
+* Cypher, for confirming that Remiel has lines about Beyond Reach

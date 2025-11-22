@@ -1,6 +1,6 @@
 Tuxborn players periodically ask which followers would be best for good or evil playthroughs. 
 
-For a lot of NPCs in Skyrim, it will be fairly self-evident about whether they can be considered "good" or "evil". But in some cases it could be open to interpretation, especially for custom followers. So this page attempts to recommendations on that front.
+For a lot of NPCs in Skyrim, it will be fairly self-evident about whether they can be considered "good" or "evil". But in some cases it could be open to interpretation, especially for custom followers. So this page attempts some recommendations on that front.
 
 ## Some ways to approach this
 

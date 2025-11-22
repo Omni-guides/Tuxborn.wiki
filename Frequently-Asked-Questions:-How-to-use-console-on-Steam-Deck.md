@@ -39,6 +39,12 @@ Note: while Steam Link will give you a full screen for the stream, the Tuxborn w
 
 This procedure is confirmed to work on both PCs and Macs.
 
+### Use Remote Play settings in Steam on your computer
+
+The Steam Link app is a standalone thing, but similar functionality also exists in the Remote Play settings in Steam on your computer. The functionality here will be _very_ similar. You may wish to try both of them, just to see if you get different performance via the two methods.
+
+If you use the Remote Play settings route, be sure to initiate the streaming on your computer, not on your Deck. Otherwise, your Deck will connect to your computer's desktop!
+
 ## If you are an iPhone user
 
 ### Use the BTKBD app

@@ -51,9 +51,10 @@ These followers are known to have commentary related to Dawnguard, Dragonborn, a
 
 | Content | Followers that can comment on it | Type of commentary |
 | --- | --- | --- |
-| Dawnguard | Lydia | Lydia is _very_ much in favor of fighting vampires with the Dawnguard. She also is not very pleased about Serana at first, but is not actively hostile to her, and warms up to her after you escape the Soul Cairn. And she has one initial direct conversation with Serana, so be sure and take the time to let that conversation play out so you can hear it. |
+| Dawnguard | Auri | Auri has some running commentary on the Dawnguard plotline, though not as much as other more talkative followers. |
+| | Lydia | Lydia is _very_ much in favor of fighting vampires with the Dawnguard. She also is not very pleased about Serana at first, but is not actively hostile to her, and warms up to her after you escape the Soul Cairn. And she has one initial direct conversation with Serana, so be sure and take the time to let that conversation play out so you can hear it. |
 | | Remiel | Remiel reacts when you release Serana from her obelisk, and continues to make commentary as you proceed through the plotline. |
-| | Xelzaz | Xelzaz is known to be hostile to your joining the Volkihar vampires, if you play Dawnguard on the vampires' side. |
+| | Xelzaz | Xelzaz will insist on taking Serana straight to Fort Dawnguard. He is also known to be hostile to your joining the Volkihar vampires, if you play Dawnguard on the vampires' side, but he will _not_ be hostile to you if Serana turns you into a vampire lord to enter the Soul Cairn. |
 | Dragonborn | Gore | Gore will react to your initially being attacked by Miraak's cultists, and will want to know if you and he are going to Solstheim once this happens. |
 |            | Lucien | In general Lucien does not have much general Dragonborn/Solstheim commentary. He does have a couple of general remarks that appear to be in response to Solstheim content, but nothing specific to the Dragonborn quest. Most of Lucien's Solstheim-related commentary is centered around his personal quest, which will eventually take you to a location on that island. |
 | | Remiel | Remiel has considerable commentary during the entirety of the Dragonborn plot. |

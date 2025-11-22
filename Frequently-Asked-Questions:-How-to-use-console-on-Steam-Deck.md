@@ -106,3 +106,4 @@ Many thanks to the following players on #txbn-general for info for this page:
 
 * Danshov | Kida for the info on the BTKBD app
 * SLURMP for the info on the Bluetooth Keyboard & Mouse app
+* kierkegoth for confirming that streaming the Deck to computer works

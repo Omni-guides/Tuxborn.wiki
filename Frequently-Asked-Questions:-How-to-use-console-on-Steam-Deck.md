@@ -12,6 +12,33 @@ If your only physical keyboard is one with a USB-C connector, you should be able
 
 If you have a dock for your Steam Deck, and that dock has more than one USB-C port, then that would also work. This would let you use the console via physical keyboard while the Deck stays plugged in.
 
+## Stream your Deck to your computer
+
+There are a couple of different ways you can connect your computer to your Deck, so that you can use the computer's own keyboard to access the game's console.
+
+### Use the Steam Link app
+
+The [Steam Link app](https://store.steampowered.com/remoteplay) is available for a number of platforms. So you can use that to briefly connect to a Tuxborn game in progress on your Deck, if you need to get into the console. Instructions as follows:
+
+1. Download and install the correct version of Steam Link for your computer
+2. Make sure your computer and your Steam Deck are both on the same network, and that you are logged into Steam on both
+3. Close Steam, then launch Steam Link
+4. Steam Link should see your Deck as a thing it can connect to
+5. Initiate a pairing
+6. You should be given a 4-digit code to enter on your Deck; do that
+
+Now you should have a valid pairing to use between your computer and your Deck, and you should only need to enter a code for this once. If you run into a point in your game where you suddenly have to use the console, do this:
+
+1. Launch Steam Link on your computer
+2. Your Deck is already paired, so tell Steam Link to connect to it
+3. It should take a moment or two, but then Tuxborn should show up on your computer, with your game in progress
+4. You should now be able to use your computer's keyboard to open up the console and do whatever you require
+5. Stop the stream to return to playing on your Deck
+
+Note: while Steam Link will give you a full screen for the stream, the Tuxborn window will not fill your entire screen. You'll get a 1280x800 window by default, because that's the Steam Deck's own screen size. But you don't need to care about this, if all you want to do is open the console and fix something.
+
+This procedure is confirmed to work on both PCs and Macs.
+
 ## If you are an iPhone user
 
 ### Use the BTKBD app

@@ -51,7 +51,7 @@ These followers are known to have commentary related to Dawnguard, Dragonborn, a
 
 | Content | Followers that can comment | Type of commentary |
 | --- | --- | --- |
-| Dawnguard | Auri | Auri has some running commentary on the Dawnguard plotline, though not as much as other more talkative followers. |
+| Dawnguard | Auri | Auri has some running commentary on the Dawnguard plotline, though not as much as other more talkative followers. She does, however, take very kindly to Serana, in no small part because of their mutual interest in eating their enemies. :D |
 | | Lydia | Lydia is _very_ much in favor of fighting vampires with the Dawnguard. She also is not very pleased about Serana at first, but is not actively hostile to her, and warms up to her after you escape the Soul Cairn. And she has one initial direct conversation with Serana, so be sure and take the time to let that conversation play out so you can hear it. |
 | | Remiel | Remiel reacts when you release Serana from her obelisk, and continues to make commentary as you proceed through the plotline. |
 | | Xelzaz | Xelzaz will insist on taking Serana straight to Fort Dawnguard. He is also known to be hostile to your joining the Volkihar vampires, if you play Dawnguard on the vampires' side, but he will _not_ be hostile to you if Serana turns you into a vampire lord to enter the Soul Cairn. |

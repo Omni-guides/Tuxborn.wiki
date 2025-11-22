@@ -184,7 +184,7 @@ You can get close to the same idea by activating the Stash Supplies spell on the
 
 ## "I've just come back from getting Auryen's initial three requested items, but I can't find a way to talk to him. How do I fix this?"
 
-What you need to do depends on how far back behind the rope Auryen is. If he's just standing right behind the rope, you may be able to jump around a bit and find the activator to talk to him that way.
+What you need to do depends on how far back Auryen is behind the rope that bars entrance to the museum. If he's just standing right behind the rope, you may be able to jump around a bit and find the activator to talk to him that way.
 
 If he's too far back behind the rope, however, this won't work. And since you won't be able to go past the rope yourself, your only course of action is to use a little console magic to move Auryen to you. (Note: if you're a Steam Deck player, the console will crash on you if you use the on-screen Deck keyboard, so use any of the workarounds described on [[Frequently Asked Questions: How to use console on Steam Deck]] to get into your console.)
 

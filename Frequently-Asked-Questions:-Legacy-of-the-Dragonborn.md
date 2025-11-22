@@ -182,6 +182,19 @@ The reason for this, as per the LOTD dev team, is that it can cause major perfor
 
 You can get close to the same idea by activating the Stash Supplies spell on the LOTD MCM. This will allow you to pull whatever crafting mats you might need out of storage, if you're not at the Safehouse or on board the Dev Aveza, and want to craft something.
 
+## "I've just come back from getting Auryen's initial three requested items, but I can't find a way to talk to him. How do I fix this?"
+
+What you need to do depends on how far back behind the rope Auryen is. If he's just standing right behind the rope, you may be able to jump around a bit and find the activator to talk to him that way.
+
+If he's too far back behind the rope, however, this won't work. And since you won't be able to go past the rope yourself, your only course of action is to use a little console magic to move Auryen to you. (Note: if you're a Steam Deck player, the console will crash on you if you use the on-screen Deck keyboard, so use any of the workarounds described on [[Frequently Asked Questions: How to use console on Steam Deck]] to get into your console.)
+
+You will need to use two commands, as follows:
+
+1. `prid 12124CFE`: This uses Auryen's refID to make him the active thing being processed by the console
+2. `moveto player`: This should move Auryen to you, so that you can proceed to turn in your items
+
+The refID 12124CFE is known to be valid for Auryen in Tuxborn build 1.1.3. It will probably change again once Tuxborn 1.2 is released, at which time we'll note that appropriately here.
+ 
 ## Credits
 
 Many thanks to the following players on #txbn-general for contributions to this page:

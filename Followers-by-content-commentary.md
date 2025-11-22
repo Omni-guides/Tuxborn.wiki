@@ -49,7 +49,7 @@ These followers are known to have commentary related to Dawnguard, Dragonborn, a
 <details>
 <summary><i>Guide to followers that comment on Skyrim DLCs...</i></summary>
 
-| Content | Followers that can comment on it | Type of commentary |
+| Content | Followers that can comment | Type of commentary |
 | --- | --- | --- |
 | Dawnguard | Auri | Auri has some running commentary on the Dawnguard plotline, though not as much as other more talkative followers. |
 | | Lydia | Lydia is _very_ much in favor of fighting vampires with the Dawnguard. She also is not very pleased about Serana at first, but is not actively hostile to her, and warms up to her after you escape the Soul Cairn. And she has one initial direct conversation with Serana, so be sure and take the time to let that conversation play out so you can hear it. |
@@ -69,7 +69,7 @@ These followers have known commentary to content specific to the Anniversary Edi
 <details>
 <summary><i>Guide to followers that comment on Anniversary Edition content...</i></summary>
 
-| Content | Followers that can comment on it | Type of commentary |
+| Content | Followers that can comment | Type of commentary |
 | --- | --- | --- |
 | The Dwarven Horse | Lucien | Lucien is _very_ reactive to this, as he's absolutely delighted about discovering the Dwarven Horse. Recommended quest to run if you're a Lucien fan! |
 | Forgotten Seasons | Lucien | Lucien is very reactive to this quest, and has running commentary all throughout it. |
@@ -84,7 +84,7 @@ Followers in this list have commentary specific to various mods.
 <details>
 <summary><i>Guide to followers that comment on assorted mods in the Tuxborn load order...</i></summary>
 
-| Content | Followers that can comment on it | Type of commentary |
+| Content | Followers that can comment | Type of commentary |
 | --- | --- | --- |
 | Beyond Reach | Remiel | Remiel has about 250 lines for Beyond Reach. |
 | Beyond Skyrim: Bruma | Lucien | Lucien has a lot of general commentary about Bruma, not surprisingly, since he's Imperial. Recommended follower to bring, if you want to run Bruma. |
@@ -107,7 +107,7 @@ These followers have commentary on your houses. This gets its own category just 
 <details>
 <summary><i>Guide to followers that comment on houses...</i></summary>
 
-| Content | Followers that can comment on it | Type of commentary |
+| Content | Followers that can comment | Type of commentary |
 | --- | --- | --- |
 | All houses | Lucien | Lucien has a set of remarks he'll fire off in any of your houses, aside from the ones that are house-specific. |
 |            | Remiel | Remiel has a few remarks she'll make about any of your houses, generally along the lines of it being pleasant to return to your own space after adventuring. |

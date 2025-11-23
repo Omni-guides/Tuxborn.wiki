@@ -44,7 +44,7 @@ And there are some side quests you will run as well, including:
 1. Tools of the Trade, which gives you a map that will let you do a scavenger hunt to find several very useful tools
 2. Night at the Museum
 3. Shadows of One's Past
-4. Moonpath to Elsweyr
+4. It Belongs in a Museum
 5. Path to the Heavens
 
 Lastly, there are some optional minor quests you can run, although these are definitely optional:
@@ -128,24 +128,20 @@ The map will give you quest markers for all 16 tools covered by the quest, and a
 More info on the various items can be found on [LOTD's wiki page for the quest](https://legacy-of-the-dragonborn.fandom.com/wiki/Tools_of_the_Trade) if you don't mind the spoilers for the object locations.
 </details>
 
-## "How do I run Moonpath to Elsweyr?"
+## "How do I run It Belongs in a Museum?"
 
 <details>
-<summary><i>How to run Moonpath to Elsweyr via LOTD...</i></summary>
+<summary><i>Overview of It Belongs in a Museum...</i></summary>
 <br>
-<p>While Moonpath to Elsweyr is a separate mod in our load order, the patches we have installed for it mean it can't really be launched independently. So beginning the LOTD questline and making a bit of progress into it is a hard requirement for running Moonpath.</p>
 
-Additional requirements include:
+This is a side quest you'll get from Auryen once you reach these two requirements:
 
 * You have to be at least level 18.
-* You have to have at least 70 displays in your museum for Legacy of the Dragonborn.
-* You have to have completed the quest The Way of the Voice.
+* You have to have at least 70 displays in your museum.
 
-The first two requirements are from Legacy of the Dragonborn. You should expect Auryen to greet you with a new quest to go get the Staff of Indarys, and the NPC that has this staff is down in the Elsweyr worldspace, so you then have to go run Moonpath to get to him.
+You will need to go to Elsweyr to find the necessary NPC, Rakis. This character will not be available until you run Moonpath to Elsweyr, however. So we recommend that you run this quest in tandem with running Moonpath. See [[Mod overview: Moonpath to Elsweyr]] for further details.
 
-The third requirement is from the unofficial patch we're using for Moonpath, written by the same modder who created Lucien. His reasoning is that it makes no narrative sense for Moonpath's NPCs to call you Dovahkiin, if you're not at least somewhat generally publicly known as the Dragonborn. This requirement should not block the Khajiit caravan from spawning at Falkreath, but even if you do see them, you will not actually be able to talk to them to launch Moonpath until you meet the above requirements.
-
-This is a bit of a PITA if you prefer to delay running main quest stuff in your playthrough. But if you want the airship provided by Legacy of the Dragonborn, yeah, you'll have to at least do The Way of the Voice. There's no other way to get the Dev Aveza!
+Running this quest is recommended, as it is a hard requirement for acquiring the Dev Aveza.
 </details>
 
 ## "How do I launch Night at the Museum?"

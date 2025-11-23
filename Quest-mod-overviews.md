@@ -20,6 +20,7 @@ This list is _not_ exhaustive. Additional overview pages will be added as Annath
 * [[Mod overview: Helgen Reborn]]
 * [[Mod overview: Konahrik's Accoutrements]]
 * [[Mod overview: Midwood Isle]]
+* [[Mod overview: Moonpath to Elsweyr]]
 * [[Mod overview: Project AHO]]
 * [[Mod overview: Saints and Seducers Extended Cut]]
 * [[Mod overview: The Forgotten City]]

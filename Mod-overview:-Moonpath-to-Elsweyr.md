@@ -31,6 +31,10 @@ So our recommendation is, either run Moonpath first and then come back later for
 
 We will update this page appropriately if we confirm whether it's possible to run It Belongs in a Museum first.
 
+## "Do I _need_ to run It Belongs in a Museum?"
+
+If you want the Dev Aveza, you do!
+
 ## "What followers are best to bring to Moonpath to Elsweyr?"
 
 Lucien would be an excellent choice, as Lucien is the creation of the same modder who made the unofficial patch we're running. His creator gave him custom commentary for Moonpath to Elsweyr.

@@ -59,7 +59,7 @@ A book which _does_ appear to be specific to Moonpath is [On the Khajiit Moonpat
 
 Since our load order contains both LOTD and Moonpath, when you kill the sload Malsato, he should drop the [Thrassian Plaguesword](https://legacy-of-the-dragonborn.fandom.com/wiki/Thrassian_Plaguesword), which is also displayable.
 
-Lastly, while these ingredients are not unique to Moonpath,m [Orange Dartwing](https://legacy-of-the-dragonborn.fandom.com/wiki/Orange_Dartwing) and [Blue Dartwing](https://legacy-of-the-dragonborn.fandom.com/wiki/Blue_Dartwing) can be harvested there. If you haven't already collected those ingredients to display for your museum, be on the lookout for dragonflies while running Moonpath.
+Lastly, while these ingredients are not unique to Moonpath, [Orange Dartwing](https://legacy-of-the-dragonborn.fandom.com/wiki/Orange_Dartwing) and [Blue Dartwing](https://legacy-of-the-dragonborn.fandom.com/wiki/Blue_Dartwing) can be harvested there. If you haven't already collected those ingredients to display for your museum, be on the lookout for dragonflies while running Moonpath.
 
 ## "What kind of weapons and armor are available in Moonpath to Elsweyr?"
 

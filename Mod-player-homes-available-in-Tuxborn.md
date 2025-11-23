@@ -23,7 +23,7 @@ Here is a full list of known player homes available in mods in the Tuxborn load 
 | Multiple homes | Project AHO | See [[Mod overview: Project AHO]] |
 | Shadowdrift Estate | Warden of the Coast | [See below](#shadowdriftestate) |
 | Shanta Filibb | The Gray Cowl of Nocturnal - 10th Anniversary | [See below](#shantafilibb) |
-| Tenmar Forest Hideout | Moonpath to Elsweyr | [See below](#hideout) |
+| Tenmar Forest Hideout | Moonpath to Elsweyr | See [[Mod overview: Moonpath to Elsweyr]] |
 | The Annals | Tsatampra Xiros | [See below](#annals) |
 | The Asylum | Identity Crisis | [See below](#asylum) |
 | The Tower of Eyes | Waking Nightmare | [See below](#tower) |
@@ -90,17 +90,6 @@ Additionally, there is a shack in Ben Arai known to be usable as a home prior to
 ## Shadowdrift Estate
 
 This is the player home you acquire as part of completing Warden of the Coast. It's not upgradeable, but it is full and large. And, a notable feature of it is that any and all followers you acquire during the mod's story will sandbox there.
-
-[Back to top](#top)
-
-<a id="hideout"></a>
-## Tenmar Forest Hideout
-
-While playing Moonpath to Elsweyr you get access to a home base, the Tenmar Forest Hideout. This is an open-air jungle hideout, and includes all crafting stations.
-
-However, VERY IMPORTANT CAVEAT: it is not possible to return to the Moonpath worldspace once you're done with running Moonpath to Elsweyr.
-
-Because of this, the Hideout is not really a good candidate for a player home base. And since you _can't_ go back to the space once you're done with the mod's plot, be aware that there are two items at the hideout that are displayable in the Legacy of the Dragonborn museum: Kordir's Skooma and Firebrand Wine. You should make sure to grab these items while you're there.
 
 [Back to top](#top)
 

@@ -85,7 +85,7 @@ This kind of issue seems more common for locations that have been changed by oth
 
 ### Requirements for getting the Dev Aveza
 
-To get the Dev Aveza, you need to pick up a quest from Auryen to go get the Staff of Indarys. The NPC who has it is in the worldspace for Moonpath to Elsweyr, so you have to go run the entire Moonpath to Elsweyr plot. See further down the page for more on this.
+To get the Dev Aveza, you need to pick up a quest from Auryen to go get the Staff of Indarys. The NPC who has it, Rakis, is in the worldspace for Moonpath to Elsweyr. So you have to go run the entire Moonpath to Elsweyr plot in order to reach him. See [[Mod overview: Moonpath to Elsweyr]] for further details on this.
 
 Once you return from running Moonpath, then a few in-game days after, you will be gifted the Dev Aveza by the Khajiit that you helped out down in Elsweyr.
 

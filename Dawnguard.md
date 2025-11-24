@@ -131,7 +131,7 @@ So depending on your personal preferences for narrative cohesion, you may or may
 
 If you're running a large follower squad, this raises the chances that one or more of them may wind up getting into a fight with Serana. Serana is very prone to hitting other followers with her magical attacks, so if she gets into a spat with one or more of your followers, you may need to throw high-level calming spells around, or the `StopCombatAlarmOnActor` command in the console.
 
-Auri has some good commentary on Dawnguard, and takes rather well to Serana out of the gate. She has one amusing interaction directly with Serana about the similarities of their (aheh) dietary habits, which uses a couple of Serana's known vanilla lines in good context. Auri's also one of the few followers with any lines that do, in fact, directly address Serana.
+Auri has some good commentary on Dawnguard, and takes rather well to Serana out of the gate. She has one amusing interaction directly with Serana about the similarities of their (aheh) dietary habits, which uses a couple of Serana's known vanilla lines in good context. Auri's also one of the few followers with any lines that do, in fact, directly address Serana. Some of Auri's commentary on the plot you will only be able to hear by talking to her directly, so do that periodically so you don't miss out.
 
 If you're running Lydia, she will have some Dawnguard-specific commentary you'll want to listen for. Also, due to Serana's propensity for getting aggro with followers as noted above, you should strongly consider turning on Lydia's Essential setting via her MCM.
 

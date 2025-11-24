@@ -131,7 +131,11 @@ So depending on your personal preferences for narrative cohesion, you may or may
 
 If you're running a large follower squad, this raises the chances that one or more of them may wind up getting into a fight with Serana. Serana is very prone to hitting other followers with her magical attacks, so if she gets into a spat with one or more of your followers, you may need to throw high-level calming spells around, or the `StopCombatAlarmOnActor` command in the console.
 
+Auri has some good commentary on Dawnguard, and takes rather well to Serana out of the gate. She has one amusing interaction directly with Serana about the similarities of their (aheh) dietary habits, which uses a couple of Serana's known vanilla lines in good context. Auri's also one of the few followers with any lines that do, in fact, directly address Serana.
+
 If you're running Lydia, she will have some Dawnguard-specific commentary you'll want to listen for. Also, due to Serana's propensity for getting aggro with followers as noted above, you should strongly consider turning on Lydia's Essential setting via her MCM.
+
+Xelzaz has very intelligent commentary on the entire plot, starting with when you find Serana. He will follow you all the way through the Castle Volkihar ruins to Valerica's lab, and he has _splendid_ commentary when you're confronted with the options of how to get yourself into the Soul Cairn. Xelzaz so far is the only one of our custom followers known to provide an in-character reason why he will not in fact accompany you into the Soul Cairn.
 
 Remiel is an excellent follower to bring into Dawnguard as well, as she has a _lot_ of Dawnguard-specific running commentary.
 

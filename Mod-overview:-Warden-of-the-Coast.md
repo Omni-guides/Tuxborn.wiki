@@ -301,13 +301,6 @@ Instead, focus a few more ranged attacks on a couple more dremora in the final s
 At that point you should see that the island is on fire. Run like mad for the village of Wes. Your repaired ship will now be there rather than its previous location. Get onto the ship and you're home free.
 </details>
 
-<details>
-<summary><i>Where can I find the surviving followers once I'm done with the mod...?</i></summary>
-<br>
-
-They should be at Snowdrift Estate, the same place you visited at the very beginning of the story. And at this point, you should be able to recruit them as active followers again if you want, via Skyrim's usual follower system.
-</details>
- 
 ## Credits
 
 Many thanks to the following players on #txbn-general who contributed into to this page:

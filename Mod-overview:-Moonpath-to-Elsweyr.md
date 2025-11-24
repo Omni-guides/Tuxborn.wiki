@@ -19,6 +19,8 @@ Requirements for It Belongs in a Museum are:
 * You must be at least level 18
 * You must have at least 70 displays in your museum
 
+Running Moonpath in tandem with It Belongs in a Museum will give you the added benefit of an in-character excuse to go all the way down to Elsweyr to begin with.
+
 ## "Can I go back to Elsweyr and get the Staff of Indarys if I run Moonpath before I run It Belongs in a Museum?"
 
 Yes. Once you've played through Moonpath, the Khajiit caravan will still be present at Falkreath. You may find that the caravan wagon is invisible; this is a known issue. The two Khajiit NPCs have the same dialogue that they did before, but you should also have an activator you can use to go straight to Elsweyr. Using this activator should put you at the entrance of the Tenmar Forest Hideout. You can then proceed to go get the Staff.

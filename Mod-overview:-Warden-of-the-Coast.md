@@ -74,7 +74,9 @@ So you can Rule 11 those into your Tuxborn playthrough if you wish, or use them 
 
 ## "Does Warden of the Coast have a player home?"
 
-No. But the ship you use to reach the mod's main play space is still _mostly_ inhabitable, and serves as your headquarters for the plot's duration. In addition to a chest being present for safe storage, you can sleep there, and certain objectives for side quests will need you to return to the ship periodically for plot purposes.
+Not for the duration of the mod's plot. But the ship you use to reach the mod's main play space is still _mostly_ inhabitable, and serves as your headquarters for the plot's duration. In addition to a chest being present for safe storage, you can sleep there, and certain objectives for side quests will need you to return to the ship periodically for plot purposes.
+
+After the plot is over, the original location you visited at the beginning, Snowdrift Estate, becomes available to you. Whatever followers survived the plot will be headquartered there.
 
 ## "Are there any new followers in Warden of the Coast?"
 

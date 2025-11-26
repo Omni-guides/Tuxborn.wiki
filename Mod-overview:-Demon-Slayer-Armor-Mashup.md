@@ -80,12 +80,17 @@ The spells included in this mod are as follows:
 | Conjure Skeleton Shouter (Master) | Summon a Skeleton Shouter permanently wherever the caster is pointing. |
 | Conjure Skeleton Soldier | Summon a Skeleton Soldier for 60 seconds wherever the caster is pointing. |
 | Conjure Skeleton Soldier (Master) | Summon a Skeleton Soldier permanently wherever the caster is pointing. |
+| Conjure Skeleton Warrior | Summon a Skeleton Warrior for 60 seconds wherever the caster is pointing. |
+| Conjure Skeleton Warrior (Master) | Summon a Skeleton Warrior permanently wherever the caster is pointing. |
+| Conjure Soul Cairn Knight | Summon a Soul Cairn Knight for 60 seconds wherever the caster is pointing. |
+| Conjure Soul Cairn Knight Master<sup>4</sup> | Summon a Soul Cairn Knight permanently wherever the caster is pointing. |
 
 ### Notes
 
 1. The word permanently is misspelled in these spell descriptions, a bug with the mod.
 2. This spell shares a name with the Apprentice-tier spell from the Mysticism mod.
 3. For values of "army" meaning, apparently, five.
+4. This spell did not include the parentheses around "Master" in the name.
 
 ## "What are some other recommendations for running Demon Slayer Armor Mashup?"
 

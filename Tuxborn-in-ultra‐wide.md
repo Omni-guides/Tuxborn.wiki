@@ -52,6 +52,14 @@ User @An0n on #txbn-general installed the mod [Complete Widescreen Fix](https://
     * Dragonborn Voice Over: NO
     * Elder Scrolls Levelling and Attributes: NO
 
+## Problems you may run into
+
+While the Tuxborn team cannot provide official support, we will document known problems and their solutions here.
+
+### MCM may be thrown over to the right side of the screen
+
+Known solution for this is to make sure that [Wider MCM Menu for SkyUI](https://www.nexusmods.com/skyrimspecialedition/mods/22825) (which is included in Tuxborn) is _after_ Complete Widescreen Fix in the load order.
+
 ## Credits
 
 Thanks to the following players on #txbn-general for info submitted for this page:

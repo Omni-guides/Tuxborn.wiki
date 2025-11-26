@@ -87,6 +87,7 @@ The original artifacts offered in Moon and Star are the Bow of Shadows, the Mace
 
 He's going to attack you either way, so the only reason question is whether you give him back the Ring of Sanguine Resistance. If you want to actually keep that ring, don't give it back to him. Advice in the walkthrough we're linking to says that you won't be able to loot the ring back off of him when you kill him. (We will update this page if we confirm otherwise.)
 </summary>
+</details>
 
 <details>
 <summary><i>I need more help on getting through this mod, where can I find a walkthrough...?</i></summary>

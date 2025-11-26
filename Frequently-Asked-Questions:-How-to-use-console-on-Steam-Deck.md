@@ -41,7 +41,7 @@ This procedure is confirmed to work on both PCs and Macs.
 
 ### Use Remote Play settings in Steam on your computer
 
-The Steam Link app is a standalone thing, but similar functionality also exists in the Remote Play settings in Steam on your computer. The functionality here will be _very_ similar. You may wish to try both of them, just to see if you get different performance via the two methods.
+The Steam Link app is a standalone thing, but very similar functionality also exists in the Remote Play settings in Steam on your computer. You may wish to try both approaches, just to see if one works better for you than the other.
 
 If you use the Remote Play settings route, be sure to initiate the streaming on your computer, not on your Deck. Otherwise, your Deck will connect to your computer's desktop!
 

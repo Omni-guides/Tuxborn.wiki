@@ -66,3 +66,4 @@ Thanks to the following players on #txbn-general for info submitted for this pag
 
 * An0n for the Complete Widescreen Fix configuration
 * Capstone for providing screenshots for Complete Widescreen Fix options
+* oxelder (and also An0n and Capstone) for identifying the solution to the problem of the MCM appearing too far right on the screen

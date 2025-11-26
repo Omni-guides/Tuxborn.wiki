@@ -53,7 +53,7 @@ We also cover a bit about options for robes and staves on the [[College of Winte
 
 Some points of interest for potential necromancers:
 
-* Even if you're not necessarily interested in the Demon Slayer armor and weapons, running Heroes Rest Crypt is of high interest to potential necromancers. The final loot for that dungeon _also_ includes a lot of Conjuration spells, including summoning of large groups of undead.
+* Even if you're not necessarily interested in the Demon Slayer armor and weapons, running Heroes Rest Crypt is of high interest to potential necromancers. The final loot for that dungeon _also_ includes a lot of Conjuration spells, including summoning of large groups of undead. See [[Mod overview: Demon Slayer Armor Mashup]] for a list of those spells, and more info on the mod in general.
 * Running a certain side quest in Project AHO can get you a perk that will triple how many summons you can have active at once. See [[Mod overview: Project AHO]] for further info.
 * Necromancer players may want to review the spells and robes available via the [Necromantic Grimoire](https://en.uesp.net/wiki/Skyrim:Necromantic_Grimoire) AE Creation, and the [Gallows Hall](https://en.uesp.net/wiki/Skyrim:Gallows_Hall) player home.
 

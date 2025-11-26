@@ -58,25 +58,24 @@ No. The NPC who was the prior owner of the Demon Slayer gear is dead by the time
 
 ## "What other custom content is available in Demon Slayer Armor Mashup?"
 
-The final boss loot chest includes a large number of Conjuration spells. These should be _very_ interesting to potential necromancers, especially as some of them allow you to summon large groups of undead.
+The final boss loot chest includes a large number of Conjuration spells. These should be _very_ interesting to potential necromancers, especially as some of them allow you to summon large groups of undead. All the spells involved are Novice-level spells, even the ones that include "Master" in the name.
 
 The spells included in this mod are as follows:
 
-| Spell name | Conjuration level | Effect |
-| --- | --- | --- |
-| Conjure Rusted Skeleton | Novice | Summon a Rusted Skeleton for 60 seconds wherever the caster is pointing. |
-| Conjure Rusted Skeleton (Master)<sup>2</sup> | Novice | Summon a Rusted Skeleton permanently<sup>1</sup> wherever the caster is pointing. |
-| Conjure Skeleton Archer<sup>3</sup> | Novice | Summon a Skeleton Archer for 60 seconds wherever the caster is pointing. |
-| Conjure Skeleton Archer (Master)<sup>2</sup> | Novice | Summon a Skeleton Archer permanently<sup>1</sup> wherever the caster is pointing. |
-| Conjure a Skeleton Army | Novice | Summon a Skeleton Army<sup>4</sup> for 60 seconds wherever the caster is pointing.
-| Conjure a Skeleton Army (Master)<sup>2</sup> | Novice | Summon a Skeleton Army<sup>4</sup> permanently<sup>1</sup> wherever the caster is pointing.
+| Spell name | Effect |
+| --- | --- |
+| Conjure Rusted Skeleton | Summon a Rusted Skeleton for 60 seconds wherever the caster is pointing. |
+| Conjure Rusted Skeleton (Master) | Summon a Rusted Skeleton permanently<sup>1</sup> wherever the caster is pointing. |
+| Conjure Skeleton Archer<sup>2</sup> | Summon a Skeleton Archer for 60 seconds wherever the caster is pointing. |
+| Conjure Skeleton Archer (Master) | Summon a Skeleton Archer permanently<sup>1</sup> wherever the caster is pointing. |
+| Conjure a Skeleton Army | Summon a Skeleton Army<sup>3</sup> for 60 seconds wherever the caster is pointing.
+| Conjure a Skeleton Army (Master) | Summon a Skeleton Army<sup>3</sup> permanently<sup>1</sup> wherever the caster is pointing.
 
 ### Notes
 
-1. The word permanently is misspelled in the spell description, a bug with the mod.
-2. Despite this spell being tagged "Master", it's actually a Novice level spell.
-3. This spell shares a name with the Apprentice-tier spell from the Mysticism mod.
-4. For values of "army" meaning, apparently, five.
+1. The word permanently is misspelled in these spell descriptions, a bug with the mod.
+2. This spell shares a name with the Apprentice-tier spell from the Mysticism mod.
+3. For values of "army" meaning, apparently, five.
 
 ## "What are some other recommendations for running Demon Slayer Armor Mashup?"
 

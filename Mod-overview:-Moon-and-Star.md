@@ -64,3 +64,10 @@ The only quest in Little Vivec that we recommend you as critical is the one for 
 
 This is a _very_ loose spoiler, because the clue for this is right in the name of the mod itself, and it's very easy to find this information if you do any research at all about this mod. But yes, he is in fact intended to be the Nerevarine, the hero of the storyline from The Elder Scrolls III: Morrowind.
 </details>
+
+<details>
+<summary><i>Can I kill the criminal at the end of the mod...?</i></summary>
+<br>
+
+You can. But as Bal-Ran advises you in Little Vivec, think _very_ hard before making a decision on this. You should do what you feel is appropriate for your Dragonborn to do. But either choice will have consequences.
+</details>

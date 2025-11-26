@@ -84,6 +84,10 @@ The spells included in this mod are as follows:
 | Conjure Skeleton Warrior (Master) | Summon a Skeleton Warrior permanently wherever the caster is pointing. |
 | Conjure Soul Cairn Knight | Summon a Soul Cairn Knight for 60 seconds wherever the caster is pointing. |
 | Conjure Soul Cairn Knight Master<sup>4</sup> | Summon a Soul Cairn Knight permanently wherever the caster is pointing. |
+| Conjure Soul Cairn Knight Army | Conjure Soul Cairn Knight (Army) 1 min.<sup>5</sup>
+| Conjure Soul Cairn Knight Army (Master) | Conjure Soul Cairn Knight (Army) 23976 hours.<sup>6</sup>
+| Conjure Soul Cairn Summoner | Summon a Soul Cairn Summoner for 60 seconds wherever the caster is pointing. |
+| Conjure Soul Cairn Summoner (Master) | Summon a Soul Cairn Summoner permanently wherever the caster is pointing. |
 
 ### Notes
 
@@ -91,6 +95,8 @@ The spells included in this mod are as follows:
 2. This spell shares a name with the Apprentice-tier spell from the Mysticism mod.
 3. For values of "army" meaning, apparently, five.
 4. This spell did not include the parentheses around "Master" in the name.
+5. This description string is repeated multiple times in the spell description, and terminates before the period on the fourth. It summons a total of four Soul Cairn Knights.
+5. This description string is repeated multiple times in the spell description, and terminates before the period on the fourth. It summons a total of four Soul Cairn Knights, effectively permanently.
 
 ## "What are some other recommendations for running Demon Slayer Armor Mashup?"
 

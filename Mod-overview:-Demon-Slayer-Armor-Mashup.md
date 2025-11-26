@@ -65,7 +65,16 @@ The spells included in this mod are as follows:
 | Spell name | Conjuration level | Effect |
 | --- | --- | --- |
 | Conjure Rusted Skeleton | Novice | Summon a Rusted Skeleton for 60 seconds wherever the caster is pointing. |
-| Conjure Rusted Skeleton (Master) | Novice | Summon a Rusted Skeleton permanently<sup>1</sup> wherever the caster is pointing. |
+| Conjure Rusted Skeleton (Master)<sup>2</sup> | Novice | Summon a Rusted Skeleton permanently<sup>1</sup> wherever the caster is pointing. |
+| Conjure Skeleton Archer<sup>3</sup> | Novice | Summon a Skeleton Archer for 60 seconds wherever the caster is pointing. |
+| Conjure Skeleton Archer (Master)<sup>2</sup> | Novice | Summon a Skeleton Archer permanently<sup>1</sup> wherever the caster is pointing. |
+
+
+### Notes
+
+1. The word permanently is misspelled in the spell description, a bug with the mod.
+2. Despite this spell being tagged "Master", it's actually a Novice level spell.
+3. This spell shares a name with the Apprentice-tier spell from the Mysticism mod.
 
 ## "What are some other recommendations for running Demon Slayer Armor Mashup?"
 

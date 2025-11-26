@@ -1,4 +1,4 @@
-This page is an overview of information relevant to being a vampire in Tuxborn.
+This page is an overview of information relevant to being a werecreature in Tuxborn.
 
 ## "What werecreature mods is Tuxborn using in its load order?"
 

@@ -78,6 +78,8 @@ The spells included in this mod are as follows:
 | Conjure Skeleton Dragonborn (Master) | Summon a Skeleton Dragonborn permanently wherever the caster is pointing. |
 | Conjure Skeleton Shouter | Summon a Skeleton Shouter for 60 seconds wherever the caster is pointing. |
 | Conjure Skeleton Shouter (Master) | Summon a Skeleton Shouter permanently wherever the caster is pointing. |
+| Conjure Skeleton Soldier | Summon a Skeleton Soldier for 60 seconds wherever the caster is pointing. |
+| Conjure Skeleton Soldier (Master) | Summon a Skeleton Soldier permanently wherever the caster is pointing. |
 
 ### Notes
 

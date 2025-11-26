@@ -80,3 +80,18 @@ This is another instance in our load order of mods conflicting on handling the e
 
 The original artifacts offered in Moon and Star are the Bow of Shadows, the Mace of Aevar Stone-Singer, and Chrysamere. With the patches we have installed, these weapons will be offered instead: the Staff of Hellfire, the Mace of Slurring, or Magebane.
 </details>
+
+<details>
+<summary><i>How should I handle Mandyn Hlaalu at the end...?</i></summary>
+<br>
+
+He's going to attack you either way, so the only reason question is whether you give him back the Ring of Sanguine Resistance. If you want to actually keep that ring, don't give it back to him. Advice in the walkthrough we're linking to says that you won't be able to loot the ring back off of him when you kill him. (We will update this page if we confirm otherwise.)
+</summary>
+
+<details>
+<summary><i>I need more help on getting through this mod, where can I find a walkthrough...?</i></summary>
+<br>
+
+Try [this one](https://steamcommunity.com/sharedfiles/filedetails/?id=347340094), which was recommended on the mod's page on Nexus.
+</details>
+

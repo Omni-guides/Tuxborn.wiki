@@ -60,6 +60,8 @@ No. The NPC who was the prior owner of the Demon Slayer gear is dead by the time
 
 The final boss loot chest includes a large number of Conjuration spells. These should be _very_ interesting to potential necromancers, especially as some of them allow you to summon large groups of undead. All the spells involved are Novice-level spells, even the ones that include "Master" in the name.
 
+Note the variations on skeletons that the spells allow you to summon. The spell tomes do not provide stats on these variations, but in some cases, you should be able to observe which ones are higher tier, and which ones are likely to be able to Shout, by their names.
+
 The spells included in this mod are as follows:
 
 | Spell name | Effect |
@@ -69,7 +71,13 @@ The spells included in this mod are as follows:
 | Conjure Skeleton Archer<sup>2</sup> | Summon a Skeleton Archer for 60 seconds wherever the caster is pointing. |
 | Conjure Skeleton Archer (Master) | Summon a Skeleton Archer permanently<sup>1</sup> wherever the caster is pointing. |
 | Conjure a Skeleton Army | Summon a Skeleton Army<sup>3</sup> for 60 seconds wherever the caster is pointing.
-| Conjure a Skeleton Army (Master) | Summon a Skeleton Army<sup>3</sup> permanently<sup>1</sup> wherever the caster is pointing.
+| Conjure a Skeleton Army (Master) | Summon a Skeleton Army<sup>3</sup> permanently<sup>1</sup> wherever the caster is pointing. |
+| Conjure Skeleton Commander | Summon a Skeleton Commander for 60 seconds wherever the caster is pointing. |
+| Conjure Skeleton Commander (Master) | Summon a Skeleton Commander permanently wherever the caster is pointing. |
+| Conjure Skeleton Dragonborn | Summon a Skeleton Dragonborn for 60 seconds wherever the caster is pointing. |
+| Conjure Skeleton Dragonborn (Master) | Summon a Skeleton Dragonborn permanently wherever the caster is pointing. |
+| Conjure Skeleton Shouter | Summon a Skeleton Shouter for 60 seconds wherever the caster is pointing. |
+| Conjure Skeleton Shouter (Master) | Summon a Skeleton Shouter permanently wherever the caster is pointing. |
 
 ### Notes
 

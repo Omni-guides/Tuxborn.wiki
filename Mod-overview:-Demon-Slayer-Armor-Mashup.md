@@ -60,6 +60,13 @@ No. The NPC who was the prior owner of the Demon Slayer gear is dead by the time
 
 The final boss loot chest includes a large number of Conjuration spells. These should be _very_ interesting to potential necromancers, especially as some of them allow you to summon large groups of undead.
 
+The spells included in this mod are as follows:
+
+| Spell name | Conjuration level | Effect |
+| --- | --- | --- |
+| Conjure Rusted Skeleton | Novice | Summon a Rusted Skeleton for 60 seconds wherever the caster is pointing. |
+| Conjure Rusted Skeleton (Master) | Novice | Summon a Rusted Skeleton permanently<sup>1</sup> wherever the caster is pointing. |
+
 ## "What are some other recommendations for running Demon Slayer Armor Mashup?"
 
 If Heavy Armor is not your thing, you could hand the gear off to an appropriate follower. If Lydia is still following you by the time you reach this dungeon, consider giving it to her! It would be a good fit for her.

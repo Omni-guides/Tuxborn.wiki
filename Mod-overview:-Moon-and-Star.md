@@ -71,3 +71,12 @@ This is a _very_ loose spoiler, because the clue for this is right in the name o
 
 You can. But as Bal-Ran advises you in Little Vivec, think _very_ hard before making a decision on this. You should do what you feel is appropriate for your Dragonborn to do. But either choice will have consequences.
 </details>
+
+<details>
+<summary><i>The weapon I asked for as a quest reward at the end didn't match the dialogue, what gives...?</i></summary>
+<br>
+
+This is another instance in our load order of mods conflicting on handling the exact same artifacts. We have a three-way conflict between Moon and Star, LOTD, and the Anniversary Edition when it comes to the quest rewards you can ask the Nerevarine for.
+
+The original artifacts offered in Moon and Star are the Bow of Shadows, the Mace of Aevar Stone-Singer, and Chrysamere. With the patches we have installed, these weapons will be offered instead: the Staff of Hellfire, the Mace of Slurring, or Magebane.
+</details>

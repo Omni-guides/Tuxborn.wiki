@@ -25,6 +25,12 @@ These two spells are Expert-level Conjuration spells that work in tandem with ea
 
 This is an Expert-level Conjuration spell which will send you back to the College of Winterhold.
 
+### Pilgrim spells
+
+Pilgrim adds a number of "Divine Intervention" type spells which can teleport you to their associated temples. Most of these can be purchased from the priest vendors added to the game in various cities.
+
+You can also find a spellbook of Pilgrim's Intervention while running the Forgotten Vale in Dawnguard, which will teleport you to the Falmer shrine within the Vale.
+
 ## Legacy of the Dragonborn options
 
 ### Delrune's Dwemer Compass

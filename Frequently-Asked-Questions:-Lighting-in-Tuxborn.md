@@ -20,7 +20,7 @@ The Candlelight and Magelight spells should both be easily bought from general g
 
 [Places you can find a Staff of Magelight](https://en.uesp.net/wiki/Skyrim:Staves#Staff_of_Magelight) are described on the UESP.
 
-You can also create a Staff of Magelight at any staff enchanter, including the one in the Safehouse. But you will require two Heart Stones to make any staff, and you will likely not be able to acquire any of those until you visit Solstheim.
+You can also create a Staff of Magelight at any staff enchanter, including the one in the Safehouse. But you will require two Heart Stones to make a Staff of Magelight, and you will likely not be able to acquire any of those until you visit Solstheim.
 
 ## Azurite Meditation
 

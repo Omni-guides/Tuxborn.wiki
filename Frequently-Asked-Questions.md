@@ -6,5 +6,6 @@ We have a lot of questions that regularly come up on the #txbn-general channel o
 * [[Frequently Asked Questions: General game functionality]]: Page for general game functionality questions
 * [[Frequently Asked Questions: Horses and other mounts]]: All about horses (and other mounts as well)
 * [[Frequently Asked Questions: How to use console on Steam Deck]]: Steam Deck players, check here for workarounds needed because the Skyrim console crashes on the Deck
+* [[Frequently Asked Questions: Lighting in Tuxborn]]: Overview of the various known light sources in-game, and also known in-game settings you can use to change lighting levels
 * [[Frequently Asked Questions: Shades of Mortality]]: If you want to know why Tuxborn makes you turn into a ghost when you die, this is the page to check. All about the Shades of Mortality mod, including how to customize or deactivate it
 * [[Frequently Asked Questions: Taking screenshots and Photo Mode]]: Info on how to take screenshots in Tuxborn, and how to use Photo Mode

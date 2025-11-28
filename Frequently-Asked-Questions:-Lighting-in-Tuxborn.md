@@ -11,7 +11,7 @@ The following base game lighting methods still exist in our load order:
 3. Magelight spell
 4. Staff of Magelight
 
-Our load order does not include a method of crafting torches, so it is still advisable to nab any torch you see, if you want to build up a stock of them. Situations to look for torches include:
+Our load order does not include a method of crafting torches, so it is still advisable to nab any torch you see, if you want to build up a stock of them. Be aware that if you have Survival Mode activated, torches _will_ have weight, so be careful about how many you're carrying at once. Situations to look for torches include:
 
 1. In inventories of slain guards, soldiers, or Vigilants of Stendarr
 2. In torch sconces in certain types of dungeons (bandit lairs such as Embershard Mine, but also the East Empire Company Warehouse)

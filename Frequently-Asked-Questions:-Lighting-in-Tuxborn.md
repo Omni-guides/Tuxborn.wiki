@@ -42,6 +42,8 @@ Here's a summary of the lantern types and what materials you need to make them:
 
 You may find that the different lantern types perform better in different types of dungeons. Experiment with them as you like.
 
+Crafted lanterns can be disenchanted, since they emit their light by means of custom enchantments. If you're so inclined, you can disenchant one of these lanterns and use the enchantment on some other wearable item.
+
 ## Jewelry with light enchantments
 
 Our load order includes two jewelry types which might have Light enchantments on them, which basically function like a wearable and permanent version of the Candlelight spell. You may find either a Necklace of Light or a Circlet of Light as random loot, sold by general goods merchants, or sold at Radiant Raiment.

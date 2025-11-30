@@ -91,6 +91,7 @@ Yes. _Many_. You will encounter displayable artifacts in just about all stages o
 * All four Unknown Volumes you can acquire in the Forgotten Vale and take to Urag to be translated, including [The Betrayed](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Betrayed), [Touching the Sky](https://legacy-of-the-dragonborn.fandom.com/wiki/Touching_the_Sky), [The Journal of Mirtil Angoth](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Journal_of_Mirtil_Angoth), and [The Diary of Faire Angwen](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Diary_of_Faire_Agarwen)
 * [Scales of Voslaarum](https://legacy-of-the-dragonborn.fandom.com/wiki/Scales_of_Voslaarum) and [Scales of Naaslaarum](https://legacy-of-the-dragonborn.fandom.com/wiki/Scales_of_Naaslaarum), which are used to make exhibits for those two dragons in the Gallery of Natural Science
 * [Initiate's Ewer](https://legacy-of-the-dragonborn.fandom.com/wiki/Initiate%27s_Ewer)
+* [Jade Dragon 4](https://legacy-of-the-dragonborn.fandom.com/wiki/Jade_Dragon_4)
 
 #### ‼️ Note about the Paragons ‼️
 
@@ -147,11 +148,23 @@ And lastly, some custom followers may have unpredictable behavior when you need 
 
 Due to the map mods we're running in the Tuxborn load order, Dayspring Canyon now has its own custom map, and a fast travel marker similar to the ones for Wyrmstooth, Midwood Isle, Solstheim, etc. If you try to fast travel into Dayspring Canyon, it will land you at the entrance of the canyon, rather than directly at Fort Dawnguard.
 
-And trying to take the Dev Aveza into the canyon is problematic. It won't drop its ladder low enough that you can get back to it from the ground. Also, it does not even render properly inside Dayspring Canyon, so you can't fast travel right back onto it as you normally can anywhere else in the main worldspace.
+And trying to take the Dev Aveza into the canyon is problematic. How problematic it is depends on what version of Tuxborn you're running.
 
-Because of this, we advise that if you want to travel to Fort Dawnguard via the Dev Aveza, park it somewhere _near_ Dayspring Canyon. Any nearby discovered fast travel marker should do, such as Stendarr's Beacon, Heroes Rest Crypt, etc. At the very least, you can take the airship to Riften and go overland from there.
+<details>
+<summary><i>If you're still running 0.5.2...</i></summary>
+<br>
 
-This issue is so far confirmed to reproduce in the following Tuxborn versions: 0.5.2.
+On Tuxborn 0.5.2, the airship won't drop its ladder low enough that you can get back to it from the ground. Also, it does not even render properly inside Dayspring Canyon, so you can't fast travel right back onto it as you normally can anywhere else in the main worldspace.
+</details>
+
+<details>
+<summary><i>If you're running 1.1.3...</i></summary>
+<br>
+
+With Tuxborn 1.1.3, the behavior is somewhat but not entirely better. The airship does not actually enter the canyon, and you'll be dropped along with any followers at the canyon's entrance. However, you will be blocked from moving. This can be fixed by use of the `enableplayercontrols` command in the console.
+</details>
+
+We'll be looking at improving this behavior in Tuxborn 1.2. Until then, we advise that if you want to travel to Fort Dawnguard via the Dev Aveza, park it somewhere _near_ Dayspring Canyon. Any nearby discovered fast travel marker should do, such as Stendarr's Beacon, Heroes Rest Crypt, etc. At the very least, you can take the airship to Riften and go overland, or fast travel over from there.
 
 ### Taking the Dev Aveza to the Forgotten Vale
 

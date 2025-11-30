@@ -12,6 +12,7 @@ The following base game lighting methods still exist in our load order:
 4. Staff of Magelight
 5. Potion of Light
 6. Stendarr's Aura spell
+7. Night Eye (see below section on Night Eye for details on this)
 
 Our load order does not include a method of crafting torches, so it is still advisable to nab any torch you see, if you want to build up a stock of them. Be aware that if you have Survival Mode activated, torches _will_ have weight, so be careful about how many you're carrying at once. Situations to look for torches include:
 

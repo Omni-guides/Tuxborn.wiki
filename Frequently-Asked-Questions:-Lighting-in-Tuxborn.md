@@ -64,3 +64,17 @@ LOTD has a setting in its main MCM which controls lighting levels in the museum 
 
 [Sands' Torch](https://legacy-of-the-dragonborn.fandom.com/wiki/Sands'_Torch) is one of the Easter Egg items you can acquire by running Tools of the Trade, or by going straight to its location if you know where it is. This torch never goes out, which makes it an excellent light source to consider.
 
+## Night Eye power, potions, and spell
+
+Technically, the Night Eye effect does not provide light, but it makes it easier for you to see in the dark, so we're counting it here anyway.
+
+Base game means of acquiring the Night Eye effect are limited to the lesser power available to certain types of characters, and to the Night Eye potion you can make with certain ingredients provided by the AE. Details on this can be found on the [Night Eye page](https://en.uesp.net/wiki/Skyrim:Night_Eye_(effect)) on the UESP.
+
+In addition to these base game methods, the [Mysticism](https://www.nexusmods.com/skyrimspecialedition/mods/27839) mod adds an Apprentice-level Illusion spell which will turn on this ability for 60 seconds.
+
+## Weapons with Sun Damage enchantments
+
+You'd think that the primary function of the Sun Damage enchantment for weapons, from [Thaumaturgy](https://www.nexusmods.com/skyrimspecialedition/mods/57138), is to do, well, Sun Damage. And you would be correct!
+
+However, if you happen to have a weapon with this particular enchantment on it, it can serve as a light source as well. This includes Dawnbreaker, since that base game weapon has been tweaked to have the Sun Damage enchantment in our load order.
+

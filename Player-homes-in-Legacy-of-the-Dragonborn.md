@@ -78,7 +78,7 @@ Some known areas where this kind of issue shows up include but are not limited t
 
 * Lakeview Manor, where the boarding ladder comes down in the middle of the tree right next to the front door
 * Meridia's Sanctum and Fort Justice, locations added by the Meridia's Order mod
-* Dayspring Canyon, where the airship's rendering is actively broken when you come into that worldspace
+* The Whiterun Stables, where the airship will render up high enough that you can't actually reach the ladder
 * The access point down into Lull-Mor, at the very southern edge of the map
 
 This kind of issue seems more common for locations that have been changed by other mods, which LOTD may not have accounted for when setting up how the airship renders when you arrive somewhere. So you may need to do some strategic planning as to where you travel via the airship. 
@@ -93,12 +93,21 @@ The LOTD wiki seems to indicate that the Dev Aveza is the same airship you recei
 
 ### How to dock the Dev Aveza
 
-If you use the Dev Aveza to return to Solitude and just travel to the markers for Solitude or the Dragonborn Gallery on your airship map, this will not make the airship dock itself behind your guildhall. There are three different known ways to put your airship back at the dock for it:
+If you use the Dev Aveza to return to Solitude and just travel to the markers for Solitude or the Dragonborn Gallery on your airship map, this will not make the airship dock itself behind your guildhall. There are two different known ways to put your airship back at the dock for it:
 
 1. There should be a fast travel marker specifically for the Explorers Society guildhouse dock. This may be hard to spot on your map, if it overlaps with the marker for the Dragonborn Gallery. You may need to zoom your map in closer to spot it, or, carefully arrange where your pointer is to make the proper marker appear. Using that specific marker should dock the airship at the guildhall.
 2. On board the airship, go belowdecks, to the console that shows the maps, in the bow of the ship. Look immediately to the left of the maps, and there should be an activator there to tell the ship to return to the museum and dock.
-3. If you return to the museum and forgot you left the Dev Aveza someplace else, there is a means inside the Safehouse that will bring the airship home and dock it. Look on the hearth in the Safehouse's living room, immediately to the left of the plaque for Avram's sword. You should see a ship-in-a-bottle model, and if you roll your pointer over that, it'll give you an activator labeled "Reset Airship". Activating this will prompt you about whether you want to bring the airship back to dock at the Explorers Society Dock.
+3. Use a debug method (see next session) to reset the airship.
 </details>
+
+### What to do if the Dev Aveza gets stuck
+
+There are two mechanisms provided by LOTD to do a reset of the airship if required:
+
+1. Look on the mantel over the fireplace in the Safehouse's living room, immediately to the left of the plaque for Avram's sword. You should see a ship-in-a-bottle model, and if you roll your pointer over that, it'll give you an activator labeled "Reset Airship". Activating this will prompt you about whether you want to bring the airship back to dock at the Explorers Society Dock.
+2. On the MCM for LOTD Debug, there is a command for resetting the airship which will basically do the same thing.
+
+Additionally, it is sometimes possible to put the airship into a stuck state if you activate the navigation wheel, but then change your mind. This can make the ship think it's still about to go somewhere. To clear that state, just activate the navigation wheel again, and look for a notification in the upper right corner of your screen that your previous trip has been cancelled.
 
 ## Karagas' Tower
 

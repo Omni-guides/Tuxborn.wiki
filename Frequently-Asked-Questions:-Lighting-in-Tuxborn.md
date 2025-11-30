@@ -10,6 +10,8 @@ The following base game lighting methods still exist in our load order:
 2. Candlelight spell
 3. Magelight spell
 4. Staff of Magelight
+5. Potion of Light
+6. Stendarr's Aura spell
 
 Our load order does not include a method of crafting torches, so it is still advisable to nab any torch you see, if you want to build up a stock of them. Be aware that if you have Survival Mode activated, torches _will_ have weight, so be careful about how many you're carrying at once. Situations to look for torches include:
 
@@ -21,6 +23,10 @@ The Candlelight and Magelight spells should both be easily bought from general g
 [Places you can find a Staff of Magelight](https://en.uesp.net/wiki/Skyrim:Staves#Staff_of_Magelight) are described on the UESP.
 
 You can also create a Staff of Magelight at any staff enchanter, including the one in the Safehouse. But you will require two Heart Stones to make a Staff of Magelight, and you will likely not be able to acquire any of those until you visit Solstheim.
+
+Certain Alchemy ingredients can be used to make a Potion of Light, as described on [the Light page](https://en.uesp.net/wiki/Skyrim:Light) on the UESP.
+
+Last but not least, Stendarr's Aura's primary use is as a cloak spell that does damage to the undead. However, it also happens to cast significant light in your immediate vicinity. So you can use it as a means of illumination as well.
 
 ## Azurite Meditation
 

@@ -98,7 +98,6 @@ If you use the Dev Aveza to return to Solitude and just travel to the markers fo
 1. There should be a fast travel marker specifically for the Explorers Society guildhouse dock. This may be hard to spot on your map, if it overlaps with the marker for the Dragonborn Gallery. You may need to zoom your map in closer to spot it, or, carefully arrange where your pointer is to make the proper marker appear. Using that specific marker should dock the airship at the guildhall.
 2. On board the airship, go belowdecks, to the console that shows the maps, in the bow of the ship. Look immediately to the left of the maps, and there should be an activator there to tell the ship to return to the museum and dock.
 3. Use a debug method (see next session) to reset the airship.
-</details>
 
 ### What to do if the Dev Aveza gets stuck
 
@@ -108,6 +107,7 @@ There are two mechanisms provided by LOTD to do a reset of the airship if requir
 2. On the MCM for LOTD Debug, there is a command for resetting the airship which will basically do the same thing.
 
 Additionally, it is sometimes possible to put the airship into a stuck state if you activate the navigation wheel, but then change your mind. This can make the ship think it's still about to go somewhere. To clear that state, just activate the navigation wheel again, and look for a notification in the upper right corner of your screen that your previous trip has been cancelled.
+</details>
 
 ## Karagas' Tower
 

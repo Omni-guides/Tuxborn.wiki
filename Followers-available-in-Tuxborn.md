@@ -117,21 +117,6 @@ Here's a list of followers known to be good for specific roles, to help you in y
 
 Information on the temporary followers available in Glenmoril can be found on the [[Mod overview: Glenmoril]] page.
 
-## Gorr
-
-<details>
-<summary><i>Overview of Gorr...</i></summary>
-<br>
-
-<p>Gorr is not to be confused with Gore, despite the similarity of their names. Gorr is a follower from Interesting NPCs, a former arena fighter from Cyrodiil. Since he hangs out in Riverwood, this makes him one of the easiest followers to get in at the start of your game, assuming you either use the vanilla start or otherwise go reasonably quickly to Riverwood.</p>
-
-Personality-wise, Gorr is not complex; his primary interests are food and killing bandits. Most of his random commentary orients around these two things, though this does mean he has at least one good remark about eating Alduin after you kill him. :D
-
-He's most likely best used as a tank, as he's a heavy armor type, and his default gear includes a greatsword.
-
-Gorr is called out here separately from other Interesting NPCs followers, as he's in Riverwood to start with. This makes him a good option for recruiting early in the game, especially for fighting Mirmulnir at the watchtower.
-</details>
-
 ## Inigo
 
 <details>

@@ -54,19 +54,19 @@ So far amongst the Tuxborn playerbase, the most mentioned followers from this mo
 
 ### Info on specific followers
 
-#### Gorr
-
 <details>
 <summary><i>Overview of Gorr...</i></summary>
 <br>
 
-<p>Gorr (not to be confused with [[Follower overview: Gore]] is a former arena fighter from Cyrodiil. Since he hangs out in Riverwood, this makes him one of the easiest followers to get in at the start of your game, assuming you go reasonably quickly to Riverwood.</p>
+***
+Gorr (not to be confused with [[Follower overview: Gore]]) is a former arena fighter from Cyrodiil. Since he hangs out in Riverwood, this makes him one of the easiest followers to get in at the start of your game, assuming you go reasonably quickly to Riverwood.
 
 Personality-wise, Gorr is not complex; his primary interests are food and killing bandits. Most of his random commentary orients around these two things, though this does mean he has at least one good remark about eating Alduin after you kill him. :D
 
 He's most likely best used as a tank, as he's a heavy armor type, and his default gear includes a greatsword.
 
 Since Gorr is easily findable in Riverwood, he's a good option for recruiting early in the game, especially for fighting Mirmulnir at the watchtower.
+***
 </details>
 
 ## "What custom items are available in Interesting NPCs?"

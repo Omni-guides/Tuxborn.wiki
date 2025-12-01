@@ -13,6 +13,7 @@ If you're in a hurry and just want to know where you can find followers fast, he
 | Lucien | Dead Man's Drink | Lucien will not force-greet you, although if you pass close enough to him, he'll give a line of dialogue asking to talk. |
 | Lydia | Dragonsreach | You'll get Lydia the same way in Tuxborn as you would in vanilla Skyrim, by becoming Thane of Whiterun. |
 | Melana | Bannermist Tower | You will get a quest objective to go rescue Melana the instant you set foot in Dead Man's Drink for the first time. |
+| Mercenaries | Various inns | Several vanilla mercenary followers can be recruited at various inns across the game, for 500 septims. |
 | Ralya | Cidhna Mine | Ralya is one of two followers you can recruit for backup in getting out of Cidhna Mine. |
 | Remiel | Silver-Blood Inn | Remiel should be near the front entrance of the inn. |
 | Rumarin | Yorgrim Overlook | Interesting NPCs follower. |

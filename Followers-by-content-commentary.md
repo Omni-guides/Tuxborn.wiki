@@ -36,6 +36,7 @@ Here's the breakdown on which followers can respond to content in the original S
 |                         | Lydia | Lydia will likewise have different reactions to this quest's end, depending on how you play it. |
 | The House of Horrors | Gore | Gore will actively freak out at you about Molag Bal, if he's with you when you run this quest. |
 |                      | Lydia | Depending on how you choose to play this quest, you may provoke an extremely strong reaction out of Lydia, up to and including her outright attacking you if she thinks you've decided to serve Molag Bal. |
+| The White Phial | Xelzaz | As a master alchemist, Xel is naturally interested in the White Phial. And he'll be mortally offended at how stingy Nurelion is! |
 | Thieves Guild | Auri | Auri has extensive commentary on the Thieves Guild plot, although some of it is only available if you talk directly to her. She considers herself to join the guild along with you, and is very much in favor of a Robin-Hood-style approach, and not beating up on shopkeepers to get their money. |
 | | Lydia | Unless you turn off the option in her MCM that allows her to react to your joining factions, Lydia will not be happy if you join the Thieves Guild. |
 | | Remiel | Remiel is pro-thievery, as she engages in it herself. She has extensive commentary on Thieves Guild plot events. |

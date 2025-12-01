@@ -59,36 +59,7 @@ Consult the [[Followers by content commentary]] page for an overview of how vari
 
 ## Followers by location
 
-<details>
-<summary><i>Running list of where to look for certain followers...</i></summary>
-<br>
-
-<p>Next, if you're in a hurry and you just want to know where you can find followers fast, here's a rough list of good places to look. In all cases, the followers will be either in these locations, or within easy range of them.</p>
-
-* Brittleshin Pass:
-    - Zora Fair-Child
-* Falkreath:
-    - Auri (at her pod northwest-ish of Falkreath)
-    - Gore (at Peak's Shade Tower)
-    - Lucien (at Dead Man's Drink)
-    - Melana (at Bannermist Tower)
-* Markarth:
-    - Remiel (in the Silver-Blood Inn)
-    - Ralya (in Cidhna Mine)
-    - Runs-With-Sticks (also in Cidhna Mine)
-* Riften:
-    - Inigo (Riften jail)
-    - Xelzaz (at the gate to Morrowind near Dayspring Canyon's entrance)
-* Riverwood:
-    - Aviendha (a short distance to the west of the Riverwood bridge)
-    - Faendal (vanilla follower, if you resolve the plot in A Lovely Letter in his favor)
-    - Gorr (usually wandering around the town or in the Sleeping Giant)
-* Solitude:
-    - Katana (upstairs in the Winking Skeever)
-* Whiterun:
-    - Jesper (at the Bannered Mare)
-    - Lydia (via vanilla plot flow)
-</details>
+See [[Followers by location]] for a reference guide as to where various major followers are located.
 
 ## Followers by recommended role
 

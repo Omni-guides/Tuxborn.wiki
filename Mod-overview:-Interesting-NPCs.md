@@ -43,12 +43,14 @@ Yes, a high number of them. All followers in Interesting NPCs should be using Sk
 3. They should auto-dismiss when you visit locations that don't allow followers to come with you
 4. Serana should in theory be aware of them and expect you to dismiss them, when running Dawnguard
 
-Additionally, Interesting NPCs classes its followers into "regular" and "super" categories. The super followers are ones with more character interaction and responsiveness to things such as the main quest.
+Additionally, Interesting NPCs classes its followers into "regular" and "super" categories. "Regular" followers are comparable in complexity and reaction lines to vanilla followers. Followers in the "super" category will be more complex characters and have more commentary, character development, and quests.
 
 There are enough new followers available in this mod that listing them all here is not feasible. So for further information on the followers it offers, consult either of the following links:
 
 * [Interesting NPCs](https://tes-mods.fandom.com/wiki/Interesting_NPCs) on the TES Mods wiki
 * [Followers page](https://3dnpc.com/wiki/interesting-npcs/followers/) on the 3DNPCs wiki
+
+So far amongst the Tuxborn playerbase, the most mentioned followers from this mod have been Zora Fair-Child and Rumarin, both of whom are classed as "super" followers.
 
 ## "What custom items are available in Interesting NPCs?"
 

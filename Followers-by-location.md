@@ -1,12 +1,12 @@
-If you're in a hurry and just want to know where you can find followers fast, here's a table of good places to look. In all cases, the followers will be either in these locations, or within easy range of them.
+If you're just getting started in your Tuxborn playthrough and want to know where you can find followers fast, consult the following tables. We've split these out into various major areas of the map, to help you figure out who's closest to wherever you happen to spawn after chargen!
 
-## Dawnstar
+## Dawnstar/The Pale
 
 | Follower | Notes |
 | --- | --- |
 | Tikrid | Interesting NPCs follower. If you take the Shipwrecked option in chargen, you may find Tikrid fairly fast by going to Snowpoint Beacon. You'll need to defeat the bandits there and talk to her afterwards, and agree to escort her to Dawnstar. |
 
-## Falkreath
+## Falkreath/Falkreath Hold
 
 | Follower | Notes |
 | --- | --- |
@@ -15,7 +15,7 @@ If you're in a hurry and just want to know where you can find followers fast, he
 | Lucien | Lucien hangs out inside Dead Man's Drink. He will not force-greet you, although if you pass close enough to him, he'll give a line of dialogue asking to talk. |
 | Melana | You will get a quest objective to go rescue Melana at Bannermist Tower the instant you set foot in Dead Man's Drink for the first time. |
 
-## Markarth
+## Markarth/The Reach
 
 | Follower | Notes |
 | --- | --- |
@@ -24,13 +24,13 @@ If you're in a hurry and just want to know where you can find followers fast, he
 | Runs-With-Sticks | Runs-With-Sticks is the second of two followers you can recruit in Cidhna Mine as backup. |
 | Vorstag | Vanilla mercenary at the Silver-Blood Inn, recruitable for 500 septims. |
 
-## Raven Rock
+## Raven Rock/Solstheim
 
 | Follower | Notes |
 | --- | --- |
 | Teldryn Sero | Vanilla mercenary at the Retching Netch, recruitable for 500 septims. Useful to consider if you take the "Left for dead" start up and spawn on Solstheim! |
 
-## Riften
+## Riften/The Rift
 
 | Follower | Notes |
 | --- | --- |
@@ -47,14 +47,14 @@ If you're in a hurry and just want to know where you can find followers fast, he
 | Gorr | Can usually be found wandering around Riverwood, or hanging out at the Sleeping Giant Inn. |
 | Sven | Resolve the quest A Lovely Letter in his favor. |
 
-## Solitude
+## Solitude/Haafingar
 
 | Follower | Notes |
 | --- | --- |
 | Belrand | Vanilla mercenary who can be hired at the Winking Skeever for 500 septims. |
 | Katana | Katana can be found on the second floor of the Winking Skeever. She'll give you a dialogue line to get your attention if you pass close enough to her. |
 
-## Whiterun
+## Whiterun/Whiterun Hold
 
 | Follower | Notes |
 | --- | --- |

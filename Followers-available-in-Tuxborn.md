@@ -149,21 +149,7 @@ Inigo has a custom "whistle" ability you can use if you get separated from him.
 
 ## Interesting NPCs followers
 
-<details>
-<summary>Overview of Interesting NPCs followers...</summary>
-<p>There are a <i>huge</i> number of followers available via the Interesting NPCs mod, too many to go into detail on on this page.</p>
-
-More detail on these followers can be found at these links:
-
-* [3dnpc.com's page on followers](https://3dnpc.com/wiki/interesting-npcs/followers/)
-* [TES Mod's page on Interesting NPCs](https://tes-mods.fandom.com/wiki/Interesting_NPCs)
-
-Note that Interesting NPCs has two general categories of followers, "regular" and "super". "Regular" followers are comparable in complexity and reaction lines to vanilla followers. Followers in the "super" category will be more complex characters and have more commentary, character development, and quests. Consult the 3dnpc.com link given here for further information, and on which followers from the mod fall into which category.
-
-So far amongst the Tuxborn playerbase, the most mentioned followers from this mod have been Zora Fair-Child and Rumarin, both of whom are classed as "super" followers.
-
-To the best of my knowledge, followers from this mod still use the vanilla follower code, even if they are considered "super" followers. By extension, this also means there are no known ways to summon these followers to you, but you should in theory be able to add them to UMF and summon them that way. I'll update this page if any exceptions to this are reported.
-</details>
+See [[Mod overview: Interesting NPCs]] for more info.
 
 ## Jesper
 

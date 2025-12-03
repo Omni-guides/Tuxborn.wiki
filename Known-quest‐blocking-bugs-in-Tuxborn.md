@@ -202,6 +202,10 @@ This should hopefully make you able to talk to the Khajiit and successfully laun
 
 ## Known issues with other mods
 
+### Killing Sybille Stentor prior to running Unfaltered Virtue breaks Unfaltered Virtue
+
+See [[Mod overview: Unfaltered Virtue]] for details on this.
+
 ### Daedric pillar blocks access to a lever to open a gate in Jaws of Oblivion quest in Warden of the Coast
 
 We have a known issue with a Daedric pillar blocking access to a locked gate while running this quest. More details, and steps for a fix, on the [[Mod overview: Warden of the Coast]] page.

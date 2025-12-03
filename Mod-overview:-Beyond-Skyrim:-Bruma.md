@@ -26,9 +26,9 @@ Bruma does not have any level requirement, and its content should level appropri
 
 ## "What followers are best to bring to Beyond Skyrim: Bruma?"
 
-Lucien has a considerable amount of commentary about Bruma, not surprisingly, given that he _is_ an Imperial scholar. So he's our recommended choice for a follower for Bruma adventures.
+Lucien has a considerable amount of commentary about Bruma, not surprisingly, given that he _is_ an Imperial scholar. Lydia likewise is reported to have considerable Bruma-specific commentary. So they are currently our recommended options for followers to take to Bruma.
 
-Of our custom followers, so far he's the only one confirmed to have Bruma-related commentary. We'll update this page appropriately if we confirm otherwise.
+Of our custom followers, so far they are the only ones confirmed to have Bruma-related commentary. We'll update this page appropriately if we confirm otherwise.
 
 Aside from Lucien, bring whoever you like. None of the content in Bruma should block any particular followers from coming with you.
 

@@ -227,3 +227,4 @@ Many thanks to the following players from the #txbn-general who contributed to t
 * Arlemy, who provided some details about how Auri and Inigo interact; pointed out that Xelzaz has lines when he sings to himself; and pointed out Remiel's antagonism to Calcelmo
 * Zander, for contributing info on how Auri reacts to main quest content
 * Cypher, for confirming that Remiel has lines about Beyond Reach
+* Danshov | Kida, for reporting Lydia has lines about Bruma

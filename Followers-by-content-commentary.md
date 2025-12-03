@@ -89,6 +89,7 @@ Followers in this list have commentary specific to various mods.
 | --- | --- | --- |
 | Beyond Reach | Remiel | Remiel has about 250 lines for Beyond Reach. |
 | Beyond Skyrim: Bruma | Lucien | Lucien has a lot of general commentary about Bruma, not surprisingly, since he's Imperial. Recommended follower to bring, if you want to run Bruma. |
+| | Lydia | Lydia in our load order should also have considerable dialogue while running Bruma! |
 | Legacy of the Dragonborn | Lydia | Reacts to your museum progress, and also has commentary about Auryen. |
 |                          | Remiel | Highly reactive, will interact with and has commentary about Explorers Society NPCs, will want to join the Explorers Society herself, and has commentary about Auryen, LOTD quests, and the Safehouse. Definitely best follower to run in an LOTD playthrough. | 
 | Moon and Star | Lucien | |

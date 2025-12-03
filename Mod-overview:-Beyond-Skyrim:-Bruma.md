@@ -92,3 +92,9 @@ Lastly, one big thing you should really keep in mind is that Beyond Skyrim: Brum
 And, in particular, there is one big thing about Bruma's main quest impacted by this. The quest can play out in different ways depending on what choices you make. But with almost all of these choices, an event can happen that you will _not_ be able to resolve. Bruma's dev team has confirmed in discussion on Reddit that this event _will_ eventually have a resolution once Beyond Skyrim: Cyrodiil is finally released.
 
 But until that happens, do not be surprised if Bruma's plot does not give you proper narrative closure. We won't say more than that, because spoilers.
+
+## Credits
+
+Thanks to the following #txbn-general players for contributing info for this page:
+
+* Danshov | Kida, for confirming Lydia has Bruma-related commentary

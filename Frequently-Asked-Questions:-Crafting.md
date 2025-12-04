@@ -87,12 +87,12 @@ This information can be considered spoilers. But for players who'd like the help
 | Cure Poison | Muffle | Ambrosia, Bittergreen Petals, Hunger Tongue, Imp Gall<sup>3</sup>, Roobrush, Redwort Flower |
 | **Damage Health** | Waterwalking | Falmer Ear, Skeever Tail, Troll Fat<sup>4</sup> |
 | Damage Magicka Regen | Damage Armor | Bear Claws, Blue Mountain Flower, Chaurus Hunter Antennae, Glow Dust, Human Heart, Nightshade, Spriggan Sap |
-| Damage Magicka Regen | Damage Weapon | Blue Butterfly Wing, Chicken's Egg, Chokeberry, Hanging Moss, Zahilisk Eyeball<sup>2</sup> |
+| Damage Magicka Regen | Damage Weapon | Ancestor Moth Wing, Blue Butterfly Wing, Chicken's Egg, Chokeberry, Eye of Tiger<sup>6</sup>, Hanging Moss, Zahilisk Eyeball<sup>2</sup> |
 | **Damage Health** | Become Ethereal | Bone Meal, Void Salts |
 | **Damage Stamina** | Become Ethereal | Bone Meal, Giant's Toe, Rock Warbler Egg |
 | Damage Stamina Regen | Fortify Unarmed | Creep Cluster, Daedra Heart, Frost Mirriam, Juniper Berries, Wheat, Yellow Mountain Flower |
 | Damage Stamina Regen | Fortify Shouts | Giant's Toe, Histcarp, Large Antlers, Silverside Perch, Skeever Tail |
-| Fortify Enchanting<sup>1</sup> | Fortify Sneak Attacks | Blue Butterfly Wing, Chaurus Hunter Antennae, Hagraven Claw, Snowberries, Spawn Ash, Spriggan Sap |
+| Fortify Enchanting<sup>1</sup> | Fortify Sneak Attacks | Ancestor Moth Wing, Blue Butterfly Wing, Chaurus Hunter Antennae, Hagraven Claw, Snowberries, Spawn Ash, Spriggan Sap |
 | **Fortify Health** | Fortify One-Handed | Hanging Moss, Wheat |
 | Fortify Heavy Armor | Muffle | Ice Wraith Teeth, Redwort Flower, Sabre Cat Tooth, Shroom Beetle Legs<sup>5</sup>, Thistle Branch, White Cap |
 | Fortify Heavy Armor | Fortify Shouts | Bliss Bug Thorax, Gnarl Bark, Goldfish |
@@ -103,7 +103,7 @@ This information can be considered spoilers. But for players who'd like the help
 | Fortify Smithing | Fortify Unarmed | Dreugh Wax, Zahilisk Tooth<sup>2</sup>
 | **Frenzy** | Fortify Stamina | Fly Amanita, Garlic |
 | Ravage Health | Calm | Cyrodilic Spadetail, Eye of Sabre Cat, Giant Lichen, Jazbay Grapes, Scathecraw, Silverside Perch, Skeever Tail |
-| Ravage Health | Damage Weapon | Chokeberry, Congealed Putrescence |
+| Ravage Health | Damage Weapon | Chokeberry, Congealed Putrescence, Daedra Venin |
 | Ravage Health | Fortify Unarmed | Gold Kanet |
 | Ravage Magicka | Silence | Frost Mirriam, Orange Dartwing, Lavender, Scathecraw, Spawn Ash, White Cap |
 | Ravage Stamina | Calm | Ash Salts, Bone Meal, Hypha Facia, Jazbay Grapes, Scathecraw, Silverside Perch, Skeever Tail | 
@@ -122,3 +122,4 @@ This information can be considered spoilers. But for players who'd like the help
 3. There are two different Imp Gall ingredients in our load order, with different assets that represent them in your inventory. This one is [the one from the Anniversary Edition](https://en.uesp.net/wiki/Skyrim:Imp_Gall). See previous section.
 4. Falmer Ear + Troll Fat will give Cure Poison, but Falmer Ear _or_ Troll Fat + Skeever Tail will give Waterwalking.
 5. Available via the Shivering Isles in the Saints and Seducers Extended Cut mod.
+6. This ingredient appears in Warden of the Coast.

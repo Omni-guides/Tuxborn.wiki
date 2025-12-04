@@ -46,7 +46,7 @@ This table will cover not only base game ingredients, but also, where known, ing
 ## Footnotes
 1. Blue Butterfly Wing + Chaurus Hunter Antennae creates a Potion of Fortify Conjuration, or in this case Fortify Conjuration Power.
 2. Zahilisk Tooth and Zahilisk Eyeball are ingredients available via Moonpath to Elsweyr.
-3. There are two different Imp Gall ingredients in our load order, with different assets that represent them in your inventory. This one is [the one from the Anniversary Edition](https://en.uesp.net/wiki/Skyrim:Imp_Gall). See previous section.
+3. There are two different Imp Gall ingredients in our load order, with different assets that represent them in your inventory. This one is [the one from the Anniversary Edition](https://en.uesp.net/wiki/Skyrim:Imp_Gall). See [[Frequently Asked Questions: Crafting]] for more details.
 4. Falmer Ear + Troll Fat will give Cure Poison, but Falmer Ear _or_ Troll Fat + Skeever Tail will give Waterwalking.
 5. Available via the Shivering Isles in the Saints and Seducers Extended Cut mod.
 6. This ingredient appears in Warden of the Coast.

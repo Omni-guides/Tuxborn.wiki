@@ -2,6 +2,7 @@ This page is an index for topics generally related to the content of Tuxborn, in
 
 Topics include:
 
+* [[Alchemy recipes in Tuxborn]]: Overview of how Tuxborn changes various Alchemy recipes
 * [[Armor and weapons available in Tuxborn]]: A starting place to look if you want to know what armor and weapons Tuxborn adds to the game.
 * [[Carry Weight in Tuxborn]]: An overview of how the player's Carry Weight limit is impacted in Tuxborn
 * [[Character builds in Tuxborn]]: Some notes and recommendations on various build types you can pursue in Tuxborn

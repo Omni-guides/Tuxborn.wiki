@@ -9,3 +9,4 @@ We have a lot of questions that regularly come up on the #txbn-general channel o
 * [[Frequently Asked Questions: Lighting in Tuxborn]]: Overview of the various known light sources in-game, and also known in-game settings you can use to change lighting levels
 * [[Frequently Asked Questions: Shades of Mortality]]: If you want to know why Tuxborn makes you turn into a ghost when you die, this is the page to check. All about the Shades of Mortality mod, including how to customize or deactivate it
 * [[Frequently Asked Questions: Taking screenshots and Photo Mode]]: Info on how to take screenshots in Tuxborn, and how to use Photo Mode
+* [[Frequently Asked Questions: Which profile to use]]: Look here if you're unsure about which Tuxborn profile to use

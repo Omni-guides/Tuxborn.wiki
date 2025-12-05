@@ -73,7 +73,12 @@ There are two NPCs who can become your follower after you finish the relevant qu
 
 ## "What other custom content is available in Beyond Skyrim: Bruma?"
 
-Bruma has no known new Shouts. However, it has a number of custom magic items, including Alchemy ingredients and spells. [Info on this](https://en.uesp.net/wiki/Beyond_Skyrim:Cyrodiil/Magic) can also be found on the UESP.
+Bruma's unique content is called out pretty well on the UESP at the following links:
+
+* [Items](https://en.uesp.net/wiki/Beyond_Skyrim:Items): Master index for items in the mod
+* [Alchemy ingredients](https://en.uesp.net/wiki/Beyond_Skyrim:Ingredients)
+
+‼️ **Note: Bruma ingredients, like ingredients from the base game, will be impacted by changes put into our load order by Apothecary. So while the UESP page on the Alchemy ingredients can be a starting  point, it won't be guaranteed to be completely accurate for our load order.**
 
 ## "What side quests are available in Beyond Skyrim: Bruma?"
 

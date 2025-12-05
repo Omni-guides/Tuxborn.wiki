@@ -101,18 +101,7 @@ In-depth advice on what race you should play is outside the scope of this doc, b
 
 ## Which combat system to use
 
-There are two loose groups of profiles in Tuxborn's install: the profiles that use the BFCO combat system, and the profiles that do not. In the latter set, the combat system provided is Blade and Blunt.
-
-Players not familiar with either combat system might wish to play with both sets of profiles to see which one you prefer. However, follow the recommendations on the [Save-safe](https://github.com/Omni-guides/Tuxborn/wiki/Save%E2%80%90safe) page if you want to do such testing. As that page advises, you cannot safely switch between BFCO and not-BFCO on the same save file.
-
-Doing at least a little bit of research and/or testing of the available profiles is recommended, as this, too, may influence your build choices.
-
-Note that BFCO is not recommended for players who prefer first-person play, and Skyrim's AI may sometimes have issues with its provided set of moves. However, if you prefer third-person play or if you are familiar with and like the combat system in Elden Ring, BFCO may appeal to you.
-
-If you want more in-depth detail on how both systems work, here are the mods to look up on Nexus:
-
-* [Blade and Blunt - A Combat Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/34549)
-* [BFCO - Attack Behavior Framework](https://www.nexusmods.com/skyrimspecialedition/mods/117052)
+Please see [[Frequently Asked Questions: Which profile to use]] for further info on this.
 
 ## Beginning Alternate Start
 

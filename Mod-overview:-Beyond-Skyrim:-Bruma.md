@@ -55,7 +55,6 @@ The patch to support Bruma is not officially supported LOTD content, but there _
 
 ## "What armor and weapons are available in Beyond Skyrima: Bruma?"
 
-You can find [a bunch of info on Bruma items](https://en.uesp.net/wiki/Beyond_Skyrim:Cyrodiil/Items) on the UESP, including armor and weapons.
 
 There are quite a few items available in the mod, although none of it is known to be competitive with higher-end gear available in the main Skyrim worldspace.
 

@@ -6,11 +6,17 @@ This mod, as you might guess from the title, follows a storyline that allows you
 
 In our load order, you need to have the following requirements:
 
-1. You need to have kicked off the main quest, at least enough that you've visited Helgen and seen it destroyed
+1. You need to have kicked off the main quest, at least enough that you've played through Bleak Falls Barrow
 2. Helgen's initial bandits need to have spawned
 3. You need to be at least level 20
 
 If all of these things are true, then a book called "Helgen Reborn Guide" should appear in your inventory. You should also get a miscellaneous quest item "Someone is looking for you in Whiterun". You will need to go to the Drunken Huntsman to find an NPC named Patsy.
+
+You can change the starting requirements in the Helgen Reborn MCM as follows:
+
+1. The level requirement is set to the mod author's recommended level 20, but you can raise or lower it, in a range of 2-81
+2. Having a quest requirement is on by default, but you can turn this off by unchecking the relevant box
+3. The options for quest requirement are the first three stages of the main quest, Unbound, Before the Storm, and Bleak Falls Barrow (we have it set to Bleak Falls Barrow by default)
 
 ## "Helgen Reborn isn't starting for me, what do I do?"
 

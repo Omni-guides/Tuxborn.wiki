@@ -36,7 +36,7 @@ The mod has no particular constraints about this one way or another. And a lot o
 
 ## "What should I bring to run Helgen Reborn?"
 
-TBD.
+See previous section. There aren't any particular gear requirements for the various stages of this questline. As long as you have decent gear and/or a decent follower squad, you will probably be fine.
 
 ## "Does Helgen Reborn have any displayable LOTD artifacts?"
 
@@ -48,11 +48,27 @@ The same things described in the LOTD link in the previous section, pretty much.
 
 ## "Does Helgen Reborn have a player home?"
 
-Yes. A private tower in the rebuilt Helgen becomes available to you as a result of the mod's questline, which includes a custom display area.
+Yes. A private tower in the rebuilt Helgen becomes available to you as a result of the mod's questline, which includes a custom display area. You'll get access to this tower as soon as you finish the quest called Changing of the Guard, in which you take the six guards you've recruited for the town on various missions to test their fighting skills.
+
+The tower has multiple sections:
+
+1. Ground level entrance
+2. Upstairs where your bed and some safe storage containers are located
+3. Access to a roof which includes a table to sit at
+4. Lower level that contains a wide variety of storage, weapons plaques, mannequins, an enchanter table, and an alchemy table
+5. A cavern level beneath that
+
+The lower two levels of the tower are also set up to show dynamic displays based on quests you have concluded in the game. And you can engage one of the mod's NPCs to create trophies to display on those levels as well, if you wish. The NPC, Patsy, will give you a book that explains how that will work.
+
+The tower doesn't have its own forge, smelter, armor workbench, or grindstone, but these should be readily available out in the town once it completes being rebuilt.
+
+The display parts of the home may make it appealing to those who might not want to use the Safehouse in LOTD as a primary home base. The armory part of the tower's lower level is not quite as large as the East and West wings of the Armory in the museum, but it _is_ large, and can contain a wide variety of gear if you want to store it there.
 
 ## "Are there any new followers in Helgen Reborn?"
 
-Yes, including one who can be married, Cienna. (More to come on these characters.)
+There are multiple followers in Helgen Reborn, although as of this writing, only one is confirmed, Cienna. Cienna is available as a follower after you finish the quest called Molon Labe. She is also a candidate for marriage.
+
+We'll update this page if other followers are confirmed.
 
 ## "What other custom items are in Helgen Reborn?"
 
@@ -60,8 +76,37 @@ A small number of items are noted on the LOTD display list linked to above. You 
 
 ## "What side quests are available in Helgen Reborn?"
 
-TBD.
+Not much. Most of this mod's quest content is a straightforward progression through its main narrative. You can, however, do the side quest involving bringing Patsy appropriate materials if you want him to put display trophies in the tower player home.
 
 ## "What are some other recommendations for running Helgen Reborn?"
 
-TBD.
+### Testing the guards
+
+Once you progress to the point of needing to evaluate the town's guard candidates, you'll need to go to a variety of locations. Some of them are base game locations with extra space added in, and some are purely new locations added by the mod. Here are the known locations you'll need to hit as part of testing your guard candidates:
+
+| Guard candidate | Location | Base game or added by mod? |
+| --- | --- | --- |
+| Wanan-Dun | Shriekwind Bastion | Base game |
+| Joto | Brittleshin Pass | Base game |
+| Herd  | Upper Pinewatch Mine | Added by mod |
+| Orianthi | Upper Embershard Mine | Added by mod |
+| Sorian | Stadomaar | Added by mod |
+| Kindrick | Skybound Watch | Base game |
+
+The [TES Mods wiki page for Helgen Reborn](https://tes-mods.fandom.com/wiki/Helgen_Reborn#Quests) says the mod apparently adds both Pinewatch Mine _and_ Upper Pinewatch Mine. Upper Pinewatch Mine's entrance is near the bandit camp south-ish from Pinewatch itself, near the stream you need to cross on the way to Ancestor Glade. We can confirm successful completion of that quest by using this entrance, and we'll update appropriately if success is confirmed for the other entrance as well. Also, one of Helgen Reborn's LOTD relics can be found in this location, so be on the lookout for that.
+
+Upper Embershard Mine appears to have no connection to the base game Embershard Mine location. Look for its entrance further up the slopes from Riverwood.
+
+You'll likely already have Stadomaar on your map as a result of coming out of Bleak Falls Barrow, since its exit point is very near the exit point of Bleak Falls Barrow. However, running Sorian's evaluation does _not_ want you to go to that same exit point to enter Stadomaar. Instead, you should go find the entrance which is not too far away from the northern entrance to Brittleshin Pass.
+
+Another displayable LOTD relic, the Black Glass Claw, will appear in Stadomaar.
+
+Lastly, there is another displayable relic inside Skybound Watch, the [Circlet of Omnipotenence](https://legacy-of-the-dragonborn.fandom.com/wiki/Circlet_of_Omnipotence_(Ring)), although that one is not connected to Helgen Reborn.
+
+### A couple additional notes about Upper Embershard Mine
+
+This location is arguably the most difficult of the ones you'll need to visit, as the final boss will summon a lot of shade copies of himself and may overwhelm you if you're not prepared.
+
+Once you've taken out the boss, you may also find that a glowing barrier is preventing you from exiting the chamber. This is known to repro outside of Tuxborn, as it's mentioned on the Helgen Reborn page on Nexus. The recommended approach for dealing with this, according to the mod author, is to use the `tcl` console command and just walk through the barrier.
+
+(Steam Deck players, be sure to choose whatever means works for you on the [[Frequently Asked Questions: How to use console on Steam Deck]] page to use this solution if you need to.)

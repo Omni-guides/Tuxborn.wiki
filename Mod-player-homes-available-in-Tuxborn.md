@@ -87,13 +87,6 @@ Additionally, there is a shack in Ben Arai known to be usable as a home prior to
 
 [Back to top](#top)
 
-<a id="shadowdriftestate"></a>
-## Shadowdrift Estate
-
-This is the player home you acquire as part of completing Warden of the Coast. It's not upgradeable, but it is full and large. And, a notable feature of it is that any and all followers you acquire during the mod's story will sandbox there.
-
-[Back to top](#top)
-
 <a id="annals"></a>
 ## The Annals
 

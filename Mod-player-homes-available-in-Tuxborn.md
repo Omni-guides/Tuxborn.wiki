@@ -21,6 +21,7 @@ Here is a full list of known player homes available in mods in the Tuxborn load 
 | Krovaxis | Krovaxis | [See below](#krovaxis) |
 | Multiple homes | Legacy of the Dragonborn | See [[Player homes in Legacy of the Dragonborn]] |
 | Multiple homes | Project AHO | See [[Mod overview: Project AHO]] |
+| Private tower in Helgen | Helgen Reborn | See [[Mod overview: Helgen Reborn]]
 | Snowdrift Estate | Warden of the Coast | See [[Mod overview: Warden of the Coast]] |
 | Shanta Filibb | The Gray Cowl of Nocturnal - 10th Anniversary | [See below](#shantafilibb) |
 | Tenmar Forest Hideout | Moonpath to Elsweyr | See [[Mod overview: Moonpath to Elsweyr]] |

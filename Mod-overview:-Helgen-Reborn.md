@@ -12,7 +12,13 @@ In our load order, you need to have the following requirements:
 
 If all of these things are true, then a book called "Helgen Reborn Guide" should appear in your inventory. You should also get a miscellaneous quest item "Someone is looking for you in Whiterun". You will need to go to the Drunken Huntsman to find an NPC named Patsy.
 
-You can change the starting requirements in the Helgen Reborn MCM as follows:
+## "What level is recommended to begin Helgen Reborn?"
+
+Any level past 20 should be fine. However, you may not want to put this mod off until later in the game, otherwise, you may find it too easy. (With the possible exception of the Upper Embershard Mine boss; see the recommendations section below.)
+
+Likewise, we don't recommend starting it earlier than 20, even though you _can_ edit the starting requirements in the mod's MCM.
+
+You can change the starting requirements as follows:
 
 1. The level requirement is set to the mod author's recommended level 20, but you can raise or lower it, in a range of 2-81
 2. Having a quest requirement is on by default, but you can turn this off by unchecking the relevant box

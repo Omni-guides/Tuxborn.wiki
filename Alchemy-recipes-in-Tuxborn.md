@@ -33,7 +33,7 @@ This table will cover not only base game ingredients, but also, where known, ing
 | Ravage Health | Damage Weapon | Chokeberry, Congealed Putrescence, Daedra Venin |
 | Ravage Health | Fortify Unarmed | Gold Kanet |
 | Ravage Magicka | Silence | Frost Mirriam, Orange Dartwing, Lavender, Scathecraw, Spawn Ash, White Cap |
-| Ravage Stamina | Calm | Ash Salts, Bone Meal, Hypha Facia, Jazbay Grapes, Scathecraw, Silverside Perch, Skeever Tail | 
+| Ravage Stamina | Calm | Ash Salts, Bone Meal, Bungler's Bane, Hypha Facia, Jazbay Grapes, Scathecraw, Silverside Perch, Skeever Tail | 
 | Ravage Stamina | Command | Bee, Berit's Ashes, Deathbell, Scathecraw, Spawn Ash, Thistle Branch |
 | **Resist Fire** | Fortify Carry Weight | Dragon's Tongue |
 | **Resist Magic** | Fortify Armor Rating | Aster Bloom Core, Lavender |

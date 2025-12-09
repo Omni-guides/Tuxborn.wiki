@@ -70,6 +70,8 @@ The tower doesn't have its own forge, smelter, armor workbench, or grindstone, b
 
 The display parts of the home may make it appealing to those who might not want to use the Safehouse in LOTD as a primary home base. The armory part of the tower's lower level is not quite as large as the East and West wings of the Armory in the museum, but it _is_ large, and can contain a wide variety of gear if you want to store it there.
 
+Be sure to check the various storage locations. Several of them have labels on them indicating their intended storage type (Heavy Armor, Light Armor, etc.), although this does not appear to block you from storing items of a different type in them.
+
 ## "Are there any new followers in Helgen Reborn?"
 
 There are multiple followers in Helgen Reborn, although as of this writing, only one is confirmed, Cienna. Cienna is available as a follower after you finish the quest called Molon Labe. She is also a candidate for marriage.
@@ -82,7 +84,13 @@ A small number of items are noted on the LOTD display list linked to above. You 
 
 ## "What side quests are available in Helgen Reborn?"
 
-Not much. Most of this mod's quest content is a straightforward progression through its main narrative. You can, however, do the side quest involving bringing Patsy appropriate materials if you want him to put display trophies in the tower player home.
+Not much. Most of this mod's quest content is a straightforward progression through its main narrative.
+
+You can, however, do the side quest involving bringing Patsy appropriate materials if you want him to put display trophies in the tower player home. And there is a side quest that involves being able to help Froki and Haming (the residents of [Froki's Shack](https://en.uesp.net/wiki/Skyrim:Froki%27s_Shack)) move to the rebuilt Helgen.
+
+## "What happens when the town's reconstruction is complete?"
+
+The inn should be functional again, and there should also be shops available where you can do business. As per closing dialogue with Marcus, you should expect a general goods shop, a smithy, and an alchemy shop.
 
 ## "What are some other recommendations for running Helgen Reborn?"
 

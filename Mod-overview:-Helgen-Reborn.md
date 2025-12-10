@@ -52,6 +52,12 @@ Helgen Reborn is supported in [LOTD's official patches](https://www.nexusmods.co
 
 The same things described in the LOTD link in the previous section, pretty much. Of most note is a heavy armor set called [Hattu](https://tes-mods.fandom.com/wiki/Hattu_Armor). You'll find a full set of this armor in the tower you're given as part of finishing the mod.
 
+### ‼️ Known issue about the Hattu armor set ‼️
+
+If you're running Tuxborn 1.1.3 or earlier, if you put on the helmet from the Hattu armor set, your head will disappear. As per Ouroboros this is a mesh issue. We'll doublecheck this issue in Tuxborn 1.2. Until we can confirm a fix, using the armor set, or at least the helmet, is not recommended.
+
+Fortunately, these pieces _are_ displayable, so you can just go ahead and put them in your museum.
+
 ## "Does Helgen Reborn have a player home?"
 
 Yes. A private tower in the rebuilt Helgen becomes available to you as a result of the mod's questline, which includes a custom display area. You'll get access to this tower as soon as you finish the quest called Changing of the Guard, in which you take the six guards you've recruited for the town on various missions to test their fighting skills.

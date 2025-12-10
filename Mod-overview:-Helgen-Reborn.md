@@ -80,7 +80,7 @@ Be sure to check the various storage locations. Several of them have labels on t
 
 ## "Are there any new followers in Helgen Reborn?"
 
-There are multiple followers in Helgen Reborn, although as of this writing, only one is confirmed, Cienna. Cienna is available as a follower after you finish the quest called Molon Labe. She is also a candidate for marriage.
+There are multiple characters who'll act as temporary followers as you run this quest (the various NPCs you recruit as guards). There is only one true recruitable follower, though: Cienna. She is available as a follower after you finish the quest called Molon Labe, and is also a candidate for marriage.
 
 We'll update this page if other followers are confirmed.
 

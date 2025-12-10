@@ -123,7 +123,7 @@ You'll likely already have Stadomaar on your map as a result of coming out of Bl
 
 Another displayable LOTD relic, the Black Glass Claw, will appear in Stadomaar.
 
-Lastly, there is another displayable relic inside Skybound Watch, the [Circlet of Omnipotenence](https://legacy-of-the-dragonborn.fandom.com/wiki/Circlet_of_Omnipotence_(Ring)), although that one is not connected to Helgen Reborn.
+Lastly, there is another displayable relic inside Skybound Watch, the [Circlet of Omnipotence](https://legacy-of-the-dragonborn.fandom.com/wiki/Circlet_of_Omnipotence_(Ring)), although that one is not connected to Helgen Reborn.
 
 ### A couple additional notes about Upper Embershard Mine
 

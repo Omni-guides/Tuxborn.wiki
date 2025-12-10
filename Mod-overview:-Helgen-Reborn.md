@@ -90,7 +90,9 @@ You can, however, do the side quest involving bringing Patsy appropriate materia
 
 ## "What happens when the town's reconstruction is complete?"
 
-The inn should be functional again, and there should also be shops available where you can do business. As per closing dialogue with Marcus, you should expect a general goods shop, a smithy, and an alchemy shop.
+Once you finish the main quest action, for a few in-game days after that, you'll periodically get notifications that the town's reconstruction is progressing nicely.
+
+Once all the reconstruction is done, then Helgen will be a functional town again, comparable in size to Riverwood. In addition to Helgen Keep and the private tower you've been given, Helgen's inn will be open again. And there will be a total of four stores, a general goods store, a smithy, an apothecary shop, and an enchanter shop.
 
 ## "What are some other recommendations for running Helgen Reborn?"
 

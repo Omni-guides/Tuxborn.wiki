@@ -57,3 +57,11 @@ There are several, again called out in spoilers on the mod's Nexus page, so we w
 See above re: how to start it, and what to bring. This is definitely a mod you don't want to start unawares and unprepared.
 
 This is also a mod that avoids relying on quest markers. So if you have trouble figuring out how to proceed through it, the mod's Nexus page does have a walkthrough behind spoiler tags.
+
+And one more thing about the tar area mentioned above: waterwalking will _not_ save you from being killed by the tar. 
+
+## Credits
+
+Many thanks to the following players on #txbn-general who contributed to this page:
+
+* Kynamo, for the tip about means of waterwalking not protecting you from the tar

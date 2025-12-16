@@ -68,7 +68,7 @@ First, you may come ashore at a spot of vanilla content: <a href="https://en.ues
 
 Second, once you are free of the wreck, you will be in visual range of the ruin Yngvild. Entering Yngvild at this point is definitely not recommended, as you are a starting character and you won't be geared up to fight the hostiles in there. The UESP recommends at least level 8 for entering Yngvild, so we likewise recommend you avoid going in there.
 
-‼️ **And third, a warning.** ‼️ You may also find the island where Warden of the Coast takes place. If you go ashore onto that island, though, you will _not_ be able to do anything of interest--that mod requires you to play up through The Way of the Voice before its quest will launch, and you also need to be at least level 25. In particular, do _not_ enter Snowdrift Estate, you'll be stuck in there if you do.
+‼️ **And third, a warning.** ‼️ You may also find the island where the prologue of Warden of the Coast takes place. If you go ashore onto that island, though, you will _not_ be able to do anything of interest--that mod requires you to play up through The Way of the Voice before its quest will launch, and you also need to be at least level 25. In particular, do _not_ enter Snowdrift Estate, you'll be stuck in there if you do.
 
 ## Attacked and Left for Dead
 
@@ -102,7 +102,7 @@ But this one, and the previous, are potentially fun to consider for inventing a 
 <ol>
 <li>Depending on where you are on on the island, make a mad dash for Raven Rock or the Skaal village, whichever one is closer.
 <li>It is very likely you'll get killed by something, bears or nix-hounds or even ash spawn. If you haven't turned off Shades of Mortality, this will also mean you'll take the nerf off that mod's death mechanic, and you'll need to either get potions of Cure Disease to fix it, or else find somewhere safe to sleep it off.
-<li>Do anything in your power to get gear ASAP, as you won't have much on you.
+<li>Do anything in your power to get gear ASAP, as you won't have much on you. In particular, DO NOT engage with the main Dragonborn DLC content until you're leveled up enough, and most of the Solstheim side quests will also be beyond you, such as the Deathbrand treasure quest.
 <li>If you have the coin for it, consider recruiting Teldryn Sero as a follower at the Retching Netch, because he <i>will</i> help keep you from getting killed. He'll be the fastest follower you can acquire on Solstheim.
 <li>Do any favor quests you can find to raise coin. Also, hunt around the shore for any black pearls you can find, because those are expensive and easy to sell to get coin fast!
 <li>Get back to the Skyrim mainland ASAP, once you have enough coin to pay for passage back to Windhelm.

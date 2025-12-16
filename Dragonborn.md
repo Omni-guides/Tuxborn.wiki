@@ -165,6 +165,8 @@ Also, when you finish the Dragonborn plot, a Skaal villager will come find you w
 
 If you have an opportunity to go to Solstheim prior to formally launching the Dragonborn DLC, try to do so. If you can pre-discover Raven Rock, this will give you a fast travel marker you can use to come back in on the Dev Aveza. And this, in turn, will give you player home/storage space to use prior to acquiring Severin Manor.
 
+‼️ **That said**: if you do go to Solstheim early, whether on purpose or whether you spawn there as part of the Left for Dead option in chargen, try to avoid engaging with too much of the Solstheim content before you're ready. You should be at least level 25 before kicking off the Dragonborn DLC main quest, and you should be level 36 before trying to do the Deathbrand side quest! ‼️
+
 You will need to finish the first quest stage of the Dragonborn plot, which also happens to be called "Dragonborn", before you can travel to Nchardak via the AHO. Once you fulfill that requirement, the AHO's control cube should let you just send the AHO straight there.
 
 Auryen's random relic fetch quest may possibly send you to Solstheim, as well as the research projects you can launch from the desk in the museum library. Also, if you're running the Thieves Guild, jobs from Delvin or Vex may send you to Raven Rock. Take advantage of any of these options as you like, for excuses to go to Solstheim pre-Dragonborn. Or, even just consider making a preliminary recon mission to find out more about this Miraak guy, and why he wants to kill you! Whatever works best for your character.

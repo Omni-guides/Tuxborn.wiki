@@ -114,3 +114,11 @@ Since Moonpath _is_ a very old mod, keep that in mind when playing it, and give 
 You'll fight quite a few Thalmor as part of running this mod. So if you happen to need a supply of moonstone, you'll get a lot of Elven gear you can melt down at the nearest smelter.
 
 Certain Skyrim plants are available all over Moonpath's play area, so if you are inclined to alchemy, you can get in some good harvesting while playing this mod.
+
+‼️ **Lastly, a warning:** be advised that if you're wearing the dragon priest mask Nahkriin, the one you get when you kill the dragon priest at Skuldafn, this attacks the friendly Pahmar guards at the Tenmar Forest Hideout. So if you meet the edge case of a) you wish to use that mask, and b) you put off running Moonpath to Elsweyr until after you finish the main quest, then you should avoid using the mask for the duration of running this mod. ‼️
+
+## Credits
+
+Many thanks to the following players on #txbn-general for contributing info for this page:
+
+* Redintro, for reporting the issue with the Nahkriin mask

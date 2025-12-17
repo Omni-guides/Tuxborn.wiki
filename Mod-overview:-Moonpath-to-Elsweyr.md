@@ -115,7 +115,9 @@ You'll fight quite a few Thalmor as part of running this mod. So if you happen t
 
 Certain Skyrim plants are available all over Moonpath's play area, so if you are inclined to alchemy, you can get in some good harvesting while playing this mod.
 
-‼️ **Lastly, a warning:** be advised that if you're wearing the dragon priest mask Nahkriin, the one you get when you kill the dragon priest at Skuldafn, this attacks the friendly Pahmar guards at the Tenmar Forest Hideout. So if you meet the edge case of a) you wish to use that mask, and b) you put off running Moonpath to Elsweyr until after you finish the main quest, then you should avoid using the mask for the duration of running this mod. ‼️
+‼️ **Lastly, a warning:** be advised that if you're wearing the dragon priest mask Nahkriin, the one you get when you kill the dragon priest at Skuldafn, this attacks the friendly Pahmar guards at the Tenmar Forest Hideout. So if you meet the edge case of a) you wish to use that mask, and b) you put off running Moonpath to Elsweyr until after you finish the main quest, then you should avoid using the mask for the duration of running this mod.
+
+Alternately, try to run Moonpath _before_ you run Skuldafn, to avoid the problem entirely. ‼️
 
 ## Credits
 

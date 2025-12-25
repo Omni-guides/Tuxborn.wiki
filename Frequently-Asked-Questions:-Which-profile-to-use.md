@@ -39,6 +39,33 @@ Also, sometimes Skyrim's AI may have issues with the provided BFCO movesets, esp
 
 This doesn't mean, however, that you can't play first person with the BFCO profiles. You can! Just be aware you'll miss out on some of the animations that way.
 
+## Differences in control mapping
+
+The non-BFCO profiles use standard Skyrim keyboard and controller mappings.
+
+The BFCO profiles rearrange the default mappings, though, so if you want to play any of the BFCO profiles, be aware of that. The changed mappings are called out on the main Tuxborn readme, but we'll put them here again for reference:
+
+### Controller
+
+X = Dodge/Sprint
+LB = Block with 1h+Spell
+LT = Block everything else
+RB = Heavy Attack
+RT = Light Attack
+L3 = Shout/Power
+Dpad Left = Sheath Weapon
+Dpad Down = Sneak
+
+### Keyboard
+
+V = Block with 1h+Spell
+Alt = Dodge/Sprint
+G = Heavy Attack
+M1 = Light Attack
+M2 = Block everything else
+
+(Keyboard users on any BFCO profile will need to select the Combat Keyboard Keys under Optionals and disable Tuxborn Combat Controller Input in MO2.)
+
 ## Reference links
 
 * [Blade and Blunt - A Combat Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/34549)

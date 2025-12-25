@@ -47,24 +47,24 @@ The BFCO profiles rearrange the default mappings, though, so if you want to play
 
 ### Controller
 
-X = Dodge/Sprint
-LB = Block with 1h+Spell
-LT = Block everything else
-RB = Heavy Attack
-RT = Light Attack
-L3 = Shout/Power
-Dpad Left = Sheath Weapon
-Dpad Down = Sneak
+- X = Dodge/Sprint
+- LB = Block with 1h+Spell
+- LT = Block everything else
+- RB = Heavy Attack
+- RT = Light Attack
+- L3 = Shout/Power
+- Dpad Left = Sheath Weapon
+- Dpad Down = Sneak
 
 ### Keyboard
 
-V = Block with 1h+Spell
-Alt = Dodge/Sprint
-G = Heavy Attack
-M1 = Light Attack
-M2 = Block everything else
+- V = Block with 1h+Spell
+- Alt = Dodge/Sprint
+- G = Heavy Attack
+- M1 = Light Attack
+- M2 = Block everything else
 
-(Keyboard users on any BFCO profile will need to select the Combat Keyboard Keys under Optionals and disable Tuxborn Combat Controller Input in MO2.)
+‼️ **Important note:** Keyboard users on any BFCO profile will need to select the Combat Keyboard Keys under Optionals and disable Tuxborn Combat Controller Input in MO2. ‼️
 
 ## Reference links
 

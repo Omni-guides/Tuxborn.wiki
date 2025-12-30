@@ -62,6 +62,18 @@ Try feeding on any available vampire cattle NPC. This should return your transfo
 
 The workaround for feeding on any available vampire cattle NPC should work to solve this problem as well. This has been confirmed to work in Tuxborn.
 
+## "I'm a vampire but not able to feed on sleeping NPCs, how can I fix this?"
+
+### Disable QuickLoot solution
+
+We've had reports that QuickLoot has interfered with the ability to feed on sleeping NPCs, and at least in one instance, a player was able to fix the problem by temporarily disabling QuickLoot in its MCM. Steps to follow would be thus:
+
+1. Open up QuickLoot's MCM
+2. Set the hotkeys to temporarily disable AND re-enable the mod
+3. Use the hotkey to temporarily disable QuickLoot
+4. Try to feed on your victim
+5. Use the other hotkey to re-enable QuickLoot
+
 ## Credits
 
 Thanks to the following players on #txbn-general regarding information on this page:

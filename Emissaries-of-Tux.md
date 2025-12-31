@@ -36,3 +36,9 @@ Making armor and weapons, as well as a lot of other miscellaneous items, is stil
 You may notice a good number of mods in EoT's load order that come over from Skyrim, and in particular, several that even appear in Tuxborn. Some of these are craftable armor and weapon mods. In general, do not expect craftable gear from Skyrim mods in the load order to also be craftable in Emissaries. Those mods are there to make certain changes to the details of the world. As you progress through the game, the gear in question will eventually show up. We won't go into details on where here, to avoid spoilers.
 
 An exception to this is lanterns. As with Tuxborn, you may find initial light levels kind of dark. Emissaries is running the same lantern mod that Tuxborn is, and you can make those same lanterns in Emissaries. You _will_ need a blueprint for the lantern type you want, but otherwise, making them will work the same way as it does in Tuxborn.
+
+## If you need further help
+
+We do not have separate channels for Emissaries of Tux on the Aetherius Modding Discord, where Tuxborn and Emissaries are both hosted. If you need help with Emissaries, though, it's okay to post questions in the #txbn-general channel. Just make it clear you're asking about Emissaries vs. Tuxborn.
+
+And if you need direct support from Ouroboros, it is also okay to post in #txbn-support for help. Use the provided "Enderal" tag to flag your post as related to Emissaries.

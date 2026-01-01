@@ -74,6 +74,12 @@ We've had reports that QuickLoot has interfered with the ability to feed on slee
 4. Try to feed on your victim
 5. Use the other hotkey to re-enable QuickLoot
 
+## "Every NPC is attacking me on sight! What gives?"
+
+If you're a vampire, check your hunger status. Once you're blood starved, then yes, NPCs will attack you on sight. This is a thing originally removed from Skyrim when Dawnguard dropped. Sacrilege puts it back in.
+
+So pay attention to your hunger status if you want to avoid this problem.
+
 ## Credits
 
 Thanks to the following players on #txbn-general regarding information on this page:

@@ -14,7 +14,7 @@ Lastly, note that using any of these methods to alter your character's appearanc
 
 Technically, yes. But you really, _really_ should not do so.
 
-The RaceMenu UI, if invoked via any of the listed means in the previous quest, is _supposed_ to not show you the Race selector. However, it still does. You can still see it when you cycle through the available tabs in the UI. Specifically, you will not see the Race tab header along the top of the UI; there will be a bit of a space where it normally appears during chargen on startup. But the actual menu is still accessible, and you can see it if you just tab through the various options in the UI!
+The RaceMenu UI, if invoked via any of the listed means in the previous question, is _supposed_ to not show you the Race selector. However, it still does. You can still see it when you cycle through the available tabs in the UI. Specifically, you will not see the Race tab header along the top of the UI; there will be a bit of a space where it normally appears during chargen on startup. But the actual menu is still accessible, and you can see it if you just tab through the various options in the UI!
 
 We cannot state this strongly enough:
 

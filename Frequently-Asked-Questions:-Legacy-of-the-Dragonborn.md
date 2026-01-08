@@ -148,6 +148,10 @@ More info about which achievements will offer what rewards can be found on [this
 
 ## "How do I use the custom skill trees included in Legacy of the Dragonborn?"
 
+<details>
+<summary><i>What the custom skill trees are for in LOTD...</i></summary>
+<br>
+
 Three of the custom skill trees you'll see in the UI are for skill lines added by Legacy of the Dragonborn, as outlined [on their wiki page for Archaeology skills](https://legacy-of-the-dragonborn.fandom.com/wiki/Archaeology_Skills_(SSE)). The three skill lines in question are Excavation, Expedition, and Academia.
 
 As LOTD's wiki says, you gain perk points to advance these skills by either excavating a [dig site](https://legacy-of-the-dragonborn.fandom.com/wiki/Excavation_Sites), or constructing an object at any [Archaeology station](https://legacy-of-the-dragonborn.fandom.com/wiki/Archaeology_Station).
@@ -168,8 +172,13 @@ When you get 5 Archaeology points, you will gain a new perk point to spend on an
 * The Archaeology tab of the main LOTD MCM
 * The booklets on the table in the main room of the Explorers Society guildhall
 * The Custom Skills icon on the main UI, which appears to the right of the Skills icon
+</details>
 
 ## "Why is my Carry Weight suddenly over 100K? Isn't that way OP?"
+
+<details>
+<summary><i>It sure is, but it's only in LOTD controlled spaces...</i></summary>
+<br>
 
 This is the Ease Burden feature of Legacy of the Dragonborn. Its general intended use is to make it easier for you to carry large quantities of displayable items while in the museum, so it'll take less time for you to display them as you wish. And, it helps with crafting as well, if you have all of your crafting materials in your inventory and you want to work for a while on creating replicas or other displayable items.
 
@@ -178,16 +187,26 @@ In theory, this feature is supposed to activate for all player homes. In actual 
 Also, be advised that this feature has been known to occasionally _not_ activate when it should. So even when arriving at the museum, whether you come in through the front entrance or go up the stairs to enter the Safehouse, you may see Ease Burden fail to activate as expected. We do not have a known root cause for this either, though it may be related to lingering LOTD perf issues in general. If you see it happen, you may be able to avoid the problem by following some of the same suggested performance workarounds we recommend for Steam Deck players. (See these further up the page.)
 
 If you decide you don't want this feature active even in LOTD spaces, you can toggle it off in the LOTD Settings MCM.
+</details>
 
 ## "Can I turn on CraftLoot in Legacy of the Dragonborn?"
+
+<details>
+<summary><i>Short answer: no. Longer answer behind the fold...</summary>
+<br>
 
 No. This feature cannot coexist with The Curator's Companion, and since we're using that mod in our load order, TCC explicitly turns CraftLoot off. So while the UI still exists in our load order to activate that feature, TCC disallows actually doing so.
 
 The reason for this, as per the LOTD dev team, is that it can cause major performance issues since it has to be constantly monitoring potentially thousands of items. This is known to cause issues with TCC, hence, TCC turning it off.
 
 You can get close to the same idea by activating the Stash Supplies spell on the LOTD MCM. This will allow you to pull whatever crafting mats you might need out of storage, if you're not at the Safehouse or on board the Dev Aveza, and want to craft something.
+</details>
 
 ## "I've just come back from getting Auryen's initial three requested items, but I can't find a way to talk to him. How do I fix this?"
+
+<details>
+<summary><i>He's a wily old Altmer, that Auryen! Here's what to do...</i></summary>
+<br>
 
 What you need to do depends on how far back Auryen is behind the rope that bars entrance to the museum. If he's just standing right behind the rope, you may be able to jump around a bit and find the activator to talk to him that way.
 
@@ -199,7 +218,8 @@ You will need to use two commands, as follows:
 2. `moveto player`: This should move Auryen to you, so that you can proceed to turn in your items
 
 The refID 12124CFE is known to be valid for Auryen in Tuxborn build 1.1.3. It will probably change again once Tuxborn 1.2 is released, at which time we'll note that appropriately here.
- 
+</details>
+
 ## Credits
 
 Many thanks to the following players on #txbn-general for contributions to this page:

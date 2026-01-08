@@ -112,6 +112,10 @@ He is fixed at level 25, so he would most likely be useful as an early game foll
 
 ## "How do I get additional rewards via The Curator's Companion achievements?"
 
+<details>
+<summary><i>How to use the Curator's Companion mod to get additional rewards...</i></summary>
+<br>
+
 The Curator's Companion, the helper mod we have that adds a bunch of extra functionality to Legacy of the Dragonborn, includes achievements you can unlock for running Legacy. In total, there are fifty achievements. By default, if you unlock one, you will get 1,000 gold deposited into a chest in the master bedroom in the Safehouse, right by the bed. Certain specific achievements will also grant you special items, such as the Backpack of the Curator, the Blade of the Curator, etc. You can see a list of those special items on [The Curator's Companion page](https://legacy-of-the-dragonborn.fandom.com/wiki/The_Curator%27s_Companion) on the LOTD wiki.
 
 TCC however includes a couple of extra rewards options for achievements, which you can turn on in the Achievements section of TCC's MCM in-game. If you turn this on, it will enable the ability to get _additional_ rewards for unlocking achievements. These can include:
@@ -140,6 +144,7 @@ If you feel like the perk points would in fact make you too OP too quickly for y
 If you feel like either perk point _or_ attribute increases would make you too OP in general, then you should leave these options off.
 
 More info about which achievements will offer what rewards can be found on [this article for the Curator's Companion mod](https://www.nexusmods.com/skyrimspecialedition/articles/5075%7C%7C) on Nexus. TCC considers this information spoiler-y, so be mindful of that as you click.
+</details>
 
 ## "How do I use the custom skill trees included in Legacy of the Dragonborn?"
 

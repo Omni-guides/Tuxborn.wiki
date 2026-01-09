@@ -163,7 +163,7 @@ We therefore recommend that you clear the Stolen flag off of an item by selling 
 
 If you just want to store stolen items somewhere in the museum vs. displaying them, your best option will be the storage chests inside the Safehouse, the ones in the same room with the Sell Cart. The only people who'll witness you taking anything out of that storage are any followers you may have active.
 
-Even better, consider stashing items in the smuggler's hold on board the Dev Aveza!
+Even better, consider stashing items in the smuggler's hold on board the Dev Aveza! More info about that on the [[Player homes in Legacy of the Dragonborn]] page.
 
 ## "Speaking of stolen items, why is Auryen's Finder's Keepers quest sending me to find a thing I can only get by stealing?"
 

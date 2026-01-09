@@ -154,3 +154,15 @@ Some notes on good dungeons for this:
 * Any Dwemer dungeon will serve as an excellent source of dwarven metal. In general, you'll want to nab each and every scrap metal item you find in Dwemer dungeons, not only for purposes of making displayable armor and weapons, but _also_ because you'll want those items later when you build the Dwemer planetarium inside your museum. So no matter what Dwemer dungeon you enter, _grab everything_. You'll need it.
 
 For best results, turn on the Stash Supplies spell to aid you, because you will of course get overloaded very quickly following this approach.
+
+## "Can I place stolen items on display in the museum?"
+
+You can, but you should exercise caution when doing so, especially if the items are placed inside a container when displayed, such as the jewelry items in the Hall of Heroes. If the item is suitably high value, and you need to take it back off display for some reason, you may risk pissing off Auryen or museum guards if they witness you taking the item.
+
+We therefore recommend that you clear the Stolen flag off of an item by selling it to a fence and buying it back, if at all possible, before you place it on display.
+
+## "Speaking of stolen items, why is Auryen's Finder's Keepers quest sending me to find a thing I can only get by stealing?"
+
+The Finder's Keepers quest does not actually track whether the item it wants you to find is a thing you can only get by stealing; it just cares about whether you can, in theory, get the item. Player's choice on how to interpret this from an RP perspective, and whether Auryen himself actually knows the item is not acquirable through legitimate means!
+
+If the quest _does_ ask you to fetch a item you could only get by stealing, and you don't actually want to steal the item, then your best course of action will be to tell Auryen you're having trouble finding the artifact. Then he should randomly choose a different one for you to pursue.

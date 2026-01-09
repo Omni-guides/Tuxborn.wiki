@@ -161,6 +161,10 @@ You can, but you should exercise caution when doing so, especially if the items 
 
 We therefore recommend that you clear the Stolen flag off of an item by selling it to a fence and buying it back, if at all possible, before you place it on display.
 
+If you just want to store stolen items somewhere in the museum vs. displaying them, your best option will be the storage chests inside the Safehouse, the ones in the same room with the Sell Cart. The only people who'll witness you taking anything out of that storage are any followers you may have active.
+
+Even better, consider stashing items in the smuggler's hold on board the Dev Aveza!
+
 ## "Speaking of stolen items, why is Auryen's Finder's Keepers quest sending me to find a thing I can only get by stealing?"
 
 The Finder's Keepers quest does not actually track whether the item it wants you to find is a thing you can only get by stealing; it just cares about whether you can, in theory, get the item. Player's choice on how to interpret this from an RP perspective, and whether Auryen himself actually knows the item is not acquirable through legitimate means!

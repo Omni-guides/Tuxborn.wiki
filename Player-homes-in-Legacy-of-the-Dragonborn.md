@@ -109,6 +109,12 @@ There are two mechanisms provided by LOTD to do a reset of the airship if requir
 Additionally, it is sometimes possible to put the airship into a stuck state if you activate the navigation wheel, but then change your mind. This can make the ship think it's still about to go somewhere. To clear that state, just activate the navigation wheel again, and look for a notification in the upper right corner of your screen that your previous trip has been cancelled.
 </details>
 
+### Smuggler's hold on the Dev Aveza
+
+There is a secret compartment on board the airship, hidden under a rug on the lower floor, in between the weapons racks and the storage area for miscellaneous items and armor. Activate that rug, and it will reveal the hatch to the compartment. Inside the compartment, you'll find two chests and one of Sanamia's journals. The journal is displayable, and launches an excavation mini-quest you can run for loot.
+
+The chests are an excellent place to stash any stolen loot you may happen to have.
+
 ## Karagas' Tower
 
 <details>

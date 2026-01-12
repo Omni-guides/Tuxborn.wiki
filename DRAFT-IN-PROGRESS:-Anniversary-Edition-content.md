@@ -8,8 +8,7 @@ Major changes to the AE in Tuxborn 1.2 can be summarized as follows:
 
 1. We have removed the quests related to the Alternative Armors (see next section).
 2. CC Farming overhauls how you acquire Goldenhills Plantation.
-3. Many of the AE quests where NPCs normally throw the infamous "It's all in this note" line will now have better dialogue for those NPCs, as we are running mods that improve on the dialogue for these quests. So those conversations should hopefully feel more natural to players.
-4. Several other AE quests have also been removed, to maintain compatibility with LOTD or other mods that have alternative ways to get the same artifacts. More details below.
+3. Several other AE quests have also been removed, to maintain compatibility with LOTD or other mods that have alternative ways to get the same artifacts. More details below.
 
 ## Alternative Armors
 

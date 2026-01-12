@@ -109,4 +109,6 @@ This Creation's quest has been superseded by The Tools of Kagrenac mod in our lo
 
 ## Survival Mode
 
-Survival Mode in the AE has notable impacts via Starfrost and other mods in our load order. See [[Survival mode]] for details.
+Survival Mode is no longer officially supported in Tuxborn, although it is technically still present. Starfrost and Survival Mode Improved, the mods in previous builds that updated Survival Mode, have been removed for 1.2.
+
+Players who wish to do a Survival Mode run should proceed with caution. Be aware that vanilla Survival Mode disables fast travel, and will therefore break the Dev Aveza in LOTD. If you want to do a Survival Mode run, you will need to Rule 11 in your preferred Survival Mode mods, whatever those may be.

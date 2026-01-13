@@ -117,6 +117,14 @@ If you're running the 1.2 beta, you have one of two options:
 1. Open the console and use the `tm` command
 2. If you're willing to Rule 11 your install, there are mods that will allow you to do this without the console, such as No Compass in Dialogue or iHUD. Find one that suits you
 
+## "Why is Photo Mode being removed for the 1.2 beta?"
+
+As is described on our main Readme, it's had some ongoing issues with the BFCO profiles on Steam Deck:
+
+> ⚠️ ❗ Photo Mode: We've included [PhotoMode](https://www.nexusmods.com/skyrimspecialedition/mods/91701), but unfortunately the button mapping for controlling it is very troublesome on gamepad/deck on the BFCO profiles - you can end up with the camera a bit stuck. To get out of this stuck camera, you need to run "tfc" twice in the in-game console. Unfortunately, this does not work on Steam Deck. Thanks to d for that one. ⚠️ ❗
+
+So since this has been problematic for several Tuxborn versions now, we recommend that players who want to run the BFCO profiles in 1.1.3 or earlier _avoid_ using Photo Mode.
+
 ## Credits
 
 Many thanks to the following players on #txbn-general for contributing to this page:

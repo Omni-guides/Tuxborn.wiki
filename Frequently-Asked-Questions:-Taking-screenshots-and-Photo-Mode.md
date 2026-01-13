@@ -1,3 +1,5 @@
+‼️ **FYI for all players: references on this page to Photo Mode will no longer be relevant for the 1.2 beta, as Photo Mode has been removed from the load order for that build. We're keeping info about it on this page for now, since Photo Mode does still exist in 1.1.3, and players are still running playthroughs in that build. But expect this page to be updated to adjust info about Photo Mode in forthcoming edits.** ‼️
+
 ## "How can I take screenshots in Tuxborn?"
 
 This question doesn't actually have a single answer. We include the mod [Photo Mode](https://www.nexusmods.com/skyrimspecialedition/mods/91701) in our load order, which adds in a lot of extra functionality to let you take the best possible screenshots for your playthrough. But it's not the _only_ way to take screenshots.

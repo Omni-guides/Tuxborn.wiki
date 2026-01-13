@@ -108,6 +108,15 @@ If any of these reasons apply to you, you may wish to stick to standard Steam-ba
 
 However, do note that you can mix and match! You can use Photo Mode's features to get the shot looking the way you want with any desired angles or effects, but then just use your preferred screenshot functionality to take the shot. If you want Photo Mode's abilities to set angles and effects, but don't care necessarily about your screenshots showing up as loading screens, a mixed approach might work for you.
 
+## "How can I turn off the UI so I can take a screenshot?"
+
+If you are running 1.1.3 or any build earlier than that, Photo Mode's UI includes an option to do this. So launch Photo Mode, and look for that option.
+
+If you're running the 1.2 beta, you have one of two options:
+
+1. Open the console and use the `tm` command
+2. If you're willing to Rule 11 your install, there are mods that will allow you to do this without the console, such as No Compass in Dialogue or iHUD. Find one that suits you
+
 ## Credits
 
 Many thanks to the following players on #txbn-general for contributing to this page:

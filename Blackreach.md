@@ -57,7 +57,7 @@ So unless Skyrim Sewers 4 provides another attunement sphere, you will not be ab
 
 And one more important note about this: if you haven't come down the Tunnels of Trnazcht from the surface, and used an attunement sphere to activate the necessary stairwell, the door on the Blackreach side WILL NOT WORK. Opening the door and going through it will throw you into a void space! So if you see this door in Blackreach, leave it be!
 
-We will be investigating a fix for this in Tuxborn's next build.
+Ouroboros is aware of this issue but is currently not able to fix it. So all players are advised to avoid using this door in Blackreach unless you've already come down to that door from the opposite side, which will link up the door correctly.
 
 ## Tools of Kagrenac
 

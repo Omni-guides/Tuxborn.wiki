@@ -16,4 +16,5 @@ Additional follower overviews are on the way, as Annathepiper continues to explo
 
 Followers available in the Tuxborn 1.2 beta include:
 
+* [[Follower overview: Sa'chil]]: An in-depth look at Sa'chil, Khajiit spellsword
 * [[Follower overview: Varinia]]: An in-depth look at Varinia, Imperial ex-spy

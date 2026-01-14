@@ -50,6 +50,8 @@ Varinia currently has no banter on record with any other followers, including Re
 
 And, given that Varinia and Remiel _are_ created by the same modder, you might wonder if they can talk to each other! Answer: no. Their creator has said on Varinia's page that this is not in her plans for the characters.
 
+With this in mind, Varinia might work best in playthroughs where she's the only active follower.
+
 ## Some important notes
 
 One: you may be wondering if Varinia and Remiel sound similar, given that they're created by the same modder. Answer: no! Maplespice does vary up her delivery of lines for the two characters.

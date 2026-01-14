@@ -62,7 +62,9 @@ Three: Varinia is a follower of Mephala, and she is _not_ subtle about this. She
 
 If you see your Dragonborn as being actively anti-Daedric-Prince, Varinia may not be a good follower choice for you. Be mindful as well that since Varinia does not have any recorded banter with other followers, this also means that you may have some narrative dissonance if you're _also_ running Lydia or Xelzaz, since both of those followers are actively hostile about the Daedric Princes, or at the very least the ones generally considered to be evil.
 
-And four, an advisory, quoted from her creator on Varinia's Nexus page:
+Four: Varinia cannot be romanced or married.
+
+And five, an advisory, quoted from her creator on Varinia's Nexus page:
 
 > This mod deals explicitly with suicidal ideations. The writing handles this as heartfelt as possible, but also very blatantly. Varinia is at best nihilistic. If this is something that triggers you, I'd suggest you pass on this one.
 

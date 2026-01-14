@@ -22,6 +22,10 @@ None of the known vanilla means for boosting your crafting skills are known to w
 
 However, some of our mods are _not_ impacted by the Simonrim mods, because the methods they're using to fortify abilities are not based on vanilla potions or enchantments. Thus, they aren't impacted by Simonrim, and still provide ways you can fortify your crafting.
 
+### Mannaz method
+
+If you decide to play an Altmer, you will get a racial bonus that will make all enchantments 15% more effective for you. This includes enchantments on things you find as loot, things you buy, or things you craft!
+
 ### Legacy of the Dragonborn methods
 
 The methods you can use via Legacy of the Dragonborn include:

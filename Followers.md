@@ -13,3 +13,7 @@ Additional follower overviews are on the way, as Annathepiper continues to explo
 * [[Follower overview: Lydia]]: An in-depth look at Lydia, everybody's first housecarl, only in our load order she's a modded follower
 * [[Follower overview: Remiel]]: An in-depth look at Remiel, Dwemer researcher
 * [[Follower overview: Xelzaz]]: An in-depth look at Xelzaz, a Lawman of House Telvanni
+
+Followers available in the Tuxborn 1.2 beta include:
+
+* [[Follower overview: Varinia]]: An in-depth look at Varinia, Imperial ex-spy

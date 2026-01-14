@@ -1,4 +1,4 @@
-‼️ **This follower is available only in the Tuxborn 1.2 beta build. So all info on this page is relevant only to players using that build. Content here will be subject to updates as testing on the beta continues. ** ‼️
+‼️ **This follower is available only in the Tuxborn 1.2 beta build. So all info on this page is relevant only to players using that build. Content here will be subject to updates as testing on the beta continues.** ‼️
 
 Varinia is an Imperial ex-spy who will seek to join forces with you if you speak to her in Candlehearth Hall in Windhelm. She's another follower by the same modder who created Remiel! So if you enjoy Remiel, you might want to give Varinia a look.
 

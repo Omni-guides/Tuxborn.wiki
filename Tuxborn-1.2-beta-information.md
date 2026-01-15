@@ -52,7 +52,7 @@ Even though the nerf now can appear up to three times, you can still cure all oc
 
 ## Wintersun
 
-And speaking of Wintersun, we _are_ bringing Wintersun back! This was made possible by TSP identifying a fix for an issue with Wintersun that could KILL YOU in previous Tuxborn builds. So now we get to have Wintersun back.
+And speaking of Wintersun, we _are_ bringing Wintersun back! This was made possible by TSP identifying a fix for an issue with Wintersun that could KILL YOU in previous Tuxborn builds. So now we get to have Wintersun back. All hail TSP for making this possible. ❤️
 
 This now means that your choice of deity _will_ be relevant to your character build again. Choose wisely!
 

@@ -24,6 +24,10 @@ The most important of these changes is that we are no longer officially supporti
 
 We will not be taking down the [[Survival mode]] page yet as that information is still relevant to build 1.1.3, our current official build, as well as any earlier Tuxborn build.
 
+Note also that we have removed Rebalancing Anniversary Edition. The removal of RAE means that in most cases, requirements for starting AE quests will now match vanilla. However, some mods are still impacted by other things in our load order, such as LOTD. See the link above for further information.
+
+On a Crimson Trail has been removed because it was known to be buggy in its attempt to provide a framework quests for the various Alternative Armors quests. And since we're removing the Alternative Armors quests, which are themselves _also_ known to be buggy, On a Crimson Trail is no longer relevant. So it's out.
+
 ## Updates in versions for existing mods from previous builds
 
 Where relevant, everything we’ve kept should be updated to latest versions (and yes this includes Community Shaders, we should now be running a current version of that).
@@ -128,6 +132,7 @@ The following mods are known to have been removed in the beta:
 * QuickLoot
 * Trade and Barter
 * Photo Mode (as described above)
+* Knight of the North
 
 ## Mods reinstated from previous builds
 

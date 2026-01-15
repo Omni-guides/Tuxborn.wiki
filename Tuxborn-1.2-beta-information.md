@@ -165,5 +165,6 @@ Aside from the Shades of Mortality issue mentioned further up the page, here are
 
 1. Obsidian’s power for configuring color profiles has been removed, it was causing issues with Community Shaders, with everything rendering black if you chose the “Bleak” profile while outside. We are already seeing reports that Obsidian may be causing additional issues. So all players testing the beta, please keep a sharp eye on the overall color levels for your install, and see if anything looks like a texture hasn't been properly loaded.
 2. In prior playtesting, Anna saw some issues with invisible opponents while playing Carved Brink. This, too, is a possible issue with that mod not playing nicely with Community Shaders.
+3. Under certain conditions, you may see prominent flickering if you're standing near a fire in an otherwise dark room, such as the common room at the Bannered Mare. This is a Community Shaders thing as well, and not a thing Ouro can actually fix at this time.
 
 If you reproduce any of these issues, please report in on #txbn-support.

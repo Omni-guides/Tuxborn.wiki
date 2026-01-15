@@ -113,6 +113,55 @@ This is a big important thing in the beta for all Steam Deck players! [We're try
 
 So Steam Deck players, do please test this and let us know your results! If you run into issues, please report them to #txbn-support.
 
+## Other removed mods
+
+The following mods are known to have been removed in the beta:
+
+* Rebalancing Anniversary Edition
+* On a Crimson Trail
+* Starfrost and Survival Mode Improved
+* Undeath
+* Quest Journal Overhaul
+* Underwhelming Multiple Followers
+* Pilgrim and related patches
+* Azurite Weathers and Seasons, and Azurite III - HDR
+* QuickLoot
+* Trade and Barter
+* Photo Mode (as described above)
+
+## Mods reinstated from previous builds
+
+* Nether's Follower Framework
+* Obsidian Weathers and Seasons
+* Wintersun (as described above)
+
+### More on NFF
+
+The return of NFF re-opens the possibility of using it to allow a subset of available followers to live with you at the Safehouse! This will apply only to followers you can control with NFF, but that's a fairly large set of followers, basically all base game followers AND all the ones from Interesting NPCs. Any other followers running vanilla-style follower code should work for this as well, the two I know of off the immediate top of my head are the ones in the modded version of Cidhna Mine that we're running.
+
+Lydia in our load order is modded but her core code is still vanilla-like, and NFF should automatically pick up on her as soon as you get her as your housecarl.
+
+Warden of the Coast followers may also work for this, after you finish running that mod. AFAIK all Warden of the Coast followers (at least, assuming that they actually survive the plot!) should revert to using vanilla follower code when the plot is concluded.
+
+For standalone custom followers: unless their pages on Nexus explicitly say that it's safe for you to do so, don't try to add them to NFF, you will likely break them. So whether or not you can have any given custom follower live with you at the Safehouse is still going to depend upon what options that follower has available in their code. Several of our custom followers do have options to let you pick a home for them, but not all of them.
+
+Known custom followers who can be invited to live at the Safehouse: Katana, Megara, Shale, Xelzaz, Remiel.
+
+Unknown yet whether the two new followers we're bringing in (Varinia and Sa'chil) have "live at this specific house" options, everybody be on the lookout for those.
+
+Lucien can't be invited to live at a specific player home, but he will sandbox indefinitely in any place you tell him to wait, so this is almost as good. Jesper, who is known to be running the same core code Lucien is, will also likely have this behavior if you choose to run him.
+
 ## Miscellaneous other changes
 
-Animations on the main menu screen!
+[Animations](https://www.nexusmods.com/skyrimspecialedition/mods/160238) on the main menu screen!
+
+We have [female giants](https://www.nexusmods.com/skyrimspecialedition/mods/44490) now!
+
+We have removed the ability to smelt down junk items at a smelter. The reason for this is, adding all those smelting recipes _is_ a performance hit to the game. So in the beta, we recommend you sell junk items to vendors instead and use the gold to buy crafting mats, or other supplies you might need. This _will_ impact your available inventory, of course. So you may need to make more use of the Stash Supplies spell, or any other methods of improving your carry weight as detailed at [[Frequently Asked Questions: Carry weight in Tuxborn]].
+
+## Known issues
+
+1. Obsidian’s power for configuring color profiles has been removed, it was causing issues with Community Shaders, with everything rendering black if you chose the “Bleak” profile while outside. We are already seeing reports that Obsidian may be causing additional issues. So all players testing the beta, please keep a sharp eye on the overall color levels for your install, and see if anything looks like a texture hasn't been properly loaded.
+2. In prior playtesting, Anna saw some issues with invisible opponents while playing Carved Brink. This, too, is a possible issue with that mod not playing nicely with Community Shaders.
+
+If you reproduce any of these issues, please report in on #txbn-support.

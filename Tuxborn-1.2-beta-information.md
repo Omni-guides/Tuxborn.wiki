@@ -161,6 +161,8 @@ We have removed the ability to smelt down junk items at a smelter. The reason fo
 
 ## Known issues
 
+Aside from the Shades of Mortality issue mentioned further up the page, here are known issues in the beta so far:
+
 1. Obsidian’s power for configuring color profiles has been removed, it was causing issues with Community Shaders, with everything rendering black if you chose the “Bleak” profile while outside. We are already seeing reports that Obsidian may be causing additional issues. So all players testing the beta, please keep a sharp eye on the overall color levels for your install, and see if anything looks like a texture hasn't been properly loaded.
 2. In prior playtesting, Anna saw some issues with invisible opponents while playing Carved Brink. This, too, is a possible issue with that mod not playing nicely with Community Shaders.
 

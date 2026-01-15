@@ -54,6 +54,8 @@ Even though the nerf now can appear up to three times, you can still cure all oc
 
 ‼️ **We have a known issue with Shades in the beta in that praying to cure a disease at an altar, which is now possible again since we're bringing Wintersun back, _should_ cure Death's Grip. It currently does _not_. Styxx, author of the mod, is investigating this and it may be fixed in a later Tuxborn release. So since this is a known issue, you do not need to report it to the support channel.** ‼️ 
 
+Since Shades is no longer optional in the load order, turning it off will _also_ count as a Rule 11 moving forward. However, the potential still exists for it to interfere with certain parts of Wheels of Lull and Tools of Kagrenac. See [[Mod overview: Wheels of Lull]] and [[Mod overview: Tools of Kagrenac]] for further details. So you may find that you'll still need to temporarily turn off the mod to make it through the problem spots in those two mods. Just be sure to turn it back on again to return from the Rule 11 state, unless you plan to keep Shades off permanently!
+
 ## Wintersun
 
 And speaking of Wintersun, we _are_ bringing Wintersun back! This was made possible by TSP identifying a fix for an issue with Wintersun that could KILL YOU in previous Tuxborn builds. So now we get to have Wintersun back. All hail TSP for making this possible. ❤️

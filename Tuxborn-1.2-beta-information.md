@@ -157,7 +157,7 @@ Lucien can't be invited to live at a specific player home, but he will sandbox i
 
 We have [female giants](https://www.nexusmods.com/skyrimspecialedition/mods/44490) now!
 
-We have removed the ability to smelt down junk items at a smelter. The reason for this is, adding all those smelting recipes _is_ a performance hit to the game. So in the beta, we recommend you sell junk items to vendors instead and use the gold to buy crafting mats, or other supplies you might need. This _will_ impact your available inventory, of course. So you may need to make more use of the Stash Supplies spell, or any other methods of improving your carry weight as detailed at [[Frequently Asked Questions: Carry weight in Tuxborn]].
+We have removed the ability to smelt down junk items at a smelter. The reason for this is, adding all those smelting recipes _is_ a performance hit to the game. So in the beta, we recommend you sell junk items to vendors instead and use the gold to buy crafting mats, or other supplies you might need. This _will_ impact your available inventory, of course. So you may need to make more use of the Stash Supplies spell, or any other methods of improving your carry weight as detailed at [[Carry Weight in Tuxborn]].
 
 ## Known issues
 

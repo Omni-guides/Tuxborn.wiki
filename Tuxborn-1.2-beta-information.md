@@ -1,4 +1,4 @@
-This page is a roundup of wiki pages in progress to cover what's in the 1.2 beta release of Tuxborn.
+This page is a roundup of information on what's in the 1.2 beta release of Tuxborn.
 
 ‼️ **Important disclaimers**: ‼️
 

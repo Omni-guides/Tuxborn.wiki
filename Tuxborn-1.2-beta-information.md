@@ -79,7 +79,7 @@ And craftable clothing items as well, if you want to play a mage build! There ar
 
 ## Overhauled NPC appearances
 
-A lot of the NPCs will look different now, as we're using a collection of NPC overhauls by the modder SassiestAssassin.
+A lot of the NPCs will look different now, as we're using a collection of NPC overhauls by the modder SassiestAssassin, the same creator responsible for the wonderful Project ja-Kha'jay, also in our load order!
 
 Look for [Children of the Hist](https://www.nexusmods.com/skyrimspecialedition/mods/98103), [Children of the Ash](https://www.nexusmods.com/skyrimspecialedition/mods/122165), [Children of the Green](https://www.nexusmods.com/skyrimspecialedition/mods/122164), [Children of the Pariah](https://www.nexusmods.com/skyrimspecialedition/mods/97981), and [Children of the First](https://www.nexusmods.com/skyrimspecialedition/mods/122167) on Nexus for some examples.
 

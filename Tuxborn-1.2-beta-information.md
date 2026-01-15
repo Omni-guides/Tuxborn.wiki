@@ -1,8 +1,10 @@
-This page is a roundup of wiki pages in progress to cover what's in the 1.2 beta release of Tuxborn. All content here will be subject to change without warning as testing on the beta build proceeds! So please keep checking back for any new updates.
+This page is a roundup of wiki pages in progress to cover what's in the 1.2 beta release of Tuxborn.
 
-Information here is likely _but not guaranteed_ to be final. Much will depend upon results of testing, and whether Ouroboros has to make any changes to get the build into a full release state.
+Disclaimers:
 
-What information is here is also likely not in its final format. Once we get closer to releasing 1.2, it will be better integrated into the rest of the wiki at large.
+1. All content here will be subject to change without warning as testing on the beta build proceeds! So please keep checking back for any new updates.
+2. All content here is pertinent ONLY to the beta build, and should not be considered canon for the current official build, 1.1.3, or any build earlier than that.
+3. Content here should also not be considered final. It is subject to change based on results of the beta, and how soon we will be able to proceed to making it a full release. So while a bunch of what we cover here is _probably_ going to be in the final official build, this is _not_ guaranteed.
 
 ## Changes in profiles in MO2
 

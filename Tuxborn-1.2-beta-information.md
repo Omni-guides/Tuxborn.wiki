@@ -81,7 +81,7 @@ Look for [Children of the Hist](https://www.nexusmods.com/skyrimspecialedition/m
 
 We are adding some new quest and dungeon mods!
 
-For the Vicn mods, [DAc0da](https://www.nexusmods.com/skyrimspecialedition/mods/134405) is now available in Tuxborn as of the beta. Note that DAc0da has _not_ been voiced in English yet, so what voicing you'll hear for that mod is AI-generated via ElevenLabs.
+For the Vicn fans, [DAc0da](https://www.nexusmods.com/skyrimspecialedition/mods/134405) is now available in Tuxborn as of the beta. Note that DAc0da has _not_ been voiced in English yet, so what voicing you'll hear for that mod is AI-generated via ElevenLabs.
 
 Some other known quest and dungeon mods we're adding include:
 

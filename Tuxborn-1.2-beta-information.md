@@ -106,3 +106,13 @@ The main things this will cause us are:
 If you want to put Photo Mode back, or if you want something else that will let you turn off the UI for screenshots without having to resort to the console, you'll need to Rule 11.
 
 If you don't want to Rule 11, for now you will need to activate the console and use the `tm` command to turn off the UI before you take a screenshot. Use the same command to turn it back on again.
+
+## Potential fix for Steam Deck console and RaceMenu issues
+
+This is a big important thing in the beta for all Steam Deck players! [We're trying out RaceMenu OverlayFix and Various Mod Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/138586), which has shown in preliminary testing to be a very promising fix for prior issues with the console crashing on Steam Deck. We think it may also fix issues in RaceMenu as well.
+
+So Steam Deck players, do please test this and let us know your results! If you run into issues, please report them to #txbn-support.
+
+## Miscellaneous other changes
+
+Animations on the main menu screen!

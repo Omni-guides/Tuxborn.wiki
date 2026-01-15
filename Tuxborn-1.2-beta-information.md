@@ -27,9 +27,15 @@ We will not be taking down the [[Survival mode]] page yet as that information is
 
 Where relevant, everything we’ve kept should be updated to latest versions (and yes this includes Community Shaders, we should now be running a current version of that).
 
+## Static Skill Leveling
+
+Static Skill Leveling is no longer in Optionals, as Ouroboros considers it a core part of his vision for the list. 
+
+If you choose to deactivate it, this will count as a Rule 11 moving forward. Previous advice re: not deactivating it on a save in progress still applies. If you turn it off, you _must_ start a new save.
+
 ## Shades of Mortality
 
-Shades of Mortality is no longer in Optionals, and configuration file has changed from an INI to a TOML file.
+Shades of Mortality is also no longer in Optionals, and configuration file has changed from an INI to a TOML file.
 
 The TOML file will contain the same various options previously contained in the INI file, and you can still change it to customize whatever aspects of Shades may not appeal to you. You will just need to look in a different file to do so. The path to the new file is:
 

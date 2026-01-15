@@ -57,5 +57,32 @@ This now means that your choice of deity _will_ be relevant to your character bu
 
 ## New followers
 
+Here are the two new followers officially added to the beta:
+
 * [[Follower overview: Sa'chil]]
 * [[Follower overview: Varinia]]
+
+There is a third follower who's a surprise mystery follower, who we will _not_ be discussing on this page, because we want it to be a surprise. ;)
+
+## New craftable armor and outfits
+
+We are adding a _lot_ of new craftable armor and clothing items to the list, too many to list here, so we will not for the sake of brevity. Suffice to say you have a bunch more craftable armor options now.
+
+And craftable clothing items as well, if you want to play a mage build! There are even now outfit options for alchemists and bards. These will be a way to use all those linen wraps you can find in draugr tombs, if you're so inclined.
+
+## Overhauled NPC appearances
+
+A lot of the NPCs will look different now, as we're using a collection of NPC overhauls by the modder SassiestAssassin.
+
+Look for Children of the Hist, Children of the Ash, Children of the Green, Children of the Pariah, and Children of the First on Nexus for some examples.
+
+## New quest mods
+
+We are adding some new quest mods!
+
+For the Vicn mods, DAc0da is now available in Tuxborn as of the beta. Note that DAc0da has _not_ been voiced in English yet, so what voicing you'll hear for that mod is AI-generated via ElevenLabs.
+
+Some other known quest mods we're adding include:
+
+* [Behind and Beyond](https://www.nexusmods.com/skyrimspecialedition/mods/137361)
+* [Elden Root - A Tale of Valenwood](https://www.nexusmods.com/skyrimspecialedition/mods/76341)

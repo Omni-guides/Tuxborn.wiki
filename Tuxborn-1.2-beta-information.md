@@ -18,6 +18,8 @@ The most important of these changes is that we are no longer officially supporti
 
 ‼️ **You can still try to play a Survival Mode run in Tuxborn, but remember that if you do so, fast travel will be OFF BY DEFAULT and this is known to break the Dev Aveza in LOTD. So if you want to do a Survival Mode run, plan accordingly. It may be safer for you to just Rule 11 your playthrough and bring in your preferred Survival Mode mods. There are other options for that besides Starfrost and Survival Mode Improved, so do a little research to find Survival Mode mods that appeal to you.** ‼️
 
+We will not be taking down the [[Survival mode]] page yet as that information is still relevant to build 1.1.3, our current official build, as well as any earlier Tuxborn build.
+
 ## Changes in existing mods from previous builds
 
 Where relevant, everything we’ve kept should be updated to latest versions (and yes this includes Community Shaders, we should now be running a current version of that).

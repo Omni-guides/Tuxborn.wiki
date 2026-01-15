@@ -77,13 +77,19 @@ A lot of the NPCs will look different now, as we're using a collection of NPC ov
 
 Look for Children of the Hist, Children of the Ash, Children of the Green, Children of the Pariah, and Children of the First on Nexus for some examples.
 
-## New quest mods
+## New quest and dungeon mods
 
-We are adding some new quest mods!
+We are adding some new quest and dungeon mods!
 
 For the Vicn mods, DAc0da is now available in Tuxborn as of the beta. Note that DAc0da has _not_ been voiced in English yet, so what voicing you'll hear for that mod is AI-generated via ElevenLabs.
 
-Some other known quest mods we're adding include:
+Some other known quest and dungeon mods we're adding include:
 
 * [Behind and Beyond](https://www.nexusmods.com/skyrimspecialedition/mods/137361)
 * [Elden Root - A Tale of Valenwood](https://www.nexusmods.com/skyrimspecialedition/mods/76341)
+* [Hammet's Dungeon Pack 1](https://www.nexusmods.com/skyrimspecialedition/mods/12186)
+* [Hammet Dungeon Pack 2](https://www.nexusmods.com/skyrimspecialedition/mods/95339)
+
+Side note about Hammet's Dungeon Pack 1: this mod's description on Nexus says it adds five additional followers to the game. In our load order, we are _not_ including those followers, as we already have a bunch of followers available.
+
+

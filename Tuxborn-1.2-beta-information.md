@@ -42,6 +42,12 @@ Even though the nerf now can appear up to three times, you can still cure all oc
 
 ‼️ **We have a known issue with Shades in the beta in that praying to cure a disease at an altar, which is now possible again since we're bringing Wintersun back, _should_ cure Death's Grip. It currently does _not_. Styxx, author of the mod, is investigating this and it may be fixed in a later Tuxborn release. So since this is a known issue, you do not need to report it to the support channel.** ‼️ 
 
+## Wintersun
+
+And speaking of Wintersun, we _are_ bringing Wintersun back! This was made possible by TSP identifying a fix for an issue with Wintersun that could KILL YOU in previous Tuxborn builds. So now we get to have Wintersun back.
+
+This now means that your choice of deity _will_ be relevant to your character build again. Choose wisely!
+
 ## New followers
 
 * [[Follower overview: Sa'chil]]

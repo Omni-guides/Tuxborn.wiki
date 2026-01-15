@@ -48,9 +48,9 @@ The TOML file will contain the same various options previously contained in the 
 
 The information provided on [[Frequently Asked Questions: Shades of Mortality]] regarding how to change certain behaviors, such as making it not eat your gold when you die, is still accurate aside from what file you have to change. Use that other link for reference.
 
-There is new behavior with this mod, in that you will see the Death’s Grip nerf THREE TIMES now in your effects list, not just once. The reason for this is because the mod has been rewritten from the ground up, and now there is an individual nerf for each attribute. 
+There is new behavior with this mod, in that you will see the Death’s Grip nerf up to THREE TIMES now in your effects list, not just once. The reason for this is because the mod has been rewritten from the ground up, and now there is an individual nerf for each attribute. It is possible to therefore see one, two, or three instances of the nerf.
 
-Even though the nerf now can appear up to three times, you can still cure all occurrences of the nerf by a single cure. All cures described on the FAQ for Shades still apply.
+However, you can still cure all occurrences of the nerf by a single cure. All cures described on the FAQ for Shades still apply.
 
 ‼️ **We have a known issue with Shades in the beta in that praying to cure a disease at an altar, which is now possible again since we're bringing Wintersun back, _should_ cure Death's Grip. It currently does _not_. Styxx, author of the mod, is investigating this and it may be fixed in a later Tuxborn release. So since this is a known issue, you do not need to report it to the support channel.** ‼️ 
 

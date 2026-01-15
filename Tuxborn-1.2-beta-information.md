@@ -24,10 +24,6 @@ The most important of these changes is that we are no longer officially supporti
 
 We will not be taking down the [[Survival mode]] page yet as that information is still relevant to build 1.1.3, our current official build, as well as any earlier Tuxborn build.
 
-Note also that we have removed Rebalancing Anniversary Edition. The removal of RAE means that in most cases, requirements for starting AE quests will now match vanilla. However, some mods are still impacted by other things in our load order, such as LOTD. See the link above for further information.
-
-On a Crimson Trail has been removed because it was known to be buggy in its attempt to provide a framework quests for the various Alternative Armors quests. And since we're removing the Alternative Armors quests, which are themselves _also_ known to be buggy, On a Crimson Trail is no longer relevant. So it's out.
-
 ## Updates in versions for existing mods from previous builds
 
 Where relevant, everything we’ve kept should be updated to latest versions (and yes this includes Community Shaders, we should now be running a current version of that).
@@ -51,8 +47,6 @@ The information provided on [[Frequently Asked Questions: Shades of Mortality]] 
 There is new behavior with this mod, in that you will see the Death’s Grip nerf up to THREE TIMES now in your effects list, not just once. The reason for this is because the mod has been rewritten from the ground up, and now there is an individual nerf for each attribute. It is possible to therefore see one, two, or three instances of the nerf.
 
 However, you can still cure all occurrences of the nerf by a single cure. All cures described on the FAQ for Shades still apply.
-
-‼️ **We have a known issue with Shades in the beta in that praying to cure a disease at an altar, which is now possible again since we're bringing Wintersun back, _should_ cure Death's Grip. It currently does _not_. Styxx, author of the mod, is investigating this and it may be fixed in a later Tuxborn release. So since this is a known issue, you do not need to report it to the support channel.** ‼️ 
 
 Since Shades is no longer optional in the load order, turning it off will _also_ count as a Rule 11 moving forward. However, the potential still exists for it to interfere with certain parts of Wheels of Lull and Tools of Kagrenac. See [[Mod overview: Wheels of Lull]] and [[Mod overview: Tools of Kagrenac]] for further details. So you may find that you'll still need to temporarily turn off the mod to make it through the problem spots in those two mods. Just be sure to turn it back on again to return from the Rule 11 state, unless you plan to keep Shades off permanently!
 
@@ -136,6 +130,10 @@ The following mods are known to have been removed in the beta:
 * Photo Mode (as described above)
 * Knight of the North
 
+Rebalancing Anniversary Edition was a big source of questions we kept getting along the lines of "I'm supposed to be able to do X in Anniversary Edition content but can't, what's wrong?" The removal of RAE means that in most cases, requirements for starting AE quests will now match vanilla. However, some parts of the AE are still impacted by other things in our load order, such as LOTD. See [[Anniversary Edition content in Tuxborn 1.2 beta]] for further information.
+
+On a Crimson Trail has been removed because it was known to be buggy in its attempt to provide a framework quests for the various Alternative Armors quests. And since we're removing the Alternative Armors quests, which are themselves _also_ known to be buggy, On a Crimson Trail is no longer relevant. So it's out.
+
 Undeath was removed for reasons of it being repeatedly buggy, especially if you tried to play a vampire/vampire lord while also being a lich at the same time.
 
 Quest Journal Overhaul was removed due to it having some recurring ongoing issues with marking stuff as New that wasn't _actually new_ in your journal. It also mangled the journal display on PCs if you play with controller but happened to hit the J key on your keyboard.
@@ -149,8 +147,6 @@ Knight of the North was removed because it was basically overhauling the quest f
 * Nether's Follower Framework
 * Obsidian Weathers and Seasons
 * Wintersun (as described above)
-
-### More on NFF
 
 The return of NFF re-opens the possibility of using it to allow a subset of available followers to live with you at the Safehouse! This will apply only to followers you can control with NFF, but that's a fairly large set of followers, basically all base game followers AND all the ones from Interesting NPCs. Any other followers running vanilla-style follower code should work for this as well, the two I know of off the immediate top of my head are the ones in the modded version of Cidhna Mine that we're running.
 
@@ -176,9 +172,8 @@ We have removed the ability to smelt down junk items at a smelter. The reason fo
 
 ## Known issues
 
-Aside from the Shades of Mortality issue mentioned further up the page, here are known issues in the beta so far:
-
-1. Obsidian’s power for configuring color profiles has been removed, it was causing issues with Community Shaders, with everything rendering black if you chose the “Bleak” profile while outside. We are already seeing reports that Obsidian may be causing additional issues. So all players testing the beta, please keep a sharp eye on the overall color levels for your install, and see if anything looks like a texture hasn't been properly loaded.
-2. In prior playtesting, Anna saw some issues with invisible opponents while playing Carved Brink. This, too, is a possible issue with that mod not playing nicely with Community Shaders.
-3. Under certain conditions, you may see prominent flickering if you're standing near a fire in an otherwise dark room, such as the common room at the Bannered Mare. This is a Community Shaders thing as well, and not a thing Ouro can actually fix at this time.
-4. Alert players may notice Val Serano is present in the downloads directory once you finish installing, but he is NOT present in MO2. We _were_ going to try including Val as a follower, but we discovered issues with him in pre-beta playtesting, and for now Ouro has therefore yanked him from being installed. He just hasn't been cleaned up out of the list of things downloaded for the build yet. So please disregard. (Apologies in advance for anyone who's a Val Serano fan from other Skyrim playthroughs!)
+1. We have a known issue with Shades of Mortality in the beta in that praying to cure a disease at an altar, which is now possible again since we're bringing Wintersun back, _should_ cure Death's Grip. It currently does _not_. Styxx, author of the mod, is investigating this and it may be fixed in a later Tuxborn release.
+2. Obsidian’s power for configuring color profiles has been removed, it was causing issues with Community Shaders, with everything rendering black if you chose the “Bleak” profile while outside. We are already seeing reports that Obsidian may be causing additional issues. So all players testing the beta, please keep a sharp eye on the overall color levels for your install, and see if anything looks like a texture hasn't been properly loaded.
+3. In prior playtesting, Anna saw some issues with invisible opponents while playing Carved Brink. This, too, is a possible issue with that mod not playing nicely with Community Shaders.
+4. Under certain conditions, you may see prominent flickering if you're standing near a fire in an otherwise dark room, such as the common room at the Bannered Mare. This is a Community Shaders thing as well, and not a thing Ouro can actually fix at this time.
+5. Alert players may notice Val Serano is present in the downloads directory once you finish installing, but he is NOT present in MO2. We _were_ going to try including Val as a follower, but we discovered issues with him in pre-beta playtesting, and for now Ouro has therefore yanked him from being installed. He just hasn't been cleaned up out of the list of things downloaded for the build yet. So please disregard. (Apologies in advance for anyone who's a Val Serano fan from other Skyrim playthroughs!)

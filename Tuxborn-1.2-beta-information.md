@@ -5,7 +5,8 @@ This page is a roundup of wiki pages in progress to cover what's in the 1.2 beta
 1. All content here will be subject to change without warning as testing on the beta build proceeds! So please keep checking back for any new updates.
 2. All content here is pertinent ONLY to the beta build, and should not be considered canon for the current official build, 1.1.3, or any build earlier than that.
 3. Content here should not be considered final. It is subject to change based on results of the beta, and how soon we will be able to proceed to making it a full release. So while a bunch of what we cover here is _probably_ going to be in the final official build, this is _not_ guaranteed.
-4. Content here should also not be considered full and complete. It's based entirely upon Anna's direct playtesting experience with previous 1.2 test builds, as well as conversations with Ouroboros. Anna will keep adding to this page as she continues to playtest the beta and get more familiar with what's in it.
+4. Content here should not be considered full and complete. It's based entirely upon Anna's direct playtesting experience with previous 1.2 test builds, as well as conversations with Ouroboros. Anna will keep adding to this page as she continues to playtest the beta and get more familiar with what's in it.
+5. Content here is not in its final form either. Once we're closer to releasing 1.2 officially, it will be better integrated into the rest of the wiki at large. For now, it will stay on this page as a quick reference for everything known about the beta.
 
 ## Changes in profiles in MO2
 

@@ -1,6 +1,6 @@
 This page is a roundup of wiki pages in progress to cover what's in the 1.2 beta release of Tuxborn.
 
-Disclaimers:
+‼️ **Important disclaimers**: ‼️
 
 1. All content here will be subject to change without warning as testing on the beta build proceeds! So please keep checking back for any new updates.
 2. All content here is pertinent ONLY to the beta build, and should not be considered canon for the current official build, 1.1.3, or any build earlier than that.
@@ -22,15 +22,25 @@ The most important of these changes is that we are no longer officially supporti
 
 We will not be taking down the [[Survival mode]] page yet as that information is still relevant to build 1.1.3, our current official build, as well as any earlier Tuxborn build.
 
-## Changes in existing mods from previous builds
+## Updates in versions for existing mods from previous builds
 
 Where relevant, everything we’ve kept should be updated to latest versions (and yes this includes Community Shaders, we should now be running a current version of that).
 
-### Shades of Mortality
+## Shades of Mortality
 
 Shades of Mortality is no longer in Optionals, and configuration file has changed from an INI to a TOML file.
 
+The TOML file will contain the same various options previously contained in the INI file, and you can still change it to customize whatever aspects of Shades may not appeal to you. You will just need to look in a different file to do so. The path to the new file is:
+
+`/mods/Shades of Mortality - Death Alternative SKSE/SKSE/Plugins/shades.toml`
+
+The information provided on [[Frequently Asked Questions: Shades of Mortality]] regarding how to change certain behaviors, such as making it not eat your gold when you die, is still accurate aside from what file you have to change. Use that other link for reference.
+
 There is new behavior with this mod, in that you will see the Death’s Grip nerf THREE TIMES now in your effects list, not just once. The reason for this is because the mod has been rewritten from the ground up, and now there is an individual nerf for each attribute. 
+
+Even though the nerf now can appear up to three times, you can still cure all occurrences of the nerf by a single cure. All cures described on the FAQ for Shades still apply.
+
+‼️ **We have a known issue with Shades in the beta in that praying to cure a disease at an altar, which is now possible again since we're bringing Wintersun back, _should_ cure Death's Grip. It currently does _not_. Styxx, author of the mod, is investigating this and it may be fixed in a later Tuxborn release. So since this is a known issue, you do not need to report it to the support channel.** ‼️ 
 
 ## New followers
 

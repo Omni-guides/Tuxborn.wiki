@@ -75,13 +75,13 @@ And craftable clothing items as well, if you want to play a mage build! There ar
 
 A lot of the NPCs will look different now, as we're using a collection of NPC overhauls by the modder SassiestAssassin.
 
-Look for Children of the Hist, Children of the Ash, Children of the Green, Children of the Pariah, and Children of the First on Nexus for some examples.
+Look for [Children of the Hist](https://www.nexusmods.com/skyrimspecialedition/mods/98103), [Children of the Ash](https://www.nexusmods.com/skyrimspecialedition/mods/122165), [Children of the Green](https://www.nexusmods.com/skyrimspecialedition/mods/122164), [Children of the Pariah](https://www.nexusmods.com/skyrimspecialedition/mods/97981), and [Children of the First](https://www.nexusmods.com/skyrimspecialedition/mods/122167) on Nexus for some examples.
 
 ## New quest and dungeon mods
 
 We are adding some new quest and dungeon mods!
 
-For the Vicn mods, DAc0da is now available in Tuxborn as of the beta. Note that DAc0da has _not_ been voiced in English yet, so what voicing you'll hear for that mod is AI-generated via ElevenLabs.
+For the Vicn mods, [DAc0da](https://www.nexusmods.com/skyrimspecialedition/mods/134405) is now available in Tuxborn as of the beta. Note that DAc0da has _not_ been voiced in English yet, so what voicing you'll hear for that mod is AI-generated via ElevenLabs.
 
 Some other known quest and dungeon mods we're adding include:
 

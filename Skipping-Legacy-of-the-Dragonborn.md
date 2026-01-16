@@ -2,7 +2,7 @@ LOTD is a core feature of our modpack, but it is not required to play Tuxborn. I
 
 ## "How can I avoid launching LOTD if I don't want to run it?"
 
-Follow these three basic steps:
+Follow these four basic steps:
 
 1. Don't use the Relic Hunter start in chargen. You can still choose the "I came here on a ship" start, and even tell it you want to land in Solitude if you wish. But if you do this, remember to say "No" to the prompt that asks you if you're coming to Solitude as the museum's relic hunter.
 2. Don't read any of Auryen's treasure hunter notes placed on counters in various inns.
@@ -10,6 +10,7 @@ Follow these three basic steps:
     * Sell it to a merchant (it won't be worth anything, but you can at least get rid of it that way)
     * Leave it in any container so you can safely disregard it (if it's a respawning container, the game will even then get rid of it for you, bonus!)
     * Drop it on the ground or the floor, then use the `disable` console command to destroy it
+4. And, of course, just don't set foot in the museum. Auryen remains in there at all times, except when LOTD has him leave for plot purposes, so it won't be possible to encounter him in the world.
 
 ## "What content will I miss out on if I don't run it?"
 

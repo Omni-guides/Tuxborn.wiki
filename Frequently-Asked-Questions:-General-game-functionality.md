@@ -275,7 +275,7 @@ And so on.
 
 ## "Does Tuxborn support achievements?"
 
-It does, as we're running SSE Engine fixes.
+It does, as we're running SSE Engine Fixes.
 
 HOWEVER: you won't see achievements fire off if they're achievements you've already gotten for Skyrim on the same Steam account. Steam tracks this at the account level, so your achievements map across every single Skyrim run you've had associated with that account, not just for a specific Skyrim install.
 

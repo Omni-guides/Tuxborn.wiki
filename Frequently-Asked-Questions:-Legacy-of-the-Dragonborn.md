@@ -5,6 +5,7 @@ What's covered here are general questions about LOTD. We also have subpages on t
 * [[Museum displays in Legacy of the Dragonborn]]
 * [[Player homes in Legacy of the Dragonborn]]
 * [[Quests in Legacy of the Dragonborn]]
+* [[Skipping Legacy of the Dragonborn]]
 
 ## "I've never run Legacy of the Dragonborn before. What's this mod about?"
 

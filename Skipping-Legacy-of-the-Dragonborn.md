@@ -26,7 +26,6 @@ LOTD is almost entirely self-contained, plot-wise. So it won't impact any other 
 
 What you'd miss out on therefore would be LOTD-specific content, including but not limited to the following:
 
-* The ability to run Moonpath to Elsweyr, if you are interested in doing so<sup>1</sup>
 * Access to the Safehouse and the Dev Aveza
 * Access to Deepholme
 * Access to the LOTD Achievements system, which is one of the few means in Tuxborn by which you can get additional perk and/or attribute points
@@ -71,7 +70,3 @@ If you think you might want some of these items even if you don't plan to run LO
 ## "If I'm not going to play LOTD, what are my options for player homes besides the Safehouse and the Dev Aveza?"
 
 Your options are many and varied. Check [[Vanilla player homes available in Tuxborn]] and [[Mod player homes available in Tuxborn]] to find what options appeal to you.
-
-## Footnotes
-
-1. This needs confirmation, and we'll update this page appropriately if we confirm that Moonpath can be launched outside of LOTD.

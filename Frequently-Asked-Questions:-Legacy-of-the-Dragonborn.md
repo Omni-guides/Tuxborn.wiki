@@ -60,22 +60,7 @@ In the meantime, try one or more of these suggested workarounds if you start see
 
 ## "Do I have to run Legacy of the Dragonborn in Tuxborn? What will I miss if I don't?"
 
-<details>
-<summary><i>What you'd miss by not running LOTD...</i></summary>
-<br>
-
-LOTD is a core feature of our modpack, but it is not required. If you don't take direct steps to launch Legacy of the Dragonborn yourself (such as via the Relic Hunter Alternate Start), Auryen, the museum curator, will send you a letter inviting you to contact him if you sell any item displayable at the museum to any merchant. You are, however, free to ignore this if you don't want to play the mod.
-
-LOTD is almost entirely self-contained, plot-wise. So it won't impact any other mod content in the load order, or vanilla Skyrim content, if you don't play it.
-
-What you'd miss out on therefore would be LOTD-specific content, including but not limited to the following:
-
-* The ability to run Moonpath to Elsweyr, if you are interested in doing so
-* Access to the Safehouse and the Dev Aveza
-* Access to the LOTD Achievements system, which is one of the few means in Tuxborn by which you can get additional perk and/or attribute points
-* Several unique items available only as LOTD Achievement rewards
-* Additional conversation options with the modded Lydia, and Remiel
-</details>
+See [[Skipping Legacy of the Dragonborn]] for further info on this.
 
 ## "What player homes are available in Legacy of the Dragonborn?"
 

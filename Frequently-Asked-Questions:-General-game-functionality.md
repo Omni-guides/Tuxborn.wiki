@@ -286,6 +286,8 @@ HOWEVER: you won't see achievements fire off if they're achievements you've alre
 If you look at your original Skyrim install, not Tuxborn, you should be able to find a history of your achievements under Your Stuff > Achievements > View My Achievements. So you might want to cross-check that achievements history to see what achievements you can reasonably expect to get while playing Tuxborn.
 
 At this time, we don't have a means in our load order to completely reset achievements for a brand new playthrough. If we identify a means to do so, we will consider adding that for future Tuxborn builds.
+
+What you _can_ expect to reset in every playthrough are the achievements associated with Legacy of the Dragonborn, since those are specific to that mod.
 </details>
 
 ## Credits

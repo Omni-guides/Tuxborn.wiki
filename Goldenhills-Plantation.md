@@ -32,6 +32,8 @@ There are a few:
 
 Re: item 5 on this list, note that hired beggars will most likely still have their typical lines, even after you hire them. For example, if you hire Silda the Unseen to get her out of Windhelm, she'll still have lines where she begs for coin.
 
+‼️ **Additional advisory re: Silda:** If you do recruit her, be mindful that she's necessary to run the Blood on the Ice quest in Windhelm! So if you want to consider recruiting her as a farmhand, you might want to run Blood on the Ice _first_. Otherwise, it makes no narrative sense for you to have to go to your farm to question her about what she witnessed as part of that plot. ‼️
+
 ## "How useful is Goldenhills Plantation as a player home?"
 
 Pretty useful! Even if you don't use it as your primary home base, it's _very_ useful to acquire just as an income generator. Once you build it out, it includes all crafting stations, a stone quarry, and a clay deposit. So it could be an excellent secondary home base, and it's a good place to go if you need materials to build out the Legacy of the Dragonborn guildhall and outposts. It's even a short run or ride away from the location of one of the outposts!
@@ -40,7 +42,7 @@ Pretty useful! Even if you don't use it as your primary home base, it's _very_ u
 
 ## "What kind of crops can I plant at Goldenhills?"
 
-This is entirely up to you. If you are interested in Alchemy, you may consider dedicating one or more of the planting fields to Alchemy ingredients. Most Alchemy ingredients can be planted there, with a few exceptions (Nirnroot, Crimson Nirnroot). Basically anything you cna plant in a base game planting spot can be planted here.
+This is entirely up to you. If you are interested in Alchemy, you may consider dedicating one or more of the planting fields to Alchemy ingredients. Most Alchemy ingredients can be planted there, with a few exceptions (Nirnroot, Crimson Nirnroot). Basically anything you can plant in a base game planting spot can be planted here.
 
 But if you're also playing Survival Mode, you may wish to dedicate all of the fields to food crops. We recommend a good assortment of all major types of crops in Skyrim, just to make sure you have all necessary ingredients to create useful food items with the recipes in Gourmet.
 

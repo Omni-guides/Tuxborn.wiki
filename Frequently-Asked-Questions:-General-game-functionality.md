@@ -277,7 +277,7 @@ And so on.
 
 It does, as we're running SSE Engine Fixes.
 
-HOWEVER: you won't see achievements fire off if they're achievements you've already gotten for Skyrim on the same Steam account. Steam tracks this at the account level, so your achievements map across every single Skyrim run you've had associated with that account, not just for a specific Skyrim install.
+HOWEVER: you won't see achievements fire off if they're achievements you've already gotten for Skyrim on the same Steam account. Steam tracks this at the account level, so your achievements accrue across every single Skyrim run you've ever had associated with that account, not just for a specific Skyrim install.
 
 If you look at your original Skyrim install, not Tuxborn, you should be able to find a history of your achievements under Your Stuff > Achievements > View My Achievements. So you might want to cross-check that achievements history to see what achievements you can reasonably expect to get while playing Tuxborn.
 

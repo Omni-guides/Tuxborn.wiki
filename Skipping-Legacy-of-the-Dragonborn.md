@@ -29,7 +29,7 @@ What you'd miss out on therefore would be LOTD-specific content, including but n
 * Access to the Safehouse and the Dev Aveza
 * Access to Deepholme
 * Access to the LOTD Achievements system, which is one of the few means in Tuxborn by which you can get additional perk and/or attribute points
-* Several unique items available only as LOTD Achievement rewards
+* Several unique items available only as LOTD Achievement or quest rewards
 * Additional conversation options with the modded Lydia, and Remiel
 
 ## "Will LOTD artifacts still exist in the world if I don't run it?"

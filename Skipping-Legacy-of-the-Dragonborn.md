@@ -16,7 +16,7 @@ Follow these four basic steps:
 
 Mostly, this is a matter of personal preference. If you don't like LOTD, or even if you're just not interested in running it in a particular Tuxborn playthrough, then don't run it. Player's choice here.
 
-An exception to this is that it _might_ be helpful to skip it if you're playing on a Steam Deck or on a very low end PC. In past Tuxborn builds, especially on Steam Deck, we had severe performance issues in the LOTD museum. This is the reason why in current Tuxborn builds, the Deck profiles have fewer mods than Desktop and Handheld. The Deck profiles were scaled back some to try to remove or at least mitigate the performance issues.
+An exception to this is that it _might_ be helpful to skip it if you're playing on a Steam Deck or on a very low end PC. In past Tuxborn builds, primarily on Steam Deck, we had severe performance issues in the LOTD museum. This is the reason why in current Tuxborn builds, the Deck profiles have fewer mods than Desktop and Handheld. The Deck profiles were scaled back some to try to remove or at least mitigate the performance issues.
 
 So if you're a Steam Deck (or lower end PC) player, and you want to try running the Handheld or Desktop profiles, then skipping LOTD might give you enough headroom to do so. We have _not_ tested this. So if you try this out and get good results, do report in and let us know!
 

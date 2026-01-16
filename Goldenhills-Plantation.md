@@ -32,7 +32,7 @@ There are a few:
 
 Re: item 5 on this list, note that hired beggars will most likely still have their typical lines, even after you hire them. For example, if you hire Silda the Unseen to get her out of Windhelm, she'll still have lines where she begs for coin.
 
-‼️ **Additional advisory re: Silda:** If you do recruit her, be mindful that she's necessary to run the Blood on the Ice quest in Windhelm! So if you want to consider recruiting her as a farmhand, you might want to run Blood on the Ice _first_. Otherwise, it makes no narrative sense for you to have to go to your farm to question her about what she witnessed as part of that plot. ‼️
+‼️ **Additional advisory re: Silda:** ‼️ If you do recruit her, be mindful that she's necessary to run the Blood on the Ice quest in Windhelm! So if you want to consider recruiting her as a farmhand, you might want to run Blood on the Ice _first_. Otherwise, it makes no narrative sense for you to have to go to your farm to question her about what she witnessed as part of that plot.
 
 ## "How useful is Goldenhills Plantation as a player home?"
 

@@ -56,6 +56,27 @@ We're bringing Wintersun back! This was made possible by TSP identifying a fix f
 
 This now means that your choice of deity _will_ be relevant to your character build again. Choose wisely!
 
+## Apocalypse
+
+We've updated Apocalypse to the latest version available, and if you're a fan of that particular pack of spells, _especially_ if you're a fan of Ocato's Recital, be advised that Apocalypse has rejiggered that spell, apparently to smooth out its being rather OP.
+
+Ocato's still exists, but now it only lets you store _one_ spell rather than three, as is the case in 1.1.3. Now, there will be two additional spells that you can use alongside Ocato's as you level Alteration.
+
+The new spells are:
+
+- Medora's Memory, Adept level spell, fires off at combat the same as Ocato's, but at 2x the normal spell duration
+- Silmane's Spell Sentinel, Expert level spell, fires off _every 30 seconds_ in combat
+
+So these changes are critical to know if you've been relying on Ocato's for your build. _Especially_ if you're specializing in magic.
+
+Other changes to Apocalypse spells may now also be in play, so if you see an Apocalypse spell behaving differently than what you're used to, the update to the mod will probably be why.
+
+## New monsters
+
+We're expanding the set of creature mods from modder Mihail, so be on the lookout for new monsters to fight in the wild.
+
+In particular, be on the lookout for [Elemental Golems](https://www.nexusmods.com/skyrimspecialedition/mods/106477). They _will_ be a serious problem for lower level characters, and the frost golem is known to spawn just north of Meridia's shrine near Solitude. Be very, _very_ cautious heading that way. Gear up _very_ well, or bring a squad of followers.
+
 ## New followers
 
 Here are the two new followers officially added to the beta:

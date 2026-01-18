@@ -1,6 +1,6 @@
 This page is a roundup of information on what's in the 1.2 beta release of Tuxborn.
 
-‼️ **Important disclaimers**: ‼️
+## ‼️ Important disclaimers ‼️
 
 1. All content here will be subject to change without warning as testing on the beta build proceeds! So please keep checking back for any new updates.
 2. All content here is pertinent ONLY to the beta build, and should not be considered canon for the current official build, 1.1.3, or any build earlier than that.

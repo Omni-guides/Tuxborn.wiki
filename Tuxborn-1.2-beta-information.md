@@ -77,6 +77,8 @@ We're expanding the set of creature mods from modder Mihail, so be on the lookou
 
 In particular, be on the lookout for [Elemental Golems](https://www.nexusmods.com/skyrimspecialedition/mods/106477). They _will_ be a serious problem for lower level characters, and the frost golem is known to spawn just north of Meridia's shrine near Solitude. Be very, _very_ cautious heading that way. Gear up _very_ well, or bring a squad of followers.
 
+Also, we have [female giants](https://www.nexusmods.com/skyrimspecialedition/mods/44490) now!
+
 ## New followers
 
 Here are the two new followers officially added to the beta:
@@ -186,8 +188,6 @@ Lucien can't be invited to live at a specific player home, but he will sandbox i
 ## Miscellaneous other changes
 
 [Animations](https://www.nexusmods.com/skyrimspecialedition/mods/160238) on the main menu screen!
-
-We have [female giants](https://www.nexusmods.com/skyrimspecialedition/mods/44490) now!
 
 We have removed the ability to smelt down junk items at a smelter. The reason for this is, adding all those smelting recipes _is_ a performance hit to the game. So in the beta, we recommend you sell junk items to vendors instead and use the gold to buy crafting mats, or other supplies you might need. This _will_ impact your available inventory, of course. So you may need to make more use of the Stash Supplies spell, or any other methods of improving your carry weight as detailed at [[Carry Weight in Tuxborn]].
 

@@ -191,6 +191,8 @@ Lucien can't be invited to live at a specific player home, but he will sandbox i
 
 We have removed the ability to smelt down junk items at a smelter. The reason for this is, adding all those smelting recipes _is_ a performance hit to the game. So in the beta, we recommend you sell junk items to vendors instead and use the gold to buy crafting mats, or other supplies you might need. This _will_ impact your available inventory, of course. So you may need to make more use of the Stash Supplies spell, or any other methods of improving your carry weight as detailed at [[Carry Weight in Tuxborn]].
 
+We still have the previous craftable lanterns we were using, but now we also have versions of them that you can hold like a torch. They also have physics enabled! Check 'em out at [Handheld Lanterns](https://www.nexusmods.com/skyrimspecialedition/mods/135973).
+
 ## Known issues
 
 1. Bringing Wintersun back in means that it is now once more possible to cure diseases by praying at altars and shrines. This has, however, caused an issue with Shades of Mortality. Styxx, author of the mod, says that the intent is that praying at altars or shrines _should_ cure the Death's Grip nerf. It currently does _not_. We're investigating this and it may be fixed in a later Tuxborn release. For now, please assume that while praying at altars and shrines will cure diseases again, it will _not_ cure Death's Grip.

@@ -215,12 +215,6 @@ Mods known to be in this category are:
 * Warden of the Coast
 * Wheels of Lull
 * Wyrmstooth
-
-### "I'm playing a Breton, and I'm past level 36, but have not received the Questing Culture quest from the Mannaz mod. What should I do?"
-
-The expected behavior here is that Breton characters should be able to find three powerful artifacts in the world that will give you extra abilities. If you haven't found them by level 36, you're supposed to have a dream that will kick off the quest for you and give you quest markers and objectives to locate the items.
-
-However, the launch of this quest appears to be erratic. If you pass level 36 and still haven't had the dream and gotten the quest, try launching it with this console command: `setstage MANNAZ_Breton_QuestingCulture_Quest 10`
 </details>
 
 ## Armor and weapons

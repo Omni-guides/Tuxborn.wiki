@@ -239,13 +239,17 @@ We have a known issue with this quest, where one of our other patches places a D
 
 The chamber in question is one you enter by flipping a different lever to raise two other gates. It also has a pool of lava in the middle, and two large silos to either side of that. On either side of the chamber, there are passages leading up to spiral stairs, but those stairs don't lead anywhere immediately useful.
 
-Once you enter, there will be an ambush by a couple of Xivilai up on platforms above you. You and your companions will need to fight through that ambush. When that's sorted, then you'll need to fix the problem with the gates. Steps as follows:
+There are two known methods you can use to work around this problem.
+
+Method one: Once you enter, there will be an ambush by a couple of Xivilai up on platforms above you. You and your companions will need to fight through that ambush. When that's sorted, then you'll need to fix the problem with the gates. Steps as follows:
 
 1. There should be two more gates leading out of the chamber. Position yourself so you're facing those.
 2. Go to the left side of the gate on the left.
 3. Open your console and click on the pillar immediately to the left of the gate.
 4. Type `disable` in the console to disable the pillar.
 5. You should now see a lever you can use to open the gates and proceed.
+
+Method two: players have reported that you can bypass the problem entirely by walking around the structure. If you have issues using the console for whatever reason, you may wish to try this approach.
 </details>
 
 <details>

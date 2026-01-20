@@ -4,10 +4,10 @@ This page is an overview of how content added to Skyrim by the Anniversary Editi
 
 ## General
 
-Major changes to the AE in Tuxborn 1.2 can be summarized as follows:
+Major changes to the AE as of Tuxborn 1.2 can be summarized as follows:
 
 1. We have removed the quests related to the Alternative Armors (see next section).
-2. CC Farming overhauls how you acquire Goldenhills Plantation.
+2. CC Farming overhauls how you acquire Goldenhills Plantation (this was pertinent in previous builds, also pertinent in 1.2).
 3. Several other AE quests have also been removed, to maintain compatibility with LOTD or other mods that have alternative ways to get the same artifacts. More details below.
 
 ## Alternative Armors

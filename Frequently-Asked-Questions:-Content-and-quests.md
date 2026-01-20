@@ -278,4 +278,3 @@ Thanks to the following users on #txbn-general for suggestions as to what to add
 
 * TSP, for the info about LOTD performance
 * Arlemy, for suggesting expanding the data on how to avoid running Clockwork
-* david aka claudekennilol, for providing the console command to launch the Questing Culture quest for Bretons

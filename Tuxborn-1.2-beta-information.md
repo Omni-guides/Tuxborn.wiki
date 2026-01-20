@@ -175,6 +175,7 @@ Knight of the North was removed because it was basically overhauling the quest f
 
 The return of NFF re-opens the possibility of using it to allow a subset of available followers to live with you at the Safehouse! This will apply only to followers you can control with NFF, but that's a fairly large set of followers, as follows:
 
+* All base game followers, including Rulnik Wind-Strider, added by the AE quest A Dying Wish
 * Lydia, who even though she's modded is still running vanilla-compatible code
 * All followers from Interesting NPCs
 * Ralya and Runs-With-Sticks from our mod that expands Cidhna Mine

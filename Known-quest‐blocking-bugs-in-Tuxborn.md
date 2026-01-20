@@ -230,6 +230,10 @@ If you are playing in third person, however, this can create a situation where y
 
 A known workaround for this is to temporarily shift to first person instead. Player Danshov on the #txbn-general channel reported being able to get past this point by going into first person, sitting on a nearby chair, and sitting up again. That unblocked the quest and allowed it to proceed.
 
+### Questing Culture quest may not launch at level 36 for Bretons
+
+See [this section](https://github.com/Omni-guides/Tuxborn/wiki/Frequently-Asked-Questions:-Content-and-quests#im-playing-a-breton-and-im-past-level-36-but-have-not-received-the-questing-culture-quest-from-the-mannaz-mod-what-should-i-do) of the FAQ for content and quests for details on this.
+
 ## OLD FIXES, issues resolved in current build or in a upcoming update
 
 <details>

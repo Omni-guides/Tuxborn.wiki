@@ -183,7 +183,7 @@ The return of NFF re-opens the possibility of using it to allow a subset of avai
 
 For standalone custom followers: unless their pages on Nexus explicitly say that it's safe for you to do so, don't try to add them to NFF, you will likely break them. So whether or not you can have any given custom follower live with you at the Safehouse is still going to depend upon what options that follower has available in their code. Several of our custom followers do have options to let you pick a home for them, but not all of them.
 
-Known custom followers who can be invited to live at the Safehouse: Katana, Megara, Shale, Xelzaz, Remiel.
+Known custom followers who can be invited to live at the Safehouse or any other player home: Katana, Megara, Shale, Xelzaz, Remiel.
 
 Unknown yet whether the two new followers we're bringing in (Varinia and Sa'chil) have "live at this specific house" options, everybody be on the lookout for those.
 

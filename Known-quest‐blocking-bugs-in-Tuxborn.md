@@ -232,7 +232,9 @@ A known workaround for this is to temporarily shift to first person instead. Pla
 
 ### Questing Culture quest may not launch at level 36 for Bretons
 
-See [this section](https://github.com/Omni-guides/Tuxborn/wiki/Frequently-Asked-Questions:-Content-and-quests#im-playing-a-breton-and-im-past-level-36-but-have-not-received-the-questing-culture-quest-from-the-mannaz-mod-what-should-i-do) of the FAQ for content and quests for details on this.
+The expected behavior here is that Breton characters should be able to find three powerful artifacts in the world that will give you extra abilities. If you haven't found them by level 36, you're supposed to have a dream that will kick off the quest for you and give you quest markers and objectives to locate the items.
+
+However, the launch of this quest appears to be erratic. If you pass level 36 and still haven't had the dream and gotten the quest, try launching it with this console command: setstage MANNAZ_Breton_QuestingCulture_Quest 10
 
 ## OLD FIXES, issues resolved in current build or in a upcoming update
 
@@ -309,3 +311,4 @@ Thanks to the following players on #txbn-general:
 * Millie for the tip about the workaround to unblock talking to the Khajiit for Moonpath to Elsweyr
 * Mr. Beifersbééfh for reporting the issue with the side quest for Auryen's Notes: The Tools of Kagrenac
 * Feenie for confirming the search button as a means of bringing up the prompt that QuickLoot interferes with on some vanilla quests
+* david aka claudekennilol, for providing the console command to launch the Questing Culture quest for Bretons

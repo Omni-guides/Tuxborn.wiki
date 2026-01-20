@@ -52,7 +52,7 @@ Not much. One side quest available from the general goods merchant in Little Viv
 
 There are a small number of side quests you can do in Little Vivec, for the inhabitants of the village. None of them are critical to the completion of the mod, though see previous section re: the one for the general goods merchant.
 
-The only quest in Little Vivec that we recommend you as critical is the one for Bal-Ran, involving hunting down bandits he'd been tracking. All of the village quests, however, will help get you on the good side of everyone in the village, so you might want to do them regardless.
+The only quest in Little Vivec that we recommend as critical is the one for Bal-Ran, involving hunting down bandits he'd been tracking. All of the village quests, however, will help get you on the good side of everyone in the village, so you might want to do them regardless.
 
 ## "What are some other recommendations for running Moon and Star?"
 
@@ -85,7 +85,7 @@ The original artifacts offered in Moon and Star are the Bow of Shadows, the Mace
 <summary><i>How should I handle Mandyn Hlaalu at the end...?</i></summary>
 <br>
 
-He's going to attack you either way, so the only reason question is whether you give him back the Ring of Sanguine Resistance. If you want to actually keep that ring, don't give it back to him. Advice in the walkthrough we're linking to says that you won't be able to loot the ring back off of him when you kill him. (We will update this page if we confirm otherwise.)
+He's going to attack you either way, so the only reason question is whether you give him back the Ring of Sanguine Resistance. If you want to keep that ring, don't give it back to him. Advice in the walkthrough we're linking to says that you won't be able to loot the ring back off of him when you kill him. (We will update this page if we confirm otherwise.)
 </summary>
 </details>
 

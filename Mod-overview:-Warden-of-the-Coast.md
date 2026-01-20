@@ -310,3 +310,4 @@ At that point you should see that the island is on fire. Run like mad for the vi
 Many thanks to the following players on #txbn-general who contributed into to this page:
 
 * Mr. Beifersbééfh, for a great deal of info on various parts of playing this mod
+* Zander and jbuggydroid for reporting the alternate workaround for the blocked part of the Jaws of Oblivion quest

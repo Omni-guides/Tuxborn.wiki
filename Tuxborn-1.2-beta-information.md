@@ -123,7 +123,7 @@ Photo Mode has been removed from Tuxborn in the beta. The reason for this is, fo
 
 All other methods of taking screenshots in Tuxborn described in [[Frequently Asked Questions: Taking screenshots and Photo Mode]] still apply.
 
-The main things this will cause us are:
+The main things this will cost us are:
 
 1. No longer having the fancy effects Photo Mode allowed you to put into screenshots
 2. The ability to turn off the UI for screenshot purposes

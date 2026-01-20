@@ -181,10 +181,6 @@ Quite a few. Legacy of the Dragonborn is our centerpiece, but we include several
 
 Check the Load Order Library links given further up the page for the quest mods we have.
 
-### "I want to play Moonpath to Elsweyr, but I don't see it in your load order...?"
-
-Moonpath _is_ actually in our load order, but not as a standalone mod. It's included with Legacy of the Dragonborn, as noted above. You'll need to run LOTD if you want to run Moonpath.
-
 ### "I don't like the Clockwork mod in your load order. Do I have to play it?"
 
 This mod auto-starts, and there's no way around that. You'll be attacked out of the blue by an NPC named Isidor at level 5. He'll have a note on him from another NPC named Camilla (not the one in Riverwood, an NPC unique to this mod).

@@ -173,11 +173,12 @@ Knight of the North was removed because it was basically overhauling the quest f
 * Obsidian Weathers and Seasons
 * Wintersun (as described above)
 
-The return of NFF re-opens the possibility of using it to allow a subset of available followers to live with you at the Safehouse! This will apply only to followers you can control with NFF, but that's a fairly large set of followers, basically all base game followers AND all the ones from Interesting NPCs. Any other followers running vanilla-style follower code should work for this as well, the two I know of off the immediate top of my head are the ones in the modded version of Cidhna Mine that we're running.
+The return of NFF re-opens the possibility of using it to allow a subset of available followers to live with you at the Safehouse! This will apply only to followers you can control with NFF, but that's a fairly large set of followers, as follows:
 
-Lydia in our load order is modded but her core code is still vanilla-like, and NFF should automatically pick up on her as soon as you get her as your housecarl.
-
-Warden of the Coast followers may also work for this, after you finish running that mod. AFAIK all Warden of the Coast followers (at least, assuming that they actually survive the plot!) should revert to using vanilla follower code when the plot is concluded.
+* Lydia, who even though she's modded is still running vanilla-compatible code
+* All followers from Interesting NPCs
+* Ralya and Runs-With-Sticks from our mod that expands Cidhna Mine
+* Any Warden of the Coast followers that survive the plot, once you finish that mod; Warden followers revert to running vanilla code when the questline is complete
 
 For standalone custom followers: unless their pages on Nexus explicitly say that it's safe for you to do so, don't try to add them to NFF, you will likely break them. So whether or not you can have any given custom follower live with you at the Safehouse is still going to depend upon what options that follower has available in their code. Several of our custom followers do have options to let you pick a home for them, but not all of them.
 

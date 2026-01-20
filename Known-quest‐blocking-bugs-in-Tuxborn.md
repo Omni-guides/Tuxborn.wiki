@@ -234,7 +234,7 @@ A known workaround for this is to temporarily shift to first person instead. Pla
 
 The expected behavior here is that Breton characters should be able to find three powerful artifacts in the world that will give you extra abilities. If you haven't found them by level 36, you're supposed to have a dream that will kick off the quest for you and give you quest markers and objectives to locate the items.
 
-However, the launch of this quest appears to be erratic. If you pass level 36 and still haven't had the dream and gotten the quest, try launching it with this console command: setstage MANNAZ_Breton_QuestingCulture_Quest 10
+However, the launch of this quest appears to be erratic. If you pass level 36 and still haven't had the dream and gotten the quest, try launching it with this console command: `setstage MANNAZ_Breton_QuestingCulture_Quest 10`
 
 ## OLD FIXES, issues resolved in current build or in a upcoming update
 

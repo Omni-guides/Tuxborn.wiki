@@ -5,7 +5,7 @@ This page is a roundup of information on what's in the 1.2 beta release of Tuxbo
 1. All content here will be subject to change without warning as testing on the beta build proceeds! So please keep checking back for any new updates.
 2. All content here is pertinent ONLY to the beta build, and should not be considered canon for the current official build, 1.1.3, or any build earlier than that.
 3. Content here should not be considered final. It is subject to change based on results of the beta, and how soon we will be able to proceed to making it a full release. So while a bunch of what we cover here is _probably_ going to be in the final official build, this is _not_ guaranteed.
-4. Content here should not be considered full and complete. It's based entirely upon Anna's direct playtesting experience with previous 1.2 test builds, as well as conversations with Ouroboros. Anna will keep adding to this page as she continues to playtest the beta and get more familiar with what's in it.
+4. Content here should not be considered full and complete. It's based entirely upon Anna's direct playtesting experience with 1.2 test builds, as well as conversations with Ouroboros. Anna will keep adding to this page as she continues to playtest the beta and get more familiar with what's in it.
 5. Content here is not in its final form either. Once we're closer to releasing 1.2 officially, it will be better integrated into the rest of the wiki at large. For now, it will stay on this page as a quick reference for everything known about the beta.
 
 ## Changes in profiles in MO2
@@ -194,6 +194,8 @@ Lucien can't be invited to live at a specific player home, but he will sandbox i
 We have removed the ability to smelt down junk items at a smelter. The reason for this is, adding all those smelting recipes _is_ a performance hit to the game. So in the beta, we recommend you sell junk items to vendors instead and use the gold to buy crafting mats, or other supplies you might need. This _will_ impact your available inventory, of course. So you may need to make more use of the Stash Supplies spell, or any other methods of improving your carry weight as detailed at [[Carry Weight in Tuxborn]].
 
 We still have the previous craftable lanterns we were using, but now we also have versions of them that you can hold like a torch. They also have physics enabled! Check 'em out at [Handheld Lanterns](https://www.nexusmods.com/skyrimspecialedition/mods/135973).
+
+A notable thing about these new lanterns is, they're easier to make than the other ones, all you need is any junk lantern you might happen to find in dungeons or ruins. You will be able to make any of the handheld lantern types at a forge with any junk lantern. They will basically look a lot like the wearable lanterns and will cast the same kind of light, but they'll be handheld rather than wearable. So you may be able to make these faster than the wearable types, to get a confirmed useful light source.
 
 ## Known issues
 

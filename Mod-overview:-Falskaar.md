@@ -64,7 +64,7 @@ As you can see if you look at the video, the house is comparable in size to the 
 
 You'll need to furnish the place to make it more useful. Jalma will be able to sell you furnishings as well as the house itself. She'll provide you a decorating guide similar to the ones you get from stewards when buying houses in the major Skyrim cities. You'll get safe storage, bookshelves, a garden, and an alchemy table.
 
-Read the note about the hidden grotto, then return to Jalma. That should open up an option with her to decorate the cave. (TBD: whether this additional decorating option adds other crafting stations besides an alchemy table to the home.)
+Read the note by the fireplace about the hidden grotto, then return to Jalma. That should open up an option with her to decorate the cave. (TBD: whether this additional decorating option adds other crafting stations besides an alchemy table to the home.)
 
 Since Horndew Lodge is pretty small, you probably won't want to use it as a primary player home. But it should serve perfectly well as a home base for any action you do on Falskaar, either during or after its main quest.
 

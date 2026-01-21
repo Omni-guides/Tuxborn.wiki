@@ -16,6 +16,8 @@ Falskaar's Nexus page also warns that mods that alter the level scaling on bandi
 
 We therefore recommend that if you want to run Falskaar in Tuxborn, don't delay it until the very end of your run. Maybe take it on early or mid-game. If you start your playthrough in Riften, it might be a good initial quest for you to do.
 
+(Put a little thought into the question of horses before you decide to run Falskaar, though. See below in the section about horses for more info.)
+
 ## "What followers are best to run Falskaar?"
 
 Player's choice. None of our custom followers are known to have commentary specific to Falskaar, so run whoever you like.

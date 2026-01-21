@@ -90,6 +90,10 @@ Wulf's price to ferry you will be 500 gold. So depending on how much gold you ha
 
 ## "What are some other recommendations for running Falskaar?"
 
+### Quest walkthroughs
+
+If you need some help making it through any of Falskaar's quests, [the TES Mods wiki page for it](https://tes-mods.fandom.com/wiki/Falskaar) has a list of the quests and some basic walkthrough steps for them. Use that as a reference source if you need it.
+
 ### Two-handed skill requirement for running the side quest "A Craftsman's Finest"
 
 We _strongly_ recommend that you hold off running the side quest "A Craftsman's Finest" until your Two-handed skill is at 60 or above. The reason for this is that you don't get [Vanvir's Masterpiece](https://tes-mods.fandom.com/wiki/Vanvir%27s_Masterpiece) as a quest reward unless your Two-handed skill meets that requirement! And given that Vanvir's Masterpiece is in fact one of the items displayable in the LOTD museum, if you want to fill out that display, you'll need to do this quest.

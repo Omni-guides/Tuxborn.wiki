@@ -104,7 +104,7 @@ Wulf's dropoff point in Skyrim is Dawnstar. So if you haven't been to Dawnstar y
 
 ### Falskaar's age
 
-Falskaar is one of the oldest Skyrim mods in existence, _and_ it was created by a single modder than by a full modding team, so give it a little grace when you run it. You may see some graphical oddities that could be signs of it not quite playing well with modern visual overhauls. Likewise, quest design may be clunkier than players accustomed to current Skyrim modding standards may prefer.
+Falskaar is one of the oldest Skyrim mods in existence, _and_ it was created by a single modder rather than by a full modding team. So give it a little grace when you run it. You may see some graphical oddities that could be signs of it not quite playing well with modern visual overhauls. Likewise, quest design may be clunkier than players accustomed to current Skyrim modding standards may prefer.
 
 ### Quest walkthroughs
 

@@ -12,7 +12,7 @@ If you want to find Echo Deep Mine on your own, it's a short distance north of R
 
 The mod will kick off in earnest once you make it to the bottom of the mine, activate a portal, and go through it to wind up on Falskaar.
 
-‼️ **Note: The way Falskaar launches makes it impossible, by definition, to launch this mod on accident. Jalamar won't force-greet you in Riften, and you will otherwise have no reason to enter Echo Deep Mine (unless a radiant quest happens to send you in there). So Falskaar is easy to skip if you wish to avoid it.** ‼️
+The way Falskaar launches makes it impossible, by definition, to launch this mod on accident. Jalamar won't force-greet you in Riften, and you will otherwise have no reason to enter Echo Deep Mine (unless a radiant quest happens to send you in there). So Falskaar is easy to skip if you wish to avoid it.
 
 ## "What level is recommended to begin Falskaar?"
 
@@ -110,7 +110,7 @@ Falskaar is one of the oldest Skyrim mods in existence, _and_ it was created by 
 
 If you need some help making it through any of Falskaar's quests, [the TES Mods wiki page for it](https://tes-mods.fandom.com/wiki/Falskaar) has a list of the quests and some basic walkthrough steps for them. Use that as a reference source if you need it.
 
-### Two-handed skill requirement for running the side quest "A Craftsman's Finest"
+### ‼️ Two-handed skill requirement for running the side quest "A Craftsman's Finest" ‼️
 
 We _strongly_ recommend that you hold off running the side quest "A Craftsman's Finest" until your Two-handed skill is at 60 or above. The reason for this is that you don't get [Vanvir's Masterpiece](https://tes-mods.fandom.com/wiki/Vanvir%27s_Masterpiece) as a quest reward unless your Two-handed skill meets that requirement! And given that Vanvir's Masterpiece is in fact one of the items displayable in the LOTD museum, if you want to fill out that display, you'll need to do this quest.
 

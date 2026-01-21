@@ -12,6 +12,8 @@ If you want to find Echo Deep Mine on your own, it's a short distance north of R
 
 The mod will kick off in earnest once you make it to the bottom of the mine, activate a portal, and go through it to wind up on Falskaar.
 
+‼️ **Note: The way Falskaar launches makes it impossible, by definition, to launch this mod on accident. Jalamar won't force-greet you in Riften, and you will otherwise have no reason to enter Echo Deep Mine (unless a radiant quest happens to send you in there). So Falskaar is easy to skip if you wish to avoid it.** ‼️
+
 ## "What level is recommended to begin Falskaar?"
 
 Falskaar has no level requirement, and should in general scale with the player. However, its page on Nexus does warn that if you make it past (say) level 80, you'll probably find running it to be very trivial.

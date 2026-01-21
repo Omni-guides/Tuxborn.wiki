@@ -86,9 +86,9 @@ There are several. [TES Mods's page for Falskaar](https://tes-mods.fandom.com/wi
 
 Falskaar's map is large, comparable in size to Wyrmstooth, Midwood isle, and Solstheim. So you may find traveling around the island on foot a bit cumbersome, especially if you're a loot goblin. A horse would make this less problematic.
 
-The NPC Gabrial in Amber Creek will sell you a horse for 1,000 gold if you decide you want one. However, be mindful that the horse in question will be a vanilla horse, only level 4 and _not_ Essential, so it's very possible the horse will die quickly. So you may or may not wish to spend gold on this, _especially_ if you're early enough in your playthrough that you haven't had time enough to build up a decent stock of gold. 
+Gabrial in Amber Creek will sell you a horse for 1,000 gold if you decide you want one. However, be mindful that it'll be a vanilla-style horse, only level 4 and _not_ Essential. So it's very possible the horse will die quickly. You may or may not wish to spend gold on this, _especially_ if you're early enough in your playthrough that you haven't had time enough to build up a decent stock of gold. 
 
-If you already acquired a horse on the Skyrim mainland prior to launching Falskaar (for example, you tamed one one of the AE's Wild Horses), that horse will probably port to you as soon as you fast travel anywhere on Falskaar's map. The problem with this is, Falskaar's narrative in fact makes it implausible for your mainland horse to make it to the island with you! So you might want to decide whether that breaks immersion for you.
+If you already acquired a horse on the Skyrim mainland prior to launching Falskaar (for example, you tamed one one of the AE's Wild Horses), that horse will probably port to you as soon as you fast travel anywhere on Falskaar's map. The problem with this is, Falskaar's narrative in fact makes it _highly_ implausible for your mainland horse to make it to the island with you! So you might want to decide whether that breaks immersion for you.
 
 If you've acquired any of the four spells available in Tuxborn for conjuring a mount, this would solve the problem nicely. So consider as well if you want to have a conjurable mount available before you go to Falskaar.
 

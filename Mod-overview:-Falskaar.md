@@ -50,9 +50,9 @@ Yes, three of the weapons you'll find on Falskaar will be displayable at the mus
 
 ## "What kinds of armor and weapons are available in Falskaar?"
 
-See previous section re: weapons. There are also three known armor sets: Fitted Guard Armor, Reinforced Guard Armor, and Staalgarde Armor.
+See previous section re: weapons. But see below down in the recommendations section for an important note about how to acquire Vanvir's Masterpiece, which is one of the displayable LOTD items!
 
-The armor is not displayable, and at this time not known to be competitive with mid-game or late-game armor. We also don't know yet if that armor is acquirable by the player. We'll update this page again when we have that information.
+There are also three known armor sets: Fitted Guard Armor, Reinforced Guard Armor, and Staalgarde Armor. The armor is not displayable, and at this time not known to be competitive with mid-game or late-game armor. We also don't know yet if that armor is acquirable by the player. We'll update this page again when we have that information.
 
 ## "Does Falskaar have a player home?"
 

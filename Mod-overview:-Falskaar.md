@@ -94,7 +94,9 @@ If you've acquired any of the four spells available in Tuxborn for conjuring a m
 
 The mod will provide you with dialogue options with NPCs on that very topic. Ask any NPC you see who gives you that dialogue option, and they'll point you to Wulf, who runs a boat back to Skyrim and will ferry you back and forth if you need him to. You'll get a miscellaneous quest objective to talk to him about it. You'll find Wulf at the southern docks on the island, where you'll need to go as part of running the main quest, so look for him there.
 
-Wulf's price to ferry you will be 500 gold. So depending on how much gold you have on you, you might not want to do this too often.
+The miscellaneous quest objective will resolve once you talk to Wulf, and you'll get a little prompt describing what you have to do to return to Skyrim. Wulf's price to ferry you will be 500 gold. So depending on how much gold you have on you, you might not want to do this too often.
+
+Wulf's dropoff point in Skyrim is Dawnstar. So if you haven't been to Dawnstar yet before you run Falskaar, this'll give you an excuse to show up there.
 
 ## "What are some other recommendations for running Falskaar?"
 

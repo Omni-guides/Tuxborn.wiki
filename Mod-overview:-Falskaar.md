@@ -56,7 +56,7 @@ There are also three known armor sets: Fitted Guard Armor, Reinforced Guard Armo
 
 ## "Does Falskaar have a player home?"
 
-Yes, Horndew Lodge. You may buy this home from Jalma, the wife of the Jarl in Amber Creek.
+Yes, Horndew Lodge. You may buy this home from Jalma, the wife of the Jarl in Amber Creek. It will cost you 8,000 gold, comparable to Honeyside in Riften, Hjerim in Windhelm, or Vlindrel Hall in Markarth.
 
 If you'd like a walkthrough of what the house looks like, have a look at [this YouTube video](https://www.youtube.com/watch?v=6_XZN76XAfA). The speaker does a little walkthrough of the house to give the viewer an idea of what it looks like. (Bonus: Snippy from Project AHO also appears in this video!)
 

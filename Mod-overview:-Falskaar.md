@@ -50,7 +50,7 @@ Yes, three of the weapons you'll find on Falskaar will be displayable at the mus
 
 See previous section re: weapons. There are also three known armor sets: Fitted Guard Armor, Reinforced Guard Armor, and Staalgarde Armor.
 
-The armor is not displayable, and at this time not known to be competitive with mid-game or late-game armor. But if you like the look of the sets, they may suit you for early game armor. And even though they're not displayable, you can always put them in a personal armory (either the East or West wings of the museum Armory, or any armory wings at your other houses).
+The armor is not displayable, and at this time not known to be competitive with mid-game or late-game armor. We also don't know yet if that armor is acquirable by the player. We'll update this page again when we have that information.
 
 ## "Does Falskaar have a player home?"
 

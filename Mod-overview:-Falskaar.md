@@ -1,0 +1,97 @@
+## "What is this mod about?"
+
+Falskaar is one of the very first new lands mods ever created for Skyrim. Its plot will send you to the island of the same name in the Sea of Ghosts. You'll discover you are the prophesied Traveler, and you'll be called upon to put a stop to the threat of war simmering on the island.
+
+## "How do I start Falskaar?"
+
+The mod provides an NPC in Riften, Jalamar, who you can talk to as a hook to start the quest. He'll mention witnessing some suspicious activity in the nearby Echo Deep Mine, and ask you to go check it out in case there's something going on that the city guards need to know about.
+
+Talking to Jalamar isn't critical, though, as you can also just go straight to Echo Deep Mine if you so wish. The mod will kick off in earnest once you make it to the bottom of the mine, activate a portal, and go through it to wind up on Falskaar.
+
+## "What level is recommended to begin Falskaar?"
+
+Falskaar has no level requirement, and should in general scale with the player. However, its page on Nexus does warn that if you make it past (say) level 80, you'll probably find running it to be very trivial.
+
+Falskaar's Nexus page also warns that mods that alter the level scaling on bandits or other enemies won't impact it, as Falskaar's bandits have their own system.
+
+We therefore recommend that if you want to run Falskaar in Tuxborn, don't delay it until the very end of your run. Maybe take it on early or mid-game. If you start your playthrough in Riften, it might be a good initial quest for you to do.
+
+## "What followers are best to run Falskaar?"
+
+Player's choice. None of our custom followers are known to have commentary specific to Falskaar, so run whoever you like.
+
+## "What should I bring to run Falskaar?"
+
+There are a couple of general goods merchants on Falskaar and one known blacksmith, so you'll have those as options if you're short on any general goods, armor, weapons, or crafting mats. The general goods merchants also stock critical potions, so if you're short on healing potions or Cure Disease ones, you may be able to buy them from those characters.
+
+You'll also encounter multiple crafting stations, so if you have a backlog of mats, you should be able to make anything you need.
+
+Otherwise, player's choice applies here too. Bring whatever you have on you.
+
+## "Does Falskaar have any displayable LOTD artifacts?"
+
+Yes, three of the weapons you'll find on Falskaar will be displayable at the museum. The [display for them](https://legacy-of-the-dragonborn.fandom.com/wiki/Dragonborn_Hall_(SSE)#Falskaar_Display) will activate when you finish the mod's main quest.
+
+## "What kinds of armor and weapons are available in Falskaar?"
+
+See previous section re: weapons. There are also three known armor sets: Fitted Guard Armor, Reinforced Guard Armor, and Staalgarde Armor.
+
+The armor is not displayable, and at this time not known to be competitive with mid-game or late-game armor. But if you like the look of the sets, they may suit you for early game armor. And even though they're not displayable, you can always put them in a personal armory (either the East or West wings of the museum Armory, or any armory wings at your other houses).
+
+## "Does Falskaar have a player home?"
+
+Yes, Horndew Lodge. You may buy this home from Jalma, the wife of the Jarl in Amber Creek.
+
+If you'd like a walkthrough of what the house looks like, have a look at [this YouTube video](https://www.youtube.com/watch?v=6_XZN76XAfA). The speaker does a little walkthrough of the house to give the viewer an idea of what it looks like. (Bonus: Snippy from Project AHO also appears in this video!)
+
+As you can see if you look at the video, the house is comparable in size to the outposts you can build as part of running LOTD in our load order--although this doesn't count the hidden grotto beneath the place.
+
+## "Are there any new followers in Falskaar?"
+
+No.
+
+## "What other custom items are in Falskaar?"
+
+The mod is known to contain two new spells and one new Shout. The spells are Relentless Spirit and Fury of Flames. The new Shout is [Champion's Spirit](https://tes-mods.fandom.com/wiki/Champions_Spirit).
+
+Note that the TES Mods wiki page warns that the Shout is less immediately useful to Orc characters. However, that warning can be safely disregarded for our load order, since we're running Mannaz. That mod rearranges racial passives for all races, and for Orcs in particular, it removes the passive that the TES Mods wiki page is talking about.
+
+## "What side quests are available in Falskaar?"
+
+There are several. [TES Mods's page for Falskaar](https://tes-mods.fandom.com/wiki/Falskaar) has a list of them.
+
+## "Do I need a horse while playing Falskaar?"
+
+Falskaar's map is large, comparable in size to Wyrmstooth, Midwood isle, and Solstheim. So you may find traveling around the island on foot a bit cumbersome, especially if you're a loot goblin. A horse would make this less problematic.
+
+The NPC Gabrial in Amber Creek will sell you a horse for 1,000 gold if you decide you want one. However, be mindful that the horse in question will be a vanilla horse, only level 4 and _not_ Essential, so it's very possible the horse will die quickly. So you may or may not wish to spend gold on this, _especially_ if you're early enough in your playthrough that you haven't had time enough to build up a decent stock of gold. 
+
+If you already acquired a horse on the Skyrim mainland prior to launching Falskaar (for example, you tamed one one of the AE's Wild Horses), that horse will probably port to you as soon as you fast travel anywhere on Falskaar's map. The problem with this is, Falskaar's narrative in fact makes it implausible for your mainland horse to make it to the island with you! So you might want to decide whether that breaks immersion for you.
+
+If you've acquired any of the four spells available in Tuxborn for conjuring a mount, this would solve the problem nicely. So consider as well if you want to have a conjurable mount available before you go to Falskaar.
+
+## "How do I return to Skyrim after running Falskaar?"
+
+The mod will provide you with dialogue options with NPCs on that very topic. Ask any NPC you see who gives you that dialogue option, and they'll point you to Wulf, who runs a boat back to Skyrim and will ferry you back and forth if you need him to. You'll get a miscellaneous quest objective to talk to him about it. You'll find Wulf at the southern docks on the island, where you'll need to go as part of running the main quest, so look for him there.
+
+Wulf's price to ferry you will be 500 gold. So depending on how much gold you have on you, you might not want to do this too often.
+
+## "What are some other recommendations for running Falskaar?"
+
+### Two-handed skill requirement for running the side quest "A Craftsman's Finest"
+
+We _strongly_ recommend that you hold off running the side quest "A Craftsman's Finest" until your Two-handed skill is at 60 or above. The reason for this is that you don't get [Vanvir's Masterpiece](https://tes-mods.fandom.com/wiki/Vanvir%27s_Masterpiece) as a quest reward unless your Two-handed skill meets that requirement! And given that Vanvir's Masterpiece is in fact one of the items displayable in the LOTD museum, if you want to fill out that display, you'll need to do this quest.
+
+So if a) you run Falskaar early enough in your game that your Two-handed skill is too low, and b) you are enough of a completist that you want to fill out Falskaar's museum display, you'll want to swing back later and run this quest properly.
+
+### Returning to Falskaar if you want to come back later
+
+Wulf should be able to ferry you back to Falskaar if you need him to do so.
+
+(TBD: whether you can just fast travel straight back to Falskaar once you've been there, and whether you can go back there on the Dev Aveza once you have the airship. We'll update this page appropriately once we confirm these two questions.)
+
+## Credits
+
+Thanks to the following players on #txbn-general for information contributing to this page:
+
+* Pobadboy3, for pointing out the issue with the quest "A Craftsman's Finest"

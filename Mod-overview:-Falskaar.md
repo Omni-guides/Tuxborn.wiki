@@ -26,7 +26,7 @@ We therefore recommend that if you want to run Falskaar in Tuxborn, don't delay 
 
 ## "Do I need to be the Dragonborn yet to run Falskaar?"
 
-No. Its narrative doesn't care if you're officially the Dragonborn yet, and unlike several other large quest mods in Tuxborn, you won't be blocked from running it if you haven't launched the main quest yet, or played up to the common checkpoint, The Way of the Voice.
+No. Its narrative doesn't care if you're officially the Dragonborn yet, and unlike several other large quest mods in Tuxborn, you won't be blocked from running it if you haven't launched the main quest, or played up to the common checkpoint, The Way of the Voice.
 
 None of the NPCs will address you as Dragonborn, so no concerns about narrative dissonance there.
 

@@ -26,6 +26,8 @@ As noted above, Xel is highly reactive to many events in-game, and this includes
 
 If he's present when you're working at an alchemy table, and your Alchemy skill is still low, some of his suggestions may even cause you to gain a skill point in Alchemy. So be on the lookout for that, too.
 
+If you are a Dunmer, upon first meeting him, Xel will be pleased to encounter a native of Morrowind, and will even ask you what House you belong to. You'll be given options for all known major Morrowind Houses, an unspecified minor House, or no House at all.
+
 ## Level of commentary about main quest, side quests, factions, and mods
 
 Xel is so far confirmed to be highly responsive to main quest events, but also to various stages of the quests for the College of Winterhold and the Thieves Guild. In particular, he will even take steps to insert himself into certain main quest events! Be on the lookout for that once you're ready to run Diplomatic Immunity.
@@ -48,6 +50,8 @@ Additionally, Xel has a much smaller number of lines he can have with Auri and L
 
 ## Some important notes
 
+### Don't take Xel to the Hammerfell gate too quickly
+
 It is _not_ recommended to finish his first personal quest, A Lawman's Ambition, immediately after recruiting him. The reason for this is a slight spoiler, so...
 
 <details>
@@ -57,6 +61,14 @@ If you immediately take Xelzaz to the border of Hammerfell, and your Speech and/
 If you play things right, you may get the option to persuade him to stay with you rather than proceeding to Hammerfell--or even, ideally, change his mind about leaving you and ask to travel with you more instead.
 </details>
 
-And in general, it's recommended to talk directly to Xelzaz frequently. Look for new dialogue options you haven't seen before, because taking these can trigger side quests with him.
+### Remember to chat with your Argonian pal...
 
-Last but not least, if you're playing a character that's actively hostile to necromancy, Xel may be a bad fit for you. He _is_ a necromancer. Take that into account when deciding if you want him as a follower!
+In general, it's recommended to talk directly to Xelzaz frequently. Look for new dialogue options you haven't seen before, because taking these can trigger side quests with him.
+
+### ...unless maybe you're anti-necromancer?
+
+If you're playing a character that's actively hostile to necromancy, Xel may be a bad fit for you. He _is_ a necromancer. Take that into account when deciding if you want him as a follower!
+
+### Issue with Xelzaz's side quest to upgrade his armor
+
+Xelzaz has an issue in our load order where, if you do the side quest to let an old associate of his upgrade his armor for him, his overall outfit will not change to accommodate this. This does not appear to reproduce outside of Tuxborn, and we're investigating the cause.

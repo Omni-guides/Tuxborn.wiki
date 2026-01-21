@@ -16,7 +16,7 @@ Here is a full list of known player homes available in mods in the Tuxborn load 
 | Fort Valus | Wyrmstooth | See [[Mod overview: Wyrmstooth]] |
 | Freywyn Hall | Midwood Isle | See [[Mod overview: Midwood Isle]] |
 | Greenmore Manor | Beyond Reach | [See below](#greenmoremanor) |
-| Horndew Lodge | Falskaar | [See below](#horndewlodge) |
+| Horndew Lodge | Falskaar | See [[Mod overview: Falskaar]] |
 | House of the Arcane Arts | Carved Brink | See [[Mod overview: Carved Brink]]
 | Krovaxis | Krovaxis | [See below](#krovaxis) |
 | Multiple homes | Legacy of the Dragonborn | See [[Player homes in Legacy of the Dragonborn]] |
@@ -44,15 +44,6 @@ Player feedback on this home is that it has a very high-class feel to it, and it
 
 So this is definitely NOT a good candidate for a primary home base for your Dragonborn, at least not once you finish Beyond Reach. While you're running that mod, though, it should serve very well as a home base if you have the gold to burn through to get it.
 </details>
-
-[Back to top](#top)
-
-<a id="horndewlodge"></a>
-## Horndew Lodge
-
-This is the player home in Falskaar. What's known about this house is what's called out on [the page for it](https://tes-mods.fandom.com/wiki/Horndew_Lodge) on the TES Mods wiki.
-
-In past builds of Tuxborn, we've had issues with the Falskaar worldspace being buggy, with issues with missing assets. We _think_ we've fixed those issues, but if you see any problems with missing assets as part of acquiring this house, let us know in #txbn-support.
 
 [Back to top](#top)
 

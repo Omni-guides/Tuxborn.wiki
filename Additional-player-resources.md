@@ -12,7 +12,9 @@ User Kok0 has kindly created a very thorough spreadsheet players can use to trac
 
 > But the list is already complete with all the mods that have displays in the museum and are included in the New Content of the modlist
 
-Koko's spreadsheet is available via Google Docs [at this link](https://docs.google.com/spreadsheets/d/1HzoB06GWpWGvLCa3qLuvxmsM4Q5IZp-GYvYIKLLCM1A/edit?usp=sharing). Enjoy!
+Kok0's spreadsheet is available via Google Docs [at this link](https://docs.google.com/spreadsheets/d/1HzoB06GWpWGvLCa3qLuvxmsM4Q5IZp-GYvYIKLLCM1A/edit?usp=sharing).
+
+Additionally, there is now an [initial draft of a web page](https://kahootics.github.io/Tuxborn_Companion/) version of this guide. So keep an eye on that as well!
 
 ## Player-recommended mods
 
@@ -41,6 +43,8 @@ Anna has some guides on her blog that are of interest to Tuxborn players. Since 
 * [HOWTO: Use Syncthing to sync between devices](https://skyrim.annathepiper.org/2025/05/21/howto-use-syncthing-to-sync-between-devices/): This is a guide to using Syncthing to sync your saves across devices, if you want to use this tool in particular to sync your Tuxborn saves.
 
 ## Other useful wikis
+
+Annathepiper commonly uses the following wikis as reference sources when writing content for Tuxborn's wiki:
 
 * [Legacy of the Dragonborn official wiki](https://elderscrolls.fandom.com/wiki/The_Elder_Scrolls_Wiki): Tuxborn's definitive source for any information about LOTD
 * [TES Mods wiki](https://tes-mods.fandom.com/wiki/The_Elder_Scrolls_Mods_Wiki): An often useful source for information on some of the better-known quest mods in our load order

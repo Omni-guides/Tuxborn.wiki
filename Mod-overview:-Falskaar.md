@@ -56,6 +56,8 @@ You'll need to furnish the place to make it more useful. Jalma will be able to s
 
 Read the note about the hidden grotto, then return to Jalma. That should open up an option with her to decorate the cave.
 
+Since Horndew Lodge is pretty small, you probably won't want to use it as a primary player home. But it should serve perfectly well as a home base for any action you do on Falskaar, either during or after its main quest.
+
 ## "Are there any new followers in Falskaar?"
 
 No.

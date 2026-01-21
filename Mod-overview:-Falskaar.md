@@ -6,7 +6,11 @@ Falskaar is one of the very first new lands mods ever created for Skyrim. Its pl
 
 The mod provides an NPC in Riften, Jalamar, who you can talk to as a hook to start the quest. He'll mention witnessing some suspicious activity in the nearby Echo Deep Mine, and ask you to go check it out in case there's something going on that the city guards need to know about.
 
-Talking to Jalamar isn't critical, though, as you can also just go straight to Echo Deep Mine if you so wish. The mod will kick off in earnest once you make it to the bottom of the mine, activate a portal, and go through it to wind up on Falskaar.
+Talking to Jalamar isn't critical, though, as you can also just go straight to Echo Deep Mine if you so wish. Jalamar's main function is to just give you an in-character excuse to go to the location, and to give you a quest marker to do so.
+
+If you want to find Echo Deep Mine on your own, it's a short distance north of Riften, in the same general area that would lead you to Fallowstone Cave.
+
+The mod will kick off in earnest once you make it to the bottom of the mine, activate a portal, and go through it to wind up on Falskaar.
 
 ## "What level is recommended to begin Falskaar?"
 

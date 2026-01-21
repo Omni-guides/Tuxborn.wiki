@@ -92,6 +92,10 @@ If you already acquired a horse on the Skyrim mainland prior to launching Falska
 
 If you've acquired any of the four spells available in Tuxborn for conjuring a mount, this would solve the problem nicely. So consider as well if you want to have a conjurable mount available before you go to Falskaar.
 
+## "Is there any way to get past the gate in the Northern Pass?"
+
+No. That gate was originally intended to lead to the Northern Hold, a section of the Falskaar map. Plans to fill in that content, however, were abandoned by the creator of the mod. So at this point the gate simply serves as an artifact of expansion plans that never happened.
+
 ## "How do I return to Skyrim after running Falskaar?"
 
 The mod will provide you with dialogue options with NPCs on that very topic. Ask any NPC you see who gives you that dialogue option, and they'll point you to Wulf, who runs a boat back to Skyrim and will ferry you back and forth if you need him to. You'll get a miscellaneous quest objective to talk to him about it. You'll find Wulf at the southern docks on the island, where you'll need to go as part of running the main quest, so look for him there.

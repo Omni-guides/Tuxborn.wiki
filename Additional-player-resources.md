@@ -1,6 +1,6 @@
 This page is a roundup of additional resources that may be useful to Tuxborn's players!
 
-## Mod completion checklist spreadsheet
+## The Tuxborn Companion spreadsheet and web page
 
 User Kok0 has kindly created a very thorough spreadsheet players can use to track their progress through Tuxborn's quest content. Here's what this spreadsheet is about in Kok0's own words:
 

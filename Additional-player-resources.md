@@ -40,6 +40,13 @@ Anna has some guides on her blog that are of interest to Tuxborn players. Since 
 * [HOWTO: Sync Skyrim saves between devices](https://skyrim.annathepiper.org/2025/03/14/howto-sync-skyrim-saves-between-devices/): Players interested in playing the same Tuxborn save across multiple devices should have a look at this guide for suggestions on how to set that up.
 * [HOWTO: Use Syncthing to sync between devices](https://skyrim.annathepiper.org/2025/05/21/howto-use-syncthing-to-sync-between-devices/): This is a guide to using Syncthing to sync your saves across devices, if you want to use this tool in particular to sync your Tuxborn saves.
 
+## Other useful wikis
+
+* [Legacy of the Dragonborn official wiki](https://elderscrolls.fandom.com/wiki/The_Elder_Scrolls_Wiki): Tuxborn's definitive source for any information about LOTD
+* [TES Mods wiki](https://tes-mods.fandom.com/wiki/The_Elder_Scrolls_Mods_Wiki): An often useful source for information on some of the better-known quest mods in our load order
+* [Interesting NPCs](https://3dnpc.com/wiki/interesting-npcs/): An additional wiki to consult if you need information on the content in Interesting NPCs
+* [Trainwiz Mods wiki](https://3dnpc.com/wiki/interesting-npcs/): An additional source of information on Wheels of Lull
+
 
 
 ## Credits

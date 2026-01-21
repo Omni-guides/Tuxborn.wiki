@@ -90,6 +90,10 @@ Wulf's price to ferry you will be 500 gold. So depending on how much gold you ha
 
 ## "What are some other recommendations for running Falskaar?"
 
+### Falskaar's age
+
+Falskaar is one of the oldest Skyrim mods in existence, so give it a little grace when you run it. You may see some graphical oddities that could be signs of it not quite playing well with modern visual overhauls. Likewise, quest design may be clunkier than players accustomed to current Skyrim modding standards may prefer.
+
 ### Quest walkthroughs
 
 If you need some help making it through any of Falskaar's quests, [the TES Mods wiki page for it](https://tes-mods.fandom.com/wiki/Falskaar) has a list of the quests and some basic walkthrough steps for them. Use that as a reference source if you need it.

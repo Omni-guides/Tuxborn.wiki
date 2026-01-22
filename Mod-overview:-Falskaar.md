@@ -110,7 +110,12 @@ Wulf's dropoff point in Skyrim is Dawnstar. So if you haven't been to Dawnstar y
 
 ### Falskaar's age
 
-Falskaar is one of the oldest Skyrim mods in existence, _and_ it was created by a single modder rather than by a full modding team. So give it a little grace when you run it. You may see some graphical oddities that could be signs of it not quite playing well with modern visual overhauls. Likewise, quest design may be clunkier than players accustomed to current Skyrim modding standards may prefer.
+Falskaar is one of the oldest Skyrim mods in existence, _and_ it was created by a single modder rather than by a full modding team. We encourage giving it a little grace when you run it.
+
+Some oddities about Falskaar you may notice that reflect its age include:
+
+1. You may notice strange brown striping through grassy areas. This is a known issue with how Falskaar populates grass and trees through its worldspace.
+2. Quest design may be clunkier than players accustomed to current Skyrim modding standards may prefer.
 
 ### Quest walkthroughs
 
@@ -144,6 +149,14 @@ Wulf should be able to ferry you back to Falskaar if you need him to do so.
 
 The quest marker to find the Key of Strength is a little misleading. It's parked in the center of the cave you find the marker in, but it's _not_ pointing directly at the key. The key is, however, still in the room. If you're standing at the quest marker, look at the table to the west. The key should be right behind the mead barrel on the table.
 </details>
+
+<details>
+<summary><i>Location of the handle to get past the first gate in the Halls of the Dead during the Lost Knowledge quest...</i></summary>
+<br>
+
+It's a large handle inside of one of the coffins of the draugr you'll have just had to fight at this point in the quest. You want the upright coffin to the left of the gate, the one with an inactive draugr in it. The handle is above and to the right of the draugr's head.
+</details>
+
 
 ## Credits
 

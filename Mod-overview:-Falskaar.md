@@ -52,7 +52,9 @@ Yes, three of the weapons you'll find on Falskaar will be displayable at the mus
 
 See previous section re: weapons. But see below down in the recommendations section for an important note about how to acquire Vanvir's Masterpiece, which is one of the displayable LOTD items!
 
-There are also three known armor sets: Fitted Guard Armor, Reinforced Guard Armor, and Staalgarde Armor. The armor is not displayable, and at this time not known to be competitive with mid-game or late-game armor. We also don't know yet if that armor is acquirable by the player. We'll update this page again when we have that information.
+There are also three known armor sets: Fitted Guard Armor, Reinforced Guard Armor, and Staalgarde Armor. Of these, Fitted Guard armor is confirmed acquirable via looting it from any dead guards you encounter.
+
+The armor is not displayable, and at this time not known to be competitive with mid-game or late-game armor.
 
 ## "Does Falskaar have a player home?"
 
@@ -114,11 +116,19 @@ Falskaar is one of the oldest Skyrim mods in existence, _and_ it was created by 
 
 If you need some help making it through any of Falskaar's quests, [the TES Mods wiki page for it](https://tes-mods.fandom.com/wiki/Falskaar) has a list of the quests and some basic walkthrough steps for them. Use that as a reference source if you need it.
 
-### ‼️ Two-handed skill requirement for running the side quest "A Craftsman's Finest" ‼️
+### Alchemy ingredients
 
-We _strongly_ recommend that you hold off running the side quest "A Craftsman's Finest" until your Two-handed skill is at 60 or above. The reason for this is that you don't get [Vanvir's Masterpiece](https://tes-mods.fandom.com/wiki/Vanvir%27s_Masterpiece) as a quest reward unless your Two-handed skill meets that requirement! And given that Vanvir's Masterpiece is in fact one of the items displayable in the LOTD museum, if you want to fill out that display, you'll need to do this quest.
+Torchbugs and Luna Moths both appear to be more common in Falskaar than in the main Skyrim worldspace. So be on the lookout for them if you'd like to stock up.
 
-So if a) you run Falskaar early enough in your game that your Two-handed skill is too low, and b) you are enough of a completist that you want to fill out Falskaar's museum display, you'll want to swing back later and run this quest properly.
+Standard Skyrim flowers such as Deathbell, Dragon's Tongue, Lavender, etc. will also be available to harvest as you wander the island.
+
+### ‼️ Advisory re: Two-handed skill requirement for running the side quest "A Craftsman's Finest" ‼️
+
+Be advised that the best possible quest reward for the side quest "A Craftman's Finest", [Vanvir's Masterpiece](https://tes-mods.fandom.com/wiki/Vanvir%27s_Masterpiece), will not be given to you unless your Two-handed skill meets that requirement.
+
+This item is displayable in the LOTD museum, and it does have a replica recipe that will be available once you turn in the quest, if you aren't given it as a reward.
+
+But if you want the original for whatever reason, you should hold off on running this quest until your Two-handed skill is high enough. If you acquire the quest during running Falskaar early in your game, come back and finish it up later.
 
 ### Returning to Falskaar if you want to come back later
 

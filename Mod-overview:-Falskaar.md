@@ -122,7 +122,7 @@ Torchbugs and Luna Moths both appear to be more common in Falskaar than in the m
 
 Standard Skyrim flowers such as Deathbell, Dragon's Tongue, Lavender, etc. will also be available to harvest as you wander the island.
 
-### ‼️ Advisory re: Two-handed skill requirement for running the side quest "A Craftsman's Finest" ‼️
+### ‼️ Advisory re: Vanvir's Masterpiece and the side quest "A Craftsman's Finest" ‼️
 
 Be advised that the best possible quest reward for the side quest "A Craftman's Finest", [Vanvir's Masterpiece](https://tes-mods.fandom.com/wiki/Vanvir%27s_Masterpiece), will not be given to you unless your Two-handed skill meets that requirement.
 

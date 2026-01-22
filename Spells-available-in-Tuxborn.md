@@ -25,6 +25,12 @@ These mods all add new spells to the game.
 * [Stellaris](https://www.nexusmods.com/skyrimspecialedition/mods/86833)
 * [Vulcano](https://www.nexusmods.com/skyrimspecialedition/mods/88689)
 
+#### ‼️ Additional note about the Darenii spells ‼️
+
+You may notice "unaspected" perks in the Destruction skill tree. These are specifically meant to be used on the Darenii spells, which do not use either vanilla or Simonrim spell perks. If you want to play a Destruction mage, you may wish to read up on the specifics of how those perks work.
+
+More information can be found about this on the [Ascension](https://www.nexusmods.com/skyrimspecialedition/mods/89223) page on Nexus. Ascension is a patch for Adamant also by Darenii, which hooks use of those perks into the Adamant skill tree design.
+
 ### Quest mods that add their own custom spells
 
 The following quest mods include new spells in their available content:

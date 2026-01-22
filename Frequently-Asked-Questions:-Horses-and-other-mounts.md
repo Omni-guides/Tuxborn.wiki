@@ -124,7 +124,7 @@ Do _not_ hold down on H, that will give you the dialog to rename your horse inst
 
 ## "What about Frost? Is he still an option in Tuxborn?"
 
-Yes. Frost should still be available if you choose to run the plot to steal him in such a way that you wind up with the horse, rather than turning him over to Louis Letrush. Stats-wise, Frost is slightly better than the Wild Horses. But he is _not_ marked Essential, according to the UESP. So longer-term, he may not be a good choice.
+Yes. Frost should still be available if you choose to run the plot to steal him in such a way that you wind up with the horse, rather than turning him over to Louis Letrush. Stats-wise, Frost is slightly better than the Wild Horses. But he is _not_ marked Essential, according to the UESP. So if you choose to run him, as per above advice, make sure you're using Simplest Horses' MCM option to mark your horses Protected.
 
 ## "I like summonable horses! What are my options in Tuxborn?"
 

@@ -125,7 +125,7 @@ If you need some help making it through any of Falskaar's quests, [the TES Mods 
 
 Torchbugs and Luna Moths both appear to be more common in Falskaar than in the main Skyrim worldspace. So be on the lookout for them if you'd like to stock up.
 
-Standard Skyrim flowers such as Deathbell, Dragon's Tongue, Lavender, etc. will also be available to harvest as you wander the island.
+Standard Skyrim plants such as Deathbell, Dragon's Tongue, Lavender, Nightshade, etc. will also be available to harvest as you wander the island. Likewise standard Skyrim mushrooms.
 
 ### ‼️ Advisory re: Vanvir's Masterpiece and the side quest "A Craftsman's Finest" ‼️
 
@@ -142,6 +142,15 @@ Wulf should be able to ferry you back to Falskaar if you need him to do so.
 (TBD: whether you can just fast travel straight back to Falskaar once you've been there, and whether you can go back there on the Dev Aveza once you have the airship. We'll update this page appropriately once we confirm these two questions.)
 
 ## "Any spoiler issues to know?"
+
+<details>
+<summary><i>Why does an island in the Sea of Ghosts have climate that makes it look like the Rift...?</i></summary>
+<br>
+
+You'll probably notice that most of the island of Falskaar looks pretty much exactly like the Rift in mainland Skyrim. If you get far enough into Falskaar's plot, you'll discover there's actually an in-character explanation for this.
+
+Turns out that when the island was settled several hundred years prior to current game time, the incoming settlers got magical assistance that made the place warm and habitable for them. So in other words, it was terraformed!
+</details>
 
 <details>
 <summary><i>If you have trouble finding the Key of Strength in Bearclaw Cave...</i></summary>

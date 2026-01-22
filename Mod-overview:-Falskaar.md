@@ -163,7 +163,7 @@ It's a large handle inside of one of the coffins of the draugr you'll have just 
 </details>
 
 <details>
-<summary></i>"Is there any way to get past the gate in the Northern Pass...?"</i></summary>
+<summary><i>Is there any way to get past the gate in the Northern Pass...?</i></summary>
 <br>
 
 No. That gate was originally intended to lead to the Northern Hold, a section of the Falskaar map. Plans to fill in that content, however, were abandoned by the creator of the mod. So at this point the gate simply serves as an artifact of expansion plans that never happened.

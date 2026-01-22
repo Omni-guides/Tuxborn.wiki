@@ -50,7 +50,9 @@ Yes, three of the weapons you'll find on Falskaar will be displayable at the mus
 
 See previous section re: weapons. But see below down in the recommendations section for an important note about how to acquire Vanvir's Masterpiece, which is one of the displayable LOTD items!
 
-There are also three known armor sets: Fitted Guard Armor, Reinforced Guard Armor, and Staalgarde Armor. Of these, Fitted Guard armor is confirmed acquirable via looting it from any dead guards you encounter.
+There are also three known armor sets: Fitted Guard Armor, Reinforced Guard Armor, and Staalgarde Armor:
+
+* Fitted Guard Armor is confirmed acquirable via looting it from any dead guards you encounter. It is light armor. Visually, it's basically an equivalent of vanilla Skyrim guard armor.
 
 The armor is not displayable, and at this time not known to be competitive with mid-game or late-game armor.
 

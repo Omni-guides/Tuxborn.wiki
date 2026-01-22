@@ -14,7 +14,25 @@ Note that while you only need _one_ horse, if you're running Legacy of the Drago
 
 ## "How can I get a horse?"
 
-The best and fastest way to get a horse in the early game is to go buy a Wild Horses map from any stable master. This will cost you 250 gold. Once you have that map, then you'll get seven miscellaneous objectives to find and tame seven Wild Horses. Getting one of these is definitely better than just buying a horse directly from a stable, because all the Wild Horses are set Essential and cannot be killed.
+### Buying a horse
+
+You can buy a horse from any stable, which will cost you 1,000 gold. Likewise, you can ask any personal steward at Hearthfire houses or at Goldenhills Plantation to buy you a horse for the same cost. This will be a vanilla-grade horse, which means level 4, and not set Essential.
+
+In an unmodded playthrough, this would mean that horse is pretty much doomed to die the first time you get close enough to a wolf, sabre cat, or bear. However, we're running Simplest Horses. This mod's MCM includes an option to set your horses Protected, which should better protect that horse and make it survive longer. We recommend keeping this option on if you choose to buy any vanilla-grade horse.
+
+In almost all cases, a vanilla-grade horse is going to be an inferior choice compared to taming any of the Wild Horses, or getting the Unicorn, Dwarven Horse, Frost, or Shadowmere. However, depending on what mod content you're running, you may find yourself in a situation where the following may all apply:
+
+* You're somewhere where the mod plot would make it implausible to have any prior horses with you and you want to enforce that in your RP
+* You don't have access yet to any summonable horses, such as Arvak
+* You do want a horse, vanilla-grade horses are available to buy, and you have the gold for it
+
+A known situation where this can apply is if you're running Falskaar. See [[Mod overview: Falskaar]] for more details.
+
+### Taming a Wild Horse from the AE
+
+A better option than vanilla-grade horses is to tame any of the Wild Horses from the AE. These horses are level 20, set Essential, and cannot be killed.
+
+You will need to spend 250 gold to buy a Wild Horses map from any stablemaster. This will give you seven miscellaneous objectives to go find and tame Wild Horses.
 
 To tame any of the Wild Horses, you simply need to try to ride them. This will usually take 2-3 tries, during which the horse will throw you off its back. Expect to see animations of your Dragonborn landing in various uncomfortable ways! Eventually, though, the horse will accept you as its rider.
 

@@ -136,6 +136,15 @@ Wulf should be able to ferry you back to Falskaar if you need him to do so.
 
 (TBD: whether you can just fast travel straight back to Falskaar once you've been there, and whether you can go back there on the Dev Aveza once you have the airship. We'll update this page appropriately once we confirm these two questions.)
 
+## "Any spoiler issues to know?"
+
+<details>
+<summary><i>If you have trouble finding the Key of Strength in Bearclaw Cave...</i></summary>
+<br>
+
+The quest marker to find the Key of Strength is a little misleading. It's parked in the center of the cave you find the marker in, but it's _not_ pointing directly at the key. The key is, however, still in the room. If you're standing at the quest marker, look at the table to the west. The key should be right behind the mead barrel on the table.
+</details>
+
 ## Credits
 
 Thanks to the following players on #txbn-general for information contributing to this page:

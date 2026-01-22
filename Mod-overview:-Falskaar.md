@@ -163,6 +163,15 @@ It's a large handle inside of one of the coffins of the draugr you'll have just 
 </details>
 
 <details>
+<summary><i>How to get past the three locked gates in the Halls of the Dead during the Lost Knowledge quest...</i></summary>
+<br>
+
+Further along in that quest, you'll get to a very large chamber full of draugr coffins and a whole lot of fire traps on the floor. Once you take out the many draugr as well as the boss draugr (Overlord Garjeheim), you'll find three locked cage-type gates you can't get into, and your quest marker _will_ want you to enter one of these. There will be an Open activator on it, which does not work, even though it's not telling you it's locked.
+
+You will need to find a nearby lever, which will unlock all three gates at once. The lever's attached to a nearby pedestal a short distance from the gates. For quest purposes you only need to care about the one that leads to a descending staircase, but one of the others does have a couple of chests you might want to loot.
+</details>
+
+<details>
 <summary><i>Is there any way to get past the gate in the Northern Pass...?</i></summary>
 <br>
 

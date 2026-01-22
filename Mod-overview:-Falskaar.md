@@ -124,7 +124,7 @@ Standard Skyrim flowers such as Deathbell, Dragon's Tongue, Lavender, etc. will 
 
 ### ‼️ Advisory re: Vanvir's Masterpiece and the side quest "A Craftsman's Finest" ‼️
 
-Be advised that the best possible quest reward for the side quest "A Craftman's Finest", [Vanvir's Masterpiece](https://tes-mods.fandom.com/wiki/Vanvir%27s_Masterpiece), will not be given to you unless your Two-handed skill meets that requirement.
+Be advised that the best possible quest reward for the side quest "A Craftman's Finest", [Vanvir's Masterpiece](https://tes-mods.fandom.com/wiki/Vanvir%27s_Masterpiece), will not be given to you unless your Two-handed skill is at 60 or above.
 
 This item is displayable in the LOTD museum, and it does have a replica recipe that will be available once you turn in the quest, if you aren't given it as a reward.
 

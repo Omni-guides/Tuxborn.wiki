@@ -22,8 +22,6 @@ Falskaar's Nexus page also warns that mods that alter the level scaling on bandi
 
 We therefore recommend that if you want to run Falskaar in Tuxborn, don't delay it until the very end of your run. Maybe take it on early or mid-game. If you start your playthrough in Riften, it might be a good initial quest for you to do.
 
-(Put a little thought into the question of horses before you decide to run Falskaar, though. See below in the section about horses for more info.)
-
 ## "Do I need to be the Dragonborn yet to run Falskaar?"
 
 No. Its narrative doesn't care if you're officially the Dragonborn yet, and unlike several other large quest mods in Tuxborn, you won't be blocked from running it if you haven't launched the main quest, or played up to the common checkpoint, The Way of the Voice.
@@ -42,7 +40,7 @@ There are a couple of general goods merchants on Falskaar and one known blacksmi
 
 You'll also encounter multiple crafting stations, so if you have a backlog of mats, you should be able to make anything you need.
 
-Otherwise, player's choice applies here too. Bring whatever you have on you.
+Make a call on whether you want to have a horse beforehand, as well as enough gold to buy and decorate Horndew Lodge. Both of these could make running Falskaar easier for you. More info on both of these below.
 
 ## "Does Falskaar have any displayable LOTD artifacts?"
 
@@ -64,11 +62,13 @@ If you'd like a walkthrough of what the house looks like, have a look at [this Y
 
 As you can see if you look at the video, the house is comparable in size to the outposts you can build as part of running LOTD in our load order--although this doesn't count the hidden grotto beneath the place.
 
-You'll need to furnish the place to make it more useful. Jalma will be able to sell you furnishings as well as the house itself. She'll provide you a decorating guide similar to the ones you get from stewards when buying houses in the major Skyrim cities. You'll get safe storage, bookshelves, a garden, and an alchemy table.
+You'll need to furnish the place to make it more useful, and that will cost you additional gold. Jalma will be able to sell you furnishings as well as the house itself. She'll provide you a decorating guide similar to the ones you get from stewards when buying houses in the major Skyrim cities. You'll get safe storage, bookshelves, a garden, and an alchemy table.
 
 Read the note by the fireplace about the hidden grotto, then return to Jalma. That should open up an option with her to decorate the cave. (TBD: whether this additional decorating option adds other crafting stations besides an alchemy table to the home.)
 
 Since Horndew Lodge is pretty small, you probably won't want to use it as a primary player home. But it should serve perfectly well as a home base for any action you do on Falskaar, either during or after its main quest.
+
+You should decide in advance if you want to bring enough gold to buy and decorate this home before launching the mod. Its best use is going to be confirmed safe storage to drop off loot, as well as a guaranteed place to sleep. You may or may not make enough money to get the house during the course of running Falskaar, so this'll be a legit question to think about. Having access to the house _will_ make things easier for you.
 
 ## "Are there any new followers in Falskaar?"
 
@@ -88,7 +88,7 @@ There are several. [TES Mods's page for Falskaar](https://tes-mods.fandom.com/wi
 
 Falskaar's map is large, comparable in size to Wyrmstooth, Midwood isle, and Solstheim. So you may find traveling around the island on foot a bit cumbersome, especially if you're a loot goblin. A horse would make this less problematic.
 
-Gabrial in Amber Creek will sell you a horse for 1,000 gold if you decide you want one. However, be mindful that it'll be a vanilla-style horse, only level 4 and _not_ Essential. So it's very possible the horse will die quickly. You may or may not wish to spend gold on this, _especially_ if you're early enough in your playthrough that you haven't had time enough to build up a decent stock of gold. 
+Gabrial in Amber Creek will sell you a horse for 1,000 gold. However, be mindful that it'll be a vanilla-style horse, only level 4 and _not_ Essential. If you _do_ choose to buy Gabrial's horse, then make sure to set the Simplest Horses MCM option that marks your horses as Protected. This will keep it from being killed by the next wolf or bear you happen to ride past. You might also want to use Simplest Horse's H hotkey to rename the horse as you like, since it'll be named Exmoor Pony by default.
 
 If you already acquired a horse on the Skyrim mainland prior to launching Falskaar (for example, you tamed one one of the AE's Wild Horses), that horse will probably port to you as soon as you fast travel anywhere on Falskaar's map. The problem with this is, Falskaar's narrative in fact makes it _highly_ implausible for your mainland horse to make it to the island with you! So you might want to decide whether that breaks immersion for you.
 

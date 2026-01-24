@@ -1,3 +1,5 @@
+‼️ **All players please be advised that this information applies only to Tuxborn build 1.1.3 and earlier. It will not apply to Tuxborn 1.2 once that build is released, as we will be dropping official support for Survival Mode in that build.** ‼️
+
 ## How to launch Survival Mode
 
 Our load order does not prompt you at the beginning of your game about whether you want to turn on Survival Mode, but that doesn't mean it's not available! The option to turn it on is still available in the main game settings, the same as in the vanilla Anniversary Edition.

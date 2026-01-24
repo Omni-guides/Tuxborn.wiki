@@ -50,11 +50,9 @@ Yes, three of the weapons you'll find on Falskaar will be displayable at the mus
 
 See previous section re: weapons. But see below down in the recommendations section for an important note about how to acquire Vanvir's Masterpiece, which is one of the displayable LOTD items!
 
-There are also three known armor sets: Fitted Guard Armor, Reinforced Guard Armor, and Staalgarde Armor:
+There are also three known armor sets: Fitted Guard Armor, Reinforced Guard Armor, and Staalgarde Armor. All three of these can be looted from dead guards of various types, both friendly and hostile. They're all light armor sets, and all of them are essentially rebranded guard armor. Their stats are in the same ballpark as vanilla guard armor as well. So while you _can_ get these armor sets, you may or may not want to actually use them, depending on whether you need to replace your current armor, and how far along you are in your game.
 
-* Fitted Guard Armor is confirmed acquirable via looting it from any dead guards you encounter. It is light armor. Visually, it's basically an equivalent of vanilla Skyrim guard armor.
-
-The armor is not displayable, and at this time not known to be competitive with mid-game or late-game armor.
+None of these armor sets are displayable. So if you want the sets regardless, you will need to display them either in the East or Wing wings of the museum Armory, or else put them in one of your houses.
 
 ## "Does Falskaar have a player home?"
 
@@ -98,11 +96,19 @@ If you've acquired any of the four spells available in Tuxborn for conjuring a m
 
 ## "How do I return to Skyrim after running Falskaar?"
 
+There are two answers to this question:
+
+### In-character answer
+
 The mod will provide you with dialogue options with NPCs on that very topic. Ask any NPC you see who gives you that dialogue option, and they'll point you to Wulf, who runs a boat back to Skyrim and will ferry you back and forth if you need him to. You'll get a miscellaneous quest objective to talk to him about it. You'll find Wulf at the southern docks on the island, where you'll need to go as part of running the main quest, so look for him there.
 
 The miscellaneous quest objective will resolve once you talk to Wulf, and you'll get a little prompt describing what you have to do to return to Skyrim. Wulf's price to ferry you will be 500 gold. So depending on how much gold you have on you, you might not want to do this too often.
 
 Wulf's dropoff point in Skyrim is Dawnstar. So if you haven't been to Dawnstar yet before you run Falskaar, this'll give you an excuse to show up there.
+
+### Fast travel
+
+HOWEVER: taking Wulf's boat back to Skyrim is not actually necessary. You should see a fast travel marker back to Skyrim on Falskaar's map, and you can use this to return to the mainland if you don't have enough gold to pay Wulf (or enough patience!).
 
 ## "What are some other recommendations for running Falskaar?"
 

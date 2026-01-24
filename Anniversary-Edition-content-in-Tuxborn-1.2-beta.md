@@ -111,4 +111,12 @@ This Creation's quest has been superseded by The Tools of Kagrenac mod in our lo
 
 Survival Mode is no longer officially supported in Tuxborn, although it is technically still present. Starfrost and Survival Mode Improved, the mods in previous builds that updated Survival Mode, have been removed for 1.2.
 
-Players who wish to do a Survival Mode run should proceed with caution. Be aware that vanilla Survival Mode disables fast travel, and will therefore break the Dev Aveza in LOTD. If you want to do a Survival Mode run, you will need to Rule 11 in your preferred Survival Mode mods, whatever those may be.
+The reason for dropping support is that some strange bugs have come across Ouroboros' radar, and he legit doesn't have time to investigate and address them properly. So for now, we're going to drop official support.
+
+You can still try to play a Survival Mode run in Tuxborn 1.2, but remember that you _will_ have to Rule 11 the load order to set up with your preferred Survival Mode mods. The toggle to turn on Survival Mode in the main game settings has been disabled, so you won't be able to activate it that way. You'll need to consider survival mods that don't rely upon that toggle being present.
+
+Anna is conducting research into a possible R11 configuration involving SunHelm and Campsite, and will make information available on this once she's ready. She has a running thread on this on the #modlist-modifications channel, and will also put up a post on her blog to cover her findings. Survival Mode fans may wish to keep tabs on her research if you think you're going to want to do a survival run in 1.2.
+
+We will not be taking down the [[Survival mode]] page yet as that information is still relevant to build 1.1.3, our current official build, as well as any earlier Tuxborn build. That page has however been tweaked to make it clear it will not apply to 1.2.
+
+**And as a general reminder, whether you decide to implement the same R11 config Anna does or build one of your own, disabling fast travel will break the Dev Aveza in Legacy of the Dragonborn! So if you care about the airship continuing to work, DO NOT TURN OFF FAST TRAVEL.** ‼️

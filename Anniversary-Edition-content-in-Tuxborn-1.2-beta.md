@@ -9,6 +9,7 @@ Major changes to the AE as of Tuxborn 1.2 can be summarized as follows:
 1. We have removed the quests related to the Alternative Armors (see next section).
 2. CC Farming overhauls how you acquire Goldenhills Plantation (this was pertinent in previous builds, also pertinent in 1.2).
 3. Several other AE quests have also been removed, to maintain compatibility with LOTD or other mods that have alternative ways to get the same artifacts. More details below.
+4. We are dropping official support for Survival Mode. See below for more info on that.
 
 ## Alternative Armors
 

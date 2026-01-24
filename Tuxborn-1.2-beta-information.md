@@ -26,7 +26,7 @@ You can still try to play a Survival Mode run in Tuxborn 1.2, but remember that 
 
 Anna is conducting research into a possible R11 configuration involving SunHelm and Campsite, and will make information available on this once she's ready. She has a running thread on this on the #modlist-modifications channel, and will also put up a post on her blog to cover her findings. Survival Mode fans may wish to keep tabs on her research if you think you're going to want to do a survival run in 1.2.
 
-We will not be taking down the [[Survival mode]] page yet as that information is still relevant to build 1.1.3, our current official build, as well as any earlier Tuxborn build. That page will however be tweaked to make it clear it will not apply to 1.2.
+We will not be taking down the [[Survival mode]] page yet as that information is still relevant to build 1.1.3, our current official build, as well as any earlier Tuxborn build. That page has however been tweaked to make it clear it will not apply to 1.2.
 
 ## Updates in versions for existing mods from previous builds
 

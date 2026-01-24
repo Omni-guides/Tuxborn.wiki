@@ -108,7 +108,7 @@ Wulf's dropoff point in Skyrim is Dawnstar. So if you haven't been to Dawnstar y
 
 ### Fast travel
 
-HOWEVER: taking Wulf's boat back to Skyrim is not actually necessary. You should see a fast travel marker back to Skyrim on Falskaar's map, and you can use this to return to the mainland if you don't have enough gold to pay Wulf (or enough patience!).
+HOWEVER: taking Wulf's boat back to Skyrim is not actually necessary. You should see a fast travel marker back to Skyrim on Falskaar's map, and you can use this to return to the mainland if you don't have enough gold to pay Wulf (or enough patience!). (TBD: whether fast travel off of Falskaar is allowed before you finish the main plot.)
 
 ## "What are some other recommendations for running Falskaar?"
 

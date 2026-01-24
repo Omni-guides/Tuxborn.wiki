@@ -20,9 +20,13 @@ See [[Anniversary Edition content in Tuxborn 1.2 beta]] for an overview of chang
 
 The most important of these changes is that we are no longer officially supporting Survival Mode. Survival Mode _is_ still present, as it is core AE content. But we will no longer support playthroughs with it activated.
 
-‼️ **You can still try to play a Survival Mode run in Tuxborn, but remember that if you do so, fast travel will be OFF BY DEFAULT and this is known to break the Dev Aveza in LOTD. So if you want to do a Survival Mode run, plan accordingly. It may be safer for you to just Rule 11 your playthrough and bring in your preferred Survival Mode mods. There are other options for that besides Starfrost and Survival Mode Improved, so do a little research to find Survival Mode mods that appeal to you.** ‼️
+The reason for dropping support is that some strange bugs have come across Ouroboros' radar, and he legit doesn't have time to investigate and address them properly. So for now, we're going to drop official support.
 
-We will not be taking down the [[Survival mode]] page yet as that information is still relevant to build 1.1.3, our current official build, as well as any earlier Tuxborn build.
+You can still try to play a Survival Mode run in Tuxborn 1.2, but remember that you _will_ have to Rule 11 the load order to set up with your preferred Survival Mode mods. The toggle to turn on Survival Mode in the main game settings has been disabled, so you won't be able to activate it that way. You'll need to consider survival mods that don't rely upon that toggle being present.
+
+Anna is conducting research into a possible R11 configuration involving SunHelm and Campsite, and will make information available on this once she's ready. She has a running thread on this on the #modlist-modifications channel, and will also put up a post on her blog to cover her findings. Survival Mode fans may wish to keep tabs on her research if you think you're going to want to do a survival run in 1.2.
+
+We will not be taking down the [[Survival mode]] page yet as that information is still relevant to build 1.1.3, our current official build, as well as any earlier Tuxborn build. That page will however be tweaked to make it clear it will not apply to 1.2.
 
 ## Updates in versions for existing mods from previous builds
 

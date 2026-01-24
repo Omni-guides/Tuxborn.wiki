@@ -141,9 +141,11 @@ But if you want the original for whatever reason, you should hold off on running
 
 ### Returning to Falskaar if you want to come back later
 
-Wulf should be able to ferry you back to Falskaar if you need him to do so.
+Wulf should be able to ferry you back to Falskaar if you need him to do so, though you will need to go to Dawnstar for that.
 
-(TBD: whether you can just fast travel straight back to Falskaar once you've been there, and whether you can go back there on the Dev Aveza once you have the airship. We'll update this page appropriately once we confirm these two questions.)
+As with traveling from Falskaar to Skyrim, though, you can also fast travel in the opposite direction. The marker that will take you to Falskaar is just above Dawnstar on the map, in the Sea of Ghosts. Taking this fast travel marker should land you at the southern docks, and from there, you can go wherever you need to go on the island.
+
+And since there is a viable fast travel marker, you should also be able to use the Dev Aveza to get there if you wish, once you acquire it.
 
 ## "Any spoiler issues to know?"
 

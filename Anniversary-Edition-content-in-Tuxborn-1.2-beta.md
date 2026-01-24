@@ -113,6 +113,8 @@ Survival Mode is no longer officially supported in Tuxborn, although it is techn
 
 The reason for dropping support is that some strange bugs have come across Ouroboros' radar, and he legit doesn't have time to investigate and address them properly. So for now, we're going to drop official support.
 
+If you're not comfortable with Rule 11'ing your install, and you want to play a survival mode run in Tuxborn, we recommend you do it in build 1.1.3.
+
 You can still try to play a Survival Mode run in Tuxborn 1.2, but remember that you _will_ have to Rule 11 the load order to set up with your preferred Survival Mode mods. The toggle to turn on Survival Mode in the main game settings has been disabled, so you won't be able to activate it that way. You'll need to consider survival mods that don't rely upon that toggle being present.
 
 Anna is conducting research into a possible R11 configuration involving SunHelm and Campsite, and will make information available on this once she's ready. She has a running thread on this on the #modlist-modifications channel, and will also put up a post on her blog to cover her findings. Survival Mode fans may wish to keep tabs on her research if you think you're going to want to do a survival run in 1.2.

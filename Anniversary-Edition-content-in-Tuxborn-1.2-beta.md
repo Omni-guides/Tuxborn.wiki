@@ -119,4 +119,4 @@ Anna is conducting research into a possible R11 configuration involving SunHelm 
 
 We will not be taking down the [[Survival mode]] page yet as that information is still relevant to build 1.1.3, our current official build, as well as any earlier Tuxborn build. That page has however been tweaked to make it clear it will not apply to 1.2.
 
-**And as a general reminder, whether you decide to implement the same R11 config Anna does or build one of your own, disabling fast travel will break the Dev Aveza in Legacy of the Dragonborn! So if you care about the airship continuing to work, DO NOT TURN OFF FAST TRAVEL.** ‼️
+‼️ **And as a general reminder, whether you decide to implement the same R11 config Anna does or build one of your own, disabling fast travel will break the Dev Aveza in Legacy of the Dragonborn! So if you care about the airship continuing to work, DO NOT TURN OFF FAST TRAVEL.** ‼️

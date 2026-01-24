@@ -65,6 +65,10 @@ So these changes are critical to know if you've been relying on Ocato's for your
 
 Other changes to Apocalypse spells may now also be in play, so if you see an Apocalypse spell behaving differently than what you're used to, the update to the mod will probably be why.
 
+## Now using full version of JaySerpa's Destroy the Dark Brotherhood mod
+
+We are removing Unfaltered Virtue, the mod we were previously using to overhaul the plotline destroying the Dark Brotherhood. We'll be swapping that out in favor of the full version of JaySerpa's Destroy the Dark Brotherhood - Quest Expansion mod. Previously, we'd just been using the version of JaySerpa's mod that impacted your being kidnapped by Astrid.
+
 ## New monsters
 
 We're expanding the set of creature mods from modder Mihail, so be on the lookout for new monsters to fight in the wild.
@@ -148,6 +152,7 @@ The following mods are known to have been removed in the beta:
 * Trade and Barter
 * Photo Mode (as described above)
 * Knight of the North
+* Unfaltered Virtue
 
 Rebalancing Anniversary Edition was a big source of questions we kept getting along the lines of "I'm supposed to be able to do X in Anniversary Edition content but can't, what's wrong?" The removal of RAE means that in most cases, requirements for starting AE quests will now match vanilla. However, some parts of the AE are still impacted by other things in our load order, such as LOTD. See [[Anniversary Edition content in Tuxborn 1.2 beta]] for further information.
 

@@ -13,4 +13,4 @@ We will, however, provide this information to try to help you prevent anything g
 Anything here is a resource you can consider to either preserve your work on the load order, or learn more about how to do such work in general.
 
 * [Arcane University](https://beyondskyrim.org/arcane-university): The Arcane University is a Discord maintained by the Beyond Skyrim team to teach people modding skills
-[Wabbajack NoDelete Automatic Indexer plugin for MO2](https://www.nexusmods.com/site/mods/669): MO2 plugin to consider that can help make sure nothing gets deleted out of the load order, and also to make backups
+* [Wabbajack NoDelete Automatic Indexer plugin for MO2](https://www.nexusmods.com/site/mods/669): MO2 plugin to consider that can help make sure nothing gets deleted out of the load order, and also to make backups

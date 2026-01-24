@@ -110,7 +110,7 @@ This Creation's quest has been superseded by The Tools of Kagrenac mod in our lo
 
 ## Survival Mode
 
-Survival Mode is no longer officially supported in Tuxborn, although it is technically still present. Starfrost and Survival Mode Improved, the mods in previous builds that updated Survival Mode, have been removed for 1.2.
+As of build 1.2, Survival Mode will no longer be officially supported in Tuxborn, although it is technically still present. Starfrost and Survival Mode Improved, the mods in previous builds that managed Survival Mode, have been removed for 1.2.
 
 The reason for dropping support is that some strange bugs have come across Ouroboros' radar, and he legit doesn't have time to investigate and address them properly. So for now, we're going to drop official support.
 

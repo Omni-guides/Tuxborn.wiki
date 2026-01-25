@@ -67,7 +67,7 @@ Lastly, while these ingredients are not unique to Moonpath, [Orange Dartwing](ht
 
 There are no custom weapons in Moonpath to Elsweyr, but there is a custom armor piece you can acquire, the aforementioned Ancient Siligonder Chitin Armor. This armor may mostly be useful to you as a display piece, but it's worth noting that it gives you a +50 buff to Carry Weight. So you might consider wearing it early in your playthrough if you want that buff, at least until you get better armor, or gear with better Carry Weight enchantments on it.
 
-Also, the Ancient Siligonder Chitin Armor is craftable, after you conclude that quest. So if you happen to want another set of it for some reason, you can make it at a forge as long as you have additional siligonder chitin available.
+Also, the Ancient Siligonder Chitin Armor is craftable, after you conclude that quest. So if you happen to want another set of it for some reason, you can make it at a forge as long as you have additional siligonder chitin available. Any additional copies of the armor you make at a forge _will_ also have the Carry Weight enchantment. So if you have enough mats, and you haven't learned that enchantment yet, making an extra copy just so you can disenchant it would be an easy way to pick that enchantment up.
 
 ## "Does Moonpath to Elsweyr have a player home?"
 
@@ -87,7 +87,7 @@ No.
 
 There are a small number of alchemy ingredients you can acquire by killing various monsters in this mod: Rivercrab Chitin, Zahilisk Tooth, and Zahilisk Eyeball. These look very similiar to Mudcrab Chitin, Sabre Cat Tooth, and Eye of Sabre Cat in the base game.
 
-Like base game alchemy ingredients, what potions these ingredients create will be impacted by the Apothecary mod. We're tracking that in conjunction with other known ingredients on the [[Frequently Asked Questions: Crafting]] page. Scroll down to the part about how to make potion types with Apothecary.
+Like base game alchemy ingredients, what potions these ingredients create will be impacted by the Apothecary mod. We're tracking that in conjunction with other known ingredients on the [[Alchemy recipes in Tuxborn]] page. 
 
 Rivercrabs basically look like orange mudcrabs, and will drop rivercrab meat if killed. This will look a lot like salmon, and you should be able to cook it with salt at a cooking fire.
 

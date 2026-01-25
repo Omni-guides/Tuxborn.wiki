@@ -16,12 +16,12 @@ Do not, repeat, _not_ enter Cemetery Homestead until you're ready to run the mod
 
 The mod page recommends that you do _not_ bring followers. Gravewind won't actively _block_ followers from coming in with you, especially custom followers who are set up to port to catch up with you. But there's a specific area of the mod where followers can and will get stuck. 
 
-So in general, we recommend dismissing your followers, if any, for the easiest experience. If you want to bring in followers anyway, it will help if they are followers you can easily summon back to you if they get lost.
+So in general, we recommend dismissing your followers, if any, for the easiest experience. If you want to bring in followers anyway, it will help if they are followers you can easily summon back to you if they get lost. Methods on how to do this will vary depending on which custom follower you're running, but will generally be either a spell or a power.
 
 If you're running followers for which you do _not_ have an immediate way to summon them back to you, your options are:
 
-1. Find out what that follower's refID is, and use that information to move them back to you with the console, or,
-2. Do without that follower until you finally finish the mod. As soon as you fast travel anywhere after getting out of the mod, the follower should hopefully catch up with you again. This should include going anywhere on the Dev Aveza, as well.
+1. Find out what that follower's refID is, and use that information to move them back to you with the console. This requires two commands: `prid` followed by the follower's refID, and then `moveto player`. Or,
+2. Do without that follower until you finally finish the mod. As soon as you fast travel anywhere after getting out of the mod, the follower should catch up with you again. This should include going anywhere on the Dev Aveza, as well.
 
 ## "What should I bring to run Gravewind?"
 

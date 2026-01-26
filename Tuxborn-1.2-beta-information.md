@@ -8,6 +8,20 @@ This page is a roundup of information on what's in the 1.2 beta release of Tuxbo
 4. Content here should not be considered full and complete. It's based entirely upon Anna's direct playtesting experience with 1.2 test builds, as well as conversations with Ouroboros. Anna will keep adding to this page as she continues to playtest the beta and get more familiar with what's in it.
 5. Content here is not in its final form either. Once we're closer to releasing 1.2 officially, it will be better integrated into the rest of the wiki at large. For now, it will stay on this page as a quick reference for everything known about the beta.
 
+## How to get the beta
+
+The beta build is only available as an optional file on the [Files tab](https://www.nexusmods.com/skyrimspecialedition/mods/114206?tab=files) of Tuxborn's page on Nexus. You can download it from there. Procedure to install would be more or less the same as installing the official build using either Wabbajack or Jackify. You'd just need to install from disk using that specific Wabbajack file.
+
+1.2 is _not_ save safe with 1.1.3, so if you have a 1.1.3 install right now with a playthrough you care about keeping, DO NOT INSTALL THE BETA ON TOP OF IT. You will lose your playthrough. So if you want to install the beta _and_ keep your 1.1.3 playthrough running, you will need enough additional storage space on your computer or device to allow for this.
+
+## How to report bugs if you see them
+
+You can use the #txbn-support channel for this. Putting something in the subject line to make it clear that it's for the beta build specifically is encouraged. "Beta" or "1.2 beta" or "[1.2 beta]", whatever works for you.
+
+If you want to be thorough, please also search the support channel to see if anyone else has already seen your issue. Keep an eye as well on the Known issues section of this page. Anna will keep that list up to date for any issues that come to her directly.
+
+You may ask Anna to doublecheck any issue you come across if you wish.
+
 ## Changes in profiles in MO2
 
 All BFCO profiles now replaced by MCO equivalents, so all animations related to BFCO should now have MCO equivalents.

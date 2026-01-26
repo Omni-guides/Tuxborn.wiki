@@ -32,13 +32,7 @@ TSP has been testing on PC, but additional PC testers certainly wouldn't hurt.
 
 And any players testing on non-Deck handhelds (ROG Ally, Legion Go, etc.) would be definitely welcome.
 
-Additional areas that would be good to test for all testers to pay attention to:
-
-1. Any of the new quest mods and dungeon packs
-2. Verifying NPC appearances, since we are doing a lot of NPC appearance overhaul
-3. Doublechecking the new quest mods and dungeon packs
-4. Doublechecking that NFF and Wintersun are both behaving, since we're bringing them back
-5. Any graphical issues that result from upgrading Community Shaders, and also bringing back Obsidian
+Read down the rest of this page for specifics on various areas where testing would be good.
 
 ## Changes in profiles in MO2
 

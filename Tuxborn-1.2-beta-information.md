@@ -22,6 +22,10 @@ If you want to be thorough, please also search the support channel to see if any
 
 You may ask Anna to doublecheck any issue you come across if you wish.
 
+Please include any crash logs relevant to your bug. You can find locations of crash logs on your platform on the pinned "Important Information and FAQs" post in the support channel.
+
+Also include any relevant screenshots and/or video. If you need any help on how to take screenshots in Tuxborn, have a look at [[https://github.com/Omni-guides/Tuxborn/wiki/Frequently-Asked-Questions%3A-Taking-screenshots-and-Photo-Mode]]. The parts of that page about Photo Mode are NOT relevant to the beta, but everything else on that page is.
+
 ## Areas that need extra eyes for testing
 
 Anna plays on Steam Deck so has that aspect covered, at least for non-MCO profiles.

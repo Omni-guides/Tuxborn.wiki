@@ -20,11 +20,13 @@ You can use the #txbn-support channel for this. Putting something in the subject
 
 If you want to be thorough, please also search the support channel to see if anyone else has already seen your issue. Keep an eye as well on the Known issues section of this page. Anna will keep that list up to date for any issues that come to her directly.
 
-You may ask Anna to doublecheck any issue you come across if you wish.
+Things to include in a bug:
 
-Please include any crash logs relevant to your bug. You can find locations of crash logs on your platform on the pinned "Important Information and FAQs" post in the support channel.
+1. Any crash logs. You can find locations of crash logs on your platform on the pinned "Important Information and FAQs" post in the support channel.
+2. Any relevant screenshots and/or video. If you need any help on how to take screenshots in Tuxborn, have a look at [[Frequently Asked Questions: Taking screenshots and Photo Mode]]. The parts of that page about Photo Mode are NOT relevant to the beta, but everything else on that page is.
+3. Your platform and profile.
 
-Also include any relevant screenshots and/or video. If you need any help on how to take screenshots in Tuxborn, have a look at [[Frequently Asked Questions: Taking screenshots and Photo Mode]]. The parts of that page about Photo Mode are NOT relevant to the beta, but everything else on that page is.
+You may ask Anna to doublecheck any issue you come across if you wish, to see if she can reproduce the problem.
 
 ## Areas that need extra eyes for testing
 

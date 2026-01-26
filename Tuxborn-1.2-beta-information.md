@@ -75,6 +75,10 @@ Two important notes for Shades in the 1.2 beta, though:
 1. The Death's Grip nerf is currently deactivated for all character types. Ouroboros is experimenting with settings and may be refining them further in the next beta update. All players on the current beta build, you'll still see the ghost effect kick in if you take a killing blow, but you won't see the Death's Grip nerf activate. Expect further information on this when we do a new build.
 2. Bringing Wintersun back in means that it is now once more possible to cure diseases by praying at altars and shrines. This has, however, caused an issue with Shades. Styxx, author of the mod, says that the intent is that praying at altars or shrines _should_ cure the Death's Grip nerf. It currently does _not_. We're investigating this and it may be fixed in a later Tuxborn release. For now, please assume that while praying at altars and shrines will cure diseases again, it will _not_ cure Death's Grip.
 
+## Subclasses of Skyrim 2
+
+We're adding a mod called [Subclasses of Skyrim 2](https://www.nexusmods.com/skyrimspecialedition/mods/98784), which allows further refinement of your character and their skills. This adds a new "Destiny" custom skills menu, for which you'll periodically get perks through the normal course of your play, for a total of 7 perks and 35 possible paths. See the mod link for additional details.
+
 ## Wintersun
 
 We're bringing Wintersun back! This was made possible by TSP identifying a fix for an issue with Wintersun that could KILL YOU in previous Tuxborn builds. So now we get to have Wintersun back. All hail TSP for making this possible. ❤️
@@ -99,6 +103,12 @@ Other changes to Apocalypse spells may now also be in play, so if you see an Apo
 ## Now using full version of JaySerpa's Destroy the Dark Brotherhood mod
 
 We are removing Unfaltered Virtue, the mod we were previously using to overhaul the plotline destroying the Dark Brotherhood. We'll be swapping that out in favor of the full version of JaySerpa's Destroy the Dark Brotherhood - Quest Expansion mod. Previously, we'd just been using the version of JaySerpa's mod that impacted your being kidnapped by Astrid.
+
+## New spell packs
+
+We have some more new spells available!
+
+* [Immersive Illusion Spells](https://www.nexusmods.com/skyrimspecialedition/mods/142357): What it says on the tin. 15 additional spells for the Illusion school of magic
 
 ## New monsters
 
@@ -143,6 +153,9 @@ Some other known quest and dungeon mods we're adding include:
 * [Elden Root - A Tale of Valenwood](https://www.nexusmods.com/skyrimspecialedition/mods/76341)
 * [Hammet's Dungeon Pack 1](https://www.nexusmods.com/skyrimspecialedition/mods/12186)
 * [Hammet Dungeon Pack 2](https://www.nexusmods.com/skyrimspecialedition/mods/95339)
+* [Miasma](https://www.nexusmods.com/skyrimspecialedition/mods/167571)
+* [Once We Were Here](https://www.nexusmods.com/skyrimspecialedition/mods/149820)
+* [Redeeming Fultheim - A Blades Quest Addon](https://www.nexusmods.com/skyrimspecialedition/mods/136788)
 
 Side note about Hammet's Dungeon Pack 1: this mod's description on Nexus says it adds five additional followers to the game. In our load order, we are _not_ including those followers, as we already have a bunch of followers available.
 

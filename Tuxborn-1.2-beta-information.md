@@ -22,6 +22,24 @@ If you want to be thorough, please also search the support channel to see if any
 
 You may ask Anna to doublecheck any issue you come across if you wish.
 
+## Areas that need extra eyes for testing
+
+Anna plays on Steam Deck so has that aspect covered, at least for non-MCO profiles.
+
+Players who've enjoyed the BFCO profiles, additional eyes on the MCO profiles is good for all platforms, including Steam Deck. Make sure the MCO animations aren't doing anything funky.
+
+TSP has been testing on PC, but additional PC testers certainly wouldn't hurt.
+
+And any players testing on non-Deck handhelds (ROG Ally, Legion Go, etc.) would be definitely welcome.
+
+Additional areas that would be good to test for all testers to pay attention to:
+
+1. Any of the new quest mods and dungeon packs
+2. Verifying NPC appearances, since we are doing a lot of NPC appearance overhaul
+3. Doublechecking the new quest mods and dungeon packs
+4. Doublechecking that NFF and Wintersun are both behaving, since we're bringing them back
+5. Any graphical issues that result from upgrading Community Shaders, and also bringing back Obsidian
+
 ## Changes in profiles in MO2
 
 All BFCO profiles now replaced by MCO equivalents, so all animations related to BFCO should now have MCO equivalents.

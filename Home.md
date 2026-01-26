@@ -33,6 +33,7 @@ We occasionally get asked if we take donations. If you'd like to throw a septim 
 
 ## Additional links
 
+* **‼️ [[Tuxborn 1.2 beta information]]: Look here for information on the beta build for Tuxborn 1.2, now in testing ‼️**
 * [Discord](https://discord.gg/xRrHRsb5e9) - Aetherius Modding Discord, look for these channels for Tuxborn-related discussion and support:
     * #txbn-general - General player discussion
     * #txbn-support - Support channel where you can post questions or report issues to the Tuxborn developers

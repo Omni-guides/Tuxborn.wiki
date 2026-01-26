@@ -115,6 +115,10 @@ We are removing Unfaltered Virtue, the mod we were previously using to overhaul 
 We have some more new spells available!
 
 * [Immersive Illusion Spells](https://www.nexusmods.com/skyrimspecialedition/mods/142357): What it says on the tin. 15 additional spells for the Illusion school of magic
+* [Lost Grimoire SSE](https://www.nexusmods.com/skyrimspecialedition/mods/4455): Adds 115 additional spells to our load order, that do a wide variety of things. Notable new spells so far include:
+    - Bound Chest
+    - Bound Pickaxe
+    - Bound Woodcutter's Axe
 
 ## New monsters
 

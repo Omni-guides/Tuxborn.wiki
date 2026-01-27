@@ -215,11 +215,18 @@ Side note about Hammet's Dungeon Pack 1: this mod's description on Nexus says it
 
 ### Handheld Lanterns
 
+<details>
+<summary><i>New lantern type! Highly recommended for those who find Tuxborn's light levels a problem in the early game...</i></summary>
+<br>
+
 We still have the previous craftable lanterns we were using, but now we also have versions of them that you can hold like a torch. They also have physics enabled! Check 'em out at [Handheld Lanterns](https://www.nexusmods.com/skyrimspecialedition/mods/135973).
 
 A notable thing about these new lanterns is, they're easier to make than the other ones, all you need is any junk lantern you might happen to find in dungeons or ruins. You will be able to make any of the handheld lantern types at a forge with any junk lantern. They will basically look a lot like the wearable lanterns and will cast the same kind of light, but they'll be handheld rather than wearable. So you may be able to make these faster than the wearable types, to get a confirmed useful light source.
 
 Also, pro tip: a junk lantern is one of the things that can possibly spawn in the Museum Spoils chest in the Hall of Heroes office in LOTD's museum. So if you take the Relic Hunter start, or otherwise get started early on LOTD, be sure and check there to see if a lantern is in the spawned loot. If one is, you can have a guaranteed handheld lantern as soon as you take that to a forge.
+
+See below in the Known issues section for an issue Anna reported with these lanterns.
+</details>
 
 ### Main Menu Video
 

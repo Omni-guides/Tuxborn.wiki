@@ -100,17 +100,40 @@ Other changes to Apocalypse spells may now also be in play, so if you see an Apo
 
 We are removing Unfaltered Virtue, the mod we were previously using to overhaul the plotline destroying the Dark Brotherhood. We'll be swapping that out in favor of the full version of JaySerpa's Destroy the Dark Brotherhood - Quest Expansion mod. Previously, we'd just been using the version of JaySerpa's mod that impacted your being kidnapped by Astrid.
 
-## Subclasses of Skyrim 2
+## Fix for guard armors not being displayable in Legacy of the Dragonborn's museum
+
+Tuxborn has been using Sons of Skyrim, a mod that overhauls the appearances of the armor worn by the guards in every Skyrim hold. Up to build 1.1.3, we had an issue with the guard armors for Solitude and Whiterun being the only ones known to be displayable in the Dragonborn Gallery.
+
+As of the beta, we've fixed this by adding a patch to make all guard armors from Sons of Skyrim displayable. This impacts helmets, shields, and the armor piece. Boots and gloves are _not_ displayable. LOTD's guard armor displays don't expect the boots and gloves, so the patch is behaving in accordance with that.
+
+Some of the holds have variants of armor that will not be displayable, such as the Markarth Light Guard armor. But in each hold, you should find at least one example of a displayable helmet, armor, and shield.
+
+Expected behavior with this patch is that you should in theory be able to buy guard pieces from blacksmiths in the various holds. Failing that, especially in the smaller holds, guards are frequently casualties of dragon attacks. So you might want to scan the immediate area after killing any dragons, just to see if there are any dead guards whose gear you need to appropriate. Some holds have guards stationed outside their capital cities (Solitude, Whiterun, the Rift), but this is not universal. See the table under the prompt below for more details.
+
+<details>
+<summary><i>Some suggestions on where to look for armor as follows...</i></summary>
+<br>
+
+| Hold | Blacksmiths | Notes
+| --- | --- | --- |
+| Eastmarch | Oengul | No Eastmarch guards are known to patrol anywhere outside of Windhelm, so Windhelm's blacksmith is likely to be your best bet here unless you manage to trigger a dragon attack in Windhelm. |
+| Falkreath | Lod | | 
+| Haafingar | Beirand | Haafingar guards are known to patrol around Dragon Bridge, in addition to the guards on duty in Solitude. |
+| Hjaalmarch | Al'Hassan | Al'Hassan is a Redguard merchant added in Morthal by Interesting NPCs. He runs a forge, so he _might_ have the Morthal guard armor for sale. |
+| The Pale | Rustleif, Seren | One Pale guard is also known to patrol that road that leads past Loreius Farm, if you're heading along that road from Whiterun. |
+| The Reach | Ghorza, Moth | Running the Forsworn Conspiracy and letting the Forsworn rampage their way out of the city is a guaranteed way to kill a whole bunch of Markarth guards at once. So if you haven't already bought the pieces off any relevant Markarth merchant, you can always try that. |
+| The Rift | Balimund | Riften gets frequent dragon attacks, which can kill the guards at the gate _or_ any of the guards at nearby farms. Failing that, there are known Rift guards in Ivarstead and at Sarethi Farm, and there are also always dead ones at Shor's Watchtower. |
+| Whiterun | Warmaiden's, Eorlund Gray-Mane | Depending on how badly your battle with Mirmulnir at the watchtower goes, you may have one or more Whiterun guard casualties there. The dragon is also known to drop vanilla-style Whiterun guard armor as loot, which also is still displayble. But if you want Sons of Skyrim style pieces, check the dead guards during that battle. If you get through the battle without any guard casualties, check the vendors in Whiterun to see who's selling the pieces. Couple other places where Whiterun guards may be found on duty: Riverwood (after the part of the main quest where Balgruuf orders a detachment sent there), and Whitewatch Tower. |
+| Winterhold | N/A | Since Winterhold doesn't have its own blacksmith, Winterhold guards will be your best bet for this. Failing that, be on the lookout for any guards that might die during the part of the College plotline where you have to kill the magic anomalies in the town. Or, look for the one Winterhold guard that patrols near Whistling Mine. |
+</details>
+
+## Brand new mods added
+
+### Subclasses of Skyrim 2
 
 We're adding a mod called [Subclasses of Skyrim 2](https://www.nexusmods.com/skyrimspecialedition/mods/98784), which allows further refinement of your character and their skills. This adds a new "Destiny" custom skills menu, for which you'll periodically get perks through the normal course of your play, for a total of 7 perks and 35 possible paths. See the mod link for additional details.
 
-## Wintersun
-
-We're bringing Wintersun back! This was made possible by TSP identifying a fix for an issue with Wintersun that could KILL YOU in previous Tuxborn builds. So now we get to have Wintersun back. All hail TSP for making this possible. ❤️
-
-This now means that your choice of deity _will_ be relevant to your character build again. Choose wisely!
-
-## New spell packs
+### New spell packs
 
 We have some more new spells available!
 
@@ -120,7 +143,7 @@ We have some more new spells available!
     - Bound Pickaxe
     - Bound Woodcutter's Axe
 
-## New monsters
+### New monsters
 
 We're expanding the set of creature mods from modder Mihail, so be on the lookout for new monsters to fight in the wild.
 
@@ -128,7 +151,7 @@ In particular, be on the lookout for [Elemental Golems](https://www.nexusmods.co
 
 Also, we have [female giants](https://www.nexusmods.com/skyrimspecialedition/mods/44490) now!
 
-## New followers
+### New followers
 
 Here are the two new followers officially added to the beta:
 
@@ -137,13 +160,13 @@ Here are the two new followers officially added to the beta:
 
 There is a third follower who's a surprise mystery follower, who we will _not_ be discussing on this page, because we want it to be a surprise. ;)
 
-## New craftable armor and outfits
+### New craftable armor and outfits
 
 We are adding a _lot_ of new craftable armor and clothing items to the list, too many to list here, so we will not for the sake of brevity. Suffice to say you have a bunch more craftable armor options now.
 
 And craftable clothing items as well, if you want to play a mage build! There are even now outfit options for alchemists and bards. These will be a way to use all those linen wraps you can find in draugr tombs, if you're so inclined.
 
-## Overhauled NPC appearances
+### Overhauled NPC appearances
 
 A lot of the NPCs will look different now, as we're using a collection of NPC overhauls by the modder SassiestAssassin, the same creator responsible for the wonderful Project ja-Kha'jay, also in our load order!
 
@@ -151,7 +174,13 @@ Look for [Children of the Hist](https://www.nexusmods.com/skyrimspecialedition/m
 
 Note also that the replacer we're using for Lydia has also updated, so she'll look different than she did in the 1.1.3 build. More info on this at [Lydia of Whiterun - SerketHetyt's Housecarls](https://www.nexusmods.com/skyrimspecialedition/mods/127167).
 
-## New quest and dungeon mods
+### Fix for Steam Deck console and RaceMenu issues
+
+This is a big important thing in the beta for all Steam Deck players! [We're trying out RaceMenu OverlayFix and Various Mod Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/138586), which has shown in preliminary testing to be a very promising fix for prior issues with the console crashing on Steam Deck. We think it may also fix issues in RaceMenu as well.
+
+So Steam Deck players, do please test this and let us know your results! If you run into issues, please report them to #txbn-support.
+
+### New quest and dungeon mods
 
 We are adding some new quest and dungeon mods!
 
@@ -169,7 +198,39 @@ Some other known quest and dungeon mods we're adding include:
 
 Side note about Hammet's Dungeon Pack 1: this mod's description on Nexus says it adds five additional followers to the game. In our load order, we are _not_ including those followers, as we already have a bunch of followers available.
 
-## Photo Mode
+## Mods returning from previous builds
+
+### Wintersun
+
+We're bringing Wintersun back! This was made possible by TSP identifying a fix for an issue with Wintersun that could KILL YOU in previous Tuxborn builds. So now we get to have Wintersun back. All hail TSP for making this possible. ❤️
+
+This now means that your choice of deity _will_ be relevant to your character build again. Choose wisely!
+
+### Nether's Follower Framework
+
+The return of NFF re-opens the possibility of using it to allow a subset of available followers to live with you at the Safehouse! This will apply only to followers you can control with NFF, but that's a fairly large set of followers, as follows:
+
+* All base game followers, including Rulnik Wind-Strider, added by the AE quest A Dying Wish
+* Lydia, who even though she's modded is still running vanilla-compatible code
+* All followers from Interesting NPCs
+* Ralya and Runs-With-Sticks from our mod that expands Cidhna Mine
+* Any Warden of the Coast followers that survive the plot, once you finish that mod; Warden followers revert to running vanilla code when the questline is complete
+
+For standalone custom followers: unless their pages on Nexus explicitly say that it's safe for you to do so, don't try to add them to NFF, you will likely break them. So whether or not you can have any given custom follower live with you at the Safehouse is still going to depend upon what options that follower has available in their code. Several of our custom followers do have options to let you pick a home for them, but not all of them.
+
+Known custom followers who can be invited to live at the Safehouse or any other player home: Katana, Megara, Shale, Xelzaz, Remiel.
+
+Unknown yet whether the two new followers we're bringing in (Varinia and Sa'chil) have "live at this specific house" options, everybody be on the lookout for those.
+
+Lucien can't be invited to live at a specific player home, but he will sandbox indefinitely in any place you tell him to wait, so this is almost as good. Jesper, who is known to be running the same core code Lucien is, will also likely have this behavior if you choose to run him.
+
+### Obsidian Weathers and Seasons
+
+We're returning to using Obsidian Weathers and Seasons in the beta, which is why the overall look and feel of light and color is going to be different from 1.1.3. Please note a known issue pertaining to this, down in the Known issues section.
+
+## Mods removed for the beta
+
+### Photo Mode
 
 Photo Mode has been removed from Tuxborn in the beta. The reason for this is, for many builds now, Photo Mode has had a known issue with breaking your ability to move around if you try to use it in a BFCO profile.
 
@@ -183,12 +244,6 @@ The main things this will cost us are:
 If you want to put Photo Mode back, or if you want something else that will let you turn off the UI for screenshots without having to resort to the console, you'll need to Rule 11.
 
 If you don't want to Rule 11, for now you will need to activate the console and use the `tm` command to turn off the UI before you take a screenshot. Use the same command to turn it back on again.
-
-## Potential fix for Steam Deck console and RaceMenu issues
-
-This is a big important thing in the beta for all Steam Deck players! [We're trying out RaceMenu OverlayFix and Various Mod Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/138586), which has shown in preliminary testing to be a very promising fix for prior issues with the console crashing on Steam Deck. We think it may also fix issues in RaceMenu as well.
-
-So Steam Deck players, do please test this and let us know your results! If you run into issues, please report them to #txbn-support.
 
 ## Other removed mods
 
@@ -219,55 +274,6 @@ Quest Journal Overhaul was removed due to it having some recurring ongoing issue
 QuickLoot was removed due to bugginess in certain mod areas (such as Carved Brink) that caused crashes if you tried to unlock and open certain chests. It also had issues with interfering with base game functionality, such as feeding on sleeping NPCs as a vampire, gathering blood samples for Septimus, or harvesting a briar heart for Neloth during Tel Mithryn side quests.
 
 Knight of the North was removed because it was basically overhauling the quest for acquiring the items in the Divine Crusader Creation in the AE. But the problem with this was that LOTD was _also_ overhauling that quest, and the two versions of the quest were not playing nicely with one another. So KotN has been removed to resolve this conflict.
-
-## Mods reinstated from previous builds
-
-* Nether's Follower Framework
-* Obsidian Weathers and Seasons
-* Wintersun (as described above)
-
-The return of NFF re-opens the possibility of using it to allow a subset of available followers to live with you at the Safehouse! This will apply only to followers you can control with NFF, but that's a fairly large set of followers, as follows:
-
-* All base game followers, including Rulnik Wind-Strider, added by the AE quest A Dying Wish
-* Lydia, who even though she's modded is still running vanilla-compatible code
-* All followers from Interesting NPCs
-* Ralya and Runs-With-Sticks from our mod that expands Cidhna Mine
-* Any Warden of the Coast followers that survive the plot, once you finish that mod; Warden followers revert to running vanilla code when the questline is complete
-
-For standalone custom followers: unless their pages on Nexus explicitly say that it's safe for you to do so, don't try to add them to NFF, you will likely break them. So whether or not you can have any given custom follower live with you at the Safehouse is still going to depend upon what options that follower has available in their code. Several of our custom followers do have options to let you pick a home for them, but not all of them.
-
-Known custom followers who can be invited to live at the Safehouse or any other player home: Katana, Megara, Shale, Xelzaz, Remiel.
-
-Unknown yet whether the two new followers we're bringing in (Varinia and Sa'chil) have "live at this specific house" options, everybody be on the lookout for those.
-
-Lucien can't be invited to live at a specific player home, but he will sandbox indefinitely in any place you tell him to wait, so this is almost as good. Jesper, who is known to be running the same core code Lucien is, will also likely have this behavior if you choose to run him.
-
-## Fix for guard armors not being displayable in Legacy of the Dragonborn's museum
-
-Tuxborn has been using Sons of Skyrim, a mod that overhauls the appearances of the armor worn by the guards in every Skyrim hold. Up to build 1.1.3, we had an issue with the guard armors for Solitude and Whiterun being the only ones known to be displayable in the Dragonborn Gallery.
-
-As of the beta, we've fixed this by adding a patch to make all guard armors from Sons of Skyrim displayable. This impacts helmets, shields, and the armor piece. Boots and gloves are _not_ displayable. LOTD's guard armor displays don't expect the boots and gloves, so the patch is behaving in accordance with that.
-
-Some of the holds have variants of armor that will not be displayable, such as the Markarth Light Guard armor. But in each hold, you should find at least one example of a displayable helmet, armor, and shield.
-
-Expected behavior with this patch is that you should in theory be able to buy guard pieces from blacksmiths in the various holds. Failing that, especially in the smaller holds, guards are frequently casualties of dragon attacks. So you might want to scan the immediate area after killing any dragons, just to see if there are any dead guards whose gear you need to appropriate. Some holds have guards stationed outside their capital cities (Solitude, Whiterun, the Rift), but this is not universal. See the table under the prompt below for more details.
-
-<details>
-<summary><i>Some suggestions on where to look for armor as follows...</i></summary>
-<br>
-
-| Hold | Blacksmiths | Notes
-| --- | --- | --- |
-| Eastmarch | Oengul | No Eastmarch guards are known to patrol anywhere outside of Windhelm, so Windhelm's blacksmith is likely to be your best bet here unless you manage to trigger a dragon attack in Windhelm. |
-| Falkreath | Lod | | 
-| Haafingar | Beirand | Haafingar guards are known to patrol around Dragon Bridge, in addition to the guards on duty in Solitude. |
-| Hjaalmarch | Al'Hassan | Al'Hassan is a Redguard merchant added in Morthal by Interesting NPCs. He runs a forge, so he _might_ have the Morthal guard armor for sale. |
-| The Pale | Rustleif, Seren | One Pale guard is also known to patrol that road that leads past Loreius Farm, if you're heading along that road from Whiterun. |
-| The Reach | Ghorza, Moth | Running the Forsworn Conspiracy and letting the Forsworn rampage their way out of the city is a guaranteed way to kill a whole bunch of Markarth guards at once. So if you haven't already bought the pieces off any relevant Markarth merchant, you can always try that. |
-| The Rift | Balimund | Riften gets frequent dragon attacks, which can kill the guards at the gate _or_ any of the guards at nearby farms. Failing that, there are known Rift guards in Ivarstead and at Sarethi Farm, and there are also always dead ones at Shor's Watchtower. |
-| Whiterun | Warmaiden's, Eorlund Gray-Mane | Depending on how badly your battle with Mirmulnir at the watchtower goes, you may have one or more Whiterun guard casualties there. The dragon is also known to drop vanilla-style Whiterun guard armor as loot, which also is still displayble. But if you want Sons of Skyrim style pieces, check the dead guards during that battle. If you get through the battle without any guard casualties, check the vendors in Whiterun to see who's selling the pieces. Couple other places where Whiterun guards may be found on duty: Riverwood (after the part of the main quest where Balgruuf orders a detachment sent there), and Whitewatch Tower. |
-| Winterhold | N/A | Since Winterhold doesn't have its own blacksmith, Winterhold guards will be your best bet for this. Failing that, be on the lookout for any guards that might die during the part of the College plotline where you have to kill the magic anomalies in the town. Or, look for the one Winterhold guard that patrols near Whistling Mine. |
-</details>
 
 ## Miscellaneous other changes
 

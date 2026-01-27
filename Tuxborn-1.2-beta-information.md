@@ -116,7 +116,7 @@ Expected behavior with this patch is that you should in theory be able to buy gu
 
 | Hold | Blacksmiths | Notes
 | --- | --- | --- |
-| Eastmarch | Oengul | No Eastmarch guards are known to patrol anywhere outside of Windhelm, so Windhelm's blacksmith is likely to be your best bet here unless you manage to trigger a dragon attack in Windhelm. |
+| Eastmarch | Oengul | No Eastmarch guards are known to patrol anywhere outside of Windhelm, so Windhelm's blacksmith is likely to be your best bet here unless you manage to trigger a dragon attack in Windhelm. (TBD: whether you can get this armor off of any dead Stormcloaks.) |
 | Falkreath | Lod | | 
 | Haafingar | Beirand | Haafingar guards are known to patrol around Dragon Bridge, in addition to the guards on duty in Solitude. |
 | Hjaalmarch | Al'Hassan | Al'Hassan is a Redguard merchant added in Morthal by Interesting NPCs. He runs a forge, so he _might_ have the Morthal guard armor for sale. |

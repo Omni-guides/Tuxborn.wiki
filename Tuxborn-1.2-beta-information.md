@@ -62,6 +62,10 @@ If you choose to deactivate it, this will count as a Rule 11 moving forward. Pre
 
 ### Shades of Mortality
 
+<details>
+<summary><i>Full info on changes with Shades of Mortality...</i></summary>
+<br>
+
 Shades of Mortality is also no longer in Optionals, and configuration file has changed from an INI to a TOML file.
 
 The TOML file will contain the same various options previously contained in the INI file, and you can still change it to customize whatever aspects of Shades may not appeal to you. You will just need to look in a different file to do so. The path to the new file is:
@@ -80,10 +84,11 @@ Two important notes for Shades in the 1.2 beta, though:
 
 1. The Death's Grip nerf is currently deactivated for all character types. Ouroboros is experimenting with settings and may be refining them further in the next beta update. All players on the current beta build, you'll still see the ghost effect kick in if you take a killing blow, but you won't see the Death's Grip nerf activate. Expect further information on this when we do a new build.
 2. Bringing Wintersun back in means that it is now once more possible to cure diseases by praying at altars and shrines. This has, however, caused an issue with Shades. Styxx, author of the mod, says that the intent is that praying at altars or shrines _should_ cure the Death's Grip nerf. It currently does _not_. We're investigating this and it may be fixed in a later Tuxborn release. For now, please assume that while praying at altars and shrines will cure diseases again, it will _not_ cure Death's Grip.
+</details>
 
 ### Apocalypse
 
-We've updated Apocalypse to the latest version available, and if you're a fan of that particular pack of spells, _especially_ if you're a fan of Ocato's Recital, be advised that Apocalypse has rejiggered that spell, apparently to smooth out its being rather OP.
+We've updated Apocalypse to the latest version available. If you're a fan of that particular pack of spells, _especially_ if you're a fan of Ocato's Recital, be advised that Apocalypse has rejiggered that spell, to smooth out its being rather OP.
 
 Ocato's still exists, but now it only lets you store _one_ spell rather than three, as is the case in 1.1.3. Now, there will be two additional spells that you can use alongside Ocato's as you level Alteration.
 
@@ -210,7 +215,6 @@ Also, pro tip: a junk lantern is one of the things that can possibly spawn in th
 
 [Animations](https://www.nexusmods.com/skyrimspecialedition/mods/160238) on the main menu screen!
 
-
 ## Mods returning from previous builds
 
 ### Wintersun
@@ -220,6 +224,10 @@ We're bringing Wintersun back! This was made possible by TSP identifying a fix f
 This now means that your choice of deity _will_ be relevant to your character build again. Choose wisely!
 
 ### Nether's Follower Framework
+
+<details>
+<summary><i>What to know about the impact of bringing NFF back to Tuxborn...</i></summary>
+<br>
 
 The return of NFF re-opens the possibility of using it to allow a subset of available followers to live with you at the Safehouse! This will apply only to followers you can control with NFF, but that's a fairly large set of followers, as follows:
 
@@ -236,6 +244,7 @@ Known custom followers who can be invited to live at the Safehouse or any other 
 Unknown yet whether the two new followers we're bringing in (Varinia and Sa'chil) have "live at this specific house" options, everybody be on the lookout for those.
 
 Lucien can't be invited to live at a specific player home, but he will sandbox indefinitely in any place you tell him to wait, so this is almost as good. Jesper, who is known to be running the same core code Lucien is, will also likely have this behavior if you choose to run him.
+</details>
 
 ### Obsidian Weathers and Seasons
 
@@ -294,6 +303,10 @@ We have removed the ability to smelt down junk items at a smelter. The reason fo
 
 ## Known issues
 
+<details>
+<summary><i>Running list of Known Issues, as observed by or reported to Anna...</i></summary>
+<br>
+
 1. Obsidian’s power for configuring color profiles has been removed, it was causing issues with Community Shaders, with everything rendering black if you chose the “Bleak” profile while outside. We are already seeing reports that Obsidian may be causing additional issues. So all players testing the beta, please keep a sharp eye on the overall color levels for your install, and see if anything looks like a texture hasn't been properly loaded.
 2. In prior playtesting, Anna saw some issues with invisible opponents while playing Carved Brink. This, too, is a possible issue with that mod not playing nicely with Community Shaders.
 3. Under certain conditions, you may see prominent flickering if you're standing near a fire in an otherwise dark room, such as the common room at the Bannered Mare. This is a Community Shaders thing as well, and not a thing Ouro can actually fix at this time.
@@ -304,3 +317,4 @@ We have removed the ability to smelt down junk items at a smelter. The reason fo
 8. You may see the AE quest A Dying Wish launch for no apparent reason, even if you haven't done the preliminary things necessary to launch it (read the relevant note in Dead Man's Drink, and visited Roadside Ruins). We are not currently aware of the root cause of this, and we're investigating.
 9. There is a major clipping issue going on with the heavy Imperial Armor cuirass, originally reported by samman1v and reproduced by Anna, where a female character's bosom will clip right through that cuirass. And unlike when a female character isn't wearing any clothes, said bosom won't be covered by underwear, either. This has been confirmed so far to reproduce on Legate Rikke as well as the player, if you happen to be wearing this cuirass!
 10. If you play in first person and you're using one of the new handheld lanterns, the positioning on the lantern seems to have issues. You may see the lantern swing completely out of your view, although it _will_ continue to work. Anna has reported this and it is under investigation. This appears to only impact first person; third person shows the lantern hanging in your hand as expected.
+</details>

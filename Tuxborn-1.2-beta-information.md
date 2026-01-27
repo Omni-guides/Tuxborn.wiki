@@ -88,6 +88,10 @@ Two important notes for Shades in the 1.2 beta, though:
 
 ### Apocalypse
 
+<details>
+<summary><i>Apocalypse has been updated, and fans of Ocato's Recital should take note...</i></summary>
+<br>
+
 We've updated Apocalypse to the latest version available. If you're a fan of that particular pack of spells, _especially_ if you're a fan of Ocato's Recital, be advised that Apocalypse has rejiggered that spell, to smooth out its being rather OP.
 
 Ocato's still exists, but now it only lets you store _one_ spell rather than three, as is the case in 1.1.3. Now, there will be two additional spells that you can use alongside Ocato's as you level Alteration.
@@ -100,6 +104,7 @@ The new spells are:
 So these changes are critical to know if you've been relying on Ocato's for your build. _Especially_ if you're specializing in magic.
 
 Other changes to Apocalypse spells may now also be in play, so if you see an Apocalypse spell behaving differently than what you're used to, the update to the mod will probably be why.
+</details>
 
 ### Now using full version of JaySerpa's Destroy the Dark Brotherhood mod
 

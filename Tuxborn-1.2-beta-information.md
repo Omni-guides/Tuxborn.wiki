@@ -100,7 +100,7 @@ Other changes to Apocalypse spells may now also be in play, so if you see an Apo
 
 We are removing Unfaltered Virtue, the mod we were previously using to overhaul the plotline destroying the Dark Brotherhood. We'll be swapping that out in favor of the full version of JaySerpa's Destroy the Dark Brotherhood - Quest Expansion mod. Previously, we'd just been using the version of JaySerpa's mod that impacted your being kidnapped by Astrid.
 
-## Fix for guard armors not being displayable in Legacy of the Dragonborn's museum
+### Fix for guard armors not being displayable in Legacy of the Dragonborn's museum
 
 Tuxborn has been using Sons of Skyrim, a mod that overhauls the appearances of the armor worn by the guards in every Skyrim hold. Up to build 1.1.3, we had an issue with the guard armors for Solitude and Whiterun being the only ones known to be displayable in the Dragonborn Gallery.
 

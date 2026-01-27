@@ -112,6 +112,10 @@ We are removing Unfaltered Virtue, the mod we were previously using to overhaul 
 
 ### Fix for guard armors not being displayable in Legacy of the Dragonborn's museum
 
+<details>
+<summary><i>Can you finally display all the guard armors in the LOTD museum now? Yes! Yes you can!</i></summary>
+<br>
+
 Tuxborn has been using Sons of Skyrim, a mod that overhauls the appearances of the armor worn by the guards in every Skyrim hold. Up to build 1.1.3, we had an issue with the guard armors for Solitude and Whiterun being the only ones known to be displayable in the Dragonborn Gallery.
 
 As of the beta, we've fixed this by adding a patch to make all guard armors from Sons of Skyrim displayable. This impacts helmets, shields, and the armor piece. Boots and gloves are _not_ displayable. LOTD's guard armor displays don't expect the boots and gloves, so the patch is behaving in accordance with that.
@@ -135,6 +139,7 @@ Expected behavior with this patch is that you should in theory be able to buy gu
 | The Rift | Balimund | Riften gets frequent dragon attacks, which can kill the guards at the gate _or_ any of the guards at nearby farms. Failing that, there are known Rift guards in Ivarstead and at Sarethi Farm, and there are also always dead ones at Shor's Watchtower. |
 | Whiterun | Warmaiden's, Eorlund Gray-Mane | Depending on how badly your battle with Mirmulnir at the watchtower goes, you may have one or more Whiterun guard casualties there. The dragon is also known to drop vanilla-style Whiterun guard armor as loot, which also is still displayble. But if you want Sons of Skyrim style pieces, check the dead guards during that battle. If you get through the battle without any guard casualties, check the vendors in Whiterun to see who's selling the pieces. A few other places where Whiterun guards may be found on duty: Riverwood (after the part of the main quest where Balgruuf orders a detachment sent there), Whitewatch Tower, and the road that runs right by Honningbrew Meadery, which is good for at least two or three guards. |
 | Winterhold | N/A | Since Winterhold doesn't have its own blacksmith, Winterhold guards will be your best bet for this. Failing that, be on the lookout for any guards that might die during the part of the College plotline where you have to kill the magic anomalies in the town. Or, look for the one Winterhold guard that patrols near Whistling Mine. |
+</details>
 </details>
 
 ## Brand new mods added

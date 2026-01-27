@@ -252,7 +252,9 @@ Some of the holds have variants of armor that will not be displayable, such as t
 
 Expected behavior with this patch is that you should in theory be able to buy guard pieces from blacksmiths in the various holds. Failing that, especially in the smaller holds, guards are frequently casualties of dragon attacks. So you might want to scan the immediate area after killing any dragons, just to see if there are any guards whose gear you need to appropriate. Some holds have guards 
 
-Some suggestions on where to look for armor as follows:
+<details>
+<summary><i>Some suggestions on where to look for armor as follows...</i></summary>
+<br>
 
 | Hold | Blacksmiths | Notes
 | --- | --- | --- |
@@ -265,6 +267,7 @@ Some suggestions on where to look for armor as follows:
 | The Rift | Balimund | Riften gets frequent dragon attacks, which can kill the guards at the gate _or_ any of the guards at nearby farms. Failing that, there are known Rift guards in Ivarstead and at Sarethi Farm, and there are also always dead ones at Shor's Watchtower. |
 | Whiterun | Warmaiden's, Eorlund Gray-Mane | Depending on how badly your battle with Mirmulnir at the watchtower goes, you may have one or more Whiterun guard casualties there. The dragon is also known to drop vanilla-style Whiterun guard armor as loot, which also is still displayble. But if you want Sons of Skyrim style pieces, check the dead guards during that battle. If you get through the battle without any guard casualties, check the vendors in Whiterun to see who's selling the pieces. Couple other places where Whiterun guards may be found on duty: Riverwood (after the part of the main quest where Balgruuf orders a detachment sent there), and Whitewatch Tower. |
 | Winterhold | N/A | Since Winterhold doesn't have its own blacksmith, Winterhold guards will be your best bet for this. Failing that, be on the lookout for any guards that might die during the part of the College plotline where you have to kill the magic anomalies in the town. Or, look for the one Winterhold guard that patrols near Whistling Mine. |
+</details>
 
 ## Miscellaneous other changes
 

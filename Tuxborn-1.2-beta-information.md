@@ -245,7 +245,7 @@ If you want to put Photo Mode back, or if you want something else that will let 
 
 If you don't want to Rule 11, for now you will need to activate the console and use the `tm` command to turn off the UI before you take a screenshot. Use the same command to turn it back on again.
 
-## Other removed mods
+### Other removed mods
 
 The following mods are known to have been removed in the beta:
 

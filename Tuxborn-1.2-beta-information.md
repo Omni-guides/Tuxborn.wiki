@@ -50,17 +50,17 @@ The controls configuration used in the BFCO profiles should still be the same th
 
 See [[Anniversary Edition content in Tuxborn 1.2 beta]] for an overview of changes made to Anniversary Edition content.
 
-## Updates in versions for existing mods from previous builds
+## Updates for existing mods from previous builds
 
 Where relevant, everything we’ve kept should be updated to latest versions (and yes this includes Community Shaders, we should now be running a current version of that).
 
-## Static Skill Leveling
+### Static Skill Leveling
 
 Static Skill Leveling is no longer in Optionals, as Ouroboros considers it a core part of his vision for the list. 
 
 If you choose to deactivate it, this will count as a Rule 11 moving forward. Previous advice re: not deactivating it on a save in progress still applies. If you turn it off, you _must_ start a new save.
 
-## Shades of Mortality
+### Shades of Mortality
 
 Shades of Mortality is also no longer in Optionals, and configuration file has changed from an INI to a TOML file.
 
@@ -81,17 +81,7 @@ Two important notes for Shades in the 1.2 beta, though:
 1. The Death's Grip nerf is currently deactivated for all character types. Ouroboros is experimenting with settings and may be refining them further in the next beta update. All players on the current beta build, you'll still see the ghost effect kick in if you take a killing blow, but you won't see the Death's Grip nerf activate. Expect further information on this when we do a new build.
 2. Bringing Wintersun back in means that it is now once more possible to cure diseases by praying at altars and shrines. This has, however, caused an issue with Shades. Styxx, author of the mod, says that the intent is that praying at altars or shrines _should_ cure the Death's Grip nerf. It currently does _not_. We're investigating this and it may be fixed in a later Tuxborn release. For now, please assume that while praying at altars and shrines will cure diseases again, it will _not_ cure Death's Grip.
 
-## Subclasses of Skyrim 2
-
-We're adding a mod called [Subclasses of Skyrim 2](https://www.nexusmods.com/skyrimspecialedition/mods/98784), which allows further refinement of your character and their skills. This adds a new "Destiny" custom skills menu, for which you'll periodically get perks through the normal course of your play, for a total of 7 perks and 35 possible paths. See the mod link for additional details.
-
-## Wintersun
-
-We're bringing Wintersun back! This was made possible by TSP identifying a fix for an issue with Wintersun that could KILL YOU in previous Tuxborn builds. So now we get to have Wintersun back. All hail TSP for making this possible. ❤️
-
-This now means that your choice of deity _will_ be relevant to your character build again. Choose wisely!
-
-## Apocalypse
+### Apocalypse
 
 We've updated Apocalypse to the latest version available, and if you're a fan of that particular pack of spells, _especially_ if you're a fan of Ocato's Recital, be advised that Apocalypse has rejiggered that spell, apparently to smooth out its being rather OP.
 
@@ -106,9 +96,19 @@ So these changes are critical to know if you've been relying on Ocato's for your
 
 Other changes to Apocalypse spells may now also be in play, so if you see an Apocalypse spell behaving differently than what you're used to, the update to the mod will probably be why.
 
-## Now using full version of JaySerpa's Destroy the Dark Brotherhood mod
+### Now using full version of JaySerpa's Destroy the Dark Brotherhood mod
 
 We are removing Unfaltered Virtue, the mod we were previously using to overhaul the plotline destroying the Dark Brotherhood. We'll be swapping that out in favor of the full version of JaySerpa's Destroy the Dark Brotherhood - Quest Expansion mod. Previously, we'd just been using the version of JaySerpa's mod that impacted your being kidnapped by Astrid.
+
+## Subclasses of Skyrim 2
+
+We're adding a mod called [Subclasses of Skyrim 2](https://www.nexusmods.com/skyrimspecialedition/mods/98784), which allows further refinement of your character and their skills. This adds a new "Destiny" custom skills menu, for which you'll periodically get perks through the normal course of your play, for a total of 7 perks and 35 possible paths. See the mod link for additional details.
+
+## Wintersun
+
+We're bringing Wintersun back! This was made possible by TSP identifying a fix for an issue with Wintersun that could KILL YOU in previous Tuxborn builds. So now we get to have Wintersun back. All hail TSP for making this possible. ❤️
+
+This now means that your choice of deity _will_ be relevant to your character build again. Choose wisely!
 
 ## New spell packs
 

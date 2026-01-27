@@ -206,6 +206,11 @@ A notable thing about these new lanterns is, they're easier to make than the oth
 
 Also, pro tip: a junk lantern is one of the things that can possibly spawn in the Museum Spoils chest in the Hall of Heroes office in LOTD's museum. So if you take the Relic Hunter start, or otherwise get started early on LOTD, be sure and check there to see if a lantern is in the spawned loot. If one is, you can have a guaranteed handheld lantern as soon as you take that to a forge.
 
+### Main Menu Video
+
+[Animations](https://www.nexusmods.com/skyrimspecialedition/mods/160238) on the main menu screen!
+
+
 ## Mods returning from previous builds
 
 ### Wintersun
@@ -284,8 +289,6 @@ QuickLoot was removed due to bugginess in certain mod areas (such as Carved Brin
 Knight of the North was removed because it was basically overhauling the quest for acquiring the items in the Divine Crusader Creation in the AE. But the problem with this was that LOTD was _also_ overhauling that quest, and the two versions of the quest were not playing nicely with one another. So KotN has been removed to resolve this conflict.
 
 ## Miscellaneous other changes
-
-[Animations](https://www.nexusmods.com/skyrimspecialedition/mods/160238) on the main menu screen!
 
 We have removed the ability to smelt down junk items at a smelter. The reason for this is, adding all those smelting recipes _is_ a performance hit to the game. So in the beta, we recommend you sell junk items to vendors instead and use the gold to buy crafting mats, or other supplies you might need. This _will_ impact your available inventory, of course. So you may need to make more use of the Stash Supplies spell, or any other methods of improving your carry weight as detailed at [[Carry Weight in Tuxborn]].
 

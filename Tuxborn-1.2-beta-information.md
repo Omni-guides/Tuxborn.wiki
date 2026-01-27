@@ -246,25 +246,25 @@ Lucien can't be invited to live at a specific player home, but he will sandbox i
 
 Tuxborn has been using Sons of Skyrim, a mod that overhauls the appearances of the armor worn by the guards in every Skyrim hold. Up to build 1.1.3, we had an issue with the guard armors for Solitude and Whiterun being the only ones known to be displayable in the Dragonborn Gallery.
 
-As of the beta, we've fixed this by adding a patch to make all guard armors from Sons of Skyrim displayable. This impacts helmets, shields, and the armor piece. Boots and gloves are _not_ displayable.
+As of the beta, we've fixed this by adding a patch to make all guard armors from Sons of Skyrim displayable. This impacts helmets, shields, and the armor piece. Boots and gloves are _not_ displayable. LOTD's guard armor displays don't expect the boots and gloves, so the patch is behaving in accordance with that.
 
 Some of the holds have variants of armor that will not be displayable, such as the Markarth Light Guard armor. But in each hold, you should find at least one example of a displayable helmet, armor, and shield.
 
-Expected behavior with this patch is that you should in theory also be able to buy guard pieces from blacksmiths in the various holds.
+Expected behavior with this patch is that you should in theory be able to buy guard pieces from blacksmiths in the various holds. Failing that, especially in the smaller holds, guards are frequently casualties of dragon attacks. So you might want to scan the immediate area after killing any dragons, just to see if there are any guards whose gear you need to appropriate. Some holds have guards 
 
 Some suggestions on where to look for armor as follows:
 
 | Hold | Blacksmiths | Notes
 | --- | --- | --- |
-| Eastmarch | Oengul | Windhelm's blacksmith is probably going to be the best bet for this, unless you spend enough time in Windhelm that you manage to trigger a dragon attack there. |
-| Falkreath | Lod | Falkreath is often attacked by dragons, so it's easy for Falkreath guards to be dragon victims. | 
-| Haafingar | Beirand | Solitude is often also attacked by dragons. Failing that, Beirand does sell the Solitude guard pieces. |
-| Hjaalmarch | Al'Hassan | Al'Hassan is a Redguard merchant added in Morthal by Interesting NPCs. He runs a forge, so he _might_ have the Morthal guard armor for sale. Failing that, as a small hold, Morthal can often get attacked by dragons. |
-| The Pale | Rustleif, Seren | See previous commentary re: small holds and dragon attacks. One Pale guard is also known to patrol that road that leads past Loreius Farm, if you're heading along that road from Whiterun. He may fall to a dragon attack or an attack from other random creatures. |
+| Eastmarch | Oengul | No Eastmarch guards are known to patrol anywhere outside of Windhelm, so Windhelm's blacksmith is likely to be your best bet here unless you manage to trigger a dragon attack in Windhelm. |
+| Falkreath | Lod | | 
+| Haafingar | Beirand | Haafingar guards are known to patrol around Dragon Bridge, in addition to the guards on duty in Solitude. |
+| Hjaalmarch | Al'Hassan | Al'Hassan is a Redguard merchant added in Morthal by Interesting NPCs. He runs a forge, so he _might_ have the Morthal guard armor for sale. |
+| The Pale | Rustleif, Seren | One Pale guard is also known to patrol that road that leads past Loreius Farm, if you're heading along that road from Whiterun. |
 | The Reach | Ghorza, Moth | Running the Forsworn Conspiracy and letting the Forsworn rampage their way out of the city is a guaranteed way to kill a whole bunch of Markarth guards at once. So if you haven't already bought the pieces off any relevant Markarth merchant, you can always try that. |
 | The Rift | Balimund | Riften gets frequent dragon attacks, which can kill the guards at the gate _or_ any of the guards at nearby farms. Failing that, there are known Rift guards in Ivarstead and at Sarethi Farm, and there are also always dead ones at Shor's Watchtower. |
 | Whiterun | Warmaiden's, Eorlund Gray-Mane | Depending on how badly your battle with Mirmulnir at the watchtower goes, you may have one or more Whiterun guard casualties there. The dragon is also known to drop vanilla-style Whiterun guard armor as loot, which also is still displayble. But if you want Sons of Skyrim style pieces, check the dead guards during that battle. If you get through the battle without any guard casualties, check the vendors in Whiterun to see who's selling the pieces. |
-| Winterhold | N/A | Since Winterhold doesn't have its own blacksmith, Winterhold guards will be your best bet for this. Like the other small holds, Winterhold can frequently get attacked by dragons. Failing that, be on the lookout for any guards that might die during the part of the College plotline where you have to kill the magic anomalies in the town. Or, look for the one Winterhold guard that patrols near Whistling Mine. |
+| Winterhold | N/A | Since Winterhold doesn't have its own blacksmith, Winterhold guards will be your best bet for this. Failing that, be on the lookout for any guards that might die during the part of the College plotline where you have to kill the magic anomalies in the town. Or, look for the one Winterhold guard that patrols near Whistling Mine. |
 
 ## Miscellaneous other changes
 

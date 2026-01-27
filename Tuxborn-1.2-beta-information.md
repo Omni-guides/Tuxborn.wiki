@@ -256,7 +256,7 @@ Some suggestions on where to look for armor as follows:
 
 | Hold | Blacksmiths | Notes
 | --- | --- | --- |
-| Eastmarch | Oengul | Windhelm's merchants are probably going to be the best bet for this, unless you spend enough time in Windhelm that you manage to trigger a dragon attack there. |
+| Eastmarch | Oengul | Windhelm's blacksmith is probably going to be the best bet for this, unless you spend enough time in Windhelm that you manage to trigger a dragon attack there. |
 | Falkreath | Lod | Falkreath is often attacked by dragons, so it's easy for Falkreath guards to be dragon victims. | 
 | Haafingar | Beirand | Solitude is often also attacked by dragons. Failing that, Beirand does sell the Solitude guard pieces. |
 | Hjaalmarch | Al'Hassan | Al'Hassan is a Redguard merchant added in Morthal by Interesting NPCs. He runs a forge, so he _might_ have the Morthal guard armor for sale. Failing that, as a small hold, Morthal can often get attacked by dragons. |

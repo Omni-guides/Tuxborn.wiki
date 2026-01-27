@@ -264,6 +264,10 @@ We're returning to using Obsidian Weathers and Seasons in the beta, which is why
 
 ### Photo Mode
 
+<details>
+<summary><i>No more Photo Mode, moving forward...</i></summary>
+<br>
+
 Photo Mode has been removed from Tuxborn in the beta. The reason for this is, for many builds now, Photo Mode has had a known issue with breaking your ability to move around if you try to use it in a BFCO profile.
 
 All other methods of taking screenshots in Tuxborn described in [[Frequently Asked Questions: Taking screenshots and Photo Mode]] still apply.
@@ -276,6 +280,7 @@ The main things this will cost us are:
 If you want to put Photo Mode back, or if you want something else that will let you turn off the UI for screenshots without having to resort to the console, you'll need to Rule 11.
 
 If you don't want to Rule 11, for now you will need to activate the console and use the `tm` command to turn off the UI before you take a screenshot. Use the same command to turn it back on again.
+</details>
 
 ### Other removed mods
 

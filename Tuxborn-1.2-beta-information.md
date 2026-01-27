@@ -250,7 +250,7 @@ As of the beta, we've fixed this by adding a patch to make all guard armors from
 
 Some of the holds have variants of armor that will not be displayable, such as the Markarth Light Guard armor. But in each hold, you should find at least one example of a displayable helmet, armor, and shield.
 
-Expected behavior with this patch is that you should in theory be able to buy guard pieces from blacksmiths in the various holds. Failing that, especially in the smaller holds, guards are frequently casualties of dragon attacks. So you might want to scan the immediate area after killing any dragons, just to see if there are any guards whose gear you need to appropriate. Some holds have guards 
+Expected behavior with this patch is that you should in theory be able to buy guard pieces from blacksmiths in the various holds. Failing that, especially in the smaller holds, guards are frequently casualties of dragon attacks. So you might want to scan the immediate area after killing any dragons, just to see if there are any guards whose gear you need to appropriate. Some holds have guards stationed outside their capital cities (Solitude, Whiterun, the Rift), but this is not universal. See the table under the prompt below for more details.
 
 <details>
 <summary><i>Some suggestions on where to look for armor as follows...</i></summary>

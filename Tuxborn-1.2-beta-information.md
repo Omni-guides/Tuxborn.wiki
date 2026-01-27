@@ -191,7 +191,7 @@ Note also that the replacer we're using for Lydia has also updated, so she'll lo
 
 ### Fix for Steam Deck console and RaceMenu issues
 
-This is a big important thing in the beta for all Steam Deck players! [We're trying out RaceMenu OverlayFix and Various Mod Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/138586), which has shown in preliminary testing to be a very promising fix for prior issues with the console crashing on Steam Deck. We think it may also fix issues in RaceMenu as well.
+This is a big important thing in the beta for all Steam Deck players! We're trying out [RaceMenu OverlayFix and Various Mod Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/138586), which has shown in preliminary testing to be a very promising fix for prior issues with the console crashing on Steam Deck. We think it may also fix issues in RaceMenu as well.
 
 So Steam Deck players, do please test this and let us know your results! If you run into issues, please report them to #txbn-support.
 

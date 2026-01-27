@@ -198,6 +198,14 @@ Some other known quest and dungeon mods we're adding include:
 
 Side note about Hammet's Dungeon Pack 1: this mod's description on Nexus says it adds five additional followers to the game. In our load order, we are _not_ including those followers, as we already have a bunch of followers available.
 
+### Handheld Lanterns
+
+We still have the previous craftable lanterns we were using, but now we also have versions of them that you can hold like a torch. They also have physics enabled! Check 'em out at [Handheld Lanterns](https://www.nexusmods.com/skyrimspecialedition/mods/135973).
+
+A notable thing about these new lanterns is, they're easier to make than the other ones, all you need is any junk lantern you might happen to find in dungeons or ruins. You will be able to make any of the handheld lantern types at a forge with any junk lantern. They will basically look a lot like the wearable lanterns and will cast the same kind of light, but they'll be handheld rather than wearable. So you may be able to make these faster than the wearable types, to get a confirmed useful light source.
+
+Also, pro tip: a junk lantern is one of the things that can possibly spawn in the Museum Spoils chest in the Hall of Heroes office in LOTD's museum. So if you take the Relic Hunter start, or otherwise get started early on LOTD, be sure and check there to see if a lantern is in the spawned loot. If one is, you can have a guaranteed handheld lantern as soon as you take that to a forge.
+
 ## Mods returning from previous builds
 
 ### Wintersun
@@ -280,10 +288,6 @@ Knight of the North was removed because it was basically overhauling the quest f
 [Animations](https://www.nexusmods.com/skyrimspecialedition/mods/160238) on the main menu screen!
 
 We have removed the ability to smelt down junk items at a smelter. The reason for this is, adding all those smelting recipes _is_ a performance hit to the game. So in the beta, we recommend you sell junk items to vendors instead and use the gold to buy crafting mats, or other supplies you might need. This _will_ impact your available inventory, of course. So you may need to make more use of the Stash Supplies spell, or any other methods of improving your carry weight as detailed at [[Carry Weight in Tuxborn]].
-
-We still have the previous craftable lanterns we were using, but now we also have versions of them that you can hold like a torch. They also have physics enabled! Check 'em out at [Handheld Lanterns](https://www.nexusmods.com/skyrimspecialedition/mods/135973).
-
-A notable thing about these new lanterns is, they're easier to make than the other ones, all you need is any junk lantern you might happen to find in dungeons or ruins. You will be able to make any of the handheld lantern types at a forge with any junk lantern. They will basically look a lot like the wearable lanterns and will cast the same kind of light, but they'll be handheld rather than wearable. So you may be able to make these faster than the wearable types, to get a confirmed useful light source.
 
 ## Known issues
 

@@ -52,7 +52,7 @@ Here's an overview of candidates to consider:
 
 | Follower | Notes |
 | --- | --- |
-| Lydia | Lydia is _not_ eligible to serve as a Steward at Hearthfire houses, but players have reported she does work for Goldenhills. |
+| Lydia | Lydia is _not_ eligible to serve as a Steward at Hearthfire houses, but players have reported she does work for Goldenhills |
 | Any other base game follower | See the UESP [Personal Steward](https://en.uesp.net/wiki/Skyrim:Personal_Steward) page for other followers you can use |
 | Interesting NPCs followers | See the [Interesting NPCs followers](https://3dnpc.com/wiki/interesting-npcs/followers/) page for potential candidates |
 | Warden of the Coast followers | Any followers that survive the Warden of the Coast plot revert to running vanilla code, so in theory could serve at Goldenhills |

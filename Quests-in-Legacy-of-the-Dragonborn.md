@@ -336,6 +336,8 @@ You will need to use two commands for the console solution, first `prid` followe
 | Tuxborn 1.1.3 | `prid 1201B3B4` then `moveto player` |
 | Tuxborn 1.2 beta | `prid 1101B3B4` then `moveto player` |
 
+If this doesn't work for you on first try, some variations of step 1 you can try are to go somewhere farther away (down to Ivarstead, all the way back to the museum, whatever works), and/or for a longer period (maybe 1-2 game days).
+
 ## Credits
 
 Thanks to the following players for info on this page:

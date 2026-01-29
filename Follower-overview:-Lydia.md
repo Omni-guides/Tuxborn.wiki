@@ -59,6 +59,12 @@ In theory solving this problem _should_ also work if you buy Proudspire Manor, H
 
 If you have a history of ignoring Lydia in vanilla and getting rid of her by letting her be Steward at a Hearthfire house, be aware this will not work with this version of Lydia. She is set up to specifically _not_ be available as a Steward. You'll even have a dialogue prompt with her where you can ask her about this, and she will turn you down if you offer her the position, on the grounds that it will interfere with her primary job of defending you. This is very much by design on the part of the mod creator.
 
-### ‼️ Lastly, a word of caution ‼️
+### ‼️ Lastly, another word of caution ‼️
 
 If your personal preferences lean towards not starting the main quest immediately, or if you dismiss Lydia and then re-recruit her later, be advised that this may make interacting with her a little weird. You may need to work through a backlog of her scripted responses before she catches up to where you actually are in your game.
+
+## Credits
+
+Thanks to the following players on #txbn-general who contributed info for this page:
+
+* EldritchOmen, for confirming that both approaches to getting Breezehome unblocked Lydia from being stuck post-marriage

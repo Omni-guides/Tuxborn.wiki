@@ -334,7 +334,7 @@ You will need to use two commands for the console solution, first `prid` followe
 | If you are playing... | Then you need these commands... |
 | --- | --- |
 | Tuxborn 1.1.3 | `prid 1201B3B4` then `moveto player` |
-| Tuxborn 1.2 beta | `prid `1101B3B4` then `moveto player` |
+| Tuxborn 1.2 beta | `prid 1101B3B4` then `moveto player` |
 
 ## Credits
 

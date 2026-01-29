@@ -306,7 +306,35 @@ However, you can of course keep filling your museum, if you haven't finished fil
 
 ## "What are some other recommendations for running LOTD quests?"
 
+<details>
+<summary><i>Daumbra and the Ruins of Rkund...</i></summary>
+<br>
+
 If you are playing a two-handed build, acquiring Daumbra via the There is No Umbra quest is worth considering when running the Excavation of the Ruins of Rkund. Certain abilities granted you by Daumbra could be very helpful in making your way up to the top of the magma silo you'll need to traverse as part of that quest, if you're feeling bold enough to avoid using the portal shortcut.
+</details>
+
+<details>
+<summary><i>If you get stuck after rescuing Ezra during Shattered Legacy...</i></summary>
+<br>
+
+When you get to the point of running Shattered Legacy, early in that quest you'll be sent by Argus to go rescue Ezra from Pale Pass. Once you do this, you'll need to return with her to High Hrothgar.
+
+This has, however, been known to cause buggy behavior. You may find that Ezra and Argus just stand at Argus' campsite just outside High Hrothgar, and you have no dialogue options to proceed with them.
+
+Workaround steps you can try at this point are as follows:
+
+1. Leave the area and come back. As long as you change zones, you shouldn't have to go far. It may be adequate to just go inside High Hrothgar, or, if you came in on the Dev Aveza, go belowdecks.
+2. Then come back to Argus' campsite. See if Ezra has disappeared.
+3. If she has, you'll need to move her back to you via the console. 
+
+Once Ezra is back, the initial conversation between her and Argus should proceed and you can continue with the quest.
+
+You will need to use two commands for the console solution, first `prid` followed by Ezra's refID, and then `moveto player`. As follows:
+
+| If you are playing... | Then you need these commands... |
+| --- | --- |
+| Tuxborn 1.1.3 | `prid 1201B3B4` then `moveto player` |
+| Tuxborn 1.2 beta | `prid `1101B3B4` then `moveto player` |
 
 ## Credits
 

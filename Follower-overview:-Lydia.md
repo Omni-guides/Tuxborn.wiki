@@ -38,7 +38,24 @@ This Lydia is custom voiced. However, Tuxborn's load order also includes two pat
 
 ## Some important notes
 
+### Romancing Lydia
+
 Lydia has a personal side quest, as well as an option to romance her. This romance is well set up, even accounting for the power dynamic of the Dragonborn becoming romantically involved with their own housecarl.
+
+You have to play through her romance options, though, before you'll get the ability to marry her via the usual ceremony in Riften.
+
+### ‼️ Lydia may become stuck once you marry her ‼️
+
+If you _do_ marry Lydia in Riften, her mod has an apparent issue with her getting into a stuck state and losing all of her prior dialogue options. She'll just talk about how she's so excited now that you and she and married.
+
+This behavior is described on the Posts tab of her mod page, so it repros outside of Tuxborn. We've confirmed that a workaround described on that page _does_ solve this problem in Tuxborn, though. The workaround is that you need to have at least one vanilla home available, so that Lydia's code will register that as a home she can move into. And by "vanilla" here, we mean, original base game homes, not even DLC ones. The most frequently recommended one to solve this problem is Breezehome. So we recommend one of two approaches, both of which have been confirmed to work in our load order:
+
+1. Before doing the marriage ceremony at all, go buy Breezehome if you don't have it already
+2. If you've already done the ceremony but Lydia is in the stuck state, go buy Breezehome, which should unstick her
+
+In theory solving this problem _should_ also work if you buy Proudspire Manor, Honeyside, Vlindrel Hall, or Hjerim, since those are the other four original base game player homes. We'll update this page if anyone confirms those homes work for this as well. (Of the four, we recommend trying Proudspire first for its proximity to the LOTD museum and the Safehouse.)
+
+### Lydia won't be a steward for you
 
 If you have a history of ignoring Lydia in vanilla and getting rid of her by letting her be Steward at a Hearthfire house, be aware this will not work with this version of Lydia. She is set up to specifically _not_ be available as a Steward. You'll even have a dialogue prompt with her where you can ask her about this, and she will turn you down if you offer her the position, on the grounds that it will interfere with her primary job of defending you. This is very much by design on the part of the mod creator.
 

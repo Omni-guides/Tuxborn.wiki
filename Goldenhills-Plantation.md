@@ -48,15 +48,17 @@ But if you're also playing Survival Mode, you may wish to dedicate all of the fi
 
 ## "Who can I recruit as a steward at Goldenhills?"
 
-Any character from the base game who's available as a [personal steward](https://en.uesp.net/wiki/Skyrim:Personal_Steward) should be eligible to be one at Goldenhills. With one major exception: Lydia. Lydia in our load order is modded, and her mod dictates that she will _not_ agree to be steward for you anywhere, as this in her opinion interferes with her more important duty of directly guarding you.
+Here's an overview of candidates to consider:
 
-Any other housecarl besides Lydia should still be eligible to be a steward at Goldenhills if you wish. But keep in mind that since you can hire guards to watch over the place for you, it might make more RP sense to keep your housecarls stationed at the houses they are originally responsible for, and put someone else in at Goldenhills instead.
+| Follower | Notes |
+| --- | --- |
+| Lydia | Lydia is _not_ eligible to serve as a Steward at Hearthfire houses, but players have reported she does work for Goldenhills. |
+| Any other base game follower | See the UESP [Personal Steward](https://en.uesp.net/wiki/Skyrim:Personal_Steward) page for other followers you can use |
+| Interesting NPCs followers | See the [Interesting NPCs followers](https://3dnpc.com/wiki/interesting-npcs/followers/) page for potential candidates |
+| Warden of the Coast followers | Any followers that survive the Warden of the Coast plot revert to running vanilla code, so in theory could serve at Goldenhills |
+| Blood and Silver followers | Two followers are available in Cidhna Mine courtesy of the Blood and Silver mod, Ralya and Runs-With-Sticks |
 
-We recommend doublechecking the Personal Steward page linked just above, and seeing which of the available base game characters makes best RP sense to you to use.
-
-In addition to the base game characters, Interesting NPCs characters who can be followers should in theory _also_ be able to serve as stewards, since they use vanilla follower code. You may not wish to do this with the so-called "super" followers available from that mod if you like one or more of those followers well enough to have them on active duty, but the regular-tier followers are a possible consideration. We can confirm at the very least that this works with Gorr, from that mod.
-
-[This page on Interesting NPCs followers](https://3dnpc.com/wiki/interesting-npcs/followers/) should give you an idea of potential stewards to consider.
+In all cases, it will be likely that any follower provided by a mod will _not_ have voiced lines for steward functionality at Goldenhills. This is so far confirmed to reproduce with Lydia as well as Gorr from Interesting NPCs. The reason for this is, if the creators of those mods didn't specifically allow for voiced versions of those lines to provide AE support, the audio won't be there. So if you want to see those lines when interacting with your appointed steward, and they aren't a base game follower, you'll need to turn on subtitles.
 
 ## "What other recommendations are there for running Goldenhills Plantation?"
 

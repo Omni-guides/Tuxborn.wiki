@@ -58,8 +58,14 @@ Here's an overview of candidates to consider:
 | Warden of the Coast followers | Any followers that survive the Warden of the Coast plot revert to running vanilla code, so in theory could serve at Goldenhills |
 | Blood and Silver followers | Two followers are available in Cidhna Mine courtesy of the Blood and Silver mod, Ralya and Runs-With-Sticks |
 
-In all cases, it will be likely that any follower provided by a mod will _not_ have voiced lines for steward functionality at Goldenhills. This is so far confirmed to reproduce with Lydia as well as Gorr from Interesting NPCs. The reason for this is, if the creators of those mods didn't specifically allow for voiced versions of those lines to provide AE support, the audio won't be there. So if you want to see those lines when interacting with your appointed steward, and they aren't a base game follower, you'll need to turn on subtitles.
+In all cases, it will be likely that any follower provided by a mod will _not_ have voiced lines for steward functionality at Goldenhills. This is so far confirmed to reproduce with Lydia as well as Gorr from Interesting NPCs. The reason for this is, if the creators of those mods didn't specifically create voiced versions of those lines to provide AE support, Tuxborn has no way to fill that in. So if you want to see those lines when interacting with your appointed steward, and they aren't a base game follower, you'll need to turn on subtitles.
 
 ## "What other recommendations are there for running Goldenhills Plantation?"
 
 If you choose to run the Pets of Skyrim content from the AE, the farm is a good potential place to send assorted pets to hang out for when you don't want them with you. The Pets of Skyrim code allows you to tell the pets where their homes should be.
+
+## Credits
+
+Thanks to the following players on #txbn-general who have contributed info for this page:
+
+* Gen, for confirming Lydia can be recruited as steward for Goldenhills

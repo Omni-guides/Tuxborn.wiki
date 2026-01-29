@@ -55,9 +55,11 @@ This behavior is described on the Posts tab of her mod page, so it repros outsid
 
 In theory solving this problem _should_ also work if you buy Proudspire Manor, Honeyside, Vlindrel Hall, or Hjerim, since those are the other four original base game player homes. We'll update this page if anyone confirms those homes work for this as well. (Of the four, we recommend trying Proudspire first for its proximity to the LOTD museum and the Safehouse.)
 
-### Lydia won't be a steward for you
+### Using Lydia as a steward
 
-If you have a history of ignoring Lydia in vanilla and getting rid of her by letting her be Steward at a Hearthfire house, be aware this will not work with this version of Lydia. She is set up to specifically _not_ be available as a Steward. You'll even have a dialogue prompt with her where you can ask her about this, and she will turn you down if you offer her the position, on the grounds that it will interfere with her primary job of defending you. This is very much by design on the part of the mod creator.
+If you have a history of ignoring Lydia in vanilla and getting rid of her by letting her be Steward at a Hearthfire house, be aware this will not work with this version of Lydia. She is set up to specifically _not_ be available as a Steward for those houses. You'll even have a dialogue prompt with her where you can ask her about this, and she will turn you down if you offer her the position, on the grounds that it will interfere with her primary job of defending you. This is very much by design on the part of the mod creator.
+
+She _can_ be recruited as steward at Goldenhills Plantation. But while she'll have the expected dialogue options, because her (mostly) vanilla-compatible code is hooking into the AE code, she does _not_ have audio for those lines. Her mod is not known at this time to include those lines. So if you want to see her saying them, you'll need to turn on subtitles.
 
 ### ‼️ Lastly, another word of caution ‼️
 
@@ -68,3 +70,4 @@ If your personal preferences lean towards not starting the main quest immediatel
 Thanks to the following players on #txbn-general who contributed info for this page:
 
 * EldritchOmen, for confirming that both approaches to getting Breezehome unblocked Lydia from being stuck post-marriage
+* Gen, for reporting the issue with Lydia not having voiced lines when serving as Steward at Goldenhills

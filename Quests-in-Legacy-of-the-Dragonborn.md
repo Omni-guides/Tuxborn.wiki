@@ -338,6 +338,21 @@ You will need to use two commands for the console solution, first `prid` followe
 
 If this doesn't work for you on first try, some variations of step 1 you can try are to go somewhere farther away (down to Ivarstead, all the way back to the museum, whatever works), and/or for a longer period (maybe 1-2 game days).
 
+<details>
+<summary><i>If you see the side quest for Auryen's Notes: The Tools of Kagrenac not finishing even if you've completed The Tools of Kagrenac...</i></summary>
+<br>
+
+We have a small issue with the side quest you get off of the book Auryen's Notes: The Tools of Kagrenac. It will not properly finish even if you conclude running the Tools of Kagrenac mod, and it will expect you to still find Wraithguard.
+
+This appears to be a known issue with the Creation Club patches for Legacy of the Dragonborn, and it has in fact been fixed as of version 6.0.10 of those patches. We are currently running 6.0.9 as of Tuxborn build 1.1.3. The beta build should contain the fix for this issue. 
+
+Players running 1.1.3, you should be able to resolve this issue with this console command:
+
+`setstage DBM_AMJournalQST10 50`
+
+Steam Deck players, remember that you can use any of the workarounds described in [[Frequently Asked Questions: How to use console on Steam Deck]].
+</details>
+
 ## Credits
 
 Thanks to the following players for info on this page:

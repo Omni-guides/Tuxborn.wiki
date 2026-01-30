@@ -322,6 +322,8 @@ Quest Journal Overhaul was removed due to it having some recurring ongoing issue
 QuickLoot was removed due to bugginess in certain mod areas (such as Carved Brink) that caused crashes if you tried to unlock and open certain chests. It also had issues with interfering with base game functionality, such as feeding on sleeping NPCs as a vampire, gathering blood samples for Septimus, or harvesting a briar heart for Neloth during Tel Mithryn side quests.
 
 Knight of the North was removed because it was basically overhauling the quest for acquiring the items in the Divine Crusader Creation in the AE. But the problem with this was that LOTD was _also_ overhauling that quest, and the two versions of the quest were not playing nicely with one another. So KotN has been removed to resolve this conflict.
+
+Unfaltered Virtue is known to have a breaking bug if Sybille Stentor dies before you launch it. Our load order also includes Unmasking Sybille, and killing her _is_ a possible outcome of that mod! (TBD: Confirm with Ouro that this is the reason for removing this mod.)
 </details>
 
 ## Miscellaneous other changes

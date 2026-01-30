@@ -227,19 +227,13 @@ If you see either scenario occur for this quest, try the UESP's recommended cons
 This should mark the location as cleared for you, and let you return to Jorrvaskr to turn in the quest.
 </details>
 
-## Legacy of the Dragonborn
-
-### Side quest for Auryen's Notes: The Tools of Kagrenac doesn't finish even if you've completed The Tools of Kagrenac mod
-
-We have a small issue with the side quest you get off of the book Auryen's Notes: The Tools of Kagrenac. It will not properly finish even if you conclude running the Tools of Kagrenac mod, and it will expect you to still find Wraithguard.
-
-This appears to be a known issue with the Creation Club patches for Legacy of the Dragonborn, and it has in fact been fixed as of version 6.0.10 of those patches. We are currently running 6.0.9 as of Tuxborn build 1.1.3. We should therefore pick up the fix for this when the 1.2 version of Tuxborn is released.
-
-Until Tuxborn 1.2 is released, players should be able to resolve the quest via this console command:
-
-`setstage DBM_AMJournalQST10 50`
+## Known issues with mods
 
 ### Cannot talk to the Khajiit in Falkreath to launch Moonpath to Elsweyr
+
+<details>
+<summary><i>If you see that the Khajiit by Falkreath won't talk to you...</i></summary>
+<br>
 
 We've had a couple of players report an issue with not being able to launch Moonpath to Elsweyr, even if they meet the known requirements for doing so (at least level 18, The Way of the Voice completed, 70+ displays). They were blocked by not being able to talk to either Verina or Ku'rana, by their wagon in Falkreath.
 
@@ -250,8 +244,7 @@ If this happens to you, then try these steps to resolve:
 3. Relaunch
 
 This should hopefully make you able to talk to the Khajiit and successfully launch Moonpath.
-
-## Known issues with other mods
+</details>
 
 ### Killing Sybille Stentor prior to running Unfaltered Virtue breaks Unfaltered Virtue
 
@@ -263,6 +256,10 @@ We have a known issue with a Daedric pillar blocking access to a locked gate whi
 
 ### The opening quest for The Tools of Kagrenac may not launch even if you've met the requirements
 
+<details>
+<summary><i>Tools of Kagrenac is known to be janky about starting up...</i></summary>
+<br>
+
 As per the info given by the Nexus page for the Tools of Kagrenac mod, you need to complete the side quest Arniel's Endeavor at the College of Winterhold. (And by extension, this means you also need to play the entire College of Winterhold plotline, because you can't finish Arniel's Endeavor until you do.)
 
 Once that quest concludes and you acquire Keening, what's supposed to happen with Tools of Kagrenac is that a few in-game days later, a courier should arrive with a letter for you. However, we've had multiple players see issues with the quest launching properly in our load order, so you may need to take additional steps to fix this problem.
@@ -272,6 +269,7 @@ You may need to do one or more of the following:
 1. Drop Keening in any location and pick it up. In theory, this is supposed to turn Keening into a quest item, which is the sign that the quest has properly launched. If nothing obvious happens, try the additional steps of waiting for at least 12 hours, then changing cells a time or two, preferably with the result of putting yourself into a location where a courier can find you, such as coming out of a shop.
 2. If this does not work for you, there is a toggle in the Tools of Kagrenac MCM which allows you to enable an alternate means of launching the quest. If you turn this on, then the launch mechanism should be to pick up _any_ item. You may need to change cells the same way as in option 1, however, to get the courier to spawn and be able to find you.
 3. Last but not least, if neither of the previous options work for you, you may need to use the console to port yourself to the courier, who could have gotten stuck somewhere. Use this console command to move yourself directly to the courier: `player.moveto 00039FB7`
+</details>
 
 ### Forgotten Knowledge quest in Midwood Isle breaks if you're playing in third person
 

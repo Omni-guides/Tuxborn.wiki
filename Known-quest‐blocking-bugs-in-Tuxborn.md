@@ -273,17 +273,28 @@ You may need to do one or more of the following:
 
 ### Forgotten Knowledge quest in Midwood Isle breaks if you're playing in third person
 
+<details>
+<summary><i>Take a little care when drinking on Midwood...</i></summary>
+<br>
+
 While running the [Forgotten Knowledge](https://tes-mods.fandom.com/wiki/Forgotten_Knowledge) quest in Midwood Isle, there is a scene where you go drinking a lot with Tyrek, your temporary follower. You're scripted to drink until you pass out.
 
 If you are playing in third person, however, this can create a situation where you partially clip into the floor and cannot move.
 
 A known workaround for this is to temporarily shift to first person instead. Player Danshov on the #txbn-general channel reported being able to get past this point by going into first person, sitting on a nearby chair, and sitting up again. That unblocked the quest and allowed it to proceed.
+</details>
 
 ### Questing Culture quest may not launch at level 36 for Bretons
 
 The expected behavior here is that Breton characters should be able to find three powerful artifacts in the world that will give you extra abilities. If you haven't found them by level 36, you're supposed to have a dream that will kick off the quest for you and give you quest markers and objectives to locate the items.
 
 However, the launch of this quest appears to be erratic. If you pass level 36 and still haven't had the dream and gotten the quest, try launching it with this console command: `setstage MANNAZ_Breton_QuestingCulture_Quest 10`
+
+Info directly from Enai, creator of Mannaz, notes two points of interest here:
+
+1. The quest launches if you've gone a long time without finding the relics.
+2. Similarly to how LOTD will often send you out of the main Skyrim worldspace to find random relics for Auryen or for research projects, the Breton artifacts can likewise spawn in mod worldspaces. So you won't get a quest marker to find those relics until you're in the correct worldspace. Since one of them is known to spawn on Solstheim in particular, be on the lookout for that.
+</details>
 
 ## OLD FIXES, issues resolved in current build or in a upcoming update
 

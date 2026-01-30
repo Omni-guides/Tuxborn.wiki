@@ -118,7 +118,9 @@ We are removing Unfaltered Virtue, the mod we were previously using to overhaul 
 
 Tuxborn has been using Sons of Skyrim, a mod that overhauls the appearances of the armor worn by the guards in every Skyrim hold. Up to build 1.1.3, we had an issue with the guard armors for Solitude and Whiterun being the only ones known to be displayable in the Dragonborn Gallery.
 
-As of the beta, we've fixed this by adding a patch to make all guard armors from Sons of Skyrim displayable. This impacts helmets, shields, and the armor piece. Boots and gloves are _not_ displayable. LOTD's guard armor displays don't expect the boots and gloves, so the patch is behaving in accordance with that.
+We had been trying to run the appropriate patch to make the armors displayable with LOTD. However, Sons of Skyrim 2.0 adds its versions of the armors as brand new pieces, whereas Sons of Skyrim 1.5 does the armor changes via replacers. Ouroboros determirned that 1.5 works better in conjunction with LOTD, so we have rolled Sons of Skyrim back to that version.
+
+So now all hold guard armors should be properly displayable. This impacts helmets, shields, and the armor piece. Boots and gloves are _not_ displayable. LOTD's guard armor displays don't expect the boots and gloves, so Sons of Skyrim's LOTD patch is behaving in accordance with that.
 
 Some of the holds have variants of armor that will not be displayable, such as the Markarth Light Guard armor. But in each hold, you should find at least one example of a displayable helmet, armor, and shield.
 
@@ -227,6 +229,14 @@ Also, pro tip: a junk lantern is one of the things that can possibly spawn in th
 
 See below in the Known issues section for an issue Anna reported with these lanterns.
 </details>
+
+### SearchUI
+
+This is a tool Ouroboros is adding to make finding things you'd normally try to do during the console easier. It works by giving you a search prompt, where you enter a text string describing the thing you want. It will then open up a temporary chest that contains things that match your search string, and you can pull what you want out of that.
+
+For purposes of the beta, this can be used as a tool to make testing certain things faster.
+
+Once we go live with this build, recommended use of this tool would be for situations where you are _supposed_ to get a quest reward, but for some reason, it doesn't spawn. An example of this would be Tuxborn's known periodic issue where, if you're playing the vanilla version of the quest to get the Ebony Mail, Boethiah's champion isn't actually carrying it. Doing it this way would be easier and safer for players who aren't comfortable with working with the console.
 
 ### Main Menu Video
 

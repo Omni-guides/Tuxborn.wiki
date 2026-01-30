@@ -152,11 +152,18 @@ If these solutions don't work for you, here are reference links with additional 
 
 ### Arena Fan's body doesn't spawn if you're trying to find the Dwarven Mail
 
+<details>
+<summary><i>Another bug from Alternative Armors quests which can reproduce in Tuxborn 1.1.3...</i></summary>
+<br>
+
 This is for the AE quest that lets you get the Dwarven Mail, and this is another one that's known to happen in vanilla AE, not just in Tuxborn. The issue is that if you want to get the Dwarven Mail as part of the AE content, the body of the NPC you're supposed to find often just does not spawn.
 
 In our particular load order, you don't actually _have_ to find the Arena Fan's body, you can go straight to Bthalft and kill the Orc there instead if you want to get this armor.
 
 See the [[How to start various quests in Tuxborn]] page for a bit more detail on this.
+
+‼️ **IMPORTANT NOTE: This issue will reproduce only in Tuxborn 1.1.3 or earlier. Since we are removing the quests for all Alternative Armor Creations in the AE in Tuxborn 1.2, this problem should no longer occur as of that build.** ‼️
+</details>
 
 ### Dead guard's body doesn't spawn outside Dragon Bridge
 

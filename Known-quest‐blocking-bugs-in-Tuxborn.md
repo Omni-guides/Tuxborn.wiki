@@ -123,6 +123,10 @@ Once you kill him, you'll be able to loot his body for the Dragonbone Mail and t
 
 ### Target leader doesn't spawn for radiant Companions quests
 
+<details>
+<summary><i>This is also a vanilla bug, but it can reproduce in Tuxborn...</i></summary>
+<br>
+
 There are two different radiant quests for the Companions that have known issues with a target you have to kill not actually spawning. These quests are:
 
 * "Trouble in Skyrim", where you're asked to go kill the boss in a variety of locations, such as bandit camps, draugr tombs, etc.
@@ -144,6 +148,7 @@ If these solutions don't work for you, here are reference links with additional 
 * [Striking the Heart on UESP](https://en.uesp.net/wiki/Skyrim:Striking_the_Heart)
 * [Trouble in Skyrim on Elder Scrolls Wiki](https://elderscrolls.fandom.com/wiki/Trouble_in_Skyrim)
 * [Striking the Heart on Elder Scrolls Wiki](https://elderscrolls.fandom.com/wiki/Striking_the_Heart)
+</details>
 
 ### Arena Fan's body doesn't spawn if you're trying to find the Dwarven Mail
 

@@ -182,15 +182,24 @@ If this issue triggers for you, you should be able to get past it with this cons
 
 ### Kragrash's Letter does not spawn at Ironback Hideout for the Night Hunter quest
 
+<details>
+<summary><i>NOT an Alternative Armors quest being buggy, but an AE bug nonetheless...</i></summary>
+<br>
+
 The Elite Crossbows Creation has a quest called Night Hunter, which lets you find a cache of fancy crossbows and crossbow bolts at Ironback Hideout. In our load order, the mod called Thwack hooks the Night Hunter quest in with Sorine Jurard's side quests in Dawnguard, making it so that her last quest in her chain sends you to the hideout. And by extension, making it so that the cache of crossbows becomes your final reward for getting schematics for her.
 
 However, you may run into an issue with Kragrash's Letter not spawning correctly at Ironback Hideout. If this happens, use the following console command to unblock the quest and proceed to the point of being able to find Kragrash's body:
 
 `setstage ccBGSSSE043_VampireHunterQuest 20`
 
-So far this is confirmed to reproduce only in 0.5.2, so this is not a high priority issue. But if any player confirms a repro of this in Tuxborn 1.1.3, please report it and we'll update this wiki entry appropriately.
+So far this is confirmed to reproduce only in 0.5.2, so this is not a high priority issue. But if any player confirms a repro of this in Tuxborn 1.1.3 or in the 1.2 beta, please report it and we'll update this wiki entry appropriately.
+</details>
 
 ### Gunmar's radiant quest for killing a master vampire breaks if it sends you to Movarth's Lair
+
+<details>
+<summary><i>Vanilla bug, but it can reproduce in Tuxborn...</i></summary>
+<br>
 
 If you get Gunmar's radiant quest [Cleansing Light](https://en.uesp.net/wiki/Skyrim:Cleansing_Light) for killing a master vampire in Dawnguard, and it sends you to Movarth's Lair, there is a known bug as per the UESP with the quest being blocked from finishing. Movarth's Lair does not have a proper boss set, so it's impossible to clear it. The USSEP tried to fix it, but the attempted fix didn't work and was reverted, as per the UESP [Movarth's Lair](https://en.uesp.net/wiki/Skyrim:Movarth%27s_Lair) page.
 
@@ -199,8 +208,13 @@ So if you get this quest, best recommendation is to try to run Laid to Rest, the
 You can then get the objective to return to Gunmar by entering the following in your console:
 
 `setstage DLC1RH02 100`
+</details>
 
 ### Target animal doesn't spawn for Companions Animal Extermination quest
+
+<details>
+<summary><i>Another vanilla bug with Companions radiant quests that can repro in Tuxborn...</i></summary>
+<br>
 
 Adding to the set of Companions radiant quests known to be potentially janky, the ["B" variant of the quest Animal Extermination](https://en.uesp.net/wiki/Skyrim:Animal_Extermination_(B)) can sometimes fail if the location you're sent to is one you've already cleared. In that scenario, the animal you're supposed to kill doesn't re-spawn, so you have nothing there to kill, and therefore you're blocked from finishing the quest.
 
@@ -211,6 +225,7 @@ If you see either scenario occur for this quest, try the UESP's recommended cons
 `setstage cr02 20`
 
 This should mark the location as cleared for you, and let you return to Jorrvaskr to turn in the quest.
+</details>
 
 ## Legacy of the Dragonborn
 

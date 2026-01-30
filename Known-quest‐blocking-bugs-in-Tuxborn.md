@@ -66,6 +66,10 @@ If this happens to you, this workaround should work:
 
 ### Can't talk to Clavicus Vile's statue in Haemar's Shame
 
+<details>
+<summary><i>Haemar's Shame has, shall we say, some issues...</i></summary>
+<br>
+
 Clavicus Vile's statue in Haemar's Shame is vanilla content, but in Tuxborn, we've got a known issue with the statue being impacted by the There Is No Umbra mod. The issue occurs when the player is not able to initiate conversation with Clavicus Vile, just pray at the shrine. And this can block two different quests: A Daedra's Best Friend (vanilla), and There Is No Umbra.
 
 Root cause is that There Is No Umbra is adding an invisible NPC into the space that the original statue occupies. Umbra adds additional lines for Vile, and the mod needed to add in the invisible NPC to implement that. Unfortunately, the original statue and the invisible NPC have overlapping hitboxes, and differently named activators:
@@ -94,6 +98,7 @@ If you're having trouble hitting the right activator, you have a few options to 
     b. There is No Umbra has a [Walkthrough and Troubleshooting article](https://www.nexusmods.com/skyrimspecialedition/articles/5204) with suggestions on what to do when talking to Vile as part of that quest.
 
 We are investigating a potential patch to address this problem, but any such patch would be applied in Tuxborn's next release. So for the time being, please try these workarounds and use whichever one works for you.
+</details>
 
 ### Bjormund Wind-Strider's body doesn't spawn at the top of the tower at Arcwind Point
 

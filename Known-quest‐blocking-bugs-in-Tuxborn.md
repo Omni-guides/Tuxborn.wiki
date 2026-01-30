@@ -167,11 +167,18 @@ See the [[How to start various quests in Tuxborn]] page for a bit more detail on
 
 ### Dead guard's body doesn't spawn outside Dragon Bridge
 
+<details>
+<summary><i>Yet another Alternative Armors quest that's buggy in Tuxborn 1.1.3...</i></summary>
+<br>
+
 If you're trying to run the AE quest Over the Edge to get the enchanted set of Steel Soldier Armor, our load order may have an issue with the body of the dead guard you have to find not spawning by the river. If you can't find that dead guard's body, this will block you from continuing the quest.
 
 If this issue triggers for you, you should be able to get past it with this console command:
 
 `setstage ccBGSSSE058_MiscQuest 40`
+
+‼️ **IMPORTANT NOTE: This issue will reproduce only in Tuxborn 1.1.3 or earlier. Since we are removing the quests for all Alternative Armor Creations in the AE in Tuxborn 1.2, this problem should no longer occur as of that build.** ‼️
+</details>
 
 ### Kragrash's Letter does not spawn at Ironback Hideout for the Night Hunter quest
 

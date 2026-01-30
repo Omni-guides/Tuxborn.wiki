@@ -212,6 +212,27 @@ Players who want to try this, we again emphasize that this is _experimental_, so
 Reference link: [Reddit post that mentioned the fix for SSEDisplayTweaks.ini](https://www.reddit.com/r/skyrimmods/comments/1jm2ghh/getting_a_black_screen_when_using_community/)
 </details>
 
+### "Tuxborn is showing me duplicate icons in the tween menu UI! And also, my load times got suddenly longer! What's wrong?"
+
+<details>
+<summary><i>Proton Experimental broke us, so you need to swap to using Proton 10...</i></summary>
+<br>
+
+Proton Experimental dropped an update on 1/29/2026 which unfortunately broke some things with both Tuxborn's current official build (1.1.3) as well as the beta build. The two main symptoms noted are:
+
+1. Duplicate icons for almost everything on the tween menu UI (Items, Magic, Quests, Map, etc.)
+2. Sharp increase in how long it takes Tuxborn to load on Decks, going from about 7 minutes to about 15
+
+Multiple players confirmed that changing Tuxborn from using Proton Experimental to Proton 10 instead restored normal expected behavior. So if you are impacted by either or both of these issues, please do the following:
+
+1. In the Properties of your Tuxborn shortcut, on the Compatibility tab, change what Proton version is used from "Proton Experimental" to "Proton 10-0.4". Do this while the game is not running. You should be able to do this either in Gaming mode or in Desktop mode, it should not matter which.
+2. If changing your Proton version does not immediately fix the problem, you may also need to reboot your Deck to get the change to take.
+
+You should NOT need to do anything to your vanilla Skyrim, as far as Tuxborn is concerned.
+
+Talk to anyone on the Tuxborn team if you have further questions!
+</details>
+
 ## Miscellaneous other questions
 
 ### "Is there a way in Tuxborn to keep smaller sized souls from filling larger sized soul gems?"

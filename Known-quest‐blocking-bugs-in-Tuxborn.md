@@ -46,6 +46,10 @@ If that does _not_ work for you, additional solutions are available on the UESP 
 
 ### Boss doesn't spawn and Word Wall doesn't work in final room when running Bleak Falls Barrow
 
+<details>
+<summary><i>Bleak Falls Barrow issues...</i></summary>
+<br>
+
 We have had player reports of an issue with Bleak Falls Barrow, when you reach the last room, and two problems happen:
 
 1. The Word Wall for the first word of Unrelenting Force doesn't work
@@ -58,6 +62,7 @@ If this happens to you, this workaround should work:
 3. To get back up onto the ledge you jumped off of to leave, there should be a prompt to let you climb back up (E if you are playing on PC with keyboard, A button if you're playing on a handheld or with a controller)
 4. Return to the Word Wall, which should now be active
 5. Boss should now exit his sarcophagus as per normal
+</details>
 
 ### Can't talk to Clavicus Vile's statue in Haemar's Shame
 

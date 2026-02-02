@@ -39,10 +39,12 @@ These three mods should make the symbols visible in these scenarios:
 As described on the Curator's Companion page linked here, there are three main types of symbols to look for. Click over to the mod page to see what the symbols look like. All of them have a dragon head symbol that represents the museum, and the variants of the symbol are:
 
 * Blue plus sign: this means the item is new to you and you have not displayed it yet (if it's a unique item), or any other items of that type (if it's not a unique item)
-* Yellow dot: this means the item is one you've seen before, but is still not displayed yet
+* Hand symbol: this means the item is one you've seen before, but is still not displayed yet
 * Green checkmark: this means the item is displayed in the museum, or an item of the same type already is
 
 One caveat for this is that the Curator's Companion mod is known to be a little flaky when tracking items that have known variants, such as the backpacks from the Anniversary Edition. See below for more info on this.
+
+Steam Deck players, please note that the hand symbol on items you've seen before is likely just going to look like a dot to you, due to the Deck's small screen size.
 
 ## "I want to make a replica of something, but the replica recipe doesn't show up at the station!"
 

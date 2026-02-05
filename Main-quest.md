@@ -88,6 +88,8 @@ Enter that cave, and a short ways in, you should find additional markers pointin
 ‼️ Important note: As with the innkeeper line about a rumor of Imperial activity in Helgen, Hadvar and Ralof's lines here are _not_ voiced. You will need to have subtitles on to see the lines. ‼️
 
 You can only help one man, so choose who you want to help. This is Alternate Start's way of providing you a path back to the vanilla version of how the main quest plays out. Once you choose who you want to help, give him a healing potion to get him back on his feet, then exit the cave along with them. At that point, normal main quest flow should kick in and you can proceed to Riverwood.
+
+The reason helping Hadvar or Ralof is entirely optional is because they will _not_ be killed if you choose to skip that objective. Both characters are set Essential, since the game needs them for their respective sides of Skyrim's civil war. Helping them at this stage is purely for RP purposes.
 </details>
 
 <details>

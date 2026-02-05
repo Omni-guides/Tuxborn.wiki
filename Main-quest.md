@@ -204,9 +204,13 @@ You'll also be within reasonably short range of fossil hunter Darnette Lauven's 
 
 ### Diplomatic Immunity
 
-Once you get to the point of needing to run Diplomatic Immunity, and infiltrating the Thalmor Embassy, take stock of what followers you're running _before you do this_. Several of our custom followers have code that will have them port into places to catch up with you, and this may also include the back areas of the Thalmor Embassy. If you specifically want to run the Embassy solo, you should take steps to dismiss any followers with you beforehand, or otherwise tell them to wait for you in whatever location you like.
+Once you get to the point of needing to run Diplomatic Immunity, and infiltrating the Thalmor Embassy, take stock of what followers you're running _before you do this_.
 
-Otherwise, be prepared for them to maybe port into the back areas with you, which could very quickly turn your stealth operation into an aggro rampage!
+Several of our custom followers have code that will have them port into places to catch up with you, and this may also include the back areas of the Thalmor Embassy. Gore is known to show up there on his own even if you don't have him on active follower duty at the time. Xelzaz has specific extra RP steps he'll take to actually let him port in to follow you as well.
+
+If you specifically want to run the Embassy solo, you should take steps to dismiss any followers with you beforehand, or otherwise tell them to wait for you in whatever location you like.
+
+Otherwise, be prepared for them to maybe port into the back areas with you, on purpose or otherwise, which could very quickly turn your stealth operation into an aggro rampage!
 
 ### A Cornered Rat
 
@@ -217,6 +221,22 @@ If you _aren't_ playing the Thieves Guild, you can bypass having to talk to Bryn
 ### Alduin's Wall
 
 In vanilla Skyrim it's normally a good idea to hold off on running this stage of the main quest until you make it to level 46, so you can get the best possible version of Dragonbane in Sky Haven Temple. In our load order, we're running Artificer, which unlevels all artifacts, so this should no longer be a concern.
+
+### The Throat of the World
+
+Several of our custom followers will have amusing reactions to this part of the main quest, particularly once you reach Paarthurnax. For best results, we recommend maybe not having too many followers at once at this point, just so they don't all talk over each other and you don't miss any of the best lines!
+
+### Elder Knowledge
+
+Making it to the stage of the main quest is a good way to get yourself a reason to head down into Blackreach. There are other quests that _also_ require you to head into Blackreach, namely, The Tools of Kagrenac, and The Teleportation Machine quest from Interesting NPCs. If you're interested in running either or both of these quests, it might be good to layer them in on top of running Elder Knowledge, so you can cut down on how often you need to care about entering Blackreach.
+
+### Alduin's Bane
+
+There is a longstanding known bug in vanilla Skyrim where the cutscene that teaches you the Dragonrend Shout can get into a hung state, and yes, this can reproduce in Tuxborn.
+
+If this happens to you, there are suggested workarounds on [the UESP's page for the quest](https://en.uesp.net/wiki/Skyrim:Alduin%27s_Bane#Bugs), in the Bugs section.
+
+Since the workarounds do involve having to launch the console, Steam Deck players, remember that you may need to invoke known workarounds to use on the console on the Deck. See [[Frequently Asked Questions: How to use console on Steam Deck]] if you need further help with that.
 
 ## Credits
 

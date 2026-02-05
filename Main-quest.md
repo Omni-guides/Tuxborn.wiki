@@ -238,6 +238,24 @@ If this happens to you, there are suggested workarounds on [the UESP's page for 
 
 Since the workarounds do involve having to launch the console, Steam Deck players, remember that you may need to invoke known workarounds to use on the console on the Deck. See [[Frequently Asked Questions: How to use console on Steam Deck]] if you need further help with that.
 
+### The Fallen, Season Unending, and Paarthurnax
+
+As in vanilla Skyrim, you don't need to care about running Season Unending if you've completed the Skyrim civil war questline. So if you don't want to bother with Season Unending, finish up the civil war before you get to this part of the main quest. If you're _not_ done with the civil war yet, you'll still need to do the peace conference, but how the war has played out up until that point will have an impact on how the peace conference proceeds.
+
+Tuxborn is running JaySerpa's Paarthurnax quest expansion, so you will have expanded opportunities for how to handle it when Delphine and Esbern insist that you kill Paarthurnax.
+
+### The World-Eater's Eyrie
+
+If you are running Tuxborn 1.1.3 or earlier, and you've attempted to run the quest to get the studded dragonscale armor at Yorgrim Overlook, then you will need to get to this stage of the main quest before you can return to get that armor. The reason for this is, the armor quest will expect you to get the diamond dragon claw, which is found in Skuldafn. This is the stage of the main quest that will send you there.
+
+This will not be a concern in Tuxborn 1.2.
+
+### Sovngarde and Dragonslayer
+
+These are the two final stages of the main quest, and _mostly_ play out as they do in the vanilla game.
+
+One point of interest here though is that if you've played Warden of the Coast before you get to this point, there will be an additional bit of detail in Sovngarde to look for. There is a bit of additional spoilery detail at [[Mod overview: Warden of the Coast]]. Here, we'll simply recommend that if you're interested in that mod, finish it up before you get to the main quest finale.
+
 ## Credits
 
 Thanks to the following players on #txbn-general:

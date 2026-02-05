@@ -38,10 +38,12 @@ Since Tuxborn does not include the vanilla start, you will need to take steps to
 You have a few ways to do this:
 
 1. The camping start option will put you just a short walk away from Helgen. As soon as you get close enough to Helgen, you'll see Alduin immediately, and can investigate what happened as he flies off.
-2. If you take the Relic Hunter option for Legacy of the Dragonborn, once you meet Auryen, he'll include Helgen in a list of places he asks you to go to get some initial relics. (Note: of course Helgen will be destroyed when you get there; you are not expected to actually FIND the relic Auryen asks for. This is just LOTD's way of giving you an excuse to go there.)
+2. If you take the Relic Hunter start coming out of chargen, which will set you up immediately as Auryen's relic hunter, he'll include Helgen in a list of places he asks you to go to get some initial relics. (Note: of course Helgen will be destroyed when you get there; you are not expected to actually FIND the relic Auryen asks for. This is just LOTD's way of giving you an excuse to go there.)
 3. Ask the nearest innkeeper about rumors, and you should learn about Imperial activity near Helgen, and get an objective to go check it out.
 
 ‼️ Important note: asking an innkeeper about rumors will not have a voiced line about Helgen, but if you have subtitles on, you'll be able to see what they're saying. ‼️
+
+And, of course, you can simply just go to Helgen at any time on your own. If you don't pursue any of the above options, whenever the normal course of your playthrough takes you near Helgen, you can take that an opportunity for main quest kickoff.
 
 Before you go to Helgen, you may or may not wish to acquire a horse first. If you do, this could be helpful to you if you want to loot the place for useful items while you're there. See the [[Frequently Asked Questions: Horses and other mounts]] page for more info on the fastest way to get a horse.
 

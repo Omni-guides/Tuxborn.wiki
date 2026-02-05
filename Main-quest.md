@@ -27,7 +27,7 @@ It is a common player preference to hold off on running Skyrim's main quest line
 
 So take this into consideration when planning how your playthrough should go.
 
-If you don't specifically _want_ to delay running the main quest, we do recommend you launch it as early as possible, if nothing else to unlock the ability to get Shouts, as well as Lydia as an early follower. We're running the Improved Follower Dialogue - Lydia mod, which is a Lydia overhaul, and adds a lot more characterization to her! So that's worth doing at least once, if you're not already familiar with that mod, just to experience its changes to everybody's first housecarl. (See the Lydia section of the [[Followers available in Tuxborn]] page for a more in-depth look at her changes.)
+If you don't specifically _want_ to delay running the main quest, we do recommend you launch it as early as possible, if nothing else to unlock the ability to get Shouts, as well as Lydia as an early follower. We're running the Improved Follower Dialogue - Lydia mod, which is a Lydia overhaul, and adds a lot more characterization to her! So that's worth doing at least once, if you're not already familiar with that mod, just to experience its changes to everybody's first housecarl. (See [[Follower overview: Lydia]] for a more in-depth look at her changes.)
 
 ## "How should I start the main quest?"
 
@@ -41,7 +41,7 @@ You have a few ways to do this:
 2. If you take the Relic Hunter option for Legacy of the Dragonborn, once you meet Auryen, he'll include Helgen in a list of places he asks you to go to get some initial relics. (Note: of course Helgen will be destroyed when you get there; you are not expected to actually FIND the relic Auryen asks for. This is just LOTD's way of giving you an excuse to go there.)
 3. Ask the nearest innkeeper about rumors, and you should learn about Imperial activity near Helgen, and get an objective to go check it out.
 
-‼️ Important note: asking an innkeeper about rumors will not have a voiced line about Helgen, but if you have subtitles on, you'll be able to see what they would be saying. ‼️
+‼️ Important note: asking an innkeeper about rumors will not have a voiced line about Helgen, but if you have subtitles on, you'll be able to see what they're saying. ‼️
 
 Before you go to Helgen, you may or may not wish to acquire a horse first. If you do, this could be helpful to you if you want to loot the place for useful items while you're there. See the [[Frequently Asked Questions: Horses and other mounts]] page for more info on the fastest way to get a horse.
 
@@ -136,7 +136,7 @@ If you want to see the actual numbers for these difficulty levels, you can do so
 
 You should also go into System Menu -> Settings -> Gameplay, and make sure the vanilla Difficulty setting is where you want it to be. In a default clean install of Tuxborn, it should still say "Adept" since that's the default for vanilla Skyrim. Change it at this point if you want it to be something else.
 
-Second: once you're comfortable with your difficulty settings, then assuming you're on Novice or Apprentice, I personally recommend you target somewhere in the 5-8 range for level before you try to take on Bleak Falls Barrow. Adjust that higher if you want to play on higher Difficulty levels. Or maybe a little lower if you bring in multiple followers.
+Second: once you're comfortable with your difficulty settings, then assuming you're on Novice or Apprentice, we recommend you target somewhere in the 5-8 range for level before you try to take on Bleak Falls Barrow. Adjust that higher if you want to play on higher Difficulty levels. Or maybe a little lower if you bring in multiple followers.
 
 Third: As with going to Helgen (see strategy tips above for Helgen), it will be helpful to have a horse while you're running Bleak Falls Barrow. Because if you loot _everything_ in there, including all of the gear wielded by any draugr you kill, you can sell that stuff. Or smelt it down to get an easy source of iron ingots, if you need them for crafting. And anything you can sell will help you gear up for fighting Mirmulnir.
 

@@ -146,6 +146,14 @@ Expected behavior with this patch is that you should in theory be able to buy gu
 
 ## Brand new mods added
 
+### Diverse Dragons Collection SE
+
+Time to take another crack at varying up dragons! This particular dragon mod adds 28 new leveled types of dragons to the game. There is an MCM and a config spell included, which will allow you to customize which dragons you want to keep in your playthrough, and which ones you want to ditch.
+
+### Dragon Voiced Word Walls
+
+We're trying out Dragon Voiced Word Walls, a mod that changes the audio you hear when you approach a Word Wall. With this mod, what you'll hear is dragon speech.
+
 ### Subclasses of Skyrim 2
 
 We're adding a mod called [Subclasses of Skyrim 2](https://www.nexusmods.com/skyrimspecialedition/mods/98784), which allows further refinement of your character and their skills. This adds a new "Destiny" custom skills menu, for which you'll periodically get perks through the normal course of your play, for a total of 7 perks and 35 possible paths. See the mod link for additional details.

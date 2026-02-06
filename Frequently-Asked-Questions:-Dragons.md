@@ -26,5 +26,6 @@ Vanilla's impact on dragon spawn rates escalates them once you finish A Blade in
 Some of our quest mods are known to have additional named dragons them, including but not limited to:
 
 * Interesting NPCs
+* Legacy of the Dragonborn
 * Warden of the Coast
 * Wyrmstooth

@@ -21,6 +21,8 @@ Other than Timing is Everything, original Skyrim constraints on dragon spawning 
 
 Vanilla's impact on dragon spawn rates escalates them once you finish A Blade in the Dark. In Tuxborn, you'll probably see that Timing is Everything still is in play even after that point. So if you get fairly far along in the main quest and still aren't seeing as many dragons as you think you should be, check the Timing is Everything MCM again and see if you need to tweak the chances. (For example, you may need to do this on Solstheim to get enough souls to fill out the Bend Will Shout before your final fight with Miraak.)
 
+‼️ **A word of caution:** Be aware that if you do bump up the frequency of dragon attacks, this will include both random dragons in the wild _and_ dragon attacks on towns. This could prove problematic especially in Solitude, if you're running LOTD and using the Safehouse as your home base! Increased dragon attacks in Solitude can and _will_ kill named NPCs, such as Beirand the smith or other merchants who have open-air booths, or Captain Aldis of the Imperial forces in Castle Dour! ‼️
+
 ## "Does Tuxborn add any new named dragons to the game?"
 
 Some of our quest mods are known to have additional named dragons them, including but not limited to:

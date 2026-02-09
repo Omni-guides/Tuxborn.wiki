@@ -367,6 +367,8 @@ Right now in the beta, the settings are a minimum of 7 days between attacks, and
 
 We are seeing signs however that Diverse Dragons may be adversely impacting dragon spawn rates, regardless. If you find that dragons are not showing up for you at random even when you have the settings set as you prefer, then please report this to #txbn-support.
 
+### Other known issues
+
 <details>
 <summary><i>Running list of Known Issues, as observed by or reported to Anna...</i></summary>
 <br>

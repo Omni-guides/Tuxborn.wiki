@@ -35,7 +35,11 @@ None of our custom followers are known to have commentary specific to this mod, 
 
 ## "What should I bring to run The Gray Cowl of Nocturnal?"
 
+Whether or not you're playing an explicitly stealth-oriented character, you might want to put some effort into leveling your Sneak as well as your Security tree (to cover the potential need to pickpocket while in the mod). A lot of the mod will be oriented around stealth and puzzles.
+
 ## "Does The Gray Cowl of Nocturnal have any displayable LOTD artifacts?"
+
+The Gray Cowl itself should be displayable in the Daedric Exhibit Hall. We'll note more artifacts here as we identify them.
 
 ## "What kinds of armor and weapons are available in The Gray Cowl of Nocturnal?"
 

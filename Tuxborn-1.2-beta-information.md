@@ -353,6 +353,20 @@ We have removed the ability to smelt down junk items at a smelter. The reason fo
 
 ## Known issues
 
+### ‼️ Important note about dragon spawn rates, Diverse Dragons, and Timing is Everything ‼️
+
+Putting this outside the details block below for better visibility: we are seeing in testing that this mod impacts the rate at which random dragons spawn. Players familiar with 1.1.3 or earlier may remember that Timing is Everything, which was already in our load order, _also_ impacts dragon spawn rates.
+
+Diverse Dragons and Timing is Everything both impact the minimum number of days between random dragons. However, Diverse Dragons is later in the load order, so it will ultimately win if there is a conflict in settings between what Timing is Everything has set, and what Diverse Dragons has set.
+
+Both mods allow you to change this number via their MCMs. In Timing is Everything, the relevant option is Extra Options > Dragon Attacks > Min Days Between Attacks. In Diverse Dragons, the option is Control > Dragon Spawn Delay.
+
+Additionally, Timing is Everything has Extra Options > Dragon Attacks > Dragon Attack Chance, which sets the chances of whether you'll get a dragon when the next check for a dragon occurs in the game.
+
+Right now in the beta, the settings are a minimum of 7 days between attacks, and an 85 percent chance of a dragon showing up when the correct time is reached. If you feel that these numbers are too low, you should adjust them using Timing is Everything. Diverse Dragons should pick up on the change to Min Days Between Attacks.
+
+We are seeing signs however that Diverse Dragons may be adversely impacting dragon spawn rates, regardless. If you find that dragons are not showing up for you at random even when you have the settings set as you prefer, then please report this to #txbn-support.
+
 <details>
 <summary><i>Running list of Known Issues, as observed by or reported to Anna...</i></summary>
 <br>

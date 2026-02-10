@@ -67,17 +67,6 @@ As per the [mod's page on Nexus](https://www.nexusmods.com/skyrimspecialedition/
 
 [Back to top](#top)
 
-<a id="shantafilibb"></a>
-## Shanta Filibb
-
-This is the player home available in the 10th anniversary edition of The Gray Cowl of Nocturnal, which Tuxborn includes in its load order. It has a selection of upgrades you can purchase for it at the emporium in Ben Arai, including an armory, smithing stations, and an enchanting station. The basement includes several mannequins and weapons racks. Design-wise, it has a mostly outdoor focus, though this can be problematic when sandstorms come in!
-
-Its location in the worldspace for Gray Cowl argues against it being your primary home base, but it can certainly serve as a temporary base while you're engaged with the Gray Cowl plotline.
-
-Additionally, there is a shack in Ben Arai known to be usable as a home prior to getting Shanta Filibb, if you need to.
-
-[Back to top](#top)
-
 <a id="annals"></a>
 ## The Annals
 

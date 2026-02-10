@@ -23,7 +23,7 @@ Here is a full list of known player homes available in mods in the Tuxborn load 
 | Multiple homes | Project AHO | See [[Mod overview: Project AHO]] |
 | Private tower in Helgen | Helgen Reborn | See [[Mod overview: Helgen Reborn]]
 | Snowdrift Estate | Warden of the Coast | See [[Mod overview: Warden of the Coast]] |
-| Shanta Filibb | The Gray Cowl of Nocturnal - 10th Anniversary | [See below](#shantafilibb) |
+| Shanta Filibb | The Gray Cowl of Nocturnal - 10th Anniversary | See [[Mod overview: The Gray Cowl of Nocturnal]] |
 | Tenmar Forest Hideout | Moonpath to Elsweyr | See [[Mod overview: Moonpath to Elsweyr]] |
 | The Annals | Tsatampra Xiros | [See below](#annals) |
 | The Asylum | Identity Crisis | [See below](#asylum) |

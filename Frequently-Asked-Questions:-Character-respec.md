@@ -30,6 +30,12 @@ There are three known ways to change your assigned perks on your skill trees in 
 2. Running Legacy of the Dragonborn in far enough will eventually get you to a point where you are asked to help build a planetarium in the museum. Once you get far enough in LOTD's plotline, you can acquire a control cube for this planetarium, which will give you access to your skill trees as well. Disadvantage: you do have to get fairly far in on LOTD's plotline before you can do this. Advantage: does not require you to be on Solstheim to work. You just have to visit your museum.
 3. Depending on your plot choices in Vigilant, you may also trigger a third way to respec your character. We will _not_ go into detail on this, because spoilers. Suffice to say that since this depends upon your plot choices, it is not a guaranteed means to respec.
 
+## "How can I reset my character's skills in Tuxborn?"
+
+The vanilla functionality of setting a skill Legendary will still work in Tuxborn, although you may find that it's not nearly as useful in Tuxborn as it is in an unmodded playthrough. See [[Frequently Asked Questions: General game functionality]] for more on this.
+
+Other than that, we do not have an in-game way to reset a skill to its original state. So if you're not happy with a skill and want to reset it, your best option will be to just set it Legendary as per vanilla Skyrim. Otherwise (for example, if the skill's not to 100 yet and you want to reset it anyway), you will need to either resort to the console, or else Rule 11 something into the load order that will give you that functionality.
+
 ## "Are there ways I can get extra skill points in Tuxborn besides the ones awarded on level up?"
 
 You have several options if you want to get additional skill points to spend.

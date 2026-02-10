@@ -25,7 +25,12 @@ Level 25+ might be a better target to shoot for.
 
 If you're already inclined to run a squad anyway, be aware that since you'll have the four mercenaries as well, that may make your squad too large to be practical. So you'll need to make a judgment call as to how many of your own followers to bring, and whether you want to focus on having your own followers vs. using the provided mercenaries.
 
-If you haven't played Wyrmstooth before, we recommend running it with the mercenaries just to introduce yourself to the characters, and no more than one or two other followers from the mainland. Try not to have too big a follower squad, otherwise you may find you'll just follow your followers and not get to do much direct combat yourself. Also, you'll run the risk of followers provoking each other, and maybe even killing each other, in the event of friendly fire. As per the Wyrmstooth official guide PDF, the mercenaries are set Essential. But any other followers you bring in _might not be_, so plan wisely.
+If you haven't played Wyrmstooth before, we recommend running it with the mercenaries just to introduce yourself to the characters, and no more than one or two other followers from the mainland. Try not to have too big a follower squad, otherwise you may run in into one or more of the following problems:
+
+1. Your followers may kill everything in combat before you can
+2. You'll run the risk of followers provoking each other, and maybe even killing each other, in the event of friendly fire.
+3. As per the Wyrmstooth official guide PDF, the mercenaries are set Essential. But any other followers you bring in _might not be_, so plan wisely
+4. A few of Wyrmstooth's side quests require you to kill troublesome NPCs or creatures for bounty purposes, but if your followers kill the target before _you_ do, this may block you from finishing the relevant quest and you'll have to invoke the console
 
 Lydia and Xelzaz both have Wyrmstooth-specific commentary, so they would be excellent choices for followers to bring with you from the mainland. But if you bring Lydia in, because of the aforementioned friendly fire issue, it might be a good idea to use her MCM option to set her Essential. The mercenaries _do_ include a Destruction mage!
 
@@ -82,7 +87,9 @@ There are a couple of immediate ways you can deal with this:
 1. Return to the Imperial dock which is your first landing point on the island. There, you should be able to find the Red Wave waiting, and you can take the ship back to Solitude.
 2. You can use the console command `tcl` to temporarily turn off collision, and go out across the water from Wyrmstooth's western shore to find that fast travel marker and mark it as discovered. It _is_ there, it's just not discovered, and therefore not visible on your map. So if you go to the specific spot where the fast travel marker is present, you can discover it and solve this problem. Then return to the island's shore and turn collision back on by a second use of the `tcl` command.
 
-If you are unable for whatever reason to use your console (e.g., you're a Steam Deck player and you don't have an external keyboard available for your Deck), then just be mindful that you have to travel to and from the island via the Red Wave. Or, use any of the options on the [[Means of teleportation in Tuxborn]] page.
+(Steam Deck players, remember that if you're on the official current build, you will need to use one of the workarounds described in [[Frequently Asked Questions: How to use console on Steam Deck]].)
+
+If you are unable for whatever reason to use your console, then just be mindful that you have to travel to and from the island via the Red Wave. Or, use any of the options on the [[Means of teleportation in Tuxborn]] page.
 
 You can still come in on the Dev Aveza, but if you have to leave the island via any other means, you'll need to go to the Safehouse and use the ship in a bottle on the mantelpiece over the fireplace to bring the airship back to its dock at the museum. Or, if you acquire Picky's Beacon and Resonator, you can use those to call the airship back to you once you're back in Skyrim.
 

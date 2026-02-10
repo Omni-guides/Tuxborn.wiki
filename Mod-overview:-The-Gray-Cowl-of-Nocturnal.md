@@ -39,19 +39,37 @@ Whether or not you're playing an explicitly stealth-oriented character, you migh
 
 ## "Does The Gray Cowl of Nocturnal have any displayable LOTD artifacts?"
 
-The Gray Cowl itself should be displayable in the Daedric Exhibit Hall. We'll note more artifacts here as we identify them.
+The Gray Cowl itself should be displayable in the Daedric Exhibit Hall.
+
+Once you finish Gray Cowl's main quest, a display will activate for it in Dragonborn Hall. Thirteen items can be displayed there. Have a look at [the LOTD wiki's page for the display](https://legacy-of-the-dragonborn.fandom.com/wiki/Dragonborn_Hall_(SSE)#The_Gray_Cowl_of_Nocturnal_Display) for a full list.
 
 ## "What kinds of armor and weapons are available in The Gray Cowl of Nocturnal?"
 
+Most of the items on the link given in the previous section are weapons and enchanted garb. See that link for further details.
+
 ## "Does The Gray Cowl of Nocturnal have a player home?"
+
+Yes, Shanta Filibb. It has a selection of upgrades you can purchase for it at the emporium in Ben Arai, including an armory, smithing stations, and an enchanting station. The basement includes several mannequins and weapons racks. Design-wise, it has a mostly outdoor focus, though this can be problematic when sandstorms come in!
+
+Its location in the worldspace for Gray Cowl argues against it being your primary home base, but it can certainly serve as a temporary base while you're engaged with the Gray Cowl plotline.
+
+Additionally, there is a shack in Ben Arai known to be usable as a home prior to getting Shanta Filibb, if you need to.
 
 ## "Are there any new followers in The Gray Cowl of Nocturnal?"
 
+TBD.
+
 ## "What other custom items are in The Gray Cowl of Nocturnal?"
+
+TBD.
 
 ## "What side quests are available in The Gray Cowl of Nocturnal?"
 
+There are a few that come with the main mod, and quite a few more included in our load order courtesy of [Betalille's Hammerfell Quest Bundle](https://www.nexusmods.com/skyrimspecialedition/mods/89977). So you should have quite a bit to do while you're down in Hammerfell.
+
 ## "How do I return to Skyrim after running The Gray Cowl of Nocturnal?"
+
+TBD.
 
 ## "What are some other recommendations for running The Gray Cowl of Nocturnal?"
 

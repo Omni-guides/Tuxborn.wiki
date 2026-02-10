@@ -74,3 +74,12 @@ TBD.
 ## "What are some other recommendations for running The Gray Cowl of Nocturnal?"
 
 ## "Any spoiler issues to know?"
+
+<details>
+<summary><i>I found a book called Legacy of the Dragonguard, and I wasn't running Gray Cowl, what do I do with this book?</i></summary>
+<br>
+
+This book is known to come out of Betalille's Hammerfell Quest Bundle, mentioned above. The quests included as part of that mod mention the Hammerfell Blades--and the Dragonguard. So while this is as of yet unconfirmed, it is likely that you'll need to take that book into that quest and find out what to do with it at that point. We will share more info on the relevant quest when Anna's able to confirm.
+
+The book is also known to rarely spawn in the world outside of Hammerfell, and it is a Speech skill book. So be aware that if you read the book to get the skill point, it _is_ a quest item and you won't be able to remove it from your inventory. You will either need to launch Gray Cowl so you can eventually play out the relevant quest, or else consider taking console-level steps to destroy the item if you have no intention of playing Gray Cowl.
+</details>

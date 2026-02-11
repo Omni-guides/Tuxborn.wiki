@@ -98,14 +98,9 @@ The reason helping Hadvar or Ralof is entirely optional is because they will _no
 <summary><i>What to do if you find Hadvar or Ralof <b>not</b> in a wounded state...</i></summary>
 <br>
 
-If you enter the cave and find Hadvar or Ralof apparently _not_ hurt and with the only dialogue available just being about dragons, then you've probably skipped the part where you need to read the Adventurer's Journal mentioned above.
+Players have periodically reported entering the cave and finding Hadvar or Ralof apparently _not_ hurt, and with the only dialogue available just being about dragons. The Tuxborn team so far has not been able to reproduce this issue.
 
-Try this:
-
-1. Exit the cave
-2. Read the journal, which should trigger the appropriate objectives
-3. Re-enter the cave and return to whichever man you want to help
-4. He should, hopefully, be in the correct state now
+If you _can_ regularly reproduce it, and you haven't Rule 11'd your playthrough, then please check in on #txbn-support so we can get more information from you. And in the meantime, go ahead and skip trying to rescue either Hadvar or Ralof. As noted in the previous section, this _is_ entirely optional. Proceed to Riverwood.
 </details>
 
 <details>

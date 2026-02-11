@@ -13,7 +13,7 @@ There are two initial requirements you'll need to fulfill:
 * You must be at least level 10
 * You need to play through the main quest to the point of concluding The Way of the Voice (so yes, you do need to be the Dragonborn)
 
-Once you are past these two checkpoints, then you will need to steal or pickpocket any item. Doing so will trigger a vision you'll need to investigate, and which should lead you to the portal you can take to run the mod.
+Once you are past these two checkpoints, then you will need to steal or pickpocket any item. Doing so will trigger a vision you'll need to investigate, and which should lead you to the home of an NPC who will explain your vision and send you to where you can officially begin the mod.
 
 ## "What level is recommended to begin The Gray Cowl of Nocturnal?"
 
@@ -52,6 +52,8 @@ The TES Mods wiki has a walkthrough page for Gray Cowl's main quest, which inclu
 | Pickpocket/Keymaster | Security/Misdirection | No equivalent perk on the Security tree, so we suggest Misdirection to bump up your pickpocketing chances in general. |
 | Illusion/Quiet Casting | Sneak/Silent Casting | Adamant moves this perk over to the Sneak tree so sneak casters don't have to invest points in Illusion if they don't want to. | 
 | Illusion/Expert Illusion | Illusion/Illusionist | Illusion spells cost 25/50% less Magicka. (Recommended higher tier of this for casting Invisibility as well as Muffle.) |
+
+If you are not planning on heavily investing perks on your Security, Sneak, and Illusion trees in your playthrough, then you should put serious thought into gear with relevant enchantments.
 
 ## "Does The Gray Cowl of Nocturnal have any displayable LOTD artifacts?"
 
@@ -98,4 +100,25 @@ TBD.
 This book is known to come out of Betalille's Hammerfell Quest Bundle, mentioned above. The quests included as part of that mod mention the Hammerfell Blades--and the Dragonguard. So while this is as of yet unconfirmed, it is likely that you'll need to take that book into that quest and find out what to do with it at that point. We will share more info on the relevant quest when Anna's able to confirm.
 
 The book is also known to rarely spawn in the world outside of Hammerfell, and it is a Speech skill book. So be aware that if you read the book to get the skill point, it _is_ a quest item and you won't be able to remove it from your inventory. You will either need to launch Gray Cowl so you can eventually play out the relevant quest, or else consider taking console-level steps to destroy the item if you have no intention of playing Gray Cowl.
+</details>
+
+<details>
+<summary><i>How to get through the Chamber of Fire...</i></summary>
+<br>
+
+The very aptly named Chamber of Fire will require you to get across an open space to the quest marker on the other side. Below you is active fire, which will kill you if you fall into it. This will also bypass Shades of Mortality completely, so we cannot stress this strongly enough:
+
+‼️ **Save your game before attempting to cross the chamber. Otherwise you will be thrown back to whenever your last save was, and this will put you at risk of losing a lot of progress if you haven't saved recently! ** ‼️
+
+There will be a Bust of the Gray Fox nearby that you can activate to give you a clue as to how to cross the chamber. As per that clue, you will need to use the Clairvoyance spell. If you didn't already know it before running the mod, you should have found a copy of the spellbook on your way to this chamber. So be sure to read and learn the spell.
+
+Casting Clairvoyance will show you the usual smoky blue line, and you will need to walk out on top of where that line leads. As soon as you reach the end of the current visible line, cast the spell again. _Do it quickly_, or else you _will_ fall into the fire.
+
+It'll take about four rounds of this before you'll finally make it to the other side of the chamber.
+
+Alternate means of crossing the chamber may or may not work. The Shadow Path spell won't reach far enough from where you came in, but it _might_ work if you're already partway out into the room and you do it _very quickly_. You may need to wield Clairvoyance on one hand and Shadow Path on the other for this to work properly.
+
+Likewise, you _might_ be able to make it across the chamber with all three words of Whirlwind Sprint.
+
+We'll update this page appropriately if these alternate means are confirmed.
 </details>

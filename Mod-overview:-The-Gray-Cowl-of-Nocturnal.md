@@ -31,11 +31,27 @@ The mod does not overtly _require_ you to be a stealth-type character (thief _or
 
 ## "What followers are best to bring to The Gray Cowl of Nocturnal?"
 
-None of our custom followers are known to have commentary specific to this mod, and the mod has no known constraints on followers. So player's choice here.
+The Gray Cowl of Nocturnal expects you to run its plot alone. In fact, the first NPC you meet as part of the plot will tell you this explicitly.
+
+Some custom followers who have the capability to port to catch up with you may wind up following you into the plot, regardless. So for RP purposes, you will need to decide whether to explicitly tell any followers to wait for you somewhere, or else assume that followers do in fact have some in-character means to catch up with you.
 
 ## "What should I bring to run The Gray Cowl of Nocturnal?"
 
 Whether or not you're playing an explicitly stealth-oriented character, you might want to put some effort into leveling your Sneak as well as your Security tree (to cover the potential need to pickpocket while in the mod). A lot of the mod will be oriented around stealth and puzzles.
+
+The TES Mods wiki has a walkthrough page for Gray Cowl's main quest, which includes [recommended skills](https://tes-mods.fandom.com/wiki/The_Call_of_Gray_Cowl_of_Nocturnal#Recommended_Prerequisites). However, their list is assuming the vanilla skills tree. For Tuxborn's purposes, since we are running Adamant to overhaul our skill trees, here are the recommended equivalents:
+
+| Vanilla skill | Tuxborn skill | Notes
+| --- | --- | --- | --- |
+| Sneak/Stealth | Sneak/Agent | You are 25/50% harder to detect while sneaking. |
+| Sneak/Muffled Movement | Use enchantment or spell | Muffled Movement was removed from the Sneak tree by Adamant. |
+| Sneak/Light Foot | Sneak/Trespasser | You no longer trigger traps, and you can execute a silent roll while sneaking. |
+| Sneak/Silence | Use Muffle enchantment or spell | Silence was removed from the Sneak tree by Adamant. |
+| Sneak/Shadow Warrior | Sneak/Living Shadow | Once every 10 seconds, sneaking in combat causes enemies to stop searching for you. |
+| Lockpicking/Master Locks | Security/Collector | You are 25/50% better at lockpicking and pickpocketing. |
+| Pickpocket/Keymaster | Security/Misdirection | No equivalent perk on the Security tree, so we suggest Misdirection to bump up your pickpocketing chances in general. |
+| Illusion/Quiet Casting | Sneak/Silent Casting | Adamant moves this perk over to the Sneak tree so sneak casters don't have to invest points in Illusion if they don't want to. | 
+| Illusion/Expert Illusion | Illusion/Illusionist | Illusion spells cost 25/50% less Magicka. (Recommended higher tier of this for casting Invisibility as well as Muffle.) |
 
 ## "Does The Gray Cowl of Nocturnal have any displayable LOTD artifacts?"
 

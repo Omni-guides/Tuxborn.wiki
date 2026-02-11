@@ -42,7 +42,7 @@ Whether or not you're playing an explicitly stealth-oriented character, you migh
 The TES Mods wiki has a walkthrough page for Gray Cowl's main quest, which includes [recommended skills](https://tes-mods.fandom.com/wiki/The_Call_of_Gray_Cowl_of_Nocturnal#Recommended_Prerequisites). However, their list is assuming the vanilla skills tree. For Tuxborn's purposes, since we are running Adamant to overhaul our skill trees, here are the recommended equivalents:
 
 | Vanilla skill | Tuxborn skill | Notes
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | Sneak/Stealth | Sneak/Agent | You are 25/50% harder to detect while sneaking. |
 | Sneak/Muffled Movement | Use enchantment or spell | Muffled Movement was removed from the Sneak tree by Adamant. |
 | Sneak/Light Foot | Sneak/Trespasser | You no longer trigger traps, and you can execute a silent roll while sneaking. |

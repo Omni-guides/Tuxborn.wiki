@@ -53,7 +53,11 @@ The TES Mods wiki has a walkthrough page for Gray Cowl's main quest, which inclu
 | Illusion/Quiet Casting | Sneak/Silent Casting | Adamant moves this perk over to the Sneak tree so sneak casters don't have to invest points in Illusion if they don't want to. | 
 | Illusion/Expert Illusion | Illusion/Illusionist | Illusion spells cost 25/50% less Magicka. (Recommended higher tier of this for casting Invisibility as well as Muffle.) |
 
-If you are not planning on heavily investing perks on your Security, Sneak, and Illusion trees in your playthrough, then you should put serious thought into gear with relevant enchantments.
+The Clairvoyance spell is critical. See the spoiler about the Chamber of Fire below.
+
+Other recommended spells to consider include Invisibility, Muffle, and maybe also Shadow Path.
+
+If you are not planning on heavily investing perks on your Security, Sneak, and Illusion trees in your playthrough, and/or not putting skills into magic at all, then you should put serious thought into gear with relevant enchantments and/or potions with relevant abilities.
 
 ## "Does The Gray Cowl of Nocturnal have any displayable LOTD artifacts?"
 

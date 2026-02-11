@@ -106,9 +106,9 @@ The book is also known to rarely spawn in the world outside of Hammerfell, and i
 <summary><i>How to get through the Chamber of Fire...</i></summary>
 <br>
 
-The very aptly named Chamber of Fire will require you to get across an open space to the quest marker on the other side. Below you is active fire, which will kill you if you fall into it. This will also bypass Shades of Mortality completely, so we cannot stress this strongly enough:
+The very aptly named Chamber of Fire, in the Hall of the Initiation, will require you to get across an open space to the quest marker on the other side. Below you is active fire, which will kill you if you fall into it. This will also bypass Shades of Mortality completely, so we cannot stress this strongly enough:
 
-‼️ **Save your game before attempting to cross the chamber. Otherwise you will be thrown back to whenever your last save was, and this will put you at risk of losing a lot of progress if you haven't saved recently! ** ‼️
+‼️ **Save your game before attempting to cross the chamber. Otherwise you will be thrown back to whenever your last save was, and this will put you at risk of losing a lot of progress if you haven't saved recently!** ‼️
 
 There will be a Bust of the Gray Fox nearby that you can activate to give you a clue as to how to cross the chamber. As per that clue, you will need to use the Clairvoyance spell. If you didn't already know it before running the mod, you should have found a copy of the spellbook on your way to this chamber. So be sure to read and learn the spell.
 

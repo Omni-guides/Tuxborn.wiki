@@ -47,12 +47,12 @@ The TES Mods wiki has a walkthrough page for Gray Cowl's main quest, which inclu
 
 | Vanilla skill | Tuxborn skill | Notes
 | --- | --- | --- |
-| Sneak/Stealth | Sneak/Agent | You are 25/50% harder to detect while sneaking. |
+| Sneak/Stealth | Sneak/Agent | You are 25/50% harder to detect while sneaking. (Upper tier of this skill is recommended.) |
 | Sneak/Muffled Movement | Use enchantment or spell | Muffled Movement was removed from the Sneak tree by Adamant. |
 | Sneak/Light Foot | Sneak/Trespasser | You no longer trigger traps, and you can execute a silent roll while sneaking. |
 | Sneak/Silence | Use Muffle enchantment or spell | Silence was removed from the Sneak tree by Adamant. |
 | Sneak/Shadow Warrior | Sneak/Living Shadow | Once every 10 seconds, sneaking in combat causes enemies to stop searching for you. |
-| Lockpicking/Master Locks | Security/Collector | You are 25/50% better at lockpicking and pickpocketing. |
+| Lockpicking/Master Locks | Security/Collector | You are 25/50% better at lockpicking and pickpocketing. (Upper tier of this skill is recommended.) |
 | Pickpocket/Keymaster | Security/Misdirection | No equivalent perk on the Security tree, so we suggest Misdirection to bump up your pickpocketing chances in general. |
 | Illusion/Quiet Casting | Sneak/Silent Casting | Adamant moves this perk over to the Sneak tree so sneak casters don't have to invest points in Illusion if they don't want to. | 
 | Illusion/Expert Illusion | Illusion/Illusionist | Illusion spells cost 25/50% less Magicka. (Recommended higher tier of this for casting Invisibility as well as Muffle.) |

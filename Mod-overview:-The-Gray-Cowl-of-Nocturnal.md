@@ -1,5 +1,3 @@
-This page is mostly a stub since Anna hasn't actually played this mod yet in Tuxborn, but here's what she knows so far!
-
 ## "What is this mod about?"
 
 It's a new lands mod that takes you to the Alik'r Desert in Hammerfell, and lets you have a path to finding the Gray Cowl of Nocturnal.

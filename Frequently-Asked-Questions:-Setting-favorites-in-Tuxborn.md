@@ -35,4 +35,4 @@ Anything you like! Some suggestions to consider:
 * Secondary weapon on slot 2
 * Any means to summon custom followers you're running, which could be a power or a spell depending on which specific followers you have
 * The Stash Supplies spell from Legacy of the Dragonborn, if you're a fan of that spell
-* Any other weapons or spells you regularly use
+* Any other weapons, spells, powers, potions, etc. that you regularly use

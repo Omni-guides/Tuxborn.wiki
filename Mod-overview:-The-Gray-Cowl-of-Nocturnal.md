@@ -69,6 +69,10 @@ Once you finish Gray Cowl's main quest, a display will activate for it in Dragon
 
 Most of the items on the link given in the previous section are weapons and enchanted garb. See that link for further details.
 
+In addition to the displayable items, you should be able to find the following as you run the mod:
+
+* [Elven Club](https://tes-mods.fandom.com/wiki/Elven_Club)
+
 ## "Does The Gray Cowl of Nocturnal have a player home?"
 
 Yes, Shanta Filibb. It has a selection of upgrades you can purchase for it at the emporium in Ben Arai, including an armory, smithing stations, and an enchanting station. The basement includes several mannequins and weapons racks. Design-wise, it has a mostly outdoor focus, though this can be problematic when sandstorms come in!

@@ -123,3 +123,9 @@ Anna is conducting research into a possible R11 configuration involving SunHelm 
 We will not be taking down the [[Survival mode]] page yet as that information is still relevant to build 1.1.3, our current official build, as well as any earlier Tuxborn build. That page has however been tweaked to make it clear it will not apply to 1.2.
 
 ‼️ **And as a general reminder, whether you decide to implement the same R11 config Anna does or build one of your own, disabling fast travel will break the Dev Aveza in Legacy of the Dragonborn! So if you care about the airship continuing to work, DO NOT TURN OFF FAST TRAVEL.** ‼️
+
+## Umbra
+
+The Umbra Creation is still active in our load order. However, it is impacted by [a patch](https://www.nexusmods.com/skyrimspecialedition/mods/69553) that renames the version of Umbra provided by the Creation to Penumbra instead, to allow for compatibility with running [There Is No Umbra](https://www.nexusmods.com/skyrimspecialedition/mods/89089).
+
+The patch treats the renamed weapon, Penumbra, as its own thing rather than as the Daedric artifact Umbra. It tweaks quest objectives and such to allow for this lore change. Otherwise, the Creation should function as expected. And Penumbra _will_ be displayable in the LOTD museum.

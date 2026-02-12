@@ -102,11 +102,19 @@ There are a few that come with the main mod, and quite a few more included in ou
 
 ## "How do I return to Skyrim after running The Gray Cowl of Nocturnal?"
 
-TBD.
+Once you make it to the Alik'r Desert as part of running Gray Cowl's main plot, you will get access to a Portal Room which will let you port back to Skyrim. This will land you at a location tagged "Teleport to Ben Arai", in Falkreath, a short ways southwest of Lakeview Manor.
+
+## "I found the Teleport to Ben Arai portal even before running Gray Cowl, can I still use it?"
+
+It is likely that the portal activates as soon as you meet Gray Cowl's criteria for launching, as described above. You _can_ use the portal, but it will land you in Ben Arai's Portal Room. From there, you will have access to Hammerfell in general. However, it is also most likely going to block you from running Gray Cowl's main plot properly. At most, you may be able to run assorted Hammerfell side quests. If you go through the portal early, though, we recommend caution before picking up any unfamiliar quests. You might wish to doublecheck [the TES Mods wiki page for Gray Cowl](https://tes-mods.fandom.com/wiki/The_Call_of_Gray_Cowl_of_Nocturnal) to confirm which quests are side quests for the mod, as well as [Betalille's Hammerfell Quest Bundle](https://www.nexusmods.com/skyrimspecialedition/mods/89977).
 
 ## "What are some other recommendations for running The Gray Cowl of Nocturnal?"
 
-If you have trouble figuring out how to run the mod's main quest, the TES Mods wiki has [a walkthrough you can follow.](https://tes-mods.fandom.com/wiki/The_Call_of_Gray_Cowl_of_Nocturnal)
+If you have trouble figuring out how to run the mod's main quest, the TES Mods wiki has [a walkthrough you can follow](https://tes-mods.fandom.com/wiki/The_Call_of_Gray_Cowl_of_Nocturnal).
+
+And re: bringing followers into Gray Cowl's worldspace: even if you are running custom followers that provide you a means to summon them if you get separated, we recommend you _avoid_ doing that at least as long as you're running the mod's main plot. There are multiple traps and portals you'll have to navigate through, and one trap in particular where you should assume followers will _not_ be able to do what you're doing. (See below spoiler re: the Chamber of Fire.)
+
+Once you're through the mod's main plot and you make it down to Ben Arai, you will be in a better position to bring your followers to you.
 
 ## "Any spoiler issues to know?"
 

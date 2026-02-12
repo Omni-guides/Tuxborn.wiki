@@ -37,7 +37,7 @@ Some custom followers who have the capability to port to catch up with you may w
 
 So far, we can confirm that Auri, Remiel, and Xelzaz all appear to respect Gray Cowl of Nocturnal's no followers constraint (although we still need to confirm if they will port in once you reach somewhere you can fast travel).
 
-Players familiar with Xelzaz may recall that Xelzaz's personal quest does, in fact, involve him wanting to go to Hammerfell. You would therefore be reasonable in concluding that _your_ going there as part of Gray Cowl's plot would be of narrative interest to him! However, Xelzaz is not known to have any compatibility with The Gray Cowl of Nocturnal. So you therefore may wish to specifically avoid bringing him down there with you, or summoning him to you after the fact, depending on your personal tolerances for narrative cohesion.
+Players familiar with Xelzaz may recall that Xelzaz's personal quest does, in fact, involve him wanting to go to Hammerfell. You would therefore be reasonable in concluding that _your_ going there as part of Gray Cowl's plot would be of interest to him! However, Xelzaz is not known to have any compatibility with The Gray Cowl of Nocturnal. So you therefore may wish to specifically avoid bringing him down there with you, or summoning him to you after the fact, depending on your personal tolerances for narrative cohesion.
 
 ## "What should I bring to run The Gray Cowl of Nocturnal?"
 

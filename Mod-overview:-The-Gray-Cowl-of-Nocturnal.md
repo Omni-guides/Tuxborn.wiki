@@ -126,3 +126,10 @@ Likewise, you _might_ be able to make it across the chamber with all three words
 
 We'll update this page appropriately if these alternate means are confirmed.
 </details>
+
+<details>
+<summary><i>What is the Altar of Shame for in the Hall of the Initiation...?</i></summary>
+<br>
+
+It's a way for you to port back out into main Skyrim partway through running that part of the mod, if you so wish. It will present you with a snarky prompt about it, though!
+</details>

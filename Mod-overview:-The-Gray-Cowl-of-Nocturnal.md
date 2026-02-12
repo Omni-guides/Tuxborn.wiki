@@ -67,6 +67,8 @@ The Gray Cowl itself should be displayable in the Daedric Exhibit Hall.
 
 Once you finish Gray Cowl's main quest, a display will activate for it in Dragonborn Hall. Thirteen items can be displayed there. Have a look at [the LOTD wiki's page for the display](https://legacy-of-the-dragonborn.fandom.com/wiki/Dragonborn_Hall_(SSE)#The_Gray_Cowl_of_Nocturnal_Display) for a full list.
 
+The displayable items do _not_ appear to have replica recipes, so you may need to put some thought into which items you'll want to display vs. which ones you'll want to use.
+
 ## "What kinds of armor and weapons are available in The Gray Cowl of Nocturnal?"
 
 Most of the items on the link given in the previous section are weapons and enchanted garb. See that link for further details.

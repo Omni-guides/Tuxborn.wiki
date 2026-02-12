@@ -71,6 +71,7 @@ The following mods impact Anniversary Edition content.
 | [On a Crimson Trail](https://www.nexusmods.com/skyrimspecialedition/mods/52647) | Provides a structured framing story for all of the Alternative Armors related to the Crimson Dirks. |
 | [Rebalancing Anniversary Edition](https://www.nexusmods.com/skyrimspecialedition/mods/61004) | Adjusts a lot of the requirements for a large number of the AE quests, including getting houses and Alternative Armor sets. |
 | [Skyrim Extended Cut - Saints and Seducers](https://www.nexusmods.com/skyrimspecialedition/mods/72772) | Significant overhaul of the Saints & Seducers Creation in the AE. |
+| [There Is No (CC) Umbra](https://www.nexusmods.com/skyrimspecialedition/mods/69553) | Renames the Umbra provided by the Umbra Creation to Penumbra, to allow compatibility with running There Is No Umbra in our load order. The patch treats Penumbra as its own thing, rather than as the Daedric artifact Umbra, and changes references to it accordingly. The Creation should otherwise function as expected. |
 
 ### Legacy of the Dragonborn AE changes
 

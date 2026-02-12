@@ -74,7 +74,7 @@ In addition to the displayable items, you should be able to find the following a
 * [Elven Club](https://tes-mods.fandom.com/wiki/Elven_Club)
 * [Umbra](https://tes-mods.fandom.com/wiki/Umbra_(The_Gray_Cowl_of_Nocturnal))
 
-The Umbra in this list is intended by the mod to be _the_ Umbra. However, in our load order, a Legacy of the Dragonborn patch renames the weapon to 'False Umbra'. Tuxborn's canonical Umbra should be acquired by running There Is No Umbra.
+The Umbra in this list is intended by the mod to be _the_ Umbra. However, in our load order, a Legacy of the Dragonborn patch renames the weapon to 'False Umbra'. Tuxborn's canonical Umbra should be acquired by running There Is No Umbra. False Umbra is not displayable, but it _is_ a decent weapon, so you may wish to keep it in your arsenal.
 
 ## "Does The Gray Cowl of Nocturnal have a player home?"
 

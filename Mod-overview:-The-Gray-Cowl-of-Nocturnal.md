@@ -92,7 +92,7 @@ TBD.
 
 ## "What other custom items are in The Gray Cowl of Nocturnal?"
 
-There is a new spell called Ancient Vision, which is meant to be used as part of the mod's puzzles.
+There is a new spell called Ancient Vision, which is meant to be used as part of the mod's puzzles. It won't have any useful purpose outside of the context of the mod, though.
 
 ## "What side quests are available in The Gray Cowl of Nocturnal?"
 

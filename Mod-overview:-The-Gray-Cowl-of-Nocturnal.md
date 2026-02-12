@@ -35,6 +35,8 @@ The Gray Cowl of Nocturnal expects you to run its plot alone. In fact, the first
 
 Some custom followers who have the capability to port to catch up with you may wind up following you into the plot, regardless. So for RP purposes, you will need to decide whether to explicitly tell any followers to wait for you somewhere, or else assume that followers do in fact have some in-character means to catch up with you.
 
+So far, we can confirm that Auri, Remiel, and Xelzaz all appear to respect Gray Cowl of Nocturnal's no followers constraint (although we still need to confirm if they will port in once you reach somewhere you can fast travel).
+
 ## "What should I bring to run The Gray Cowl of Nocturnal?"
 
 Whether or not you're playing an explicitly stealth-oriented character, you might want to put some effort into leveling your Sneak as well as your Security tree (to cover the potential need to pickpocket while in the mod). A lot of the mod will be oriented around stealth and puzzles.

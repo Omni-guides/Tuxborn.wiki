@@ -83,7 +83,7 @@ TBD.
 
 ## "What other custom items are in The Gray Cowl of Nocturnal?"
 
-TBD.
+There is a new spell called Ancient Vision, which is meant to be used as part of the mod's puzzles.
 
 ## "What side quests are available in The Gray Cowl of Nocturnal?"
 
@@ -94,6 +94,8 @@ There are a few that come with the main mod, and quite a few more included in ou
 TBD.
 
 ## "What are some other recommendations for running The Gray Cowl of Nocturnal?"
+
+If you have trouble figuring out how to run the mod's main quest, the TES Mods wiki has [a walkthrough you can follow.](https://tes-mods.fandom.com/wiki/The_Call_of_Gray_Cowl_of_Nocturnal)
 
 ## "Any spoiler issues to know?"
 

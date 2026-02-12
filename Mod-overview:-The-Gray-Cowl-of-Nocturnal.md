@@ -45,6 +45,10 @@ Whether or not you're playing an explicitly stealth-oriented character, you migh
 
 The TES Mods wiki has a walkthrough page for Gray Cowl's main quest, which includes [recommended skills](https://tes-mods.fandom.com/wiki/The_Call_of_Gray_Cowl_of_Nocturnal#Recommended_Prerequisites). However, their list is assuming the vanilla skills tree. For Tuxborn's purposes, since we are running Adamant to overhaul our skill trees, here are the recommended equivalents:
 
+<details>
+<summary><i>Table of recommended skills...</i></summary>
+<br>
+
 | Vanilla skill | Tuxborn skill | Notes
 | --- | --- | --- |
 | Sneak/Stealth | Sneak/Agent | You are 25/50% harder to detect while sneaking. (Upper tier of this skill is recommended.) |
@@ -56,6 +60,7 @@ The TES Mods wiki has a walkthrough page for Gray Cowl's main quest, which inclu
 | Pickpocket/Keymaster | Security/Misdirection | No equivalent perk on the Security tree, so we suggest Misdirection to bump up your pickpocketing chances in general. |
 | Illusion/Quiet Casting | Sneak/Silent Casting | Adamant moves this perk over to the Sneak tree so sneak casters don't have to invest points in Illusion if they don't want to. | 
 | Illusion/Expert Illusion | Illusion/Illusionist | Illusion spells cost 25/50% less Magicka. (Recommended higher tier of this for casting Invisibility as well as Muffle.) |
+</details>
 
 The Clairvoyance spell is critical. See the spoiler about the Chamber of Fire below.
 

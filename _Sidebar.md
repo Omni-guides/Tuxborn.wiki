@@ -18,12 +18,12 @@
 
 * [[KEEP Installation and config guides]]: Information to help you through installing and configuring Tuxborn
 
-* [[Known quest‐blocking bugs in Tuxborn]]: Running list of known issues that break vanilla and mod quests in Tuxborn
+* [[KEEP Known quest‐blocking bugs in Tuxborn]]: Running list of known issues that break vanilla and mod quests in Tuxborn
 
-* [[Legacy of the Dragonborn]]: Overview for all things pertaining to LOTD
+* [[MOVE Legacy of the Dragonborn]]: Overview for all things pertaining to LOTD
 
-* [[Quest mod overviews]]: Overviews for all other quest mods in Tuxborn
+* [[MOVE Quest mod overviews]]: Overviews for all other quest mods in Tuxborn
 
-* [[Upgrading Tuxborn]]: Info on how and if you should upgrade your existing Tuxborn install to a new release
+* [[KEEP Upgrading Tuxborn]]: Info on how and if you should upgrade your existing Tuxborn install to a new release
 
-* [[Emissaries of Tux]]: General spoiler-free info on Emissaries of Tux
+* [[KEEP Emissaries of Tux]]: General spoiler-free info on Emissaries of Tux

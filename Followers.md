@@ -1,3 +1,5 @@
+‼️ **This content will be eventually moving to a new location as the Tuxborn team is working on a new site, which will include an updated version of the wiki to fit all 1.2 content.** ‼️
+
 This page is the index for all information about followers in Tuxborn. This includes both high-level, general information, as well as in-depth data on specific followers.
 
 Additional follower overviews are on the way, as Annathepiper continues to explore the various custom followers Tuxborn offers. Players who have a solid idea of one or more of our custom followers are welcome to submit suggested content for them to Anna for cleanup and posting.

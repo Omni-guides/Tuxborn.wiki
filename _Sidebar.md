@@ -6,7 +6,7 @@
 
 * [[MOVE Base game content in Tuxborn]]: Overview of how base game content is impacted in Tuxborn
 
-* [[Content and quests]]: General overview of content and quests information, look here if what you want isn't covered by other topics
+* [[MOVE Content and quests]]: General overview of content and quests information, look here if what you want isn't covered by other topics
 
 * [[Followers]]: Information on followers available in Tuxborn
 

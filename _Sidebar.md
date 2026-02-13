@@ -1,5 +1,8 @@
 **Tuxborn wiki links**:
 
+⚠️: Will eventually be moving to a new location
+✅: Will be staying here but with likely content changes
+
 * ‼️ **[[Tuxborn 1.2 beta information]]: Look here for information on the 1.2 beta, now in testing** ‼️
 
 * ⚠️ [[Additional player resources]]: Miscellaneous additional resources of interest 

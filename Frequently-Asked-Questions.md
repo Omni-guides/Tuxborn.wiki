@@ -1,3 +1,5 @@
+‼️ **Some of the content on this page will eventually be moving to a new location, as the Tuxborn team is working on a brand new site. Expect this page to undergo some upheavals soon!** ‼️
+
 We have a lot of questions that regularly come up on the #txbn-general channel on the Aetherius Modding Discord. This page is the main index for all of that content, and covers a wide variety of topics. If it's a topic not covered on the main [[Content and quests]] page, it's probably covered here.
 
 * [[Frequently Asked Questions: Character respec]]: Covers the various ways you can change aspects of your character, including race, appearance, skill points, perk points, and attribute points

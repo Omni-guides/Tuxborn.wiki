@@ -1,3 +1,5 @@
+‼️ **Some of the content on this page will eventually be moving to a new location, as the Tuxborn team is working on a brand new site. Expect this page to undergo some upheavals soon!** ‼️
+
 This page covers topics about early content in the game, for players just getting started in Tuxborn.
 
 * [[Creating your character]]: Covers recommendations for creating your character, including various things to look out for in RaceMenu, and how to handle using presets.

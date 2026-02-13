@@ -1,3 +1,5 @@
+‼️ **This content will be eventually moving to a new location as the Tuxborn team is working on a new site, which will include an updated version of the wiki to fit all 1.2 content.** ‼️
+
 This page covers links off to overviews of other major quest mods Tuxborn includes, aside from [[Legacy of the Dragonborn]], which has its own index. Each page featured here provides an in-depth overview of information of interest about the mod in question.
 
 Information you can find on these pages will include but not necessarily be limited to topics such as:

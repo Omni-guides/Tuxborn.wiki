@@ -89,8 +89,8 @@ False Umbra is not displayable, but it _is_ a very strong weapon, with stats tha
 
 LOTD's wiki says this about the weapon's enchantment:
 
-* If target dies within 20 seconds, [fills](http://en.uesp.net/wiki/Skyrim:Soul_Trap_(effect)) a soul gem.
-* Critical_Strikes damage is doubled compared to vanilla.
+>* If target dies within 20 seconds, [fills](http://en.uesp.net/wiki/Skyrim:Soul_Trap_(effect)) a soul gem.
+>* Critical Strikes damage is doubled compared to vanilla.
 
 So between the weapon's powerful enchantment and high damage, it's well worth considering keeping in your inventory for active use.
 

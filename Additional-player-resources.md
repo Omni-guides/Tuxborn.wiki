@@ -1,3 +1,5 @@
+‼️ **This content will be eventually moving to a new location as the Tuxborn team is working on a new site, which will include an updated version of the wiki to fit all 1.2 content.** ‼️
+
 This page is a roundup of additional resources that may be useful to Tuxborn's players!
 
 ## The Tuxborn Companion spreadsheet and web page

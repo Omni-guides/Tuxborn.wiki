@@ -33,7 +33,7 @@ The Gray Cowl of Nocturnal expects you to run its plot alone. In fact, the first
 
 Some custom followers who have the capability to port to catch up with you may wind up following you into the plot, regardless. So for RP purposes, you will need to decide whether to explicitly tell any followers to wait for you somewhere, or else assume that followers do in fact have some in-character means to catch up with you.
 
-So far, we can confirm that Auri, Remiel, and Xelzaz all appear to respect Gray Cowl of Nocturnal's no followers constraint (although we still need to confirm if they will port in once you reach somewhere you can fast travel).
+So far, we can confirm that Auri, Remiel, and Xelzaz all appear to respect Gray Cowl of Nocturnal's no followers constraint, at least up until you finish running the Halls of the West. Once you reach the fortress in Ben Erai, however, all three of those followers will port to catch up with you. Other custom followers are likely to exhibit the same behavior, as long as their functionality includes catching up with you automatically when possible.
 
 Players familiar with Xelzaz may recall that Xelzaz's personal quest does, in fact, involve him wanting to go to Hammerfell. You would therefore be reasonable in concluding that _your_ going there as part of Gray Cowl's plot would be of interest to him! However, Xelzaz is not known to have any compatibility with The Gray Cowl of Nocturnal. So you therefore may wish to specifically avoid bringing him down there with you, or summoning him to you after the fact, depending on your personal tolerances for narrative cohesion.
 
@@ -62,7 +62,7 @@ The TES Mods wiki has a walkthrough page for Gray Cowl's main quest, which inclu
 
 The Clairvoyance spell is critical. See the spoiler about the Chamber of Fire below.
 
-Other recommended spells to consider include Invisibility, Muffle, and maybe also Shadow Path.
+Other recommended spells to consider include Invisibility, Muffle, and maybe also Shadow Path and Telekinesis.
 
 If you are not planning on heavily investing perks on your Security, Sneak, and Illusion trees in your playthrough, and/or not putting skills into magic at all, then you should put serious thought into gear with relevant enchantments and/or potions with relevant abilities.
 
@@ -99,7 +99,7 @@ TBD.
 
 ## "What other custom items are in The Gray Cowl of Nocturnal?"
 
-There is a new spell called Ancient Vision, which is meant to be used as part of the mod's puzzles. It won't have any useful purpose outside of the context of the mod, though.
+There is a new spell called Ancient Vision, which is meant to be used as part of the mod's puzzles. It is also required to operate the portal which will allow you to move between Ben Erai and Falkreath.
 
 ## "What side quests are available in The Gray Cowl of Nocturnal?"
 
@@ -111,7 +111,7 @@ Once you make it to the Alik'r Desert as part of running Gray Cowl's main plot, 
 
 ## "I found the Teleport to Ben Arai portal even before running Gray Cowl, can I still use it?"
 
-It is likely that the portal activates as soon as you meet Gray Cowl's criteria for launching, as described above. You _can_ use the portal, but it will land you in Ben Arai's Portal Room. From there, you will have access to Hammerfell in general. However, it is also most likely going to block you from running Gray Cowl's main plot properly. At most, you may be able to run assorted Hammerfell side quests. If you go through the portal early, though, we recommend caution before picking up any unfamiliar quests. You might wish to doublecheck [the TES Mods wiki page for Gray Cowl](https://tes-mods.fandom.com/wiki/The_Call_of_Gray_Cowl_of_Nocturnal) to confirm which quests are side quests for the mod, as well as [Betalille's Hammerfell Quest Bundle](https://www.nexusmods.com/skyrimspecialedition/mods/89977).
+No. You must know the Ancient Vision spell in order to utilize the portal. So you'll need to launch the Gray Cowl plot. Once you have the spell, you should be able to use the portal freely.
 
 ## "What are some other recommendations for running The Gray Cowl of Nocturnal?"
 
@@ -119,7 +119,7 @@ If you have trouble figuring out how to run the mod's main quest, the TES Mods w
 
 And re: bringing followers into Gray Cowl's worldspace: even if you are running custom followers that provide you a means to summon them if you get separated, we recommend you _avoid_ doing that at least as long as you're running the mod's main plot. There are multiple traps and portals you'll have to navigate through, and one trap in particular where you should assume followers will _not_ be able to do what you're doing. (See below spoiler re: the Chamber of Fire.)
 
-Once you're through the mod's main plot and you make it down to Ben Arai, you will be in a better position to bring your followers to you.
+Once you're through the mod's main plot and you make it down to Ben Arai, you will be in a better position to bring your followers to you if they don't port in on their own to catch up with you.
 
 ## "Any spoiler issues to know?"
 
@@ -154,8 +154,17 @@ We'll update this page appropriately if these alternate means are confirmed.
 </details>
 
 <details>
-<summary><i>What is the Altar of Shame for in the Hall of the Initiation...?</i></summary>
+<summary><i>What are the Altars of Shame for in the Hall of the Initiation and the Halls of the West...?</i></summary>
 <br>
 
-It's a way for you to port back out into main Skyrim partway through running that part of the mod, if you so wish. It will present you with a snarky prompt about it, though!
+They provide a way for you to port back to Skyrim early if you need to (such as if you run out of supplies). They will present you with a snarky prompt about it, though! So we encourage using them only as a last resort.
 </details>
+
+<details>
+<summary><i>What do I do in the House of Tempted Centurions?</i></summary>
+<br>
+
+You need to find three magical stones while you're in this ruin. As you might guess from the name, there _are_ centurions, but it is absolutely not necessary to fight them. In keeping with the stealth theme of Gray Cowl's plot, you can sneak right past the patrolling centurions to get to the stones you need to acquire.
+
+The gates that protect each of these stones will in fact automatically open when you're close enough. Which will make it _very_ easy for you to nab the stones. You will have a clear line of sight to sneak right to them. Better still, if you have the Telekinesis spell, use it to bring the stones to you so you don't even have to risk crossing into the centurions' line of sight.
+</details> 

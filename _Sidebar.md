@@ -1,5 +1,6 @@
 **Tuxborn wiki links**:
 
+‼️: Critical!<br>
 ⚠️: Will eventually be moving to a new location<br>
 ✅: Will be staying here but with likely content changes
 

@@ -354,6 +354,16 @@ Players running 1.1.3, you should be able to resolve this issue with this consol
 Steam Deck players, remember that you can use any of the workarounds described in [[Frequently Asked Questions: How to use console on Steam Deck]].
 </details>
 
+<details>
+<summary><i>If you get stuck at the end of Shadows of One's Past and Avram won't talk to you...</i></summary>
+<br>
+
+This issue has periodically reproduced in Tuxborn, and we don't have a good explanation as to why yet.
+
+However, [LOTD's wiki page for the quest](https://legacy-of-the-dragonborn.fandom.com/wiki/Shadows_of_One's_Past) does provide appropriate quest stages. So based on what that page says, this console command should let you get past Avram not talking to you, and proceed to finish the quest:
+
+`setstage DBM_MuseumHeist 45`
+
 ## Credits
 
 Thanks to the following players for info on this page:

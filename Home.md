@@ -1,3 +1,9 @@
+<p align="center">
+<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/wip.jpg" width="800">
+</p>
+
+We are reworking and improving these pages, there might be some issue during that progres
+
 # Welcome to Tuxborn!
 
 Welcome to the Tuxborn wiki! This collection of pages includes important information about the Tuxborn modpack for Skyrim: how to install and play the modpack, the Tuxborn team, frequently asked questions, playthrough content recommendations, and other links you can consult for more info.

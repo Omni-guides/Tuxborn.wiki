@@ -1,4 +1,4 @@
-‼️ This content will be eventually moving to a new location as the Tuxborn team is working on a new site, which will include an updated version of the wiki to fit all 1.2 content. ‼️
+‼️ **This content will be eventually moving to a new location as the Tuxborn team is working on a new site, which will include an updated version of the wiki to fit all 1.2 content.** ‼️
 
 This page is an index for topics generally related to the content of Tuxborn, including but not limited to quest content. 
 

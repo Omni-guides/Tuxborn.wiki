@@ -1,3 +1,5 @@
+‼️ **Some of the content on this page will eventually be moving to a new location, as the Tuxborn team is working on a brand new site. Also, information pertinent to older builds of Tuxborn is likely to be removed. Expect this page to undergo some upheavals soon!** ‼️
+
 This page is to cover an assortment of known issues that can block various quests in Tuxborn. Some of these will be vanilla/AE Skyrim content, and some will be related to mods. The vanilla/AE ones we can't do a whole lot about. Mod ones may be fixable, and we'll call out where we can which ones are getting active attention from our devs.
 
 For Steam Deck players in particular, note that solutions for these issues pretty much require you to get into the console. Since we also know that the console regularly crashes if you use the on-screen keyboard, getting a Bluetooth keyboard for use with your Deck is _highly_ recommended. If nothing else so that if you run into any of these problems, you can try these solutions!

@@ -83,15 +83,28 @@ In addition to the displayable items, you should be able to find the following a
 * [Elven Club](https://tes-mods.fandom.com/wiki/Elven_Club)
 * [Umbra](https://tes-mods.fandom.com/wiki/Umbra_(The_Gray_Cowl_of_Nocturnal))
 
-The Umbra in this list is intended by the mod to be _the_ Umbra. However, in our load order, a Legacy of the Dragonborn patch renames the weapon to 'False Umbra'. Tuxborn's canonical Umbra should be acquired by running There Is No Umbra. False Umbra is not displayable, but it _is_ a decent weapon, so you may wish to keep it in your arsenal.
+The Umbra in this list is intended by the mod to be _the_ Umbra. However, in our load order, a Legacy of the Dragonborn patch renames the weapon to 'False Umbra'. Tuxborn's canonical Umbra should be acquired by running There Is No Umbra.
+
+False Umbra is not displayable, but it _is_ a very strong weapon, with stats that are likely to be competitive with any other sword you're carrying even before you temper it at a grindstone. And it _can_ be tempered, with steel ingots.
+
+LOTD's wiki says this about the weapon's enchantment:
+
+* If target dies within 20 seconds, [fills](http://en.uesp.net/wiki/Skyrim:Soul_Trap_(effect)) a soul gem.
+* Critical_Strikes damage is doubled compared to vanilla.
+
+So between the weapon's powerful enchantment and high damage, it's well worth considering keeping in your inventory for active use.
 
 ## "Does The Gray Cowl of Nocturnal have a player home?"
 
-Yes, Shanta Filibb. It has a selection of upgrades you can purchase for it at the emporium in Ben Arai, including an armory, smithing stations, and an enchanting station. The basement includes several mannequins and weapons racks. Design-wise, it has a mostly outdoor focus, though this can be problematic when sandstorms come in!
+Yes, there are two.
 
-Its location in the worldspace for Gray Cowl argues against it being your primary home base, but it can certainly serve as a temporary base while you're engaged with the Gray Cowl plotline.
+Moonlight Home is the small player home in Ben Arai, which you can purchase from Telrav Baenius in the Last Sentinel Emporium for 3000 septims. This home is _very_ basic, with a single furnished room, and a small garden on the roof. It does however also contain two chests for storage if you need them.
 
-Additionally, there is a shack in Ben Arai known to be usable as a home prior to getting Shanta Filibb, if you need to.
+Shanta Filibb is the larger player home. You will need to run a quest to claim it, which will require you to kill all the bandits you find there. It has a selection of upgrades you can purchase for it at the emporium in Ben Arai, including an armory, smithing stations, and an enchanting station. The basement includes several mannequins and weapons racks. Design-wise, it has a mostly outdoor focus, though this can be problematic when sandstorms come in!
+
+If you manage to make it to Ben Arai without even enough gold to purchase Moonlight Home, there is an open-air shack-like structure just outside the town walls, which contains unowned bedrolls. So if you're really needing a place to sleep, you can use that space. (This is however not terribly vital, if you happen to also be carrying Rains' Shelter around with you.)
+
+Whichever player home you might be interested in, their being located in Hammerfell argues against either being used as a primary home base. Moonlight Home could certainly serve as a home base for as long as you're questing around Ben Arai. And you could upgrade to Shanta Filibb in the course of your play, for as long as you decide to stay in Hammerfell.
 
 ## "Are there any new followers in The Gray Cowl of Nocturnal?"
 

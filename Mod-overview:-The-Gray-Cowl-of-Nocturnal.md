@@ -99,7 +99,7 @@ TBD.
 
 ## "What other custom items are in The Gray Cowl of Nocturnal?"
 
-There is a new spell called Ancient Vision, which is meant to be used as part of the mod's puzzles. It is also required to operate the portal which will allow you to move between Ben Erai and Falkreath.
+There is a new spell called Ancient Vision, which is meant to be used as part of the mod's puzzles. It is also required to operate the portal to return to Skyrim (see below).
 
 ## "What side quests are available in The Gray Cowl of Nocturnal?"
 
@@ -108,6 +108,8 @@ There are a few that come with the main mod, and quite a few more included in ou
 ## "How do I return to Skyrim after running The Gray Cowl of Nocturnal?"
 
 Once you make it to the Alik'r Desert as part of running Gray Cowl's main plot, you will get access to a Portal Room which will let you port back to Skyrim. This will land you at a location tagged "Teleport to Ben Arai", in Falkreath, a short ways southwest of Lakeview Manor.
+
+You'll be advised that in order to use this portal, you will need to cast the Ancient Vision spell. This spell will allow you to use the portal in both directions.
 
 ## "I found the Teleport to Ben Arai portal even before running Gray Cowl, can I still use it?"
 

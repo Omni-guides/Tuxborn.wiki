@@ -1,3 +1,5 @@
+‼️ **This content will be eventually moving to a new location as the Tuxborn team is working on a new site, which will include an updated version of the wiki to fit all 1.2 content.** ‼️
+
 This page is the central index for all information pertaining to Legacy of the Dragonborn, a key featured mod in Tuxborn's load order.
 
 We have several sub-pages on this wiki of interest to LOTD content, so please have a look at the following pages:

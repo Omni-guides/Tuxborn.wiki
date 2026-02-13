@@ -2,7 +2,7 @@
 
 * ‼️ **[[Tuxborn 1.2 beta information]]: Look here for information on the 1.2 beta, now in testing** ‼️
 
-* [[[Move] Additional player resources]]: Miscellaneous additional resources of interest
+* [[MOVE Additional player resources]]: Miscellaneous additional resources of interest
 
 * [[Base game content in Tuxborn]]: Overview of how base game content is impacted in Tuxborn
 

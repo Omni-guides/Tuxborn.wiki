@@ -74,6 +74,10 @@ Once you finish Gray Cowl's main quest, a display will activate for it in Dragon
 
 The displayable items do _not_ appear to have replica recipes, so you may need to put some thought into which items you'll want to display vs. which ones you'll want to use.
 
+The following books are also displayable:
+
+* [We Were Yokudans](https://legacy-of-the-dragonborn.fandom.com/wiki/We_Were_Yokudans)
+
 ## "What kinds of armor and weapons are available in The Gray Cowl of Nocturnal?"
 
 Most of the items on the link given in the previous section are weapons and enchanted garb. See that link for further details.
@@ -100,7 +104,9 @@ Yes, there are two.
 
 Moonlight Home is the small player home in Ben Arai, which you can purchase from Telrav Baenius in the Last Sentinel Emporium for 3000 septims. This home is _very_ basic, with a single furnished room, and a small garden on the roof. It does however also contain two chests for storage if you need them.
 
-Shanta Filibb is the larger player home. You will need to run a quest to claim it, which will require you to kill all the bandits you find there. It has a selection of upgrades you can purchase for it at the emporium in Ben Arai, including an armory, smithing stations, and an enchanting station. The basement includes several mannequins and weapons racks. Design-wise, it has a mostly outdoor focus, though this can be problematic when sandstorms come in!
+Shanta Filibb is the larger player home. You will need to run a quest to claim it, which will require you to kill all the bandits you find there. Once you do this, there are upgrades you can purchase for it at the emporium in Ben Arai, including an armory, smithing stations, and an enchanting station. The basement includes several mannequins and weapons racks. Buying all the upgrades will be comparable in cost to upgrading any of the vanilla Skyrim homes.
+
+Design-wise, it has a mostly outdoor focus, though this can be problematic when sandstorms come in!
 
 If you manage to make it to Ben Arai without even enough gold to purchase Moonlight Home, there is an open-air shack-like structure just outside the town walls, which contains unowned bedrolls. So if you're really needing a place to sleep, you can use that space. (This is however not terribly vital, if you happen to also be carrying Rains' Shelter around with you.)
 

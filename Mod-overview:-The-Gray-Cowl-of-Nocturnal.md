@@ -35,6 +35,8 @@ Some custom followers who have the capability to port to catch up with you may w
 
 So far, we can confirm that Auri, Remiel, and Xelzaz all appear to respect Gray Cowl of Nocturnal's no followers constraint, at least up until you finish running the Halls of the West. Once you reach the fortress in Ben Erai, however, all three of those followers will port to catch up with you. Other custom followers are likely to exhibit the same behavior, as long as their functionality includes catching up with you automatically when possible.
 
+Similarly, once you read the final bit of Gray Cowl's main plot, you may find that any followers a
+
 Players familiar with Xelzaz may recall that Xelzaz's personal quest does, in fact, involve him wanting to go to Hammerfell. You would therefore be reasonable in concluding that _your_ going there as part of Gray Cowl's plot would be of interest to him! However, Xelzaz is not known to have any compatibility with The Gray Cowl of Nocturnal. So you therefore may wish to specifically avoid bringing him down there with you, or summoning him to you after the fact, depending on your personal tolerances for narrative cohesion.
 
 ## "What should I bring to run The Gray Cowl of Nocturnal?"

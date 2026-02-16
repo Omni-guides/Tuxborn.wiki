@@ -381,3 +381,10 @@ You can still use the mod in beta 1, just be aware it _will_ be going away.
 11. The new Royal Elven armor set, which you'll most likely see worn by members of Thalmor patrols, seems to have a texture problem when worn by female characters. This has so far been confirmed to repro on one of Anna's test characters (a female Altmer), and on Jenassa the mercenary. Also confirmed to repro on the Tuxborn - Deck profile as well as Tuxborn - Desktop, but does _not_ repro on Tuxborn MCO - Desktop. This will require additional checking.
 12. Roggvir's execution scene, the first time you enter Solitude, has a reported issue that causes all NPCs who witness the scene getting into a hung state even after they leave the area. The bug is that they will only give you dialogue related to the execution, even though they're back in their daily locations--and if the NPC is a merchant, this will also block you from doing transactions with them! This is now on Ouroboros' radar so you don't need to report it separately. Until he's able to deliver a fix, a known workaround for this is to simply let the scene play out fully before _you_ leave the area. Wait for Ahtar the executioner to deliver the line "That makes twenty-three." Once he says that, then you're good to go about your business.
 </details>
+
+## Coming attractions
+
+Ouroboros has confirmed that there _will_ be a second beta. Here's what he's dropped hints for in what's to come:
+
+* [Redcap](https://www.nexusmods.com/skyrimspecialedition/mods/73441): Do you love Remiel? Do you love Xelzaz? Do you love how the two of them together are awesome, but find yourself thinking, gosh, it'd be nice if Tuxborn also included Redcap because Redcap has three-way banter with both Remiel and Xelzaz? The next beta is going to address this lack in our load order.
+* [Skald's Mail](https://www.nexusmods.com/skyrimspecialedition/mods/31791?tab=description): If you've ever been bugged why the courier can literally find you _anywhere_, or bugged by how the courier can drop (apparently) into a pocket realm of Oblivion somewhere and never bring you the quest-starting mail you're waiting on, hopefully you'll enjoy this mod!

@@ -223,21 +223,6 @@ Some other known quest and dungeon mods we're adding include:
 * [Once We Were Here](https://www.nexusmods.com/skyrimspecialedition/mods/149820)
 * [Redeeming Fultheim - A Blades Quest Addon](https://www.nexusmods.com/skyrimspecialedition/mods/136788)
 
-### Handheld Lanterns
-
-<details>
-<summary><i>New lantern type! Highly recommended for those who find Tuxborn's light levels a problem in the early game...</i></summary>
-<br>
-
-We still have the previous craftable lanterns we were using, but now we also have versions of them that you can hold like a torch. They also have physics enabled! Check 'em out at [Handheld Lanterns](https://www.nexusmods.com/skyrimspecialedition/mods/135973).
-
-A notable thing about these new lanterns is, they're easier to make than the other ones, all you need is any junk lantern you might happen to find in dungeons or ruins. You will be able to make any of the handheld lantern types at a forge with any junk lantern. They will basically look a lot like the wearable lanterns and will cast the same kind of light, but they'll be handheld rather than wearable. So you may be able to make these faster than the wearable types, to get a confirmed useful light source.
-
-Also, pro tip: a junk lantern is one of the things that can possibly spawn in the Museum Spoils chest in the Hall of Heroes office in LOTD's museum. So if you take the Relic Hunter start, or otherwise get started early on LOTD, be sure and check there to see if a lantern is in the spawned loot. If one is, you can have a guaranteed handheld lantern as soon as you take that to a forge.
-
-See below in the Known issues section for an issue Anna reported with these lanterns.
-</details>
-
 ### SearchUI
 
 This is a tool Ouroboros is adding to make finding things you'd normally try to do during the console easier. It works by giving you a search prompt, where you enter a text string describing the thing you want. It will then open up a temporary chest that contains things that match your search string, and you can pull what you want out of that.
@@ -367,6 +352,16 @@ Right now in the beta, the settings are a minimum of 7 days between attacks, and
 
 We are seeing signs however that Diverse Dragons may be adversely impacting dragon spawn rates, regardless. If you find that dragons are not showing up for you at random even when you have the settings set as you prefer, then please report this to #txbn-support.
 
+### Handheld Lanterns
+
+We attempted to add a new lantern mod in this beta, [Handheld Lanterns](https://www.nexusmods.com/skyrimspecialedition/mods/135973).
+
+However, testing showed that the lanterns have issues with randomly visually disappearing in first person. Ouroboros determined that he can't actually fix this, so this mod is going to be removed in beta number 2 when it's ready.
+
+You can still use the mod in beta 1, just be aware it _will_ be going away.
+</details>
+
+
 ### Other known issues
 
 <details>
@@ -382,8 +377,7 @@ We are seeing signs however that Diverse Dragons may be adversely impacting drag
 7. One particular type of tree has been rendering _very_ dark in the beta build, specifically the type that has the ID of TreePineForest03. It's practically black, with occasional hints of dark green. Thanks to excellent detective work by player Harrald Hairy-Breeks (thanks Harrald! 🎉), we know the root cause of this, the Lightwood Trees mod we are trying out in the beta. Ouro will be taking appropriate action to correct this in the next update.
 8. You may see the AE quest A Dying Wish launch for no apparent reason, even if you haven't done the preliminary things necessary to launch it (read the relevant note in Dead Man's Drink, and visited Roadside Ruins). We are not currently aware of the root cause of this, and we're investigating.
 9. There is a major clipping issue going on with the heavy Imperial Armor cuirass, originally reported by samman1v and reproduced by Anna, where a female character's bosom will clip right through that cuirass. And unlike when a female character isn't wearing any clothes, said bosom won't be covered by underwear, either. This has been confirmed so far to reproduce on Legate Rikke as well as the player, if you happen to be wearing this cuirass!
-10. If you play in first person and you're using one of the new handheld lanterns, the positioning on the lantern seems to have issues. You may see the lantern swing completely out of your view, although it _will_ continue to work. Anna has reported this and it is under investigation. This appears to only impact first person; third person shows the lantern hanging in your hand as expected.
-11. Players have reported a couple incidents of the player character outright vanishing. This does not appear to be beta-specific, it has also reproed in 1.1.3. But if anyone sees this happen in the beta, do please report in on the support channel. We're investigating and could use more information. At this time signs are suggesting that this might be specific to playing on the PC, as Anna has never reproduced this on the Deck.
-12. The new Royal Elven armor set, which you'll most likely see worn by members of Thalmor patrols, seems to have a texture problem when worn by female characters. This has so far been confirmed to repro on one of Anna's test characters (a female Altmer), and on Jenassa the mercenary. Also confirmed to repro on the Tuxborn - Deck profile as well as Tuxborn - Desktop, but does _not_ repro on Tuxborn MCO - Desktop. This will require additional checking.
-13. Roggvir's execution scene, the first time you enter Solitude, has a reported issue that causes all NPCs who witness the scene getting into a hung state even after they leave the area. The bug is that they will only give you dialogue related to the execution, even though they're back in their daily locations--and if the NPC is a merchant, this will also block you from doing transactions with them! This is now on Ouroboros' radar so you don't need to report it separately. Until he's able to deliver a fix, a known workaround for this is to simply let the scene play out fully before _you_ leave the area. Wait for Ahtar the executioner to deliver the line "That makes twenty-three." Once he says that, then you're good to go about your business.
+10. Players have reported a couple incidents of the player character outright vanishing. This does not appear to be beta-specific, it has also reproed in 1.1.3. But if anyone sees this happen in the beta, do please report in on the support channel. We're investigating and could use more information. At this time signs are suggesting that this might be specific to playing on the PC, as Anna has never reproduced this on the Deck.
+11. The new Royal Elven armor set, which you'll most likely see worn by members of Thalmor patrols, seems to have a texture problem when worn by female characters. This has so far been confirmed to repro on one of Anna's test characters (a female Altmer), and on Jenassa the mercenary. Also confirmed to repro on the Tuxborn - Deck profile as well as Tuxborn - Desktop, but does _not_ repro on Tuxborn MCO - Desktop. This will require additional checking.
+12. Roggvir's execution scene, the first time you enter Solitude, has a reported issue that causes all NPCs who witness the scene getting into a hung state even after they leave the area. The bug is that they will only give you dialogue related to the execution, even though they're back in their daily locations--and if the NPC is a merchant, this will also block you from doing transactions with them! This is now on Ouroboros' radar so you don't need to report it separately. Until he's able to deliver a fix, a known workaround for this is to simply let the scene play out fully before _you_ leave the area. Wait for Ahtar the executioner to deliver the line "That makes twenty-three." Once he says that, then you're good to go about your business.
 </details>

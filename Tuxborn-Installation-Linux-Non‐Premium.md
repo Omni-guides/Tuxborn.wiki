@@ -7,26 +7,22 @@
 <a href="https://discord.gg/xRrHRsb5e9">Discord</a> | <a href="https://github.com/Omni-guides/Tuxborn/blob/main/Changelog.md">Changelog</a> | <a href="https://loadorderlibrary.com/lists/tuxborn">Mod List & Load Order</a> | <a href="https://www.nexusmods.com/skyrimspecialedition/mods/114206">Nexus</a>
 </div>
 
-## Install Tuxborn on Linux/Steam Deck with Wabbajack (Nexus Non-Premium)
+## Install Tuxborn on Linux/Steam Deck with Jackify (Nexus Premium Only)
 
-This guide is for Linux/Steam Deck users **without** Nexus Premium. It uses Jackify's Wabbajack Install workflow to set up Wabbajack via Proton, then manual installation of Tuxborn through Wabbajack, followed by automated post-install configuration with Jackify. Once Jackify supports Non-Premium Nexus accounts, this guide will be removed in favour of using Jackify for the fully process.
-
-**Note:** This method requires more manual steps than the Premium method. Consider upgrading to Nexus Premium for a much smoother, fully automated experience. See the [Jackify Premium guide](Tuxborn-Installation-Linux-Jackify-Premium) for the recommended method.
+**This is the recommended method for Linux/Steam Deck users with Nexus Premium.** Jackify provides fully automated installation from start to finish, with native Linux performance and automatic Steam integration.
 
 ### Prerequisites
 
 - **Linux system or Steam Deck** (SteamOS, Fedora, Arch, Ubuntu, etc.)
-- **Nexus Mods account** (Premium not required, but strongly recommended)
+- **Nexus Premium subscription** (required for automated downloads - **FOR NOW**. Non-Premium support in Jackify is coming soon.)
 - **Skyrim Special Edition** installed in Steam and launched at least once (to download all Creation Club content)
 - **~344GB** of free disk space (includes both installation and downloads - downloads can be deleted after installation)
-- **Jackify application** installed ([Download from Nexus Mods](https://www.nexusmods.com/site/mods/1427))
 - **Steam installed and configured**
-- **Proton** available in Steam (Proton GE 10-14 recommended)
-
+- **Proton** available in Steam (version can be selected in Jackify settings)
 
 ---
 
-### Steam Deck Only - Set VRAM to 4GB
+### Steam Deck - Set VRAM to 4GB
 
 > [!NOTE]
 > **Steam Deck only.** Desktop Linux users can skip this section.
@@ -57,7 +53,7 @@ By default, the Steam Deck allocates a starting 1GB of VRAM to the GPU. Increasi
 
 ### Prepare Skyrim - Download Creation Club Content
 
-Tuxborn requires all Creation Club content downloaded through the **in-game Creations menu** — not the Steam-distributed version. This step must be completed before running Wabbajack.
+Tuxborn requires all Creation Club content downloaded through the **in-game Creations menu** — not the Steam-distributed version. This step must be completed before running Jackify.
 
 1. Launch **Skyrim Special Edition** from Steam
 2. If prompted to download Creation Club content on first launch, allow it to proceed
@@ -68,13 +64,13 @@ Tuxborn requires all Creation Club content downloaded through the **in-game Crea
 
 *Screenshot: Skyrim Creations menu with Creation Club content installed*
 
-**The Rare Curios version issue:** Bethesda distributes Rare Curios through Steam (uppercase filenames: `ccbgssse037-Curios.bsa`) and through the in-game Creations menu (lowercase: `ccbgssse037-curios.bsa`). Wabbajack requires the lowercase version. If you have uppercase files in your Skyrim `Data` folder, delete them and re-download from the Creations menu before proceeding.
+**The Rare Curios version issue:** Bethesda distributes Rare Curios through Steam (uppercase filenames: `ccbgssse037-Curios.bsa`) and through the in-game Creations menu (lowercase: `ccbgssse037-curios.bsa`). Jackify's engine requires the lowercase version. If you have uppercase files in your Skyrim `Data` folder, delete them and re-download from the Creations menu before proceeding.
 
 ---
 
 ### STEP 1 - Install Jackify
 
-#### 1.1 - Download Jackify - This will be used to install Wabbajack
+#### 1.1 - Download Jackify
 
 1. Visit the [Jackify Nexus Mods page](https://www.nexusmods.com/site/mods/1427)
 2. Download the latest Jackify 7z archive from the Files tab
@@ -99,274 +95,230 @@ Tuxborn requires all Creation Club content downloaded through the **in-game Crea
 
 *Screenshot: Terminal showing extraction, chmod, and execution of Jackify.AppImage*
 
+**If you encounter permission issues**, ensure FUSE is installed on your system (most modern Linux distributions and SteamOS include it by default).
+
+For more detailed installation instructions and troubleshooting, see the [Jackify Installation Guide](https://github.com/Omni-guides/Jackify/wiki) on GitHub.
+
 ---
 
-### STEP 2 - Install Wabbajack via Jackify
+### STEP 2 - Launch Jackify and Start Installation
 
-#### 2.1 - Navigate to Wabbajack Installer
+#### 2.1 - Open Jackify and Navigate to Installation
 
 1. Launch Jackify (GUI mode is recommended)
-2. From the main menu, click **"Additional Tasks"** (or navigate to Additional Tasks menu)
 
-<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/LinuxWabbajack/jackify-menu-additional-tasks.png" width="800">
+<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/LinuxPremium/jackify-main-window.png" width="800">
 
-*Screenshot: Jackify main menu showing Additional Tasks option*
+*Screenshot: Jackify main window — the starting point for all operations*
 
-3. Click **"Install Wabbajack"**
+2. From the main menu, click **"Modlist Tasks"**
+3. Click **"Install a Modlist (Automated)"**
 
-<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/LinuxWabbajack/jackify-additional-tasks-wabbajack.png" width="800">
+<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/LinuxPremium/jackify-menu-modlist-tasks.png" width="800">
 
-*Screenshot: Additional Tasks menu showing Install Wabbajack option*
+*Screenshot: Jackify main menu showing Modlist Tasks option*
 
-#### 2.2 - Configure Wabbajack Installation
+<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/LinuxPremium/jackify-modlist-tasks-install.png" width="800">
 
-1. In the Wabbajack Installer screen, you can optionally change the **Shortcut Name** (default: "Wabbajack")
-2. Set the **Installation Directory** where Wabbajack should be installed (default: `$HOME/Games/Wabbajack` or similar)
-3. Click **"Browse"** to select a different location if desired
-
-<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/LinuxWabbajack/jackify-wj-installer-config.png" width="800">
-
-*Screenshot: Wabbajack Installer screen showing configuration options*
-
-**Recommended Installation Directory:**
-```
-/home/deck/Games/Wabbajack
-```
-
-#### 2.3 - Start Wabbajack Installation
-
-1. Review your settings
-2. Click **"Start Installation"**
-
-<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/LinuxWabbajack/jackify-wj-installer-start.png" width="800">
-
-*Screenshot: Wabbajack Installer with Start Installation button*
-
-Jackify will now automatically:
-- Download Wabbajack.exe from GitHub
-- Create .NET cache directory
-- Stop Steam (required to modify shortcuts)
-- Add Wabbajack to Steam shortcuts
-- Initialize Wine prefix with Proton
-- Install WebView2 runtime (for Nexus login)
-- Apply Proton specific fixes
-- Set Proton Experimental compatibility
-- Start Steam
-
-<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/LinuxWabbajack/jackify-wj-installer-progress.png" width="800">
-
-*Screenshot: Wabbajack installation in progress showing status updates*
-
-**Installation Time:** This process typically takes 5-10 minutes.
-
-#### 2.4 - Installation Complete
-
-Once installation completes, you'll see a success message. Wabbajack is now installed and ready to use.
-
-<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/LinuxWabbajack/jackify-wj-installer-complete.png" width="800">
-
-*Screenshot: Installation complete success dialog*
+*Screenshot: Modlist Tasks menu showing Install a Modlist option*
 
 ---
 
-### STEP 3 - Launch and Configure Wabbajack
+### STEP 3 - Configure Installation Settings
 
-#### 3.1 - Launch Wabbajack from Steam
+#### 3.1 - Select Game Type
 
-1. Open Steam
-2. Find **"Wabbajack"** in your library
-3. Click **"Play"** to launch Wabbajack
+1. In the installation screen, click **"Select Game Type"**
+2. Choose **"Skyrim"** from the list
 
-<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/LinuxWabbajack/steam-library-wabbajack.png" width="800">
+<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/LinuxPremium/jackify-game-type-skyrim.png" width="800">
 
-*Screenshot: Steam library with Wabbajack ready to launch*
+*Screenshot: Game type selection with Skyrim selected*
 
-**Note:** On first launch, Wabbajack will download and install the latest version. This may take a few minutes.
+#### 3.2 - Select Tuxborn Modlist
 
-<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Shared/wj-first-launch.png" width="800">
+1. Click the **"Select Modlist"** button to open the Gallery
+2. The modlist browser will load available Skyrim modlists
+3. Search for "Tuxborn" in the search box, or scroll to find it
+4. Click on **Tuxborn** in the list to select it
+5. Click the **"Install"** button to confirm your selection
 
-*Screenshot: Wabbajack downloading and installing on first launch*
+<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/LinuxPremium/jackify-modlist-browser-tuxborn.png" width="800">
 
-#### 3.2 - Login to Nexus Mods
+*Screenshot: Modlist browser with Tuxborn selected and Install button visible*
 
-1. Once Wabbajack opens, click the **settings/gear icon** in the bottom left
+#### 3.3 - Configure Installation and Download Directories
 
-<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Shared/wj-settings-button.png" width="800">
+1. Click **"Browse"** next to **Installation Directory**
+2. Navigate to or create your desired installation location
+3. Click **"Browse"** next to **Download Directory**
+4. Navigate to or create your desired download location
 
-*Screenshot: Wabbajack main screen — settings button location*
-
-2. Click **"Login"** to authenticate with Nexus Mods
-3. Complete the login process
-
-<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Shared/wj-settings-login.png" width="800">
-
-*Screenshot: Wabbajack settings menu showing Login button*
-
-<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Shared/nexus-wabbajack-oauth-login.png" width="800">
-
-*Screenshot: Nexus Mods OAuth login page*
-
-**Important Note:** The Nexus Login function can be unreliable on Linux/SteamOS. If the login screen remains black:
-- Close Wabbajack
-- Remove the Wabbajack entry from Steam
-- Re-run the Wabbajack Install workflow in Jackify
-- Try launching Wabbajack again
-
-If you continue to have issues, please reach out on Discord for assistance.
-
----
-
-### STEP 4 - Install Tuxborn with Wabbajack
-
-#### 4.1 - Create Installation Directories
-
-Before installing Tuxborn, create directories for the installation and downloads:
-
-1. Open a terminal/konsole
-2. Create the installation directory:
-   ```bash
-   mkdir -p $HOME/Games/Tuxborn
-   ```
-3. Create the downloads directory:
-   ```bash
-   mkdir -p $HOME/Games/Downloads/Tuxborn
-   ```
-
-**Recommended Paths:**
+**Example Paths for Steam Deck:**
 ```
-Installation: /home/deck/Games/Tuxborn
-Downloads: /home/deck/Games/Downloads/Skyrim
+Installation: /home/deck/Games/Skyrim/Tuxborn
+Downloads: /home/deck/Games/WabbajackDownloads/Skyrim
 ```
 
-**SD Card Users:** If installing to an SD card, you first need to find your SD card's mount name. Open a terminal and run:
+**Example Paths for Desktop Linux:**
+```
+Installation: /home/username/Games/Skyrim/Tuxborn
+Downloads: /home/username/Games/WabbajackDownloads/Skyrim
+```
+
+**SD Card Users:** If installing to an SD card, first find your SD card's mount name by opening a terminal and running:
 ```bash
 ls /run/media/deck/
 ```
-This will show the name(s) of any mounted SD cards (e.g., `MySdCard`). Your full SD card path is `/run/media/deck/MySdCard`.
+This shows the name of any mounted SD cards (e.g., `MySdCard`). Your full path would then be `/run/media/deck/MySdCard/Games/Skyrim/Tuxborn`.
 
-When entering this path in Wabbajack (which runs inside Proton), convert it to Z: drive format:
-- `/run/media/deck/MySdCard/Games/Tuxborn` → `Z:\run\media\deck\MySdCard\Games\Tuxborn`
+<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/LinuxPremium/jackify-install-directories.png" width="800">
 
-#### 4.2 - Select Tuxborn
+*Screenshot: Installation screen with directories configured*
 
-1. In Wabbajack, navigate to the **Modlist Gallery**
-2. Tick the **"Non-Featured"** checkbox to see Tuxborn in the gallery
-3. Search for "Tuxborn" or browse to find it
-4. Click on Tuxborn to view details, then click **"Download and Install"**
+**Tips:**
+- It is recommended to keep installation and download directories separate
+- Installation directory should be on fast storage (NVMe/SSD) if possible
+- Download directory can be on slower storage (HDD/SD card) and can be deleted after installation
 
-<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Shared/wj-gallery-tuxborn-windows.png" width="800">
+#### 3.4 - Authorise with Nexus Mods
 
-*Screenshot: Wabbajack Modlist Gallery with Non-Featured ticked and Tuxborn visible*
+If you haven't already authorized Jackify with your Nexus Mods account:
 
-<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Shared/wj-gallery-tuxborn-details.png" width="800">
+1. Click the **"Authorise"** button in Jackify
+2. This will open your browser to complete the OAuth authentication with Nexus Mods
+3. Log in to your Nexus Mods account if prompted
+4. Authorise Jackify to access your account
+5. You will be redirected back to Jackify automatically
 
-*Screenshot: Tuxborn details card with Download and Install button*
+<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/LinuxPremium/jackify-authorise-nexus.png" width="800">
 
-#### 4.3 - Configure Installation Paths
+*Screenshot: Jackify installation screen with Authorise button*
 
-1. Set the **Installation Directory** to your Tuxborn folder using the Z:\ drive path format:
-   - For `/home/deck/Games/Tuxborn`, use: `Z:\home\deck\Games\Tuxborn`
-   - For SD card: `Z:\run\media\deck\MySdCard\Games\Tuxborn`
+<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/LinuxPremium/nexus-jackify-oauth-login.png" width="800">
 
-2. Set the **Downloads Directory** to your downloads folder:
-   - For `/home/deck/Games/Modlist_Downloads/Tuxborn`, use: `Z:\home\deck\Games\Modlist_Downloads\Tuxborn`
+*Screenshot: Nexus Mods OAuth authorization page*
 
-<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/LinuxWabbajack/wj-paths-linux-zdrive.png" width="800">
+**Note:** If you've already authorized Jackify with Nexus Mods in a previous session, you won't need to do this again.
 
-*Screenshot: Wabbajack installation screen with Z: drive paths configured*
+**Important:** **FOR NOW**, you must have **Nexus Premium** for this automated installation method. Non-Premium support in Jackify is coming soon. Non-Premium users should use the [Wabbajack Non-Premium guide](Tuxborn-Installation-Linux-Non-Premium).
 
-**Important:** Wabbajack running via Proton sees Linux paths as Z: drive paths. Always use the Z:\ format when entering paths in Wabbajack.
+#### 3.5 - Set Resolution
 
-#### 4.4 - Start Installation
+1. Select your desired resolution from the **Resolution** dropdown
+2. For Steam Deck, select **1280x800** (default)
+3. For desktop Linux systems, select your monitor's resolution (e.g., 1920x1080)
 
-1. Review your paths to ensure they are correct
-2. Click the **"Install"** button to begin
-3. Wabbajack will begin downloading and installing all required mods (Non-Premium users must select Slow Download)
+<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/LinuxPremium/jackify-resolution-1280x800.png" width="800">
 
-<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Shared/wj-install-progress.png" width="800">
+*Screenshot: Resolution selection dropdown*
 
-*Screenshot: Wabbajack installation in progress showing download/install status*
+**Note:** Resolution can be changed later in Mod Organizer 2 if needed.
 
-**Installation Time:** The installation process can take several hours depending on:
+---
+
+### STEP 4 - Start Installation
+
+#### 4.1 - Review and Begin
+
+1. Review all your settings:
+   - Game Type: Skyrim
+   - Modlist: Tuxborn
+   - Installation Directory: (your chosen path)
+   - Download Directory: (your chosen path)
+   - Nexus Mods: (authorized)
+   - Resolution: (your chosen resolution)
+
+2. Click **"Start Installation"** to begin
+
+<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/LinuxPremium/jackify-install-ready.png" width="800">
+
+*Screenshot: Complete installation configuration ready to start*
+
+#### 4.2 - Installation Progress
+
+Jackify will now automatically:
+
+1. **Download the modlist file**
+2. **Download all required mods** from Nexus Mods using your Premium account
+3. **Extract and organise** all mod files
+4. **Install and configure** the modlist
+5. **Convert textures**
+6. **Build BSAs**
+7. **Restart Steam** (required for shortcut creation)
+8. **Create Steam shortcut** with proper Proton configuration
+9. **Configure launch options** and compatibility settings
+10. **Set up artwork**
+
+<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/LinuxPremium/jackify-install-progress.png" width="800">
+
+*Screenshot: Installation in progress showing real-time status updates*
+
+**Installation Time:** The process can take several hours depending on:
 - Your internet connection speed
 - Your system's processing power
-- Whether you have Nexus Premium (faster downloads)
+- Disk speed (NVMe vs SSD vs HDD)
 
-**What Happens During Installation:**
-- Mods are downloaded from Nexus Mods
-- Archives are extracted
-- Files are organised and installed
-- Textures are converted (if needed)
-- BSAs are built
-- Configuration files are set up
+**What to Expect:**
+- Progress indicators show download speed and file counts
+- The process is resumable - if interrupted, restart with the same directories and it will continue
+- You can monitor progress in real-time
+- Detailed logs are available if you enable "Show details"
 
-#### 4.5 - Handle Errors and Retries
+#### 4.3 - Handle Any Issues
 
-If you encounter errors during installation:
+If you encounter issues during installation:
 
-- **Failed Downloads**: If a download fails, try restarting the installation. Wabbajack will resume from where it left off. If a specific mod continues to fail, you can manually download the mod archive from Nexus Mods and place it in your downloads directory, then restart the installation.
-- **7z.exe Errors**: These are common and usually resolve with retries. Restart the installation if needed.
-- **Crashes**: Restart Wabbajack and it will resume from where it left off
-- **Incomplete Installations**: If the installation fails to complete, first try restarting the installation. If it still fails, delete the **installation directory only** (NOT the downloads directory) and start the installation again. The downloads will be reused, saving time.
+- **Failed Downloads**: Jackify will automatically retry. Nexus Premium significantly improves reliability.
+- **Interruptions**: Simply restart Jackify and use the same directories - installation will resume
+- **Errors**: Check the detailed logs by enabling "Show details" checkbox
 - **Curios Mod Issue**: If you encounter errors related to `ccbgssse037-curios`, you have the wrong version of Rare Curios. See the **Prepare Skyrim** section above for how to resolve this.
 
 ---
 
-### STEP 5 - Post-Installation Configuration
+### STEP 5 - Installation Complete
 
-#### 5.1 - Run Post-Install Configuration
+#### 5.1 - Success Message
 
-Once Wabbajack installation completes, run Jackify's post-install configuration. This handles Steam shortcut creation, Proton setup, and launch options automatically.
+Once installation completes, Jackify will display a success message with next steps.
 
-1. Launch Jackify
-2. From the main menu, click **"Modlist Tasks"**
-3. Click **"Configure New Modlist (Post-Download)"**
+<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/LinuxPremium/jackify-install-complete.png" width="800">
 
-<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/LinuxWabbajack/jackify-modlist-tasks-configure.png" width="800">
+*Screenshot: Installation complete dialog with success message*
 
-*Screenshot: Modlist Tasks menu showing Configure New Modlist option*
-
-4. In the configuration screen:
-   - **Name**: Enter "Tuxborn" (or your preferred name)
-   - **ModOrganizer.exe Path**: Browse to and select your ModOrganizer.exe file
-   - **Resolution**: Select your desired resolution (1280x800 for Steam Deck)
-
-<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/LinuxWabbajack/jackify-configure-new-modlist.png" width="800">
-
-*Screenshot: Configure New Modlist screen with paths and settings configured*
-
-5. Click **"Start Configuration"**
-
-Jackify will now:
-- Add Tuxborn to your Steam library
-- Configure Proton settings
-- Set up launch options (including SD card mount paths if applicable)
-- Install any missing compatibility components
-- Configure resolution settings
-
-<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/LinuxWabbajack/jackify-configure-progress.png" width="800">
-
-*Screenshot: Configuration in progress*
-
-#### 5.2 - Reboot (Steam Deck Users)
-
-**Steam Deck users:** After configuration completes, **REBOOT YOUR STEAM DECK**, then switch back to Desktop Mode for the final steps.
-
----
-
-### STEP 6 - Launch and Play
-
-#### 6.1 - Launch Mod Organizer 2
+#### 5.2 - Launch from Steam
 
 1. Open Steam
-2. Find **"Tuxborn"** in your library
+2. Find **"Tuxborn"** in your library (or the name you configured - the default is "Tuxborn")
 3. Click **"Play"** to launch Mod Organizer 2
 
 <img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Shared/steam-library-tuxborn-premium.png" width="800">
 
-*Screenshot: Steam library with Tuxborn shortcut ready*
+*Screenshot: Steam library with Tuxborn shortcut ready to launch*
 
-**Important:** Steam Deck users - DO NOT use the touch screen to interact with MO2 in Desktop Mode. Hold the STEAM button and use the trackpad to control the mouse pointer.
+**Steam Deck users:** Once Jackify has finished and Steam has restarted, reboot your Steam Deck and return to Desktop Mode for the remaining steps.
+
+**Note:** Jackify has automatically configured:
+- Proton compatibility (using the version you selected in Jackify settings, or default)
+- Proper launch options
+- SD card mount paths (if applicable)
+- Steam artwork (if available)
+
+---
+
+### STEP 6 - First Launch and Profile Selection
+
+#### 6.1 - Launch Mod Organizer 2
+
+1. Click Play in Steam
+2. Mod Organizer 2 will launch automatically
+3. Wait for MO2 to fully load
+
+**Steam Deck users:** Do not use the touch screen to interact with MO2 in Desktop Mode. Hold the STEAM button and use the trackpad as a mouse pointer.
+
+<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Shared/mo2-main-window-tuxborn.png" width="800">
+
+*Screenshot: Mod Organizer 2 showing Tuxborn installation*
 
 #### 6.2 - Select Profile
 
@@ -385,10 +337,14 @@ Select your desired profile from the dropdown in the top-left of Mod Organizer 2
 
 *Screenshot: Profile selection dropdown in Mod Organizer 2*
 
-#### 6.3 - Launch Skyrim
+---
+
+### STEP 7 - Launch Skyrim
+
+#### 7.1 - Launch the Game
 
 1. Ensure your desired profile is selected in Mod Organizer 2
-2. Click the **"Run"** button (or press F5)
+2. Click the **"Run"** button
 3. Skyrim will launch with Tuxborn loaded
 
 <img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Shared/mo2-run-button.png" width="800">
@@ -399,16 +355,16 @@ Select your desired profile from the dropdown in the top-left of Mod Organizer 2
 > **UNDER NO CIRCUMSTANCES CLICK THE "UNLOCK" BUTTON.**
 > Shortly after clicking Run, an Unlock button will appear in Mod Organizer 2. Clicking it will break your modlist installation. Do not click it.
 
-#### 6.4 - First Launch Expectations
+#### 7.2 - First Launch Expectations
 
 **Initial Launch Notes:**
 
-- **Long Load Time**: On Steam Deck, launches can take 7-8 minutes. This is normal and not just for the first launch.
+- **Long Load Time**: Via Proton, initial loading times can be longer than on Windows. On Steam Deck, launches can take 7-8 minutes. This is normal and sadly not just for the first launch.
 - **Shader Compilation**: The game will compile shaders on first launch (one-off process that takes time)
 - **Possible Crashes**: You may experience 1-2 crashes during the first few launches. This is normal and should resolve after shader cache is built.
 - **Weird Colours**: The main menu background may show strange colours during initial shader building. This will resolve when the game fully loads.
 
-#### 6.4.1 - Creations Download Prompt
+#### 7.2.1 - Creations Download Prompt
 
 On Linux, Tuxborn may not recognise that you have already downloaded the Creation Club content, and will prompt you to download it again on first launch. **You do not need to re-download anything.** Dismiss the prompt using the following:
 
@@ -419,7 +375,7 @@ On Linux, Tuxborn may not recognise that you have already downloaded the Creatio
 
 *Screenshot: Creations download prompt that may appear on first launch — dismiss without downloading*
 
-#### 6.5 - The Main Menu
+#### 7.3 - The Main Menu
 
 Once loading completes and any prompts are dismissed, the Tuxborn main menu will appear. If you see this, the installation was successful and you are ready to play.
 
@@ -427,7 +383,7 @@ Once loading completes and any prompts are dismissed, the Tuxborn main menu will
 
 *Screenshot: Tuxborn main menu — a successful launch*
 
-#### 6.6 - Character Creation
+#### 7.4 - Character Creation
 
 1. Start a new game
 2. Create your character
@@ -438,15 +394,13 @@ Once loading completes and any prompts are dismissed, the Tuxborn main menu will
 
 **Note:** This difficulty with character naming is due to Bethesda's attempt to achieve "Verified" status on Steam Deck, which affects keyboard input during character creation.
 
-#### 6.7 - Steam Deck Users - Game Mode
-
-Once you are happy that everything works, Steam Deck Users should switch back to Game Mode on their deck, and launch Tuxborn from the Tuxborn Steam shortcut, not the vanilla Skyrim option.
-
 ---
 
-### STEP 7 - Post-Installation (Optional)
+### STEP 8 - Post-Installation (Optional)
 
-#### 7.1 - Clean Up Downloads
+#### 8.1 - Clean Up Downloads
+
+**IMPORTANT:** Only delete the downloads directory **IF TUXBORN WORKS CORRECTLY**. Test the game thoroughly - launch it, create a character, play for a bit - before deleting anything.
 
 After confirming Tuxborn works correctly, you can delete the downloads directory to free up space:
 
@@ -454,9 +408,9 @@ After confirming Tuxborn works correctly, you can delete the downloads directory
 rm -rf /home/deck/Games/WabbajackDownloads/Skyrim
 ```
 
-**Warning:** Only delete downloads after confirming everything works. You'll need to re-download if you need to reinstall.
+**Warning:** Once deleted, you'll need to re-download everything if you need to reinstall. Only delete after you're certain everything is working properly.
 
-#### 7.2 - Adjust Resolution (If Needed)
+#### 8.2 - Adjust Resolution (If Needed)
 
 If you need to change resolution or frame rate limits:
 
@@ -464,16 +418,17 @@ If you need to change resolution or frame rate limits:
 2. Double-click it to open
 3. Go to the **INI Files** tab
 4. Select `SSEDisplayTweaks.ini`
-5. Edit the `Resolution` and `FramerateLimit` values as needed
-6. Save and close
+5. Find the `Resolution` line and ensure it does **NOT** have a `#` comment symbol at the start
+6. Edit the `Resolution` and `FramerateLimit` values as needed
+7. Save and close
 
 <img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Shared/mo2-ini-editor-ssedisplaytweaks.png" width="800">
 
 *Screenshot: INI editor with resolution and framerate settings*
 
-#### 7.3 - Launch Straight into the game - moshortcut
+#### 8.3 - Launch Straight into the Game (moshortcut)
 
-Once you are 100% happy that everything is working as intended and you have no changes to make in MO2, you can use a Steam Launch Option to launch straight into the game, skipping having to first load MO2, and then clicking Play in MO2. This doesn't speed up the loading process any, just avoids having to click play yourself. 
+Once you are 100% happy that everything is working as intended and you have no changes to make in MO2, you can use a Steam Launch Option to launch straight into the game, skipping having to first load MO2, and then clicking Play in MO2. This doesn't speed up the loading process any, just avoids having to click play yourself.
 
 1. Open the Properties of Tuxborn in Steam
 2. Add the following to the END of your Launch Options list, after the `%command%` (leave anything before the %command% alone)
@@ -492,37 +447,23 @@ moshortcut://Tuxborn
 
 #### Common Issues
 
-**Wabbajack won't launch:**
-- Ensure Proton Experimental is installed in Steam
-- Try removing and re-adding Wabbajack to Steam
-- Re-run Jackify's Wabbajack Install workflow
+**Jackify won't start:**
+- Ensure FUSE is installed: `sudo apt install fuse` (or equivalent for your distro)
+- Check file permissions: `chmod +x Jackify.AppImage`
+- Try running from terminal to see error messages
 
-**Nexus login fails:**
-- The login screen may appear black - this is a known issue
-- Try closing Wabbajack, removing from Steam, and re-running the install workflow
-- WebView2 may need to be reinstalled manually
-
-**Wabbajack crashes during installation:**
-- This is normal - Wabbajack is not officially supported on Linux
-- Restart Wabbajack and it will resume
-- Be patient, especially during BSA building
-
-**Installation hangs:**
-- During "Building BSAs" phase, it can take hours on Steam Deck
-- This is normal - do not interrupt the process
-- Check disk space and system resources
-
-**Mod Organizer 2 won't launch:**
-- Ensure you ran the post-install configuration in Jackify
-- Check that Proton is set in Steam Properties (version can be selected in Jackify settings)
-- Verify the ModOrganizer.exe path is correct
+**Installation fails:**
+- Verify Nexus Premium is active on your account
+- Ensure you have re-authorized with Nexus Mods if needed (click "Authorise" button)
+- Ensure you have enough disk space
+- Check internet connection
 
 #### Getting Help
 
 - **Tuxborn Discord**: [Join for support](https://discord.gg/xRrHRsb5e9)
 - **Jackify Issues**: [GitHub Issues](https://github.com/Omni-guides/Jackify/issues)
+- **Jackify Wiki**: [Wiki Documentation](https://github.com/Omni-guides/Jackify/wiki)
 - **Jackify GitHub**: [Jackify Repository](https://github.com/Omni-guides/Jackify)
-- **Wabbajack Discord**: [Wabbajack Support](https://discord.gg/wabbajack)
 
 ---
 
@@ -530,16 +471,13 @@ moshortcut://Tuxborn
 
 #### System Requirements
 
-- **Minimum:** 16GB RAM, SSD recommended
-- **Recommended:** 32GB RAM, NVMe SSD
-- **Storage:** ~344GB free space during installation (can reduce after deleting downloads)
+*System requirements vary significantly depending on which Tuxborn profile you choose. This section will be updated with specific requirements for each profile.*
 
 #### Performance Tips
 
-- Install on SSD for faster load times
+- Install on NVMe/SSD for faster load times
 - Use internal storage for installation directory if possible (faster than SD card)
 - Downloads can be on SD card to save internal storage space
-- Close unnecessary applications during installation
 
 #### Install Times (Reference)
 
@@ -551,17 +489,7 @@ Internal Storage Install + SD Card Downloads: ~2.5 hours
 SD Card Install + Downloads: ~10.5 hours
 ```
 
-*Times do not include download time, which depends on internet speed. Without Nexus Premium, downloads will be slower.*
-
-#### Why Upgrade to Premium?
-
-If you found this process complex, consider upgrading to Nexus Premium:
-- **Fully automated installation** with Jackify (no Wabbajack setup needed)
-- **Faster downloads** (no download speed limits)
-- **More reliable** (fewer failed downloads)
-- **Less manual work** (Jackify handles everything)
-
-See the [Jackify Premium guide](Tuxborn-Installation-Linux-Jackify-Premium) for the easier method.
+*Times do not include download time, which depends on internet speed.*
 
 ---
 

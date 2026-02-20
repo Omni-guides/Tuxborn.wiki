@@ -211,7 +211,7 @@ Select your desired profile from the dropdown in the top-left of Mod Organizer 2
 
 > [!WARNING]
 > **UNDER NO CIRCUMSTANCES CLICK THE "UNLOCK" BUTTON.**
-> Shortly after clicking Run, an Unlock button will appear in Mod Organizer 2. Clicking it will break your modlist installation. Do not click it.
+> Shortly after clicking Run, an Unlock button will appear in Mod Organizer 2. Clicking it will cause the modlist to not load correctly. Do not click it.
 
 <img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Windows/mo2-unlock-button-warning.png" width="800">
 

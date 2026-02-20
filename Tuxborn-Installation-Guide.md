@@ -1,0 +1,86 @@
+![Tuxborn Banner](https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Shared/Tuxborn_Banner.png)
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D1D8H8WBD)
+
+---
+<div align="center">
+<a href="https://discord.gg/xRrHRsb5e9">Discord</a> | <a href="https://github.com/Omni-guides/Tuxborn/blob/main/Changelog.md">Changelog</a> | <a href="https://loadorderlibrary.com/lists/tuxborn">Mod List & Load Order</a> | <a href="https://www.nexusmods.com/skyrimspecialedition/mods/114206">Nexus</a>
+</div>
+
+## Tuxborn Installation Guide
+
+Welcome to the Tuxborn installation guide! Tuxborn is a comprehensive Skyrim Special Edition modlist designed for Windows, Linux and Steam Deck. This guide will help you choose the right installation method for your system.
+
+### Prerequisites
+
+Before you begin, ensure you have:
+
+- **Skyrim Special Edition** installed and launched at least once (to download all Creation Club content)
+- **~344GB** of free disk space (includes both installation and downloads - downloads can be deleted after installation)
+- **Nexus Mods account** (Premium strongly recommended for automated downloads)
+- **Steam Deck/Linux**: Desktop mode access
+
+### Choose Your Installation Method
+
+Select the guide that matches your system and Nexus Premium status:
+
+#### 1. [Install Tuxborn on Windows with Wabbajack](Tuxborn-Installation-Windows)
+
+For Windows users. Uses the standard Wabbajack application to install Tuxborn.
+
+**Requirements:**
+- Windows 10/11
+- Wabbajack application
+- Nexus Mods account (Premium recommended)
+
+---
+
+#### 2. [Install Tuxborn on Linux/Steam Deck with Jackify (Nexus Premium Only)](Tuxborn-Installation-Linux-Jackify-Premium)
+
+**Recommended for Linux/Steam Deck users with Nexus Premium.** This is the easiest and most automated method, using Jackify's native installation engine.
+
+**Requirements:**
+- Linux system or Steam Deck
+- Nexus Premium subscription (required)
+- Jackify application installed
+- Steam installed and configured
+
+**Benefits:**
+- Fully automated installation from start to finish
+- Native Linux performance (no Proton overhead during installation)
+- Automatic Steam integration and configuration
+- No manual post-install steps required
+
+---
+
+#### 3. [Install Tuxborn on Linux/Steam Deck with Wabbajack (Nexus Non-Premium)](Tuxborn-Installation-Linux-Non-Premium)
+
+For Linux/Steam Deck users **without** Nexus Premium. Uses Jackify's Wabbajack Install workflow to set up Wabbajack via Proton, then manual installation through Wabbajack.
+
+**Requirements:**
+- Linux system or Steam Deck
+- Nexus Mods account (Premium not required, but strongly recommended)
+- Jackify application installed
+- Steam installed and configured
+
+**Note:** This method requires more manual steps and is more complex than the Premium method. Consider upgrading to Nexus Premium for a much smoother experience.
+
+---
+
+### Which Method Should I Choose?
+
+- **Windows user?** > Use [Windows Guide](Tuxborn-Installation-Windows)
+- **Linux/Steam Deck with Nexus Premium?** > Use [Jackify Premium Guide](Tuxborn-Installation-Linux-Jackify-Premium) (Recommended)
+- **Linux/Steam Deck without Nexus Premium?** > Use [Wabbajack Non-Premium Guide](Tuxborn-Installation-Linux-Non-Premium)
+
+### Getting Help
+
+If you encounter issues during installation:
+
+- **Discord Support**: Join the [Tuxborn Discord](https://discord.gg/xRrHRsb5e9) for community assistance
+- **Jackify Issues**: For Jackify-specific problems, check the [Jackify GitHub Issues](https://github.com/Omni-guides/Jackify/issues)
+- **Wiki Documentation**: Check the [Jackify Wiki](https://github.com/Omni-guides/Jackify/wiki) for additional guides
+
+---
+
+*Last Updated: February 2026*

@@ -1,4 +1,4 @@
-‼️ **Information on this page is relevant only to the 1.2 beta version of Tuxborn. It will be subject to changes without warning as the testing on the beta proceeds, so please check back periodically for any new updates.** ‼️
+‼️ **This page contains a mix of information on the AE that's relevant only to the 1.2 beta version of Tuxborn, and information that also applies to current official, 1.1.3. The parts relevant only to 1.2 will be subject to changes without warning as the testing on the beta proceeds, so please check back periodically for any new updates.** ‼️
 
 This page is an overview of how content added to Skyrim by the Anniversary Edition, a.k.a. Creation Club, has been altered by Tuxborn's load order. We disable several of the Creations for various reasons, and many of the ones we're retaining have had significant changes. So here we provide a rundown on what changes you can expect with AE content in Tuxborn.
 
@@ -11,7 +11,7 @@ Major changes to the AE as of Tuxborn 1.2 can be summarized as follows:
 3. Several other AE quests have also been removed, to maintain compatibility with LOTD or other mods that have alternative ways to get the same artifacts. More details below.
 4. We are dropping official support for Survival Mode. See below for more info on that.
 
-## Alternative Armors
+## Alternative Armors in 1.2
 
 We have removed all of the quests involved with acquiring the various Alternative Armors. All armors in question _are_ still in the game, but they can now simply be acquired by creating them at any forge. Even if you don't intend to actually _use_ the armors, we recommend making at least one set of each, as they should be displayable in the LOTD museum. Relevant Smithing perks to make the items should still apply.
 
@@ -108,7 +108,7 @@ In the vanilla AE, this weapon would be obtainable by stealing it from the Dweme
 
 This Creation's quest has been superseded by The Tools of Kagrenac mod in our load order. See [[Mod overview: Tools of Kagrenac]] for more details.
 
-## Survival Mode
+## Survival Mode in 1.2
 
 As of build 1.2, Survival Mode will no longer be officially supported in Tuxborn, although it is technically still present. Starfrost and Survival Mode Improved, the mods in previous builds that managed Survival Mode, have been removed for 1.2.
 

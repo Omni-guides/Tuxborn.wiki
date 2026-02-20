@@ -71,7 +71,7 @@ For Linux/Steam Deck users **without** Nexus Premium. Uses Jackify's Wabbajack I
 
 - **Windows user?** > Use [Windows Guide](Tuxborn-Installation-Windows)
 - **Linux/Steam Deck with Nexus Premium?** > Use [Jackify Premium Guide](Tuxborn-Installation-Linux-Jackify-Premium) (Recommended)
-- **Linux/Steam Deck without Nexus Premium?** > Use [Wabbajack Non-Premium Guide](Tuxborn-Installation-Linux-Non-Premium)
+- **Linux/Steam Deck without Nexus Premium?** > Use [Wabbajack Non-Premium Guide](https://github.com/Omni-guides/Tuxborn/wiki/Tuxborn-Installation-Linux-Non%E2%80%90Premium)
 
 ### Getting Help
 

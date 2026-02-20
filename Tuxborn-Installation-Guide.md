@@ -53,7 +53,7 @@ For Windows users. Uses the standard Wabbajack application to install Tuxborn.
 
 ---
 
-#### 3. [Install Tuxborn on Linux/Steam Deck with Wabbajack (Nexus Non-Premium)](Tuxborn-Installation-Linux-Non-Premium)
+#### 3. [Install Tuxborn on Linux/Steam Deck with Wabbajack (Nexus Non-Premium)](Tuxborn-Installation-Linux-Non‐Premium)
 
 For Linux/Steam Deck users **without** Nexus Premium. Uses Jackify's Wabbajack Install workflow to set up Wabbajack via Proton, then manual installation through Wabbajack.
 

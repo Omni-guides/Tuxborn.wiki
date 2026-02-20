@@ -484,9 +484,9 @@ moshortcut://Tuxborn
 Installation times vary significantly, but here are some reference times from Steam Deck testing:
 
 ```
-Internal Storage Install + Downloads: ~4 hours
-Internal Storage Install + SD Card Downloads: ~2.5 hours
-SD Card Install + Downloads: ~10.5 hours
+Internal Storage Install + Downloads: TBD
+Internal Storage Install + SD Card Downloads: TBD
+SD Card Install + Downloads: TBD
 ```
 
 *Times do not include download time, which depends on internet speed.*

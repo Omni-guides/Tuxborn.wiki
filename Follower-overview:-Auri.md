@@ -10,6 +10,10 @@ You can recruit her at any time, but for the best experience, try to recruit her
 
 She has a summon power you can use to bring her back to you if you get separated from her.
 
+## Level cap information
+
+Auri is confirmed by her creator to level with the player indefinitely.
+
 ## Best follower use
 
 She is an excellent choice if you want an archer as your backup, or if you're looking for someone fun to run as part of a Thieves Guild playthrough. She is actively pro-thievery and will regularly whisper to you about distracting shopkeepers while she snatches goods. (She has an amusing thievery-related conversation with Remiel, for that matter.)

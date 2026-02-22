@@ -32,6 +32,10 @@ If you insist on using another framework anyway, wait until after the quest Dark
 
 Because of this, we recommend _against_ trying to manage her with UMF, even though UMF is a lightweight follower framework mod. If you want to try it anyway, we therefore recommend _only_ using UMF as a possible means to summon her back to you if you get separated, by using UMF's Check command. (We will update this page if we can confirm if that safely works. Until we do, attempt this only with the greatest caution, and make sure to make a viable save file first so that you can return to that save if trying this does not work for you.)
 
+## Level cap information
+
+Unknown at this time, as the Nexus page for the Wheel of Time mod does not specify a level cap for her. We'll update this page if we get more information.
+
 ## Best follower use
 
 She's a decent early game follower, with a focus on archery and the use of her spear. So if you want to muster a squad very quickly to help you fight Mirmulnir at the watchtower, she's an option to consider.

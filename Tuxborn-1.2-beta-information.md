@@ -222,6 +222,7 @@ Some other known quest and dungeon mods we're adding include:
 * [Miasma](https://www.nexusmods.com/skyrimspecialedition/mods/167571)
 * [Once We Were Here](https://www.nexusmods.com/skyrimspecialedition/mods/149820)
 * [Redeeming Fultheim - A Blades Quest Addon](https://www.nexusmods.com/skyrimspecialedition/mods/136788)
+* [Grave of the Toucolueur](https://www.nexusmods.com/skyrimspecialedition/mods/161988)
 
 ### SearchUI
 

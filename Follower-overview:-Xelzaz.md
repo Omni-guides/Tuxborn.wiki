@@ -12,6 +12,10 @@ Plus, he brings several useful support benefits to the player, right out of the 
 
 You won't be able to do so immediately; you will need to finish his initial quest, A Lawman's Ambition, first (more on this below). But once he's convinced to continue following you around Skyrim on your adventures, he will give you the gift of a small Dwemer hummingbird automaton, Roovi. Shortly thereafter, he'll also give you an item called a propylon. These two items together will let you talk to him from afar, and have him port to you if you need him to do so.
 
+## Level cap information
+
+Xelzaz is confirmed by his creator to level with the player indefinitely.
+
 ## Best follower use
 
 Xelzaz is multi-talented, a strong mage _and_ a master alchemist. So those will be the best uses for him initially. His magic focus is on Conjuration, and you'll see him summoning both skeleton minions and flame atronachs. And like Serana in Dawnguard, he will frequently resurrect dead enemies to fight on his behalf.

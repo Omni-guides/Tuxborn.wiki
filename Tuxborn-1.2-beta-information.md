@@ -28,6 +28,14 @@ Things to include in a bug:
 
 You may ask Anna to doublecheck any issue you come across if you wish, to see if she can reproduce the problem.
 
+### ‼️ IMPORTANT NOTE ABOUT BUG REPORTING ‼️
+
+Official Tuxborn policy has always been that if you modify the list, you void your access to official dev support, and you will need to post in the #modlist-modifications channel if you need help with anything that breaks.
+
+This goes double for the beta. If you want to help test the beta, PLEASE DO NOT MODIFY THE LIST. It will make it more difficult to nail down whether any issue you see is a legit problem with the beta, or if it results from any modification you did to the load order.
+
+If you really, _really_ want to modify the list, then follow our recommendation about [[Creating a copy of a Tuxborn profile]] and play off of that. Then, if you see any problem, go back to the _original_ profile and see if it reproes there _first_ before you report in about a bug.
+
 ## Areas that need extra eyes for testing
 
 Anna plays on Steam Deck so has that aspect covered, at least for non-MCO profiles.

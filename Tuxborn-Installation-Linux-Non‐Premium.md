@@ -275,7 +275,8 @@ When entering this path in Wabbajack (which runs inside Proton), convert it to Z
 
 *Screenshot: Wabbajack installation screen with Z: drive paths configured*
 
-**Important:** Wabbajack running via Proton sees Linux paths as Z: drive paths. Always use the Z:\ format when entering paths in Wabbajack.
+> [!IMPORTANT]
+Wabbajack running via Proton sees Linux paths as Z: drive paths. Always use the Z:\ format when entering paths in Wabbajack.
 
 #### 4.4 - Start Installation
 
@@ -366,7 +367,8 @@ Jackify will now:
 
 *Screenshot: Steam library with Tuxborn shortcut ready*
 
-**Important:** Steam Deck users - DO NOT use the touch screen to interact with MO2 in Desktop Mode. Hold the STEAM button and use the trackpad to control the mouse pointer.
+> [!IMPORTANT]
+Steam Deck users - DO NOT use the touch screen to interact with MO2 in Desktop Mode. Hold the STEAM button and use the trackpad to control the mouse pointer.
 
 #### 6.2 - Select Profile
 
@@ -447,6 +449,9 @@ Once you are happy that everything works, Steam Deck Users should switch back to
 ### STEP 7 - Post-Installation (Optional)
 
 #### 7.1 - Clean Up Downloads
+
+> [!IMPORTANT]
+Only delete the downloads directory **IF TUXBORN WORKS CORRECTLY**. Test the game thoroughly - launch it, create a character, play for a bit - before deleting anything.
 
 After confirming Tuxborn works correctly, you can delete the downloads directory to free up space:
 

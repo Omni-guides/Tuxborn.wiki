@@ -17,7 +17,7 @@ This guide is for Linux/Steam Deck users **without** Nexus Premium. It uses Jack
 
 - **Linux system or Steam Deck** (SteamOS, Fedora, Arch, Ubuntu, etc.)
 - **Nexus Mods account** (Premium not required, but strongly recommended)
-- **Skyrim Anniversary Edition** installed in Steam and launched at least once (to download all Creation Club content)
+- **Skyrim Anniversary Edition** on Steam (other platforms and Family Sharing are not supported) installed and launched at least once (to download all Creation Club content)
 - **~344GB** of free disk space (includes both installation and downloads - downloads can be deleted after installation)
 - **Jackify application** installed ([Download from Nexus Mods](https://www.nexusmods.com/site/mods/1427))
 - **Steam installed and configured**

@@ -9,13 +9,13 @@
 
 ## Tuxborn Installation Guide
 
-Welcome to the Tuxborn installation guide! Tuxborn is a comprehensive Skyrim Special Edition modlist designed for Windows, Linux and Steam Deck. This guide will help you choose the right installation method for your system.
+Welcome to the Tuxborn installation guide! Tuxborn is a comprehensive Skyrim Anniversary Edition modlist designed for Windows, Linux and Steam Deck. This guide will help you choose the right installation method for your system.
 
 ### Prerequisites
 
 Before you begin, ensure you have:
 
-- **Skyrim Special Edition** installed and launched at least once (to download all Creation Club content)
+- **Skyrim Anniversary Edition** installed and launched at least once (to download all Creation Club content)
 - **~344GB** of free disk space (includes both installation and downloads - downloads can be deleted after installation)
 - **Nexus Mods account** (Premium strongly recommended for automated downloads)
 - **Steam Deck/Linux**: Desktop mode access

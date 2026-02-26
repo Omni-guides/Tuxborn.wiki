@@ -55,7 +55,6 @@ The patch to support Bruma is not officially supported LOTD content, but there _
 
 ## "What armor and weapons are available in Beyond Skyrima: Bruma?"
 
-
 There are quite a few items available in the mod, although none of it is known to be competitive with higher-end gear available in the main Skyrim worldspace.
 
 ## "Does Beyond Skyrim: Bruma have any player homes?"

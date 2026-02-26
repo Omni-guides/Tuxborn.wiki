@@ -15,7 +15,7 @@
 
 - **Linux system or Steam Deck** (SteamOS, Fedora, Arch, Ubuntu, etc.)
 - **Nexus Premium subscription** (required for automated downloads - **FOR NOW**. Non-Premium support in Jackify is coming soon.)
-- **Skyrim Anniversary Edition** installed in Steam and launched at least once (to download all Creation Club content)
+- **Skyrim Anniversary Edition** on Steam (other platforms and Family Sharing are not supported) installed and launched at least once (to download all Creation Club content)
 - **~344GB** of free disk space (includes both installation and downloads - downloads can be deleted after installation)
 - **Steam installed and configured**
 - **Proton** available in Steam (version can be selected in Jackify settings)

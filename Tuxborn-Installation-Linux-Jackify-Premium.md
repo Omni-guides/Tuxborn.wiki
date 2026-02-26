@@ -201,7 +201,8 @@ If you haven't already authorized Jackify with your Nexus Mods account:
 
 **Note:** If you've already authorized Jackify with Nexus Mods in a previous session, you won't need to do this again.
 
-**Important:** **FOR NOW**, you must have **Nexus Premium** for this automated installation method. Non-Premium support in Jackify is coming soon. Non-Premium users should use the [Wabbajack Non-Premium guide](Tuxborn-Installation-Linux-Wabbajack-NonPremium).
+> [!IMPORTANT]
+**FOR NOW**, you must have **Nexus Premium** for this automated installation method. Non-Premium support in Jackify is coming soon. Non-Premium users should use the [Wabbajack Non-Premium guide](Tuxborn-Installation-Linux-Wabbajack-NonPremium).
 
 #### 3.5 - Set Resolution
 
@@ -400,7 +401,8 @@ Once loading completes and any prompts are dismissed, the Tuxborn main menu will
 
 #### 8.1 - Clean Up Downloads
 
-**IMPORTANT:** Only delete the downloads directory **IF TUXBORN WORKS CORRECTLY**. Test the game thoroughly - launch it, create a character, play for a bit - before deleting anything.
+> [!IMPORTANT]
+Only delete the downloads directory **IF TUXBORN WORKS CORRECTLY**. Test the game thoroughly - launch it, create a character, play for a bit - before deleting anything.
 
 After confirming Tuxborn works correctly, you can delete the downloads directory to free up space:
 

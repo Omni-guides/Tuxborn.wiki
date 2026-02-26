@@ -77,7 +77,8 @@ Bruma's unique content is called out pretty well on the UESP at the following li
 * [Items](https://en.uesp.net/wiki/Beyond_Skyrim:Items): Master index for items in the mod
 * [Alchemy ingredients](https://en.uesp.net/wiki/Beyond_Skyrim:Ingredients)
 
-‼️ **Note: Bruma ingredients, like ingredients from the base game, will be impacted by changes put into our load order by Apothecary. So while the UESP page on the Alchemy ingredients can be a starting  point, it won't be guaranteed to be completely accurate for our load order.**
+> [!CAUTION]
+> Bruma ingredients, like ingredients from the base game, will be impacted by changes put into our load order by Apothecary. So while the UESP page on the Alchemy ingredients can be a starting  point, it won't be guaranteed to be completely accurate for our load order.
 
 ## "What side quests are available in Beyond Skyrim: Bruma?"
 

@@ -14,7 +14,7 @@ This guide covers installing Tuxborn on Windows using the standard Wabbajack app
 ### Prerequisites
 
 - **Windows 10/11**
-- **Skyrim Special Edition** installed and launched at least once (to download all Creation Club content)
+- **Skyrim Anniversary Edition** installed and launched at least once (to download all Creation Club content)
 - **~344GB** of free disk space (includes both installation and downloads - downloads can be deleted after installation)
 - **Nexus Mods account** (Premium strongly recommended)
 

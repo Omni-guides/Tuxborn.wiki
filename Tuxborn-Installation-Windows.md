@@ -237,7 +237,8 @@ Once loading completes, the Tuxborn main menu will appear. If you see this, the 
 
 #### 5.1 - Clean Up Downloads
 
-**IMPORTANT:** Only delete the downloads directory **IF TUXBORN WORKS CORRECTLY**. Test the game thoroughly - launch it, create a character, play for a bit - before deleting anything.
+> [!IMPORTANT]
+Only delete the downloads directory **IF TUXBORN WORKS CORRECTLY**. Test the game thoroughly - launch it, create a character, play for a bit - before deleting anything.
 
 After confirming Tuxborn works correctly, you can delete the downloads directory to free up space:
 

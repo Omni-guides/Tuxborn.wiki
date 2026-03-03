@@ -37,6 +37,25 @@ You may notice a good number of mods in EoT's load order that come over from Sky
 
 An exception to this is lanterns. As with Tuxborn, you may find initial light levels kind of dark. Emissaries is running the same lantern mod that Tuxborn is, and you can make those same lanterns in Emissaries. You _will_ need a blueprint for the lantern type you want, but otherwise, making them will work the same way as it does in Tuxborn.
 
+## Known issues
+
+<details>
+<summary><i>If you see jagged lines along terrain such as beaches...</i></summary>
+<br>
+
+As of Emissaries build 2.0.4, we have a known issue where terrain will show some strangely jagged, geometric discolorations. We do not have a real solution for this yet, as it appears to be related to something in Community Shaders. Specifically, something to do with how the current version of Community Shaders is handling Parallax.
+
+The workaround for the immediate moment for this is to turn off the Parallax setting in Community Shaders. To do this, follow these steps:
+
+1. Load Emissaries, at least as far as the main menu screen, so that you have access to Community Shaders. (Loading the rest of the way into the game is also fine.)
+2. Hit your End key to launch the Community Shaders UI. If you're on a Steam Deck, you may wish to bind the End key to one of your available back buttons to make it easy to do this. Putting it onto a radial menu item would work as well.
+3. In the Community Shaders UI, on the left sidebar, scroll down to the Materials section of settings. Steam Deck players, you will need to hold down your Steam button and use your right trackpad to get a mouse pointer to do this. Use your right trigger to initiate a click, or hold down the trigger to do a scroll.
+4. Select Extended Materials.
+5. In those settings, deselect "Enable Parallax".
+6. Save your settings by clicking on the first of the three icons in the upper right corner of the Community Shaders window.
+7. Once you load into the game, doublecheck Community Shaders settings again to make sure that option remains deselected. You may need to create a new save to make sure it persists.
+</details>
+
 ## If you need further help
 
 We do not have separate channels for Emissaries of Tux on the Aetherius Modding Discord, where Tuxborn and Emissaries are both hosted. If you need help with Emissaries, though, it's okay to post questions in the #txbn-general channel. Just make it clear you're asking about Emissaries vs. Tuxborn.

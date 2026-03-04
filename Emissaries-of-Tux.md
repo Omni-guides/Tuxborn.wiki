@@ -55,7 +55,7 @@ The workaround for the immediate moment for this is to turn off the Parallax set
 6. Save your settings by clicking on the first of the three icons in the upper right corner of the Community Shaders window.
 7. Once you load into the game, doublecheck Community Shaders settings again to make sure that option remains deselected. You may need to create a new save to make sure it persists.
 
-Alternately, if you are playing on PC, you can play on the ENB profile instead of the CS ones.
+Alternately, if you are playing on PC, you can play on the ENB profile instead of the CS ones. The issue does not reproduce on that profile.
 </details>
 
 ## If you need further help
@@ -63,3 +63,9 @@ Alternately, if you are playing on PC, you can play on the ENB profile instead o
 We do not have separate channels for Emissaries of Tux on the Aetherius Modding Discord, where Tuxborn and Emissaries are both hosted. If you need help with Emissaries, though, it's okay to post questions in the #txbn-general channel. Just make it clear you're asking about Emissaries vs. Tuxborn.
 
 And if you need direct support from Ouroboros, it is also okay to post in #txbn-support for help. Use the provided "Enderal" tag to flag your post as related to Emissaries.
+
+## Credits
+
+Thanks to the following players on the #txbn-general channel for contributing to this page:
+
+* soul01z, for confirming that the jagged lines issue in Emissaries 2.0.4 does not reproduce on the ENB profile on PC

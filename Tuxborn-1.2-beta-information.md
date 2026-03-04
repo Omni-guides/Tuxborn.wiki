@@ -400,3 +400,15 @@ Ouroboros has confirmed that there _will_ be a second beta. Here's what he's dro
 * [Skald's Mail](https://www.nexusmods.com/skyrimspecialedition/mods/31791?tab=description): If you've ever been bugged why the courier can literally find you _anywhere_, or bugged by how the courier can drop (apparently) into a pocket realm of Oblivion somewhere and never bring you the quest-starting mail you're waiting on, hopefully you'll enjoy this mod!
 * [Glowrious](https://www.nexusmods.com/skyrimspecialedition/mods/172787): A new mod by Ouro himself, which adds a few spells to the game to let you more easily find keys, buttons, levers, or chains that you might need to locate in order to advance through a location or quest!
 * [Quests Award Perk Points](https://www.nexusmods.com/skyrimspecialedition/mods/33081): We're going to play test this in beta 2, to offer players a new way to get additional perk points to spend--which could be very important with the new skill trees we're adding!
+
+## Issues we will need to test for in beta 2
+
+<details>
+<summary><i>List of issues beta 2 testers should look out for...</i></summary>
+<br>
+
+The following are issues currently reported against 1.1.3. We will need to doublecheck for these in beta 2 when it's ready, because any fixes for these issues would need to go into 1.2 final _or_ into a later Tuxborn build. So we need to see if they occur in the new beta.
+
+1. An issue with lack of killcam animations breaking vampire feeding
+2. Blackface bugs occurring for Enmon in Karthwasten and occasional generic Forsworn
+</details>

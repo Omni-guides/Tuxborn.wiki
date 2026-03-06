@@ -411,4 +411,5 @@ The following are issues currently reported against 1.1.3. We will need to doubl
 
 1. An issue with lack of killcam animations breaking vampire feeding
 2. Blackface bugs occurring for Enmon in Karthwasten and occasional generic Forsworn
+3. Issue that appears in Emissaries of Tux with terrain seams, possibly caused by Community Shaders breaking in how it handles Parallax
 </details>

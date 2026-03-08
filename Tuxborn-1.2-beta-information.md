@@ -64,12 +64,11 @@ We're pretty sure all issues reported in beta 1 have been addressed in beta 2. H
 We have a small number of issues that were reported against 1.1.3, and which we need to doublecheck in beta 2, because any fixes for these issues would need to go into 1.2 final _or_ into a later Tuxborn build. So we need to see if they occur in the new beta.
 
 <details>
-<summary><i>List of issues beta 2 testers should look out for...</i></summary>
+<summary><i>List of other issues beta 2 testers should look out for...</i></summary>
 <br>
 
 1. An issue with lack of killcam animations breaking vampire feeding
 2. Blackface bugs occurring for Enmon in Karthwasten and occasional generic Forsworn
-3. Issue that appears in Emissaries of Tux with terrain seams, possibly caused by Community Shaders breaking in how it handles Parallax
 </details>
 
 ## Changes in combat systems
@@ -425,8 +424,26 @@ We have removed the ability to smelt down junk items at a smelter. The reason fo
 
 ## Known issues
 
+### Terrain seams bug
+
+This gets its own section for greater visibility.
+
+An issue with jagged seams showing up along terrain that first surfaced in Emissaries of Tux is now known to reproduce in beta 2. We still don't have a known fix for this issue, but we do have a known workaround. You will need to turn off Parallax in Community Shaders.
+
+Steps to do this are as follows:
+
+1. Load Tuxborn, at least as far as the main menu screen, so that you have access to Community Shaders. (Loading the rest of the way into the game is also fine.)
+2. Hit your End key to launch the Community Shaders UI. If you're on a Steam Deck, you may wish to bind the End key to one of your available back buttons to make it easy to do this. Putting it onto a radial menu item would work as well.
+3. In the Community Shaders UI, on the left sidebar, scroll down to the Materials section of settings. Steam Deck players, you will need to hold down your Steam button and use your right trackpad to get a mouse pointer to do this. Use your right trigger to initiate a click, or hold down the trigger to do a scroll.
+4. Select Extended Materials.
+5. In those settings, deselect "Enable Parallax".
+6. Save your settings by clicking on the first of the three icons in the upper right corner of the Community Shaders window.
+7. Once you load into the game, doublecheck Community Shaders settings again to make sure that option remains deselected. You may need to create a new save to make sure it persists.
+
+Beta testers do _not_ need to report this individually. Be advised it may not be fixed until Community Shaders fixes it on their end, though.
+
 <details>
-<summary><i>Running list of Known Issues, as observed by or reported to Anna...</i></summary>
+<summary><i>Running list of other known issues, as observed by or reported to Anna...</i></summary>
 <br>
 
 1. Obsidian’s power for configuring color profiles has been removed, it was causing issues with Community Shaders, with everything rendering black if you chose the “Bleak” profile while outside. We are already seeing reports that Obsidian may be causing additional issues. So all players testing the beta, please keep a sharp eye on the overall color levels for your install, and see if anything looks like a texture hasn't been properly loaded.

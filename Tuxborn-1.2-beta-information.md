@@ -317,6 +317,10 @@ Once we go live with this build, recommended use of this tool would be for situa
 
 ## Mods returning from previous builds
 
+### No Compass in Dialogue
+
+We had this back in Tuxborn 0.5.2, and we're bringing it back. Its primary purpose is what it says in the name: removing the compass when you're in dialogue with NPCs. However, it's also got a handy toggle to turn off the UI when you want to, which is super helpful for screenshot purposes.
+
 ### Deadly Dragons
 
 We're bringing back Deadly Dragons, last seen in Tuxborn way back in the 0.5.2 build. Note that this _will_ mean dragons are more difficult to fight. Plan accordingly, especially when you're preparing to fight Mirmulnir at the watchtower near Whiterun.

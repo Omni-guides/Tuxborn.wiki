@@ -189,6 +189,12 @@ Expected behavior with this patch is that you should in theory be able to buy gu
 
 ## Brand new mods added
 
+### Arena
+
+[Arena](https://www.nexusmods.com/skyrimspecialedition/mods/33487) is another Simonrim mod, overhauling encounter zones all over the game. Its general purpose, as per what the page on Nexus says, is to "increase the game’s difficulty and provide an organic sense of progression."
+
+Beta testers, be on the lookout for this having an impact on combat overall. And let us know your feedback on whether it works for you. This may influence your choices in difficulty settings as well.
+
 ### Death Defiance System
 
 [Death Defiance System](https://www.nexusmods.com/skyrimspecialedition/mods/167571) is a new mod meant to help mitigate the effects of things that would otherwise kill you in the game. This is _not_ a replacement for Shades of Mortality, whose jurisdiction kicks in when something does in fact kill you.

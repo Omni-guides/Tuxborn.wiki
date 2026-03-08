@@ -250,7 +250,7 @@ Also, we have [female giants](https://www.nexusmods.com/skyrimspecialedition/mod
 
 ### New followers
 
-Here are the two new followers officially added to the beta:
+Here are the three new followers officially added to the beta:
 
 * [[Follower overview: Sa'chil]]
 * [[Follower overview: Varinia]]

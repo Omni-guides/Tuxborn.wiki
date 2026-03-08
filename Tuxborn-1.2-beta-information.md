@@ -184,6 +184,10 @@ Expected behavior with this patch is that you should in theory be able to buy gu
 
 ## Brand new mods added
 
+### Death Defiance System
+
+[Death Defiance System](https://www.nexusmods.com/skyrimspecialedition/mods/167571) is a new mod meant to help mitigate the effects of things that would otherwise kill you in the game. This is _not_ a replacement for Shades of Mortality, whose jurisdiction kicks in when something does in fact kill you.
+
 ### Simple Follower Extension AE
 
 Beta 2 is using [Simple Follower Extension AE](https://www.nexusmods.com/skyrimspecialedition/mods/58258) as its follower management framework, swapping off from Nether's Follower Framework. The change is in the name of performance, as many changes in Tuxborn often are.

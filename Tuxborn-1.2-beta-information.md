@@ -72,6 +72,12 @@ We have a small number of issues that were reported against 1.1.3, and which we 
 3. Issue that appears in Emissaries of Tux with terrain seams, possibly caused by Community Shaders breaking in how it handles Parallax
 </details>
 
+## Changes in combat systems
+
+Valhalla, Plus Combat, and Chocolate Poise are all removed for beta 2. Combat in all profiles will be powered by Blade and Blunt.
+
+New mods have been added in to handle stagger and parrying. This page will be updated once Anna has properly acquainted herself with those mods.
+
 ## Changes in profiles in MO2
 
 All BFCO profiles now replaced by MCO equivalents, so all animations related to BFCO should now have MCO equivalents.

@@ -442,6 +442,8 @@ Steps to do this are as follows:
 
 Beta testers do _not_ need to report this individually. Be advised it may not be fixed until Community Shaders fixes it on their end, though.
 
+### Other known issues
+
 <details>
 <summary><i>Running list of other known issues, as observed by or reported to Anna...</i></summary>
 <br>

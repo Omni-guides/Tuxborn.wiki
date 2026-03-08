@@ -54,6 +54,8 @@ All BFCO profiles now replaced by MCO equivalents, so all animations related to 
 
 The controls configuration used in the BFCO profiles should still be the same though. So if you were previously playing on one of the BFCO profiles, you can choose the MCO equivalent of it, and your control configuration should be the same. If it's not, please report it as an issue on #txbn-support.
 
+Additionally, all profiles now have "Low", "Medium", or "High" tags in their names. These signify target graphics/performance quality. They roughly correspond to "Deck", "Handheld", and "Desktop" still, though. The intention here is to convey a bit more information as to the expected graphics/performance quality, especially for people who may be running lower-end PCs or non-Deck Handhelds, and who may need to decide to use a non-Desktop profile.
+
 ## Base game content changes
 
 See [[Anniversary Edition content in Tuxborn 1.2 beta]] for an overview of changes made to Anniversary Edition content.
@@ -154,9 +156,47 @@ Expected behavior with this patch is that you should in theory be able to buy gu
 
 ## Brand new mods added
 
-### Diverse Dragons Collection SE
+### Simple Follower Extension AE
 
-Time to take another crack at varying up dragons! This particular dragon mod adds 28 new leveled types of dragons to the game. There is an MCM and a config spell included, which will allow you to customize which dragons you want to keep in your playthrough, and which ones you want to ditch.
+Beta 2 is using [Simple Follower Extension AE](https://www.nexusmods.com/skyrimspecialedition/mods/58258) as its follower management framework, swapping off from Nether's Follower Framework. The change is in the name of performance, as many changes in Tuxborn often are.
+
+This one is a lighter-weight follower management system, so it's not going to be terribly fancy. It will however let you run up to 10 humanoid followers and 10 animal followers, and it's got some ability to cut down on followers getting aggro at each other as well. Click over to the provided Nexus link to see more about its small feature set.
+
+### Glowrious
+
+[Glowrious](https://www.nexusmods.com/skyrimspecialedition/mods/172787) is a brand new mod by our very own Ouroboros, which adds a few spells to the game to let you more easily find keys, buttons, levers, or chains that you might need to locate in order to advance through a location or quest!
+
+### Quests Award Perk Points
+
+[Quests Award Perk Points](https://www.nexusmods.com/skyrimspecialedition/mods/33081) is pretty much what it says on the tin. You will get additional perk points for various major quest milestones, not only in vanilla content, but also for various mods for which we have patches to allow for this.
+
+Those of you who play ESO may find this feels very familiar, as the mod's page on Nexus says it is explicitly inspired by how ESO gives you skill points for major quest milestones.
+
+We're bringing this in as one of a couple more ways to give you a larger pool of perk points to play with, given the six new skill trees coming in.
+
+### Firmament and Constellations
+
+These two mods add a total of six new skill trees to the game!
+
+Firmament adds Horseman, Exploration and Philosophy. Constellations adds Hand-to-hand, Athletics, and Sorcery.
+
+Since Adamant already adds a Hand to Hand tree in our load order, we are also running a patch that's supposed to hook Constellation's version into Adamant's version.
+
+Sorcery may be of interest to those who want to play pure mage builds, as that tree makes using staves and scrolls a lot more viable.
+
+And since we do have an increased number of skill trees, Ouro has adjusted how many perk points get awarded on level ups. You will periodically get 2 points rather than 1.
+
+### Skald's Mail
+
+This is an overhaul of the in-game courier system. It adds a bunch of mailboxes to the game, at which you can receive important letters normally delivered by the courier. The mailboxes get added by inns and by player homes. They're visually unobtrusive, so take a little extra care to locate ones you think you might be interested in using!
+
+The mailboxes can be rented or bought outright.
+
+The mod _also_ adds catalogues to various shops, the ability to send off to buy stuff, and the ability to send off gear to have it improved.
+
+Intended behavior is that the courier should stop coming to you once you have a confirmed mailbox. You can, however, use an MCM option to have him still come to you with any letters for which he has unique dialogue. This would include, for example, bringing you the "We Know" letter from the Dark Brotherhood, or the four letters he brings you while running Kolbjorn Barrow on Solstheim.
+
+Main issue we're hoping to solve with this mod: the courier's tendency to get hung up in random places and never coming to you to bring you important quest-starting letters. So we'll definitely want to play test this thoroughly!
 
 ### Dragon Voiced Word Walls
 
@@ -190,8 +230,13 @@ Here are the two new followers officially added to the beta:
 
 * [[Follower overview: Sa'chil]]
 * [[Follower overview: Varinia]]
+* Redcap (follower overview page pending)
 
-There is a third follower who's a surprise mystery follower, who we will _not_ be discussing on this page, because we want it to be a surprise. ;)
+Redcap is known for having banter with both Remiel and Xelzaz, and three-way banter with them if you're running both of them.
+
+Redcap spawns in the basement of Anise's cabin near Riverwood, and you'll find a note on the counter in the Sleeping Giant Inn which will give you an in-character reason to go investigate the place.
+
+There is a fourth follower who's a surprise mystery follower, who we will _not_ be discussing on this page, because we want it to be a surprise. ;)
 
 Additionally, extra followers are added by [Hammet's Dungeon Pack 1](https://www.nexusmods.com/skyrimspecialedition/mods/12186), mentioned below. For now those followers are present in the beta, although we may remove them before final release. Click over to the mod's Nexus page to see who the followers are and where they can be found.
 
@@ -205,7 +250,7 @@ And craftable clothing items as well, if you want to play a mage build! There ar
 
 A lot of the NPCs will look different now, as we're using a collection of NPC overhauls by the modder SassiestAssassin, the same creator responsible for the wonderful Project ja-Kha'jay, also in our load order!
 
-Look for [Children of the Hist](https://www.nexusmods.com/skyrimspecialedition/mods/98103), [Children of the Ash](https://www.nexusmods.com/skyrimspecialedition/mods/122165), [Children of the Green](https://www.nexusmods.com/skyrimspecialedition/mods/122164), [Children of the Pariah](https://www.nexusmods.com/skyrimspecialedition/mods/97981), and [Children of the First](https://www.nexusmods.com/skyrimspecialedition/mods/122167) on Nexus for some examples.
+Look for [Children of the Hist](https://www.nexusmods.com/skyrimspecialedition/mods/98103), [Children of the Ash](https://www.nexsmods.com/skyrimspecialedition/mods/122165), [Children of the Green](https://www.nexusmods.com/skyrimspecialedition/mods/122164), [Children of the Pariah](https://www.nexusmods.com/skyrimspecialedition/mods/97981), and [Children of the First](https://www.nexusmods.com/skyrimspecialedition/mods/122167) on Nexus for some examples.
 
 Note also that the replacer we're using for Lydia has also updated, so she'll look different than she did in the 1.1.3 build. More info on this at [Lydia of Whiterun - SerketHetyt's Housecarls](https://www.nexusmods.com/skyrimspecialedition/mods/127167).
 
@@ -246,40 +291,29 @@ Once we go live with this build, recommended use of this tool would be for situa
 
 ## Mods returning from previous builds
 
+### Deadly Dragons
+
+We're bringing back Deadly Dragons, last seen in Tuxborn way back in the 0.5.2 build. Note that this _will_ mean dragons are more difficult to fight. Plan accordingly, especially when you're preparing to fight Mirmulnir at the watchtower near Whiterun.
+
+Deadly Dragons _also_ does have an option in its MCM which allows you to spend excess dragon souls on perk points. So this'll be another means to get perk points for the six new skill trees.
+
 ### Wintersun
 
 We're bringing Wintersun back! This was made possible by TSP identifying a fix for an issue with Wintersun that could KILL YOU in previous Tuxborn builds. So now we get to have Wintersun back. All hail TSP for making this possible. ❤️
 
 This now means that your choice of deity _will_ be relevant to your character build again. Choose wisely!
 
-### Nether's Follower Framework
-
-<details>
-<summary><i>What to know about the impact of bringing NFF back to Tuxborn...</i></summary>
-<br>
-
-The return of NFF re-opens the possibility of using it to allow a subset of available followers to live with you at the Safehouse! This will apply only to followers you can control with NFF, but that's a fairly large set of followers, as follows:
-
-* All base game followers, including Rulnik Wind-Strider, added by the AE quest A Dying Wish
-* Lydia, who even though she's modded is still running vanilla-compatible code
-* All followers from Interesting NPCs
-* Ralya and Runs-With-Sticks from our mod that expands Cidhna Mine
-* Any Warden of the Coast followers that survive the plot, once you finish that mod; Warden followers revert to running vanilla code when the questline is complete
-
-For standalone custom followers: unless their pages on Nexus explicitly say that it's safe for you to do so, don't try to add them to NFF, you will likely break them. So whether or not you can have any given custom follower live with you at the Safehouse is still going to depend upon what options that follower has available in their code. Several of our custom followers do have options to let you pick a home for them, but not all of them.
-
-Known custom followers who can be invited to live at the Safehouse or any other player home: Katana, Megara, Shale, Xelzaz, Remiel.
-
-Unknown yet whether the two new followers we're bringing in (Varinia and Sa'chil) have "live at this specific house" options, everybody be on the lookout for those.
-
-Lucien can't be invited to live at a specific player home, but he will sandbox indefinitely in any place you tell him to wait, so this is almost as good. Jesper, who is known to be running the same core code Lucien is, will also likely have this behavior if you choose to run him.
-</details>
-
 ### Obsidian Weathers and Seasons
 
 We're returning to using Obsidian Weathers and Seasons in the beta, which is why the overall look and feel of light and color is going to be different from 1.1.3. Please note a known issue pertaining to this, down in the Known issues section.
 
 ## Mods removed for the beta
+
+### Mods that did not make the cut from beta 1 to beta 2
+
+Nether's Follower Framework was removed for beta 2. The reason for this is, NFF wasn't _broken_, but it is very script heavy, so Ouro decided to swap to a lighter-weight alternative that was recommended to him.
+
+Diverse Dragons has also been removed for beta 2.
 
 ### Photo Mode
 
@@ -347,67 +381,20 @@ We have removed the ability to smelt down junk items at a smelter. The reason fo
 
 ## Known issues
 
-### ‼️ Important note about dragon spawn rates, Diverse Dragons, and Timing is Everything ‼️
-
-Putting this outside the details block below for better visibility: we are seeing in testing that this mod impacts the rate at which random dragons spawn. Players familiar with 1.1.3 or earlier may remember that Timing is Everything, which was already in our load order, _also_ impacts dragon spawn rates.
-
-Diverse Dragons and Timing is Everything both impact the minimum number of days between random dragons. However, Diverse Dragons is later in the load order, so it will ultimately win if there is a conflict in settings between what Timing is Everything has set, and what Diverse Dragons has set.
-
-Both mods allow you to change this number via their MCMs. In Timing is Everything, the relevant option is Extra Options > Dragon Attacks > Min Days Between Attacks. In Diverse Dragons, the option is Control > Dragon Spawn Delay.
-
-Additionally, Timing is Everything has Extra Options > Dragon Attacks > Dragon Attack Chance, which sets the chances of whether you'll get a dragon when the next check for a dragon occurs in the game.
-
-Right now in the beta, the settings are a minimum of 7 days between attacks, and an 85 percent chance of a dragon showing up when the correct time is reached. If you feel that these numbers are too low, you should adjust them using Timing is Everything. Diverse Dragons should pick up on the change to Min Days Between Attacks.
-
-We are seeing signs however that Diverse Dragons may be adversely impacting dragon spawn rates, regardless. If you find that dragons are not showing up for you at random even when you have the settings set as you prefer, then please report this to #txbn-support.
-
-### Handheld Lanterns
-
-We attempted to add a new lantern mod in this beta, [Handheld Lanterns](https://www.nexusmods.com/skyrimspecialedition/mods/135973).
-
-However, testing showed that the lanterns have issues with randomly visually disappearing in first person. Ouroboros determined that he can't actually fix this, so this mod is going to be removed in beta number 2 when it's ready.
-
-You can still use the mod in beta 1, just be aware it _will_ be going away.
-</details>
-
-
-### Other known issues
-
 <details>
 <summary><i>Running list of Known Issues, as observed by or reported to Anna...</i></summary>
 <br>
 
 1. Obsidian’s power for configuring color profiles has been removed, it was causing issues with Community Shaders, with everything rendering black if you chose the “Bleak” profile while outside. We are already seeing reports that Obsidian may be causing additional issues. So all players testing the beta, please keep a sharp eye on the overall color levels for your install, and see if anything looks like a texture hasn't been properly loaded.
-2. In prior playtesting, Anna saw some issues with invisible opponents while playing Carved Brink. This, too, is a possible issue with that mod not playing nicely with Community Shaders.
-3. Under certain conditions, you may see prominent flickering if you're standing near a fire in an otherwise dark room, such as the common room at the Bannered Mare. This is a Community Shaders thing as well, and not a thing Ouro can actually fix at this time.
-4. Alert players may notice Val Serano is present in the downloads directory once you finish installing, but he is NOT present in MO2. We _were_ going to try including Val as a follower, but we discovered issues with him in pre-beta playtesting, and for now Ouro has therefore yanked him from being installed. He just hasn't been cleaned up out of the list of things downloaded for the build yet. So please disregard. (Apologies in advance for anyone who's a Val Serano fan from other Skyrim playthroughs!)
-5. There is a major clipping issue reported in Haemar's Shame, of two different versions of the statue of Clavicus Vile overlapping badly! (There _are_ actually supposed to be two versions, a different version is put in by There is No Umbra, but they are NOT supposed to overlap that badly.) Ouro has already fixed this for the next update.
-6. There is a weird flickering texture problem at Half-Moon Mill, reported on the support channel already, and Ouro has fixed this for the next update.
-7. One particular type of tree has been rendering _very_ dark in the beta build, specifically the type that has the ID of TreePineForest03. It's practically black, with occasional hints of dark green. Thanks to excellent detective work by player Harrald Hairy-Breeks (thanks Harrald! 🎉), we know the root cause of this, the Lightwood Trees mod we are trying out in the beta. Ouro will be taking appropriate action to correct this in the next update.
-8. You may see the AE quest A Dying Wish launch for no apparent reason, even if you haven't done the preliminary things necessary to launch it (read the relevant note in Dead Man's Drink, and visited Roadside Ruins). We are not currently aware of the root cause of this, and we're investigating.
-9. There is a major clipping issue going on with the heavy Imperial Armor cuirass, originally reported by samman1v and reproduced by Anna, where a female character's bosom will clip right through that cuirass. And unlike when a female character isn't wearing any clothes, said bosom won't be covered by underwear, either. This has been confirmed so far to reproduce on Legate Rikke as well as the player, if you happen to be wearing this cuirass!
-10. Players have reported a couple incidents of the player character outright vanishing. This does not appear to be beta-specific, it has also reproed in 1.1.3. But if anyone sees this happen in the beta, do please report in on the support channel. We're investigating and could use more information. At this time signs are suggesting that this might be specific to playing on the PC, as Anna has never reproduced this on the Deck.
-11. The new Royal Elven armor set, which you'll most likely see worn by members of Thalmor patrols, seems to have a texture problem when worn by female characters. This has so far been confirmed to repro on one of Anna's test characters (a female Altmer), and on Jenassa the mercenary. Also confirmed to repro on the Tuxborn - Deck profile as well as Tuxborn - Desktop, but does _not_ repro on Tuxborn MCO - Desktop. This will require additional checking.
-12. Roggvir's execution scene, the first time you enter Solitude, has a reported issue that causes all NPCs who witness the scene getting into a hung state even after they leave the area. The bug is that they will only give you dialogue related to the execution, even though they're back in their daily locations--and if the NPC is a merchant, this will also block you from doing transactions with them! This is now on Ouroboros' radar so you don't need to report it separately. Until he's able to deliver a fix, a known workaround for this is to simply let the scene play out fully before _you_ leave the area. Wait for Ahtar the executioner to deliver the line "That makes twenty-three." Once he says that, then you're good to go about your business.
 </details>
 
-## Coming attractions
+## Additional issues reported against 1.1.3 which we will need to test for in beta 2
 
-Ouroboros has confirmed that there _will_ be a second beta. Here's what he's dropped hints for in what's to come:
-
-* [Constellations](https://www.nexusmods.com/skyrimspecialedition/mods/117352) and [Firmament](https://www.nexusmods.com/skyrimspecialedition/mods/153781): Six brand new skill trees to spend your perk points on! Expect appropriate patches to be applied to make these play nicely with Adamant and Static Skill Leveling.
-* [Redcap](https://www.nexusmods.com/skyrimspecialedition/mods/73441): Do you love Remiel? Do you love Xelzaz? Do you love how the two of them together are awesome, but find yourself thinking, gosh, it'd be nice if Tuxborn also included Redcap because Redcap has three-way banter with both of them? The next beta is going to address this lack in our load order.
-* [Skald's Mail](https://www.nexusmods.com/skyrimspecialedition/mods/31791?tab=description): If you've ever been bugged why the courier can literally find you _anywhere_, or bugged by how the courier can drop (apparently) into a pocket realm of Oblivion somewhere and never bring you the quest-starting mail you're waiting on, hopefully you'll enjoy this mod!
-* [Glowrious](https://www.nexusmods.com/skyrimspecialedition/mods/172787): A new mod by Ouro himself, which adds a few spells to the game to let you more easily find keys, buttons, levers, or chains that you might need to locate in order to advance through a location or quest!
-* [Quests Award Perk Points](https://www.nexusmods.com/skyrimspecialedition/mods/33081): We're going to play test this in beta 2, to offer players a new way to get additional perk points to spend--which could be very important with the new skill trees we're adding!
-
-## Issues we will need to test for in beta 2
+The following are issues currently reported against 1.1.3. We will need to doublecheck for these in beta 2, because any fixes for these issues would need to go into 1.2 final _or_ into a later Tuxborn build. So we need to see if they occur in the new beta.
 
 <details>
 <summary><i>List of issues beta 2 testers should look out for...</i></summary>
 <br>
-
-The following are issues currently reported against 1.1.3. We will need to doublecheck for these in beta 2 when it's ready, because any fixes for these issues would need to go into 1.2 final _or_ into a later Tuxborn build. So we need to see if they occur in the new beta.
 
 1. An issue with lack of killcam animations breaking vampire feeding
 2. Blackface bugs occurring for Enmon in Karthwasten and occasional generic Forsworn

@@ -80,6 +80,8 @@ The controls configuration used in the BFCO profiles should still be the same th
 
 Additionally, all profiles now have "Low", "Medium", or "High" tags in their names. These signify target graphics/performance quality. They roughly correspond to "Deck", "Handheld", and "Desktop" still, though. The intention here is to convey a bit more information as to the expected graphics/performance quality, especially for people who may be running lower-end PCs or non-Deck Handhelds, and who may need to decide to use a non-Desktop profile.
 
+If you install beta 2 on top of beta 1, you should delete the profile directories that do not have the graphics/performance quality tags in them, to have a cleaner experience.
+
 ## Base game content changes
 
 See [[Anniversary Edition content in Tuxborn 1.2 beta]] for an overview of changes made to Anniversary Edition content.

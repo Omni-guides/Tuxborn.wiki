@@ -1,4 +1,4 @@
-This page is a roundup of information on what's in the 1.2 beta release of Tuxborn.
+This page is a roundup of information on what's in the 1.2 beta 2 release of Tuxborn. Beta 2 dropped on 3/8/2026 and this page has been updated to account the changes between beta 1 and this build.
 
 ## ‼️ Important disclaimers ‼️
 
@@ -46,7 +46,18 @@ TSP has been testing on PC, but additional PC testers certainly wouldn't hurt.
 
 And any players testing on non-Deck handhelds (ROG Ally, Legion Go, etc.) would be definitely welcome.
 
-Read down the rest of this page for specifics on various areas where testing would be good.
+### Additional issues reported against 1.1.3 which we will need to test for in beta 2
+
+We have a small number of issues that were reported against 1.1.3, and which we need to doublecheck in beta 2, because any fixes for these issues would need to go into 1.2 final _or_ into a later Tuxborn build. So we need to see if they occur in the new beta.
+
+<details>
+<summary><i>List of issues beta 2 testers should look out for...</i></summary>
+<br>
+
+1. An issue with lack of killcam animations breaking vampire feeding
+2. Blackface bugs occurring for Enmon in Karthwasten and occasional generic Forsworn
+3. Issue that appears in Emissaries of Tux with terrain seams, possibly caused by Community Shaders breaking in how it handles Parallax
+</details>
 
 ## Changes in profiles in MO2
 
@@ -386,17 +397,4 @@ We have removed the ability to smelt down junk items at a smelter. The reason fo
 <br>
 
 1. Obsidian’s power for configuring color profiles has been removed, it was causing issues with Community Shaders, with everything rendering black if you chose the “Bleak” profile while outside. We are already seeing reports that Obsidian may be causing additional issues. So all players testing the beta, please keep a sharp eye on the overall color levels for your install, and see if anything looks like a texture hasn't been properly loaded.
-</details>
-
-## Additional issues reported against 1.1.3 which we will need to test for in beta 2
-
-The following are issues currently reported against 1.1.3. We will need to doublecheck for these in beta 2, because any fixes for these issues would need to go into 1.2 final _or_ into a later Tuxborn build. So we need to see if they occur in the new beta.
-
-<details>
-<summary><i>List of issues beta 2 testers should look out for...</i></summary>
-<br>
-
-1. An issue with lack of killcam animations breaking vampire feeding
-2. Blackface bugs occurring for Enmon in Karthwasten and occasional generic Forsworn
-3. Issue that appears in Emissaries of Tux with terrain seams, possibly caused by Community Shaders breaking in how it handles Parallax
 </details>

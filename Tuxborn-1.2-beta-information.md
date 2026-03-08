@@ -46,6 +46,19 @@ TSP has been testing on PC, but additional PC testers certainly wouldn't hurt.
 
 And any players testing on non-Deck handhelds (ROG Ally, Legion Go, etc.) would be definitely welcome.
 
+### Known fixes between beta 1 and beta 2
+
+We're pretty sure all issues reported in beta 1 have been addressed in beta 2. However, if you reported a particular issue in beta 1, doublechecking your previously reported issue is encouraged.
+
+<details>
+<summary><i>List of issues checked by Anna or anyone else who's confirmed them to be fixed in beta 2...</i></summary>
+<br>
+
+1. The Solitude execution scene bug where characters who attend that won't talk to you later if you leave the scene too early has been addressed. It worked for Anna in her sanity testing.
+2. The issue with Imperial heavy armor being highly revealing when worn by women has also been addressed. But to be thorough, doublecheck that armor where possible. Legate Rikke is a good NPC to check it on if you go into Castle Dour. You can also use the SearchUI tool to give yourself the Imperial heavy cuirass and test it on yourself or a female follower. Or, you can just craft one at any forge.
+3. Weirdly near-black trees should now be rendering normally.
+</details>
+
 ### Additional issues reported against 1.1.3 which we will need to test for in beta 2
 
 We have a small number of issues that were reported against 1.1.3, and which we need to doublecheck in beta 2, because any fixes for these issues would need to go into 1.2 final _or_ into a later Tuxborn build. So we need to see if they occur in the new beta.
@@ -324,7 +337,9 @@ We're returning to using Obsidian Weathers and Seasons in the beta, which is why
 
 Nether's Follower Framework was removed for beta 2. The reason for this is, NFF wasn't _broken_, but it is very script heavy, so Ouro decided to swap to a lighter-weight alternative that was recommended to him.
 
-Diverse Dragons has also been removed for beta 2.
+Diverse Dragons has also been removed for beta 2. This one was causing timing issues for dragon spawns.
+
+Lightwood Trees was removed to fix an issue with certain tree types rendering nearly black.
 
 ### Photo Mode
 
@@ -397,4 +412,5 @@ We have removed the ability to smelt down junk items at a smelter. The reason fo
 <br>
 
 1. Obsidian’s power for configuring color profiles has been removed, it was causing issues with Community Shaders, with everything rendering black if you chose the “Bleak” profile while outside. We are already seeing reports that Obsidian may be causing additional issues. So all players testing the beta, please keep a sharp eye on the overall color levels for your install, and see if anything looks like a texture hasn't been properly loaded.
+2. Anna's initial sanity test of beta 2 found a few characters who were bald. These were reported to Ouro and should hopefully be fixed for the public beta 2 release. Report any other characters you see who might also be bald for no apparent reason, in case we didn't find them all. Known impacted characters checked by Anna include Camilla in Riverwood, Proventus in Dragonsreach, and Falk Firebeard at the Blue Palace.
 </details>

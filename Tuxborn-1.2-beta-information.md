@@ -120,7 +120,7 @@ Since Shades is no longer optional in the load order, turning it off will _also_
 
 Two important notes for Shades in the 1.2 beta, though:
 
-1. The Death's Grip nerf is currently deactivated for all character types. Ouroboros is experimenting with settings and may be refining them further in the next beta update. All players on the current beta build, you'll still see the ghost effect kick in if you take a killing blow, but you won't see the Death's Grip nerf activate. Expect further information on this when we do a new build.
+1. All three versions of the Death's Grip nerf (for health, magicka, and stamina) are currently deactivated to facilitate testing.
 2. Bringing Wintersun back in means that it is now once more possible to cure diseases by praying at altars and shrines. This has, however, caused an issue with Shades. Styxx, author of the mod, says that the intent is that praying at altars or shrines _should_ cure the Death's Grip nerf. It currently does _not_. We're investigating this and it may be fixed in a later Tuxborn release. For now, please assume that while praying at altars and shrines will cure diseases again, it will _not_ cure Death's Grip.
 </details>
 

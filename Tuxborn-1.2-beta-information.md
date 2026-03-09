@@ -189,6 +189,18 @@ Expected behavior with this patch is that you should in theory be able to buy gu
 
 ## Brand new mods added
 
+## SKSE Menu Framework
+
+We are adding in the mod SKSE Menu Framework, which provides a central way for mods with custom configurations to display those. This is intended to allow greater flexibility than what MCMs provide.
+
+Three mods in the beta load order are now plugged into this framework. The impacted mods are:
+
+* Shades of Mortality (all profiles)
+* Parry For All (MCO profiles only)
+* TK Dodge RE Addon (MCO profiles only)
+
+The way to get at these menus is via the F1 key. If you play on a Steam Deck or other handheld, you will need to map F1 to either a back button, or to a radial menu if you have the ability to set one up.
+
 ### Arena
 
 [Arena](https://www.nexusmods.com/skyrimspecialedition/mods/33487) is another Simonrim mod, overhauling encounter zones all over the game. Its general purpose, as per what the page on Nexus says, is to "increase the game’s difficulty and provide an organic sense of progression."

@@ -115,7 +115,9 @@ The TOML file will contain the same various options previously contained in the 
 
 `/mods/Shades of Mortality - Death Alternative SKSE/SKSE/Plugins/shades.toml`
 
-The information provided on [[Frequently Asked Questions: Shades of Mortality]] regarding how to change certain behaviors, such as making it not eat your gold when you die, is still accurate aside from what file you have to change. Use that other link for reference.
+The information provided on [[Frequently Asked Questions: Shades of Mortality]] regarding how to change certain behaviors, such as making it not eat your gold when you die, is still accurate aside from what file you have to change. Use that other link for reference.d
+
+Also, we now have in-game access to a config menu for Shades, if you want to avoid editing the toml file manually. See below in the section on SKSE Menu Framework.
 
 There will be new behavior with this mod, in that you will see the Death’s Grip nerf up to THREE TIMES now in your effects list, not just once. The reason for this is because the mod has been rewritten from the ground up, and now there is an individual nerf for each attribute. It is possible to therefore see one, two, or three instances of the nerf.
 

@@ -465,8 +465,6 @@ We'll be reviewing the impacted skills. The most likely solution for this will b
 
 ### Terrain seams bug
 
-This gets its own section for greater visibility.
-
 An issue with jagged seams showing up along terrain that first surfaced in Emissaries of Tux is now known to reproduce in beta 2. We still don't have a known fix for this issue, but we do have a known workaround. You will need to turn off Parallax in Community Shaders.
 
 Steps to do this are as follows:
@@ -479,7 +477,7 @@ Steps to do this are as follows:
 6. Save your settings by clicking on the first of the three icons in the upper right corner of the Community Shaders window.
 7. Once you load into the game, doublecheck Community Shaders settings again to make sure that option remains deselected. You may need to create a new save to make sure it persists.
 
-Beta testers do _not_ need to report this individually. Be advised it may not be fixed until Community Shaders fixes it on their end, though.
+Be advised this may not be fixed until Community Shaders fixes it on their end.
 
 ### Other known issues
 

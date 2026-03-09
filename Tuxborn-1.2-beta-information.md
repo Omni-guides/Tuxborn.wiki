@@ -442,6 +442,14 @@ We have removed the ability to smelt down junk items at a smelter. The reason fo
 
 ## Known issues
 
+### Perks in new skill trees not working with our modpack
+
+We are aware that several of the skills in the Exploration tree are pertinent to Survival Mode, which is problematic given that we've disabled Survival Mode.
+
+Likewise, a small number of skills appear to not be properly patched to work with Static Skill Leveling.
+
+We'll be reviewing the impacted skills. The most likely solution for this will be to create a custom patch. More bulletins on this as events warrant. For now, if one of the impacted skills is between you and a skill you want to use, go ahead and drop a perk point on it if necessary, for testing purposes.
+
 ### Terrain seams bug
 
 This gets its own section for greater visibility.

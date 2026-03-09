@@ -8,6 +8,8 @@ You will find Redcap being held prisoner by Anise in the basement of her cabin! 
 
 Once you free Redcap, you can then recruit him as a new follower. 
 
+Due to his being located in Anise's cabin, Redcap is a viable option for getting a squad together for fighting Mirmulnir at the watchtower. You'll be going through Riverwood anyway once you come back from investigating Helgen, so you'll be in a position to find the note that gives you the RP hook to look for him. And once you come out of Bleak Falls Barrow, you'll be well placed to go by Anise's Cabin regardless.
+
 ## How to summon him
 
 Redcap comes with a spell you can use to summon him if you get separated from him, or if you need to bring him back to you after dismissing him for a while.

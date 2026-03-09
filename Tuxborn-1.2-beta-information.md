@@ -298,11 +298,7 @@ Here are the three new followers officially added to the beta:
 
 * [[Follower overview: Sa'chil]]
 * [[Follower overview: Varinia]]
-* Redcap (follower overview page pending)
-
-Redcap is known for having banter with both Remiel and Xelzaz, and three-way banter with them if you're running both of them.
-
-Redcap spawns in the basement of Anise's cabin near Riverwood, and you'll find a note on the counter in the Sleeping Giant Inn which will give you an in-character reason to go investigate the place.
+* [[Follower overview: Redcap]]
 
 There is a fourth follower who's a surprise mystery follower, who we will _not_ be discussing on this page, because we want it to be a surprise. ;)
 

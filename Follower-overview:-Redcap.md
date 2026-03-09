@@ -1,6 +1,6 @@
 ‼️ This follower is available only in the Tuxborn 1.2 beta build. So all info on this page is relevant only to players using that build. Content here will be subject to updates as testing on the beta continues. ‼️
 
-Redcap is a [Riekling](https://en.uesp.net/wiki/Lore:Riekling), one of the species of small goblins most Skyrim players will be familiar with from Solstheim. He is a fully voiced character with a lot of customizable features.
+[Redcap](https://www.nexusmods.com/skyrimspecialedition/mods/73441) is a [Riekling](https://en.uesp.net/wiki/Lore:Riekling), one of the species of small goblins most Skyrim players will be familiar with from Solstheim. He is a fully voiced character with a lot of customizable features.
 
 ## Where and when to recruit him
 

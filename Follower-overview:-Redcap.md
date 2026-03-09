@@ -45,7 +45,11 @@ Redcap is known to have banter with these followers in our load order:
 
 ## Some important notes
 
-Some FYIs about the note in the Sleeping Giant Inn:
+### About the note in the Sleeping Giant Inn
 
 1. It is is marked "Steal", and Orgnar is generally _right there at the counter_. Depending on where you are in your playthrough, Delphine will also likely be in visual range. So unless you're well equipped to steal stuff in plain sight, it's not likely you'll be able to take the note without either of them seeing you.
 2. Reading the note will not give you a quest marker. Unknown at this time whether stealing the note will trigger a quest, but, see previous point.
+
+### Why Redcap isn't blue
+
+Players familiar with the Rieklings on Solstheim will recall that they are _blue_. Redcap is not. As per his creator, there is an in-game explanation for this, which you will learn as you play through his personal quests.

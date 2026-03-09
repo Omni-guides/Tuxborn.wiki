@@ -189,6 +189,19 @@ Expected behavior with this patch is that you should in theory be able to buy gu
 
 ## Brand new mods added
 
+### SIGMA first person animations
+
+All profiles should now have a new series of first person animations, brought in by the SIGMA series of mods. These impact the following animation scenarios:
+
+* Shields
+* Warhammers
+* Maces
+* Greatswords
+* Swords
+* Battleaxes
+* War Axes
+* Magic
+
 ### SKSE Menu Framework
 
 We are adding in the mod SKSE Menu Framework, which provides a central way for mods with custom configurations to display those. This is intended to allow greater flexibility than what MCMs provide.

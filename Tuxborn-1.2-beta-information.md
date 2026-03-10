@@ -75,7 +75,7 @@ We have a small number of issues that were reported against 1.1.3, and which we 
 
 Valhalla, Plus Combat, and Chocolate Poise are all removed for beta 2. Combat in all profiles will be powered by Blade and Blunt.
 
-New mods have been added in to handle stagger and parrying. This page will be updated once Anna has properly acquainted herself with those mods.
+New mods have been added in to handle stagger and parrying, and these are specific to the MCO profiles. This page will be updated once Anna has properly acquainted herself with those mods.
 
 ## Changes in profiles in MO2
 

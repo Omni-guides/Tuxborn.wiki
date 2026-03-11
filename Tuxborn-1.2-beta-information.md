@@ -89,6 +89,8 @@ For the curious, the switch from BFCO to MCO is a question of MCO being more bro
 
 Additionally, all profiles now have "Low", "Medium", or "High" tags in their names. These signify target graphics/performance quality. They roughly correspond to "Deck", "Handheld", and "Desktop" still, though. The intention here is to convey a bit more information as to the expected graphics/performance quality, especially for people who may be running lower-end PCs or non-Deck Handhelds, and who may need to decide to use a non-Desktop profile.
 
+As with all previous builds of Tuxborn, the platform tags in names are _recommendations_, not _requirements_. If you're playing on something that isn't a Steam Deck, it's perfectly fine for you to use the Deck profiles if your computer or device can't handle the Handheld or Desktop profiles.
+
 If you install beta 2 on top of beta 1, you should delete the profile directories that do not have the graphics/performance quality tags in them, to have a cleaner experience.
 
 ## Base game content changes

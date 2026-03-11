@@ -339,13 +339,13 @@ For the Vicn fans, [DAc0da](https://www.nexusmods.com/skyrimspecialedition/mods/
 Some other known quest and dungeon mods we're adding include:
 
 * [Behind and Beyond](https://www.nexusmods.com/skyrimspecialedition/mods/137361)
-* [Elden Root - A Tale of Valenwood](https://www.nexusmods.com/skyrimspecialedition/mods/76341)
 * [Hammet's Dungeon Pack 1](https://www.nexusmods.com/skyrimspecialedition/mods/12186)
 * [Hammet Dungeon Pack 2](https://www.nexusmods.com/skyrimspecialedition/mods/95339)
 * [Miasma](https://www.nexusmods.com/skyrimspecialedition/mods/167571)
 * [Once We Were Here](https://www.nexusmods.com/skyrimspecialedition/mods/149820)
 * [Redeeming Fultheim - A Blades Quest Addon](https://www.nexusmods.com/skyrimspecialedition/mods/136788)
 * [Grave of the Toucolueur](https://www.nexusmods.com/skyrimspecialedition/mods/161988)
+* [The Rot Below](https://www.nexusmods.com/skyrimspecialedition/mods/169298)
 
 ### SearchUI
 

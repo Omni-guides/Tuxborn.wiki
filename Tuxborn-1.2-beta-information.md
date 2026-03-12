@@ -195,9 +195,13 @@ Expected behavior with this patch is that you should in theory be able to buy gu
 
 ## Brand new mods added
 
+### New Remiel replacer
+
+We're trying out [a different Remiel replacer](https://www.nexusmods.com/skyrimspecialedition/mods/63619) in this build. This'll be why she looks different!
+
 ### ESO Scrap Replacer
 
-We're trying out a [new replacer for Scrap](https://www.nexusmods.com/skyrimspecialedition/mods/169730), Remiel's pet Dwemer spider! This mod makes Scrap look like Dwemer spiders that appear in ESO.
+And speaking of Remiel, we're trying out a [new replacer for Scrap](https://www.nexusmods.com/skyrimspecialedition/mods/169730), Remiel's pet Dwemer spider, as well! This mod makes Scrap look like Dwemer spiders that appear in ESO.
 
 ### SIGMA first person animations
 

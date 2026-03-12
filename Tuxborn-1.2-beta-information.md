@@ -195,6 +195,10 @@ Expected behavior with this patch is that you should in theory be able to buy gu
 
 ## Brand new mods added
 
+### ESO Scrap Replacer
+
+We're trying out a [new replacer for Scrap](https://www.nexusmods.com/skyrimspecialedition/mods/169730), Remiel's pet Dwemer spider! This mod makes Scrap look like Dwemer spiders that appear in ESO.
+
 ### SIGMA first person animations
 
 All profiles should now have a new series of first person animations, brought in by the SIGMA series of mods. These impact the following animation scenarios:

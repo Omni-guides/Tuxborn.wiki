@@ -256,17 +256,17 @@ Those of you who play ESO may find this feels very familiar, as the mod's page o
 
 We're bringing this in as one of a couple more ways to give you a larger pool of perk points to play with, given the six new skill trees coming in.
 
-### Firmament and Constellations
+### Constellations
 
-These two mods add a total of six new skill trees to the game!
-
-Firmament adds Horseman, Exploration and Philosophy. Constellations adds Hand-to-hand, Athletics, and Sorcery.
+This mod adds a total of three new skill trees to the game: Hand-to-hand, Athletics, and Sorcery.
 
 Since Adamant already adds a Hand to Hand tree in our load order, we are also running a patch that's supposed to hook Constellation's version into Adamant's version.
 
 Sorcery may be of interest to those who want to play pure mage builds, as that tree makes using staves and scrolls a lot more viable.
 
 And since we do have an increased number of skill trees, Ouro has adjusted how many perk points get awarded on level ups. You will periodically get 2 points rather than 1.
+
+‼️ **Important note re: Firmament: we also are trying out Firmament, which adds three more skill trees as well, but testers should prioritize the ones in Constellations. There is an issue with Firmament that has led the Tuxborn team to decide we'll be removing it in 1.2 final. See below in the Known Issues section for more on this.** ‼️
 
 ### Skald's Mail
 
@@ -465,13 +465,11 @@ We have removed the ability to smelt down junk items at a smelter. The reason fo
 
 ## Known issues
 
-### Perks in new skill trees not working with our modpack
+### Firmament is now likely to be removed for 1.2 final
 
-We are aware that several of the skills in the Exploration tree are pertinent to Survival Mode, which is problematic given that we've disabled Survival Mode.
+Initial testing of the Exploration tree in Firmament revealed that several of its perks are specifically related to Survival Mode, which is problematic given that we've disabled Survival Mode.
 
-Likewise, a small number of skills appear to not be properly patched to work with Static Skill Leveling.
-
-We'll be reviewing the impacted skills. The most likely solution for this will be to create a custom patch. More bulletins on this as events warrant. For now, if one of the impacted skills is between you and a skill you want to use, go ahead and drop a perk point on it if necessary, for testing purposes.
+The Tuxborn team has discussed the matter and the solution for this, moving forward, is now likely to be that this mod won't make the cut for 1.2 final. So all testers should disregard the Horseman, Exploration, and Philosophy skill trees present in beta 2.
 
 ### Terrain seams bug
 

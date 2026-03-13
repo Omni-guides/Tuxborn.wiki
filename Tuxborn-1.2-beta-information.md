@@ -465,9 +465,13 @@ We have removed the ability to smelt down junk items at a smelter. The reason fo
 
 ## Known issues
 
+### Fortitude perk in Athletics skill tree will be removed for next update
+
+The Fortitude perk in the Athletics tree, which was added to that tree by a patch that makes Constellation play better with Simonrim, is only relevant to Survival Mode. Which is problematic, given that we've disabled Survival Mode. Since in this case it's only a single perk, Ouro has removed it for our next update.
+
 ### Firmament is now likely to be removed for 1.2 final
 
-Initial testing of the Exploration tree in Firmament revealed that several of its perks are specifically related to Survival Mode, which is problematic given that we've disabled Survival Mode.
+Initial testing of the Exploration tree in Firmament revealed that _several_ of its perks are specifically related to Survival Mode, too many to make for quick and easy patching of that tree.
 
 The Tuxborn team has discussed the matter and the solution for this, moving forward, is now likely to be that this mod won't make the cut for 1.2 final. So all testers should disregard the Horseman, Exploration, and Philosophy skill trees present in beta 2.
 
@@ -486,13 +490,3 @@ Steps to do this are as follows:
 7. Once you load into the game, doublecheck Community Shaders settings again to make sure that option remains deselected. You may need to create a new save to make sure it persists.
 
 Be advised this may not be fixed until Community Shaders fixes it on their end.
-
-### Other known issues
-
-<details>
-<summary><i>Running list of other known issues, as observed by or reported to Anna...</i></summary>
-<br>
-
-1. Obsidian’s power for configuring color profiles has been removed, it was causing issues with Community Shaders, with everything rendering black if you chose the “Bleak” profile while outside. We are already seeing reports that Obsidian may be causing additional issues. So all players testing the beta, please keep a sharp eye on the overall color levels for your install, and see if anything looks like a texture hasn't been properly loaded.
-2. Anna's initial sanity test of beta 2 found a few characters who were bald. These were reported to Ouro and should hopefully be fixed for the public beta 2 release. Report any other characters you see who might also be bald for no apparent reason, in case we didn't find them all. Known impacted characters checked by Anna include Camilla in Riverwood, Proventus in Dragonsreach, and Falk Firebeard at the Blue Palace.
-</details>

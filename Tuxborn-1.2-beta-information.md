@@ -288,15 +288,9 @@ We're trying out Dragon Voiced Word Walls, a mod that changes the audio you hear
 
 We're adding a mod called [Subclasses of Skyrim 2](https://www.nexusmods.com/skyrimspecialedition/mods/98784), which allows further refinement of your character and their skills. This adds a new "Destiny" custom skills menu, for which you'll periodically get perks through the normal course of your play, for a total of 7 perks and 35 possible paths. See the mod link for additional details.
 
-### New spell packs
+### Immersive Illusion Spells
 
-We have some more new spells available!
-
-* [Immersive Illusion Spells](https://www.nexusmods.com/skyrimspecialedition/mods/142357): What it says on the tin. 15 additional spells for the Illusion school of magic
-* [Lost Grimoire SSE](https://www.nexusmods.com/skyrimspecialedition/mods/4455): Adds 115 additional spells to our load order, that do a wide variety of things. Notable new spells so far include:
-    - Bound Chest
-    - Bound Pickaxe
-    - Bound Woodcutter's Axe
+What it says on the tin. [Immersive Illusion Spells](https://www.nexusmods.com/skyrimspecialedition/mods/142357) provides 15 additional spells for the Illusion school of magic.
 
 ### New monsters
 
@@ -398,6 +392,8 @@ Nether's Follower Framework was removed for beta 2. The reason for this is, NFF 
 Diverse Dragons has also been removed for beta 2. This one was causing timing issues for dragon spawns.
 
 Lightwood Trees was removed to fix an issue with certain tree types rendering nearly black.
+
+Lost Grimoire SSE was removed. (Reason to be added here as soon as Anna is informed.)
 
 ### Photo Mode
 

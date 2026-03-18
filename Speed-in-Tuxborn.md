@@ -1,0 +1,63 @@
+This page is an overview of how to boost your speed in Tuxborn, whether to make you faster in combat, or to aid your escape when committing crimes for the Thieves Guild or the Dark Brotherhood.
+
+## Armor
+
+### Boots from Fortune's Tradehouse mod
+
+A pair of boots you can receive as a quest reward for running Fortune's Tradehouse will give you a 50% speed boost.
+
+## Enchantments
+
+Tuxborn's load order does not include any known generic Fortify Speed enchantments. While Fortify Speed is an effect available via Apothecary for potions, there is _not_ an equivalent enchantment in Thaumaturgy.
+
+As of this writing, none of the enchanted items known to fortify speed are known to be disenchantable, either.
+
+## Jewelry
+
+### Locket of Reflexes
+
+This is a necklace that gives you a 15% boost to melee attack speed. It is available as a quest reward for the side quest Proving Strength in the Midwood Isle mod.
+
+### Ring of Khajiit
+
+The Ring of Khajiit gives you a 10% speed boost, and also allows you to cast the spell Hide, which is a shorter duration Invisibility spell.
+
+This ring can be acquired by running the Fishing quest Spirits Away, which asks you to recover some lost bottles of flin for Ri'saad. This quest is fairly far in on the Viriya branch of the Fishing quests. So unless you speed-run that set of quests early on, this is probably not an option for a speed boost early in the game.
+
+‼️ **Note: this ring should not be confused with the Ring of Khajiiti, available via the Meridia's Order mod. While Meridia's Order's ring cites this one as an inspiration, they do _not_ have the same enchantment. And the Meridia's Order mod does not give you a speed boost or any ability to cast invisibility.** ‼️
+
+### Ring of the Wind
+
+This item is one of the things in our load order where different mods have different versions of the same thing. In this case, The Tools of Kagrenac has a version of this ring which takes precedence over the ones provided by both Legacy of the Dragonborn and the Anniversary Edition content.
+
+The enchantment on the Tools version of this ring gradually increases movement speed by up to 50% while running, sprinting, or swimming.
+
+However, since this ring is only available in our load order via The Tools of Kagrenac, this means it's not a viable option for early in your playthrough. Tools of Kagrenac requires you to finish the entire College of Winterhold plotline so that you have access to the Arniel's Endeavor side quests.
+
+## Perks
+
+The Infiltrator perk on the Sneak tree gives you a 25% speed boost while you're sneaking. 
+
+These perks are relevant from the Light Armor tree:
+* Athletics (40/90): You move 10/20% faster when wearing three pieces of light armor.
+* Adrenaline (60): You move 20% faster when sprinting while wearing three pieces of light armor.
+
+The Hand to Hand tree has a Light Feet perk with two tiers:
+* Light Feet (20/70): You move 10/20% faster while unarmed. 
+
+## Potions
+
+Apothecary adds "Fortify Speed" as an option for potions. Recipes for this are included in the table on the [[Alchemy recipes in Tuxborn]] page.
+
+## Spells
+
+### Apocalypse
+
+Apocalypse includes a Longstride spell, which is a Novice-level Alteration spell. This spell grants you, while concentrating, a 20% movement speed boost and +25 to carry weight. The effect is tripled when out of combat.
+
+### Mysticism
+
+Mysticism includes two spells of interest:
+
+* Windwalker, an Apprentice-level Alteration spell, which boosts your speed by 10% for 120 seconds
+* Windrunner, an Expert-level Alteration spell, which boosts your speed by 20% for 120 seconds

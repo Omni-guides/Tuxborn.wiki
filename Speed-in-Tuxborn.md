@@ -62,6 +62,18 @@ Mysticism includes two spells of interest:
 * Windwalker, an Apprentice-level Alteration spell, which boosts your speed by 10% for 120 seconds
 * Windrunner, an Expert-level Alteration spell, which boosts your speed by 20% for 120 seconds
 
+## Weapons
+
+### Bow of Obfuscation
+
+This is the bow you'll get in our load order when running the AE quest In the Shadows. Normally this would be the Bow of Shadows, but the bow got renamed by Legacy of the Dragonborn, as noted elsewhere on this wiki.
+
+Its enchantment remains the same, however. Its use for speed purposes is limited only to how fast you can draw and fire it, as it boosts your weapon draw speed by 20%. So that can be useful in stealth combat.
+
+### Bow of Shadows
+
+This is _not_ a viable early game option, as you will only get the Bow of Shadows as a quest reward for completing the Shattered Legacy quest in Legacy of the Dragonborn. But once you do have the Bow of Shadows, drawing it will let you move twice as fast for 30 seconds. So it's good for a short-term speed boost.
+
 ## Credits
 
 Thanks to the following players on #txbn-general for contributing info for this page:

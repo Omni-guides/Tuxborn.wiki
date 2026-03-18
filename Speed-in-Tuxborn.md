@@ -61,3 +61,10 @@ Mysticism includes two spells of interest:
 
 * Windwalker, an Apprentice-level Alteration spell, which boosts your speed by 10% for 120 seconds
 * Windrunner, an Expert-level Alteration spell, which boosts your speed by 20% for 120 seconds
+
+## Credits
+
+Thanks to the following players on #txbn-general for contributing info for this page:
+
+* Kok0 for confirming the boots from the Fortune's Tradehouse mod
+* Gen and Mr. Beifersbééfh for confirming that yes, the Ring of the Wind in the Tools of Kagrenac is the one that takes precedence in our load order

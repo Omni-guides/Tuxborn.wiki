@@ -461,6 +461,12 @@ We have removed the ability to smelt down junk items at a smelter. The reason fo
 
 ## Known issues
 
+### Ebony Blade is broken
+
+The Ebony Blade in the beta is not behaving as expected. Killing friendly NPCs with it does not increment its power as it should.
+
+Ouroboros is aware of this issue, but it's not a thing he can fix, it appears to be an active bug in the version of Artificer in the beta. We will need to await a fix for this for whenever a new version of Artificer is released.
+
 ### Fortitude perk in Athletics skill tree will be removed for next update
 
 The Fortitude perk in the Athletics tree, which was added to that tree by a patch that makes Constellation play better with Simonrim, is only relevant to Survival Mode. Which is problematic, given that we've disabled Survival Mode. Since in this case it's only a single perk, Ouro has removed it for our next update.

@@ -34,6 +34,13 @@ The enchantment on the Tools version of this ring gradually increases movement s
 
 However, since this ring is only available in our load order via The Tools of Kagrenac, this means it's not a viable option for early in your playthrough. Tools of Kagrenac requires you to finish the entire College of Winterhold plotline so that you have access to the Arniel's Endeavor side quests.
 
+## Lycanthropy
+
+If you are a werewolf, there are two known ways that this will boost your speed, thanks to the Growl mod:
+
+* In beast form in general, you'll be 15% faster
+* If you acquire the Lycanthropic Speed perk, this will make you 10% faster both in and out of beast form
+
 ## Perks
 
 The Infiltrator perk on the Sneak tree gives you a 25% speed boost while you're sneaking. 
@@ -61,6 +68,13 @@ Mysticism includes two spells of interest:
 
 * Windwalker, an Apprentice-level Alteration spell, which boosts your speed by 10% for 120 seconds
 * Windrunner, an Expert-level Alteration spell, which boosts your speed by 20% for 120 seconds
+
+## Vampirism
+
+If you decide to be a vampire in Tuxborn, the following will apply to you, thanks to our running Sacrilege:
+
+* You'll get a 10% boost in movement speed from the Unnatural Strength effect
+* If you are a Vampire Lord specifically, the Supernatural Reflexes power will slow time for you for 10 seconds, making your attacks faster for the duration
 
 ## Weapons
 

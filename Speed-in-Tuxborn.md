@@ -17,6 +17,10 @@ This page is an overview of how to boost your speed in Tuxborn, whether to make 
 * Movarth's Boots will give you a 10% speed boost
 * The Predator's Grace boots, available near the exit point from Hag's End, give a 10% speed boost (and 50% less damage from falling)
 
+## Black Books
+
+Artificer edits the Black Books on Solstheim. If you run the Sallow Regent book (the one in White Ridge Barrow), and you take the Seeker of Swiftness reward from it, you will get a 10% speed boost.
+
 ## Enchantments
 
 Tuxborn's load order does not include any known generic Fortify Speed enchantments. While Fortify Speed is an effect available via Apothecary for potions, there is _not_ an equivalent enchantment in Thaumaturgy.
@@ -87,6 +91,14 @@ Depending on which character race you're playing, you can get a natural speed bo
 * Khajiit movement speed is 20% faster
 * Nords get an additional passive effect when using the All-Maker Stones on Solstheim, and one of the available passives is a 10% speed boost
 * Redguards can sprint 30% faster, for a cost of 5 less Stamina
+
+## Shouts
+
+Stormcrown changes the Elemental Fury Shout to make you generally faster in combat, depending on how many words of it you know:
+
+* Su: Move and attack 10% faster for 30 seconds
+* Grah: Move and attack 15% faster for 30 seconds
+* Dun: Move and attack 20% faster for 30 seconds
 
 ## Spells
 

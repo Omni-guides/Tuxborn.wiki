@@ -13,6 +13,7 @@ Topics include:
 * [[Means of teleportation in Tuxborn]]: If you don't like to fast travel, there are a number of in-game ways you can use to teleport yourself around the map.
 * [[Mod player homes available in Tuxborn]]: A review of player homes added by Tuxborn mods.
 * [[Recommended starting levels for Tuxborn content]]: Several recommendations for when to start various pieces of Tuxborn content. Organized in table format, and by type of content (base game, DLC, mods).
+* [[Speed in Tuxborn]]: An overview of ways to make yourself faster, whether in combat or in stealth
 * [[Spells available in Tuxborn]]: Overview of all the additional spells added by Tuxborn, for the aspiring mage.
 * [[Playing a vampire in Tuxborn]]: Information relevant for players who wish to be vampires
 * [[Playing a werewolf or werebear in Tuxborn]]: Information for players who want to be werewolves or werebears

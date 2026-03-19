@@ -56,6 +56,15 @@ The Hand to Hand tree has a Light Feet perk with two tiers:
 
 Apothecary adds "Fortify Speed" as an option for potions. Recipes for this are included in the table on the [[Alchemy recipes in Tuxborn]] page.
 
+## Racial bonuses
+
+Depending on which character race you're playing, you can get a natural speed bonus via the Mannaz mod. Relevant bonuses include:
+
+* Argonians swim 50% faster, which could be useful if you need to escape angry guards in a hurry and you're near a body of water
+* Khajiit movement speed is 20% faster
+* Nords get an additional passive effect when using the All-Maker Stones on Solstheim, and one of the available passives is a 10% speed boost
+* Redguards can sprint 30% faster, for a cost of 5 less Stamina
+
 ## Spells
 
 ### Apocalypse
@@ -68,6 +77,30 @@ Mysticism includes two spells of interest:
 
 * Windwalker, an Apprentice-level Alteration spell, which boosts your speed by 10% for 120 seconds
 * Windrunner, an Expert-level Alteration spell, which boosts your speed by 20% for 120 seconds
+
+## Standing Stones
+
+Freyr, the Standing Stones overhaul we're running, allows for the following Stone perks depending on which race you choose to play:
+
+* Altmer:
+    * The Shadow Stone will allow you to sneak 15% faster
+* Argonians:
+    * The Steed Stone will give you an additional 100% speed boost while swimming
+* Bosmer: 
+    * The Steed Stone will allow you to move 10% faster while outdoors
+* Bretons:
+    * The Shadow Stone will allow you to move 20% faster while wielding a drawn bow
+    * The Steed Stone will boost the speed of your horse by 25%
+* Dunmer:
+    * The Steed Stone will add a 10% speed boost to the other abilities granted you by the Fireblood passive granted by Mannaz
+* Khajiit:
+    * The Apprentice Stone will give you an additional 10% speed boost on top of the racial passive boost from Mannaz
+    * The Shadow Stone will let you sneak 10% faster and make you 40% harder to detect, but at a cost of 5 Magicka per second
+    * The Steed Stone will let you enter sneak while sprinting, sneaking 15% faster but becoming 30% easier to detect
+* Nords:
+    * The Steed Stone will make you 15% faster while you cast the Rage ability from Mannaz
+* Orcs:
+    * The Shadow Stone will make you 10% faster in combat
 
 ## Vampirism
 

@@ -2,9 +2,20 @@ This page is an overview of how to boost your speed in Tuxborn, whether to make 
 
 ## Armor
 
-### Boots from Fortune's Tradehouse mod
+### Artificer set buffs
 
-A pair of boots you can receive as a quest reward for running Fortune's Tradehouse will give you a 50% speed boost.
+* Artificer gives you a 20% speed boost while sneaking if you wear the entire set of Thieves Guild Guildmaster armor
+
+### Boots
+
+* A pair of boots you can receive as a quest reward for running Fortune's Tradehouse will give you a 50% speed boost
+* Miraak's Boots, from running Dragonborn, give a 10% speed boost
+* The Nightingale Boots give a 10% speed boost (along with a 50% Muffle). Not useful for speed increases early in a Thieves Guild run, but it certainly can't hurt once you're to that point!
+* Curate's Boots (from the set of armor normally worn by Vyrthur in the Forgotten Vale but also available via Carved Brink) will give you a 10% speed boost
+* Cicero's Boots from the Dark Brotherhood will give you a 10% speed boost
+* Ahzidal's Boots of Momentum will boost your movement speed by 20% if you have a spell or staff equipped
+* Movarth's Boots will give you a 10% speed boost
+* The Predator's Grace boots, available near the exit point from Hag's End, give a 10% speed boost (and 50% less damage from falling)
 
 ## Enchantments
 
@@ -13,6 +24,10 @@ Tuxborn's load order does not include any known generic Fortify Speed enchantmen
 As of this writing, none of the enchanted items known to fortify speed are known to be disenchantable, either.
 
 ## Jewelry
+
+### Kyne's Token
+
+In our load order, this amulet, available as a reward for running the quest Kyne's Sacred Trials, gives a 10% speed boost.
 
 ### Locket of Reflexes
 
@@ -33,6 +48,14 @@ This item is one of the things in our load order where different mods have diffe
 The enchantment on the Tools version of this ring gradually increases movement speed by up to 50% while running, sprinting, or swimming.
 
 However, since this ring is only available in our load order via The Tools of Kagrenac, this means it's not a viable option for early in your playthrough. Tools of Kagrenac requires you to finish the entire College of Winterhold plotline so that you have access to the Arniel's Endeavor side quests.
+
+### Severin Family Ring
+
+Artificer adds this in as a reward you can get for running the assassination plot in Raven Rock on Solstheim. It will give you a 10% attack speed boost.
+
+### Silver-Blood Family Ring
+
+This item, one of the possible rewards from running No One Escapes Cidhna Mine, includes a 10% boost to your attack speed.
 
 ## Lycanthropy
 

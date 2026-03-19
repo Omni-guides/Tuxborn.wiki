@@ -467,6 +467,10 @@ The Ebony Blade in the beta is not behaving as expected. Killing friendly NPCs w
 
 Ouroboros is aware of this issue, but it's not a thing he can fix, it appears to be an active bug in the version of Artificer in the beta. We will need to await a fix for this for whenever a new version of Artificer is released.
 
+Also note: Artificer hasn't actually been updated since May 2024, so the beta is running the exact same version of it that 1.1.3 is. 1.1.3 players will _also_ reproduce this problem.
+
+The issue has been recently discussed on Artificer's page on Nexus, Simon is aware of it, but he's also said to players that he's tied up in another project. So we don't have an ETA yet on when he'll release an update.
+
 ### Fortitude perk in Athletics skill tree will be removed for next update
 
 The Fortitude perk in the Athletics tree, which was added to that tree by a patch that makes Constellation play better with Simonrim, is only relevant to Survival Mode. Which is problematic, given that we've disabled Survival Mode. Since in this case it's only a single perk, Ouro has removed it for our next update.

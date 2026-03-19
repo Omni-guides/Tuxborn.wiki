@@ -83,6 +83,10 @@ The Hand to Hand tree has a Light Feet perk with two tiers:
 
 Apothecary adds "Fortify Speed" as an option for potions. Recipes for this are included in the table on the [[Alchemy recipes in Tuxborn]] page.
 
+If you're running Xelzaz as a follower, and you fulfill the initial "A Lawman's Ambition" quest, you can ask him to make custom potions for you. One of these is his Potion of Windform. His mod page on Nexus describes the Windform potion like so:
+
+>Take on the form of the wind. Granting you a speed boost, the power of waterwalking and the chance to fling away nearby enemies for 1 minute.
+
 ## Racial bonuses
 
 Depending on which character race you're playing, you can get a natural speed bonus via the Mannaz mod. Relevant bonuses include:

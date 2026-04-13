@@ -115,7 +115,7 @@ If you are running 1.1.3 or any build earlier than that, Photo Mode's UI include
 If you're running the 1.2 beta, you have one of two options:
 
 1. Open the console and use the `tm` command
-2. If you're willing to Rule 11 your install, there are mods that will allow you to do this without the console, such as No Compass in Dialogue or iHUD. Find one that suits you
+2. Beta 3 of the 1.2 beta includes No Compass in Dialogue, which has a hotkey you can set to toggle off the UI in addition to its primary function of hiding the compass in dialogue. Set that hotkey to whatever you prefer
 
 ## "Why is Photo Mode being removed for the 1.2 beta?"
 

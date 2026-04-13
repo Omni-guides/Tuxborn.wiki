@@ -46,7 +46,7 @@ The path given here should be assumed to start from your home directory. If you 
 
 ## "I like to use Steam's setting for saving non-compressed versions of my screenshots, for best quality. Where do _those_ screenshots go?"
 
-In this specific scenario, the screenshots go literally wherever you want them to. If you activate this setting in Steam, it will ask you tp specify a directory to save to. So you can set it to be whatever directory you want.
+In this specific scenario, the screenshots go literally wherever you want them to. If you activate this setting in Steam, it will ask you to specify a directory to save to. So you can set it to be whatever directory you want.
 
 Turning this setting on is entirely optional. But some situations where you might consider saving the uncompressed screenshots are:
 

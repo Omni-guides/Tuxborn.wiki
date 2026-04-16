@@ -188,7 +188,7 @@ Expected behavior with this patch is that you should in theory be able to buy gu
 
 ### Simple Follower Framework
 
-This is the latest follower framework we're trying. It's lighter weight than Nether's Follower Framework, and it was recommended to Ouro, so he wanted to try it out. Note that it is a bit more capable than Underwhelming Multiple Followers, which is what we have in 1.1.3. 
+This is the latest follower framework we're trying. It's lighter weight than Nether's Follower Framework, and therefore not as feature-rich. But it is a bit more capable than Underwhelming Multiple Followers, which is what we have in 1.1.3. 
 
 Notably, this framework will allow you to control up to 8 vanilla or vanilla-compatible followers with it, unlike UMF which only allowed 3. It explicitly does not touch custom followers that have their own frameworks, so you should not expect to use it against any of our standalone custom followers.
 

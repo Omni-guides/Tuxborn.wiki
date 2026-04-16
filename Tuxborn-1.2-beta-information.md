@@ -1,4 +1,4 @@
-This page is a roundup of information on what's in the 1.2 beta 2 release of Tuxborn. Beta 2 dropped on 3/8/2026 and this page has been updated to account the changes between beta 1 and this build.
+This page is a roundup of information on what's in the 1.2 beta 3 release of Tuxborn. Beta 2 dropped on 3/27/2026 and this page has been updated to account the newest changes.
 
 ## ‼️ Important disclaimers ‼️
 
@@ -46,22 +46,13 @@ TSP has been testing on PC, but additional PC testers certainly wouldn't hurt.
 
 And any players testing on non-Deck handhelds (ROG Ally, Legion Go, etc.) would be definitely welcome.
 
-### Known fixes between beta 1 and beta 2
+### Known fixes between beta 2 and beta 3
 
-We're pretty sure all issues reported in beta 1 have been addressed in beta 2. However, if you reported a particular issue in beta 1, doublechecking your previously reported issue is encouraged.
+We're pretty sure all issues reported in beta 2 have been addressed in beta 3. However, if you reported a particular issue in beta 1 or beta 2, doublechecking your previously reported issue is encouraged.
 
-<details>
-<summary><i>List of issues checked by Anna or anyone else who's confirmed them to be fixed in beta 2...</i></summary>
-<br>
+### Additional issues reported against 1.1.3 which we will need to test for in beta 3
 
-1. The Solitude execution scene bug where characters who attend that won't talk to you later if you leave the scene too early has been addressed. It worked for Anna in her sanity testing.
-2. The issue with Imperial heavy armor being highly revealing when worn by women has also been addressed. But to be thorough, doublecheck that armor where possible. Legate Rikke is a good NPC to check it on if you go into Castle Dour. You can also use the SearchUI tool to give yourself the Imperial heavy cuirass and test it on yourself or a female follower. Or, you can just craft one at any forge.
-3. Weirdly near-black trees should now be rendering normally.
-</details>
-
-### Additional issues reported against 1.1.3 which we will need to test for in beta 2
-
-We have a small number of issues that were reported against 1.1.3, and which we need to doublecheck in beta 2, because any fixes for these issues would need to go into 1.2 final _or_ into a later Tuxborn build. So we need to see if they occur in the new beta.
+We have a small number of issues that were reported against 1.1.3, and which we need to doublecheck in beta 3, because any fixes for these issues would need to go into 1.2 final _or_ into a later Tuxborn build. So we need to see if they occur in the new beta.
 
 <details>
 <summary><i>List of other issues beta 2 testers should look out for...</i></summary>
@@ -73,7 +64,7 @@ We have a small number of issues that were reported against 1.1.3, and which we 
 
 ## Changes in combat systems
 
-Valhalla, Plus Combat, and Chocolate Poise are all removed for beta 2. Combat in all profiles will be powered by Blade and Blunt.
+Valhalla, Plus Combat, and Chocolate Poise are all removed for beta 3. Combat in all profiles is powered by Blade and Blunt.
 
 All Stamina drains normally enacted by Blade and Blunt (on sneaking, jumping, and wielding a bow) have been disabled in our load order. Everything else Blade and Blunt does should still be applicable to all profiles.
 
@@ -91,7 +82,7 @@ Additionally, all profiles now have "Low", "Medium", or "High" tags in their nam
 
 As with all previous builds of Tuxborn, the platform tags in names are _recommendations_, not _requirements_. If you're playing on something that isn't a Steam Deck, it's perfectly fine for you to use the Deck profiles if your computer or device can't handle the Handheld or Desktop profiles.
 
-If you install beta 2 on top of beta 1, you should delete the profile directories that do not have the graphics/performance quality tags in them, to have a cleaner experience.
+If you install beta 3 on top of a prior beta build, you should delete the profile directories that do not have the graphics/performance quality tags in them, to have a cleaner experience.
 
 ## Base game content changes
 
@@ -195,6 +186,23 @@ Expected behavior with this patch is that you should in theory be able to buy gu
 
 ## Brand new mods added
 
+### Simple Follower Framework
+
+This is the latest follower framework we're trying. It's lighter weight than Nether's Follower Framework, and it was recommended to Ouro, so he wanted to try it out. Note that it is a bit more capable than Underwhelming Multiple Followers, which is what we have in 1.1.3. 
+
+Notably, this framework will allow you to control up to 8 vanilla or vanilla-compatible followers with it, unlike UMF which only allowed 3. It explicitly does not touch custom followers that have their own frameworks, so you should not expect to use it against any of our standalone custom followers.
+
+It will also let you set the followers it controls Essential, if they are not already. So while this won't be necessary for certain followers (Lydia's mod has a toggle to directly set her Essential, for example), it can still be helpful for other vanilla or vanilla-compatible followers you might choose to run.
+
+More info on this mod at [its page on Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/174017).
+
+### Swiftly Order Squad
+
+We're also trying out [Swiftly Order Squad](https://www.nexusmods.com/skyrimspecialedition/mods/58258), which is known to be compatible with Simple Follower Framework. Its two biggest likely uses will be:
+
+1. Bringing followers to you if they get separated from you and do not already have their own means of summoning
+2. A mechanism to make it less likely that followers will aggro each other, and to make them stand down if they do
+
 ### New Remiel replacer
 
 We're trying out [a different Remiel replacer](https://www.nexusmods.com/skyrimspecialedition/mods/63619) in this build. This'll be why she looks different!
@@ -238,12 +246,6 @@ Beta testers, be on the lookout for this having an impact on combat overall. And
 
 [Death Defiance System](https://www.nexusmods.com/skyrimspecialedition/mods/167571) is a new mod meant to help mitigate the effects of things that would otherwise kill you in the game. This is _not_ a replacement for Shades of Mortality, whose jurisdiction kicks in when something does in fact kill you.
 
-### Simple Follower Extension AE
-
-Beta 2 is using [Simple Follower Extension AE](https://www.nexusmods.com/skyrimspecialedition/mods/58258) as its follower management framework, swapping off from Nether's Follower Framework. The change is in the name of performance, as many changes in Tuxborn often are.
-
-This one is a lighter-weight follower management system, so it's not going to be terribly fancy. It will however let you run up to 10 humanoid followers and 10 animal followers, and it's got some ability to cut down on followers getting aggro at each other as well. Click over to the provided Nexus link to see more about its small feature set.
-
 ### Glowrious
 
 [Glowrious](https://www.nexusmods.com/skyrimspecialedition/mods/172787) is a brand new mod by our very own Ouroboros, which adds a few spells to the game to let you more easily find keys, buttons, levers, or chains that you might need to locate in order to advance through a location or quest!
@@ -283,10 +285,6 @@ Main issue we're hoping to solve with this mod: the courier's tendency to get hu
 ### Dragon Voiced Word Walls
 
 We're trying out Dragon Voiced Word Walls, a mod that changes the audio you hear when you approach a Word Wall. With this mod, what you'll hear is dragon speech.
-
-### Subclasses of Skyrim 2
-
-We're adding a mod called [Subclasses of Skyrim 2](https://www.nexusmods.com/skyrimspecialedition/mods/98784), which allows further refinement of your character and their skills. This adds a new "Destiny" custom skills menu, for which you'll periodically get perks through the normal course of your play, for a total of 7 perks and 35 possible paths. See the mod link for additional details.
 
 ### Immersive Illusion Spells
 
@@ -385,6 +383,14 @@ We're returning to using Obsidian Weathers and Seasons in the beta, which is why
 
 ## Mods removed for the beta
 
+### Mods that did not make the cut from beta 2 to beta 3
+
+The following mods are known to be removed in beta 3:
+
+* Firmament
+* Simple Follower Extension AE
+* Subclasses of Skyrim 2
+
 ### Mods that did not make the cut from beta 1 to beta 2
 
 Nether's Follower Framework was removed for beta 2. The reason for this is, NFF wasn't _broken_, but it is very script heavy, so Ouro decided to swap to a lighter-weight alternative that was recommended to him.
@@ -471,15 +477,9 @@ Also note: Artificer hasn't actually been updated since May 2024, so the beta is
 
 The issue has been recently discussed on Artificer's page on Nexus, Simon is aware of it, but he's also said to players that he's tied up in another project. So we don't have an ETA yet on when he'll release an update.
 
-### Fortitude perk in Athletics skill tree will be removed for next update
+### Fortitude perk in Athletics skill tree is removed
 
-The Fortitude perk in the Athletics tree, which was added to that tree by a patch that makes Constellation play better with Simonrim, is only relevant to Survival Mode. Which is problematic, given that we've disabled Survival Mode. Since in this case it's only a single perk, Ouro has removed it for our next update.
-
-### Firmament is now likely to be removed for 1.2 final
-
-Initial testing of the Exploration tree in Firmament revealed that _several_ of its perks are specifically related to Survival Mode, too many to make for quick and easy patching of that tree.
-
-The Tuxborn team has discussed the matter and the solution for this, moving forward, is now likely to be that this mod won't make the cut for 1.2 final. So all testers should disregard the Horseman, Exploration, and Philosophy skill trees present in beta 2.
+The Fortitude perk in the Athletics tree, which was added to that tree by a patch that makes Constellation play better with Simonrim, is only relevant to Survival Mode. Which is problematic, given that we've disabled Survival Mode. Since in this case it's only a single perk, Ouro has removed it for beta 3.
 
 ### Terrain seams bug
 

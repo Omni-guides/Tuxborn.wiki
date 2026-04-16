@@ -231,6 +231,7 @@ We are adding in the mod SKSE Menu Framework, which provides a central way for m
 Three mods in the beta load order are now plugged into this framework. The impacted mods are:
 
 * Shades of Mortality (all profiles)
+* Simple Follower Framework (all profiles)
 * Parry For All (MCO profiles only)
 * TK Dodge RE Addon (MCO profiles only)
 
@@ -346,6 +347,7 @@ Some other known quest and dungeon mods we're adding include:
 * [Redeeming Fultheim - A Blades Quest Addon](https://www.nexusmods.com/skyrimspecialedition/mods/136788)
 * [Grave of the Toucolueur](https://www.nexusmods.com/skyrimspecialedition/mods/161988)
 * [The Rot Below](https://www.nexusmods.com/skyrimspecialedition/mods/169298)
+* [The Heart's Toll](https://www.nexusmods.com/skyrimspecialedition/mods/169076)
 
 ### SearchUI
 

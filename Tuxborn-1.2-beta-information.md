@@ -345,8 +345,7 @@ Some other known quest and dungeon mods we're adding include:
 * [Miasma](https://www.nexusmods.com/skyrimspecialedition/mods/167571)
 * [Once We Were Here](https://www.nexusmods.com/skyrimspecialedition/mods/149820)
 * [Redeeming Fultheim - A Blades Quest Addon](https://www.nexusmods.com/skyrimspecialedition/mods/136788)
-* [Grave of the Toucolueur](https://www.nexusmods.com/skyrimspecialedition/mods/161988)
-* [The Rot Below](https://www.nexusmods.com/skyrimspecialedition/mods/169298)
+* [Grave of the Toucouleur](https://www.nexusmods.com/skyrimspecialedition/mods/161988)
 * [The Heart's Toll](https://www.nexusmods.com/skyrimspecialedition/mods/169076)
 
 ### SearchUI
@@ -392,6 +391,7 @@ The following mods are known to be removed in beta 3:
 * Firmament
 * Simple Follower Extension AE
 * Subclasses of Skyrim 2
+* The Rot Below
 
 ### Mods that did not make the cut from beta 1 to beta 2
 

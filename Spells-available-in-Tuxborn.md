@@ -9,7 +9,7 @@ These mods all add new spells to the game.
 * [Apocalypse - Magic of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/1090) - The Enairim mod for spells
 * [Mysticism - A Magic Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/27839) - The Simonrim mod for spells
 
-### Dareni spells
+### Darenii spells
 
 * [Abyss](https://www.nexusmods.com/skyrimspecialedition/mods/83329)
 * [Arcane](https://www.nexusmods.com/skyrimspecialedition/mods/91602)
@@ -90,7 +90,7 @@ Additional notes:
 2. The court mages and the College of Winterhold trainers have a wider variety of spells available thanks to Apocalypse and Mysticism. But the court mages have a less comprehensive assortment than the College of Winterhold trainers do. Court wizards will generally have a complete set of Novice and Apprentice spells, plus Adept spells in whatever school of magic they're proficient in (see names above for what schools they specialize in). The Adept spells however will be present in their lists _only_ if you're leveled up high enough in that specific skill. Also, not all schools of magic are represented by the court mages. So for best variety, and for access to higher-level spells, go buy spells from the College trainers.
 3. College of Winterhold trainers will have _leveled_ lists, so you will only see them sell higher tier spells once you have leveled up the relevant school of magic enough to use the spells in question. So if you really want a higher level spell earlier, you may need to take alternate steps to get access to that spell, such as running Project AHO so that you can get access to the Typewriter.   
 
-### Vendors added by the individual Dareni spell mods
+### Vendors added by the individual Darenii spell mods
 
 * Sells the Abyss spells:
     * Josiette at Anise's Cabin
@@ -102,7 +102,7 @@ Additional notes:
     * Multiple NPCs, who can be found in the inns of Solitude, Falkreath, Markarth, Winterhold, and Morthal
     * One can be also found in the Eldergleam Sanctuary
 
-### Vendors added by the Dareni spells merchant mod
+### Vendors added by the Darenii spells merchant mod
 
 * Aniside in the Windpeak Inn, Dawnstar - Sells spells from Abyss, Desecration, and Necrotic
 * Brognak in the Moorside Inn, Morthal - Sells spells from Bloodmoon, Desecration, Flames of Coldharbour, and Necrotic
@@ -134,7 +134,7 @@ The following Creations that are part of the Anniversary Edition include spells:
 * A unique sword and spell tome are added to Halldir's Cairn by the Descration mod
 * Running Project AHO will give you access to two different "Typewriter" machines you can use to create your own spell books, as long as you have enough soul gems and spell cubes for the machines. As with buying from vanilla vendors, this is known so far to work on spells from Apocalypse and Mysticism as well as the vanilla spells
 * Flames of Coldharbour adds additional spell tomes and staves to the Atronach Forge in the College of Winterhold
-* Dareni spells may show up as loot when you slay hostile mages in combat
+* Darenii spells may show up as loot when you slay hostile mages in combat
 * Running Wyrmstooth through the course of its normal play should let you find its various new spells as random loot
 * Running Depths of the Reach should give you access to various pieces of void, which you can use at smelters to create spell tomes
 * Running Midwood Isle will give you several opportunities to find spells, often as rewards for running side quests

@@ -14,7 +14,7 @@ This guide covers installing Tuxborn on Windows using the standard Wabbajack app
 ### Prerequisites
 
 - **Windows 10/11**
-- **Skyrim Anniversary Edition** on Steam (other platforms and Family Sharing are not supported) installed and launched at least once (to download all Creation Club content)
+- **Skyrim Special Edition** installed and launched at least once (to download all Creation Club content)
 - **~344GB** of free disk space (includes both installation and downloads - downloads can be deleted after installation)
 - **Nexus Mods account** (Premium strongly recommended)
 
@@ -33,7 +33,7 @@ Tuxborn requires all Creation Club content downloaded through the **in-game Crea
 
 *Screenshot: Skyrim Creations menu with Creation Club content installed*
 
-**The Rare Curios version issue:** Bethesda distributes Rare Curios through Steam (uppercase filenames: `ccbgssse037-Curios.bsa`) and through the in-game Creations menu (lowercase: `ccbgssse037-curios.bsa`). Wabbajack requires the lowercase version. If you have uppercase files in your Skyrim `Data` folder, delete them and re-download from the Creations menu before proceeding.
+**The Rare Curios version issue:** Bethesda distributes Rare Curios through Steam (uppercase filenames: `ccbgssse037-Curios.bsa`) and through the in-game Creations menu (lowercase: `ccbgssse037-curios.bsa`). Pretty much all Wabbajack modlists that require Creations content need the lowercase version. If you have uppercase files in your Skyrim `Data` folder, delete them and re-download from the Creations menu before proceeding.
 
 ---
 
@@ -69,7 +69,7 @@ Tuxborn requires all Creation Club content downloaded through the **in-game Crea
 
 <img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Shared/wj-settings-button.png" width="800">
 
-*Screenshot: Wabbajack main screen — settings button location*
+*Screenshot: Wabbajack main screen - settings button location*
 
 3. Click "Login" to authenticate with Nexus Mods
 4. Complete the login process
@@ -118,7 +118,7 @@ These Windows OS-managed folders have protection restrictions that interfere wit
 
 <img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Shared/wj-gallery-tuxborn-windows.png" width="800">
 
-*Screenshot: Wabbajack Modlist Gallery with Show Unofficial checkbox ticked, showing Tuxborn*
+*Screenshot: Wabbajack Modlist Gallery with Non-Featured checkbox ticked, showing Tuxborn*
 
 <img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Shared/wj-gallery-tuxborn-details.png" width="800">
 
@@ -143,10 +143,7 @@ These Windows OS-managed folders have protection restrictions that interfere wit
 
 *Screenshot: Wabbajack installation in progress showing download/install status*
 
-**Installation Time:** The installation process can take several hours depending on:
-- Your internet connection speed
-- Your system's processing power
-- Whether you have Nexus Premium (faster downloads)
+**Installation Time:** Installation time varies significantly depending on your hardware - on a fast desktop it may complete in under an hour, while slower systems may take several hours. Download time is separate and depends on your internet connection and whether you have Nexus Premium.
 
 **What Happens During Installation:**
 - Mods are downloaded from Nexus Mods
@@ -184,14 +181,14 @@ Once installation completes:
 
 #### 4.2 - Select Profile
 
-Tuxborn includes multiple profiles optimized for different hardware:
+Tuxborn includes multiple profiles optimised for different hardware:
 
-- **Tuxborn – Deck:** Targets a 40FPS experience (Steam Deck optimized)
-- **Tuxborn - Handheld:** Additional visual quality, higher RAM/VRAM usage
-- **Tuxborn – Desktop:** Expanded Community Shaders suite, higher INI settings
-- **Tuxborn MCO – Deck:** Deck profile with MCO Combat Animation Framework
-- **Tuxborn MCO - Handheld:** Handheld profile with MCO Combat Animation Framework
-- **Tuxborn MCO – Desktop:** Desktop profile with MCO Combat Animation Framework
+- **Tuxborn - Low-Deck:** 40FPS experience on Steam Deck
+- **Tuxborn - Medium-Handheld:** Additional visual quality, higher RAM/VRAM usage. Works on Deck but may have performance dips
+- **Tuxborn - High-Desktop:** Expanded Community Shaders suite, higher INI settings for more powerful PCs
+- **Tuxborn MCO - Low-Deck:** 40FPS experience on Steam Deck, includes MCO Combat Animation Framework
+- **Tuxborn MCO - Medium-Handheld:** Additional visual quality, higher RAM/VRAM usage. Works on Deck but may have performance dips, includes MCO Combat Animation Framework
+- **Tuxborn MCO - High-Desktop:** Expanded Community Shaders suite, higher INI settings, includes MCO Combat Animation Framework
 
 Select your desired profile from the dropdown in the top-left of Mod Organizer 2.
 
@@ -211,11 +208,11 @@ Select your desired profile from the dropdown in the top-left of Mod Organizer 2
 
 > [!WARNING]
 > **UNDER NO CIRCUMSTANCES CLICK THE "UNLOCK" BUTTON.**
-> Shortly after clicking Run, an Unlock button will appear in Mod Organizer 2. Clicking it will cause the modlist to not load correctly. Do not click it.
+> Shortly after clicking Run, an Unlock button will appear in Mod Organizer 2. Clicking it will break your modlist installation. Do not click it.
 
 <img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Windows/mo2-unlock-button-warning.png" width="800">
 
-*Screenshot: The Unlock button in Mod Organizer 2 — do NOT click this*
+*Screenshot: The Unlock button in Mod Organizer 2 - do NOT click this*
 
 #### 4.4 - First Launch Expectations
 
@@ -229,7 +226,7 @@ Once loading completes, the Tuxborn main menu will appear. If you see this, the 
 
 <img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Shared/skyrim-main-menu-tuxborn.png" width="800">
 
-*Screenshot: Tuxborn main menu — a successful launch*
+*Screenshot: Tuxborn main menu - a successful launch*
 
 ---
 
@@ -237,8 +234,7 @@ Once loading completes, the Tuxborn main menu will appear. If you see this, the 
 
 #### 5.1 - Clean Up Downloads
 
-> [!IMPORTANT]
-Only delete the downloads directory **IF TUXBORN WORKS CORRECTLY**. Test the game thoroughly - launch it, create a character, play for a bit - before deleting anything.
+**IMPORTANT:** Only delete the downloads directory **IF TUXBORN WORKS CORRECTLY**. Test the game thoroughly - launch it, create a character, play for a bit - before deleting anything.
 
 After confirming Tuxborn works correctly, you can delete the downloads directory to free up space:
 
@@ -300,4 +296,3 @@ If you need to change resolution or frame rate limits, these settings are locate
 
 ---
 
-*Last Updated: February 2026*

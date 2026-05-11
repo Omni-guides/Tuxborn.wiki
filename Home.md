@@ -2,7 +2,7 @@
 <img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/wip.jpg" width="800">
 </p>
 
-We are reworking and improving these pages, there might be some issue during that progres
+We are reworking and improving these pages, there might be some issue during that progres. For the wiki look here instead: https://tuxborn.org/.
 
 # Welcome to Tuxborn!
 

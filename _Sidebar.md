@@ -3,8 +3,6 @@
 ⚠️: Will eventually be moving to a new location<br>
 ✅: Will be staying here but with possible content changes
 
-* ⚠️ [[Content and quests]]: General overview of content and quests information, look here if what you want isn't covered by other topics
-
 * ⚠️ [[Followers]]: Information on followers available in Tuxborn
 
 * ✅ [[Frequently Asked Questions]]: Index page for all FAQs

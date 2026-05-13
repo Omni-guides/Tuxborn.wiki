@@ -3,8 +3,6 @@
 ⚠️: Will eventually be moving to a new location<br>
 ✅: Will be staying here but with possible content changes
 
-* ⚠️ [[Followers]]: Information on followers available in Tuxborn
-
 * ✅ [[Frequently Asked Questions]]: Index page for all FAQs
 
 * ✅ [[Getting started]]: Look here if you're brand new to Tuxborn and need help getting started

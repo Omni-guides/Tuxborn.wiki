@@ -25,7 +25,6 @@ We occasionally get asked if we take donations. If you'd like to throw a septim 
 
 ## Main topics covered on this wiki
 
-* [[Followers]]: Information on followers available in Tuxborn, from high-level info to in-depth looks.
 * [[Frequently Asked Questions]]: FAQs on a variety of topics, look here if none of the other links covers what you're looking for.
 * [[Help with modding Tuxborn]]: Information you should know if you want to make any Rule 11 changes to Tuxborn, including NPC merges, replacing Community Shaders with ENB, setting up to play in ultra-wide, etc.
 * [[Installation and config guides]]: Information you should know about installing and configuring Tuxborn, including playing on handhelds besides Steam Deck, playing across multiple devices, etc.

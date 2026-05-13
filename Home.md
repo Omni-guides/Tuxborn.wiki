@@ -25,7 +25,6 @@ We occasionally get asked if we take donations. If you'd like to throw a septim 
 
 ## Main topics covered on this wiki
 
-* [[Content and quests]]: General overview of content and quests information. Includes armor and weapons, spells, means of teleportation, player homes added by mods, recommendations on starting levels for quest content, etc.
 * [[Followers]]: Information on followers available in Tuxborn, from high-level info to in-depth looks.
 * [[Frequently Asked Questions]]: FAQs on a variety of topics, look here if none of the other links covers what you're looking for.
 * [[Help with modding Tuxborn]]: Information you should know if you want to make any Rule 11 changes to Tuxborn, including NPC merges, replacing Community Shaders with ENB, setting up to play in ultra-wide, etc.

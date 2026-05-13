@@ -2,11 +2,11 @@
 <img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/wip.jpg" width="800">
 </p>
 
-We are reworking and improving these pages, there might be some issue during that progres. For the wiki look here instead: https://tuxborn.org/.
-
 # Welcome to Tuxborn!
 
-Welcome to the Tuxborn wiki! This collection of pages includes important information about the Tuxborn modpack for Skyrim: how to install and play the modpack, the Tuxborn team, frequently asked questions, playthrough content recommendations, and other links you can consult for more info.
+Welcome to the Tuxborn install and config wiki! This collection of pages includes important information about the process of installing and configuring Tuxborn.
+
+If you'd like to know about Tuxborn's content and any and all questions about what to do once Tuxborn is installed, please visit [our primary wiki](https://tuxborn.org/wiki/home/) at [Tuxborn.org](https://tuxborn.org).
 
 ## The Tuxborn team
 
@@ -25,7 +25,6 @@ We occasionally get asked if we take donations. If you'd like to throw a septim 
 
 ## Main topics covered on this wiki
 
-* [[Additional player resources]]: Miscellaneous additional resources for players.
 * [[Base game content in Tuxborn]]: Overview of how base game content is changed in Tuxborn. Includes main quest, College of Winterhold, Thieves Guild, Dawnguard, Dragonborn, etc.
 * [[Content and quests]]: General overview of content and quests information. Includes armor and weapons, spells, means of teleportation, player homes added by mods, recommendations on starting levels for quest content, etc.
 * [[Followers]]: Information on followers available in Tuxborn, from high-level info to in-depth looks.

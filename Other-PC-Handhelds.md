@@ -36,18 +36,18 @@ To tweak the resolution you need to edit SSEDisplayTweaks in Tuxborn - Settings,
 The line you want to edit is #ResolutionScale=0.75, don’t edit the resolution line above it or you will end up with a small screen. Remove the # and edit the number to get the resolution you want. The resolution will be lower by N x Resolution, so ResolutionScale=0.50 @ 2560 x 1600 = 1280 x 800. Here under is a list to save you the math. 
 
 1920x1200 - Claw (A)8, Legion Go Gen 2, Go S 
-ResolutionScale=0.66 ~ 1280x800
-ResolutionScale=0.50 = 960x600
-ResolutionScale=0.75 = 1440x900
+* ResolutionScale=0.66 ~ 1280x800
+* ResolutionScale=0.50 = 960x600
+* ResolutionScale=0.75 = 1440x900
 
 1920x1080 - Xbox Ally (X), Rog Ally (X), Claw 7, Claw A1m
-ResolutionScale=0.66 ~ 1280x720
-ResolutionScale=0.50 = 960x540
-ResolutionScale=0.75 = 1440x810
+* ResolutionScale=0.66 ~ 1280x720
+* ResolutionScale=0.50 = 960x540
+* ResolutionScale=0.75 = 1440x810
 
 2560x1600 - Legion Go 
-ResolutionScale=0.50 = 1280x800
-ResolutionScale=0.75 = 1920x1200
+* ResolutionScale=0.50 = 1280x800
+* ResolutionScale=0.75 = 1920x1200
 
 Using FSR with community shaders is another option, 1080p with the quality or balanced presets should perform the same as running 720p as your render resolution. See here how to turn that on: https://github.com/Omni-guides/Tuxborn/wiki/Installation-and-config-guides.
 

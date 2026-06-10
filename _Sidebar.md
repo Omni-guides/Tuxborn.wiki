@@ -3,8 +3,6 @@
 ⚠️: Will eventually be moving to a new location<br>
 ✅: Will be staying here but with possible content changes
 
-* ⚠️ [[Getting started]]: Look here if you're brand new to Tuxborn and need help getting started
-
 * ✅ [[Help with modding Tuxborn]]: Some guidelines to follow if you wish to make any Rule 11 changes to Tuxborn
 
 * ✅ [[Installation and config guides]]: Information to help you through installing and configuring Tuxborn

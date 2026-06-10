@@ -28,8 +28,6 @@ We occasionally get asked if we take donations. If you'd like to throw a septim 
 * [[Help with modding Tuxborn]]: Information you should know if you want to make any Rule 11 changes to Tuxborn, including NPC merges, replacing Community Shaders with ENB, setting up to play in ultra-wide, etc.
 * [[Installation and config guides]]: Information you should know about installing and configuring Tuxborn, including playing on handhelds besides Steam Deck, playing across multiple devices, etc.
 * [[Known quest‐blocking bugs in Tuxborn]]: Running list of known issues in Tuxborn content that could possibly break a quest in progress. Includes known workarounds where applicable.
-* [[Legacy of the Dragonborn]]: Overview page for all info pertaining to Legacy of the Dragonborn.
-* [[Quest mod overviews]]: Overview pages for all other quest mods in Tuxborn.
 * [[Upgrading Tuxborn]]: What you need to know about upgrading an existing Tuxborn install, including deciding whether you _should_ upgrade.
 
 ## Additional links

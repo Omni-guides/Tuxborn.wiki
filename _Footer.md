@@ -1,1 +1,1 @@
-**Tuxborn wiki links**: [[Help with modding Tuxborn]] | [[Installation and config guides]] | [[Known quest‐blocking bugs in Tuxborn]] | [[Legacy of the Dragonborn]] | [[Quest mod overviews]] | [[Upgrading Tuxborn]] | [[Emissaries of Tux]]
+**Tuxborn wiki links**: [[Help with modding Tuxborn]] | [[Installation and config guides]] | [[Known quest‐blocking bugs in Tuxborn]] | [[Upgrading Tuxborn]] | [[Emissaries of Tux]]

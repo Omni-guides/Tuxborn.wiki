@@ -1,18 +1,11 @@
 **Tuxborn wiki links**:
 
-⚠️: Will eventually be moving to a new location<br>
-✅: Will be staying here but with possible content changes
+* [[Help with modding Tuxborn]]: Some guidelines to follow if you wish to make any Rule 11 changes to Tuxborn
 
-* ✅ [[Help with modding Tuxborn]]: Some guidelines to follow if you wish to make any Rule 11 changes to Tuxborn
+* [[Installation and config guides]]: Information to help you through installing and configuring Tuxborn
 
-* ✅ [[Installation and config guides]]: Information to help you through installing and configuring Tuxborn
+* [[Known quest‐blocking bugs in Tuxborn]]: Running list of known issues that break vanilla and mod quests in Tuxborn
 
-* ✅ [[Known quest‐blocking bugs in Tuxborn]]: Running list of known issues that break vanilla and mod quests in Tuxborn
+* [[Upgrading Tuxborn]]: Info on how and if you should upgrade your existing Tuxborn install to a new release
 
-* ⚠️ [[Legacy of the Dragonborn]]: Overview for all things pertaining to LOTD
-
-* ⚠️ [[Quest mod overviews]]: Overviews for all other quest mods in Tuxborn
-
-* ✅ [[Upgrading Tuxborn]]: Info on how and if you should upgrade your existing Tuxborn install to a new release
-
-* ✅ [[Emissaries of Tux]]: General spoiler-free info on Emissaries of Tux
+* [[Emissaries of Tux]]: General spoiler-free info on Emissaries of Tux

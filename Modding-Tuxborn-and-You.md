@@ -6,7 +6,7 @@ Profiles are one of the unsung heroes of using MO2, make good use of them. Never
 
 ## Xedit 
 
-You need to know how to use this, it's not that hard it just looks wat more intimidating then it's. Go back a page on the wiki, the guids linked there will help you start. 
+You need to know how to use this, it's not that hard it just looks wat more intimidating then it's. Go back a page on the wiki, the guids linked there will help you start. If you are unsure if you did it corectly you can ask in the discord. 
 
 ## World map 
 

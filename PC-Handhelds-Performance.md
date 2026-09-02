@@ -49,6 +49,6 @@ The line you want to edit is #ResolutionScale=0.75, don’t edit the resolution 
 * ResolutionScale=0.50 = 1280x800
 * ResolutionScale=0.75 = 1920x1200
 
-Using FSR with community shaders is another option, 1080p with the quality or balanced presets should perform the same as running 720p as your render resolution. See here how to turn that on: https://github.com/Omni-guides/Tuxborn/wiki/Installation-and-config-guides.
+Using FSR with community shaders is another option, 1080p with the quality or balanced presets should perform the same as running 720p as your render resolution. See here how to turn that on: https://github.com/Omni-guides/Tuxborn/wiki/Upscaling-and-framegen.
 
 

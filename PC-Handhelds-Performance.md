@@ -1,17 +1,17 @@
-Performance on any handheld is dependent on settings both of the modlist itself and on the system level of your OS. This means you will need to get familiar with the software you come with where some of these settings are- we can’t help much with that google will be more helpful.   
+Performance on any handheld is dependent on settings both of the modlist itself and on the system level of your handheld and OS. This means you will need to get familiar with the software that comes with your handhled - where some of these settings are, we can’t really help with, google will be more helpful.   
 
-Some settings can be handled on an OS level and by the game which can cause conflicts, here is a list of things you should leave to the game. 
-* Resolution, just leave it at native res for  the screen 
-* Driver/system level upscaling or framegen
-* Input, have all the main xbox/controler inputs set to default. You can have stuff like back paddles be whatever you want. 
+Some settings can be handled on an OS level _and_ by the game, which can cause conflicts. Here is a list of things you should leave to the game: 
+- Resolution, just leave it at native resolution for the handheld's screen.  
+- Driver/system level upscaling or Frame Generation.  
+- Input - have all the main xbox/controller input options set to default. You can configure things like back paddles be whatever you want.  
 
-Settings you should do on a os level
-* Fps limited, it’s recommend you set one sind it leads to smoother performance  
-* TDP/Watt, this is the power limit of the main processor aka the CPU and GPU. 
+Settings you should do on an OS level
+- FPS limit - it’s recommend you set one since it leads to smoother performance.  
+- TDP/Watt, this is the power limit of the main processors aka the CPU and GPU. 
 
-Setting these two together with the resolution of the game is important to get the performance you want of the game. To help you get started with that we made this overview of resolution, watts and framerates.
+Setting these two together with the resolution of the game is important to get the performance you want when running the game. To help you get started with that, we made this overview of resolution, watts and framerates.
 
-_Disclaimer: This is based on testing with Xbox Ally X and Steam Deck, both running steam os - performance for other chips is based from there._
+_Disclaimer: This is based on testing with Xbox Ally X and Steam Deck, both running SteamOS - performance for other chips is based from there._
 
 Deck/Low
 |   | 720p/800p | 1080p |
@@ -27,11 +27,11 @@ Handheld/Medium
 | AMD Z2E  | 13w - 30fps 25w - 45-60fps*| 16w - 30fps 27w - 45-60fps*|
 | AMD Z1E and Z2  | 16w - 30fps 28w - 45-60fps* |19w - 30fps 30w - 45-60fps*|
 | AMD Z1  | 18w - 30fps |xxxx|
-| AMD Z2A and Deck  | 15w - 40fps with fsr (not recomand) |xxxx|
+| AMD Z2A and Deck  | 15w - 40fps with FSR (not recommended) |xxxx|
 
-_*cpu bound adding more watts willn’t help_
+_*CPU bound, adding more watts won't help._
 
-To tweak the resolution you need to edit SSEDisplayTweaks in Tuxborn - Settings, you can get there from your OS by going to Tuxborn/mods/Tuxborn - Settings/SKSE/Plugins. Or from MO2 by double click Tuxborn - Settings. 
+To tweak the resolution you need to edit SSEDisplayTweaks.ini in the Tuxborn - Settings directory. You can get there from your OS by going to `../Tuxborn/mods/Tuxborn - Settings/SKSE/Plugins`, or from MO2 by double clicking Tuxborn - Settings. 
 
 The line you want to edit is #ResolutionScale=0.75, don’t edit the resolution line above it or you will end up with a small screen. Remove the # and edit the number to get the resolution you want. The resolution will be lower by N x Resolution, so ResolutionScale=0.50 @ 2560 x 1600 = 1280 x 800. Here under is a list to save you the math. 
 
@@ -49,6 +49,6 @@ The line you want to edit is #ResolutionScale=0.75, don’t edit the resolution 
 * ResolutionScale=0.50 = 1280x800
 * ResolutionScale=0.75 = 1920x1200
 
-Using FSR with community shaders is another option, 1080p with the quality or balanced presets should perform the same as running 720p as your render resolution. See here how to turn that on: https://github.com/Omni-guides/Tuxborn/wiki/Upscaling-and-framegen.
+Using FSR with Community Shaders is another option. 1080p with the quality or balanced presets should perform the same as running 720p as your render resolution. See [here])https://github.com/Omni-guides/Tuxborn/wiki/Upscaling-and-framegen) how to turn that on.
 
 

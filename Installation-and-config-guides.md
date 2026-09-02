@@ -1,7 +1,8 @@
 This page has guides applicable to the installation and configuration of Tuxborn.
 
 * [Main Tuxborn Readme](https://github.com/Omni-guides/Tuxborn): This is the primary guide to follow for the installation process.
-* [[Other PC Handhelds]]: Information that players with handhelds besides Steam Decks should know.
+* [[PC Handhelds Performance]]: Information that players with handhelds should know.
 * [[Save‐safe]]: A guide to which Tuxborn profiles are save-compatible with each other. Use this for reference if you want to play the same save across multiple devices.
 * [[Support settings changes]]: Running list of changes to Tuxborn settings officially supported by Ouroboros and Omni.
-* [[Optional Mods]]: Optional Mods and what they do
+* [[Optional Mods]]: Optional Mods and what they do.
+* [[Upscaling and framegen]]: How to turn on FSR or DLLS.

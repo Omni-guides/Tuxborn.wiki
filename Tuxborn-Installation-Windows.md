@@ -17,6 +17,7 @@ This guide covers installing Tuxborn on Windows using the standard Wabbajack app
 - **Skyrim Special Edition** installed and launched at least once (to download all Creation Club content)
 - **~344GB** of free disk space (includes both installation and downloads - downloads can be deleted after installation)
 - **Nexus Mods account** (Premium strongly recommended)
+- Install [Visual C++ x64](https://aka.ms/vs/17/release/vc_redist.x64.exe) & [.Net Runtime v5desktop x64](https://dotnet.microsoft.com/download/dotnet/5.0/runtime) – these are required to run Wabbajack.
 
 ---
 

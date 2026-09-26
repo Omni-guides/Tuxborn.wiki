@@ -111,7 +111,8 @@ For more detailed installation instructions and troubleshooting, see the [Jackif
 
 #### 2.1 - Navigate to Install a Modlist
 
-1. From the Jackify main menu, click **"Modlist Tasks"**
+1. From the main screen, click the **"+"** card
+2. Click **"Install a New Modlist"**
 
 <img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Shared/jackify-main-window.png" width="800">
 
@@ -120,12 +121,6 @@ For more detailed installation instructions and troubleshooting, see the [Jackif
 <img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Shared/jackify-menu-modlist-tasks.png" width="800">
 
 *Screenshot: Jackify main menu with Modlist Tasks highlighted*
-
-2. Click **"Install a Modlist"**
-
-<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Shared/jackify-modlist-tasks-install.png" width="800">
-
-*Screenshot: Modlist Tasks menu showing Install a Modlist (Automated)*
 
 3. Select **Skyrim** as the game type
 

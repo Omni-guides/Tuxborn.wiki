@@ -376,18 +376,16 @@ If you need to change resolution or the FPS cap after installation:
 
 #### 6.3 - Skip the MO2 Screen on Launch (moshortcut)
 
-Once you are 100% happy that everything is working as intended and you have no changes to make in MO2, you can use a Steam Launch Option to launch straight into the game, skipping having to first load MO2, and then clicking Play in MO2. This doesn't speed up the loading process any, just avoids having to click play yourself.
+Once you are 100% happy that everything is working as intended and you have no changes to make in MO2, you can use a Steam Launch Option to launch straight into the game, skipping having to first load MO2, and then clicking Play in MO2. This doesn't speed up the loading process any, just avoids having to click play yourself. The simplest way is by using the "Add MO2 Skip" option in Jackify.
 
-1. Right-click Tuxborn in Steam and open **Properties**
-2. In Launch Options, add the following **after** `%command%` (leave anything before it untouched):
+1. Open Jackify, and click on the Tuxborn card to bring up its Properties
+2. Click the "Add MO2 Skip" button. This will add the launch option, and restart Steam for you:
 
-```
-moshortcut://Tuxborn
-```
-
-<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Shared/mo2-skip-moshortcut.png" width="800">
+<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Shared/jackify-add-mo2-skip.png" width="800">
 
 *Screenshot: Steam Launch Options with moshortcut entry added after %command%*
+
+If you want to make changes to the modlist or MO2, simply open Jackify again, and click the "Remove MO2 Skip" button in the same location.
 
 ---
 

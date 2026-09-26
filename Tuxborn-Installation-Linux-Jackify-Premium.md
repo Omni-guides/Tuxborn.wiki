@@ -116,16 +116,13 @@ For more detailed installation instructions and troubleshooting, see the [Jackif
 
 *Screenshot: Jackify main window  -  the starting point for all operations*
 
-2. From the main menu, click **"Modlist Tasks"**
-3. Click **"Install a Modlist"**
+2. From the main screen, click the **"+"** card
+3. Click **"Install a New Modlist"**
 
 <img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Shared/jackify-menu-modlist-tasks.png" width="800">
 
 *Screenshot: Jackify main menu showing Modlist Tasks option*
 
-<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Shared/jackify-modlist-tasks-install.png" width="800">
-
-*Screenshot: Modlist Tasks menu showing Install a Modlist option*
 
 ---
 

@@ -7,7 +7,8 @@ Some settings can be handled on an OS level _and_ by the game, which can cause c
 
 Settings you should do on an OS level
 - FPS limit - it’s recommend you set one since it leads to smoother performance.  
-- TDP/Watt, this is the power limit of the main processors aka the CPU and GPU. 
+- TDP/Watt, this is the power limit of the main processors aka the CPU and GPU.
+- Vram, for systems with 16gb shared pool you should set it to 4gb. For systems with 24gb or more you should use 8gb.  
 
 Setting these two together with the resolution of the game is important to get the performance you want when running the game. To help you get started with that, we made this overview of resolution, watts and framerates.
 

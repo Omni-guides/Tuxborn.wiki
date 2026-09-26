@@ -362,7 +362,7 @@ Select your desired profile from the dropdown in the top-left of Mod Organizer 2
 
 **Initial Launch Notes:**
 
-- **Long load times:** Via Proton, initial loading times can be longer than on Windows. On Steam Deck, launches can take 7-8 minutes. This is normal and sadly not just for the first launch. This is due to an efficiency issue with Proton.
+- **Long load times:** Via Proton, initial loading times can be longer than on Windows. On Steam Deck, launches can take 4-5 minutes. This is normal and sadly not just for the first launch. This is due to an efficiency issue with Proton.
 - **Shader compilation:** The game compiles shaders on first launch. This is a one-off process that takes additional time.
 - **Possible crashes:** You may experience 1-2 crashes during the first few launches. This is normal and should resolve after shader cache is built.
 - **Unusual main menu colours:** The main menu background may show incorrect colours during initial shader building. This resolves once the game fully loads and stops happening after the first few launches.
@@ -441,7 +441,7 @@ moshortcut://Tuxborn
 #### Common Issues
 
 **Jackify won't start:**
-- (NOT on Steam Deck) Ensure FUSE is installed: `sudo apt install fuse` (or equivalent for your distro)
+- (NOT on Steam Deck) Ensure FUSE2 is installed: `sudo apt install fuse` (or equivalent for your distro)
 - Check file permissions: `chmod +x Jackify.AppImage`
 - Try running from terminal to see error messages
 

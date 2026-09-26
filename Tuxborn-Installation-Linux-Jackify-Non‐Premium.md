@@ -318,6 +318,8 @@ With your profile selected, click the **Run** button in Mod Organizer 2.
 > **UNDER NO CIRCUMSTANCES CLICK THE "UNLOCK" BUTTON.**
 > Shortly after clicking Run, an Unlock button appears in Mod Organizer 2. Clicking it will break your modlist installation. Do not click it.
 
+<img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Windows/mo2-unlock-button-warning.png" width="800">
+
 #### 5.4 - First Launch Expectations
 
 The first few launches will behave differently from subsequent ones:

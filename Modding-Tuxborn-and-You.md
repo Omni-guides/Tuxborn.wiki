@@ -1,4 +1,4 @@
-Modding in any way shape or form will break rule 11 with Tuxborn, anything you break is on you and if you need help stick to #modlist-modifications channel, and not the support channels of Tuxborn. The same is true if you want to know how to remove something. If you are new to modding or new to MO2, look at the guides at the end of the readme. What you find on the page is some info and tips on how Tuxborn is put together and how that is related to Rule 11.
+Modding in any way shape or form will break rule 11 with Tuxborn, anything you break is on you and if you need help stick to #modlist-modifications channel, and not the support channels of Tuxborn. The same is true if you want to know how to remove something. If you are new to modding or new to MO2, look at the guides in the github wiki. What you find on the page is some info and tips on how Tuxborn is put together and how that is related to Rule 11.
 
 ## MO2 Profiles
 
@@ -18,7 +18,7 @@ At first at the bottom, that will make it easier to check for any conflict with 
 
 ## Turning kill moves back on
 
-Remove the no kill move esp from blade and blunt + hide the auto run file you can find in Tuxborn settings.
+Remove the no kill move esp from blade and blunt.
 
 ## When should you rerun the Grass cache
 
@@ -34,4 +34,8 @@ For keyboard: Powerattack MCM does powerattack, TK Dodge MCM does dodge, Dual Wi
 
 ## Changing npc overhauls
 
-You NEED to use xedit for this, place your new mod below the other npc mods on the left/right. Open xedit and fix any conflict that this mod needs.  
+You NEED to use xedit for this, place your new mod below the other npc mods on the left/right. Open xedit and fix any conflict that this mod needs.
+
+## Removing Static Skill Leveling and Experience 
+
+You can for safely remove these mods from your loadorder, as long as you don't do this on a running save. 

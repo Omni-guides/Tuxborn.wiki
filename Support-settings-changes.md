@@ -1,5 +1,13 @@
 To make the boundaries clear of where Rule 11 starts and stops within this document we will make a list of setting changes we support. Things we tell you to do will also be supported, unless we say so.
 
+## Gameplay and Audio
+
+Feel free to set any the normal skyrim settings to what ever you like, just keep in mind that survival is not supported.
+
+## Save reminder 
+
+Set this to something that works for you, see here for more info: https://www.nexusmods.com/skyrimspecialedition/mods/176475. 
+
 ## Setting resolution and framerate
 
 For both of these you need to edit the SSEDisplayTweaks.ini that can be found in two places; Lower Render Resolution and Tuxborn - Settings. For most people this can best be done with Tuxborn - Settings, unless you want to have two options for resolution. Then it’s better to use Lower Render Resolution, but you will also want to change the render scale in there in the same place as your resolution.

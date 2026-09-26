@@ -53,9 +53,9 @@ For Windows users. Uses the standard Wabbajack application to install Tuxborn.
 
 ---
 
-#### 3. [Install Tuxborn on Linux/Steam Deck with Wabbajack (Nexus Non-Premium)](https://github.com/Omni-guides/Tuxborn/wiki/Tuxborn-Installation-Linux-Non%E2%80%90Premium)
+#### 3. [Install Tuxborn on Linux/Steam Deck with Jackify (Nexus Non-Premium)](https://github.com/Omni-guides/Tuxborn/wiki/Tuxborn-Installation-Linux-Jackify-Non%E2%80%90Premium)
 
-For Linux/Steam Deck users **without** Nexus Premium. Uses Jackify's Wabbajack Install workflow to set up Wabbajack via Proton, then manual installation through Wabbajack.
+For Linux/Steam Deck users **without** Nexus Premium. Uses Jackify's Non-Premium Install method using Jackify Download Manager to install Tuxborn.
 
 **Requirements:**
 - Linux system or Steam Deck
@@ -67,11 +67,11 @@ For Linux/Steam Deck users **without** Nexus Premium. Uses Jackify's Wabbajack I
 
 ---
 
-### Which Method Should I Choose?
+### TLDR: Which Method Should I Choose?
 
 - **Windows user?** > Use [Windows Guide](Tuxborn-Installation-Windows)
 - **Linux/Steam Deck with Nexus Premium?** > Use [Jackify Premium Guide](Tuxborn-Installation-Linux-Jackify-Premium) (Recommended)
-- **Linux/Steam Deck without Nexus Premium?** > Use [Wabbajack Non-Premium Guide](https://github.com/Omni-guides/Tuxborn/wiki/Tuxborn-Installation-Linux-Non%E2%80%90Premium)
+- **Linux/Steam Deck without Nexus Premium?** > Use [Jackify Non-Premium Guide](https://github.com/Omni-guides/Tuxborn/wiki/Tuxborn-Installation-Linux-Jackify-Non%E2%80%90Premium)
 
 ### Getting Help
 
@@ -79,8 +79,8 @@ If you encounter issues during installation:
 
 - **Discord Support**: Join the [Tuxborn Discord](https://discord.gg/xRrHRsb5e9) for community assistance
 - **Jackify Issues**: For Jackify-specific problems, check the [Jackify GitHub Issues](https://github.com/Omni-guides/Jackify/issues)
-- **Wiki Documentation**: Check the [Jackify Wiki](https://github.com/Omni-guides/Jackify/wiki) for additional guides
+- **Tuxborn Wiki**: Check the [Tuxborn Wiki](https://tuxborn.org/wiki/home/) for additional details
 
 ---
 
-*Last Updated: February 2026*
+*Last Updated: September 2026*

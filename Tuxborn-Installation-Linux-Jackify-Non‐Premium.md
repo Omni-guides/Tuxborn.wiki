@@ -395,6 +395,8 @@ moshortcut://Tuxborn
 
 If everything went well you should now have a completed install of Tuxborn, but before you start your play through you should go [here for some additional Post-Install details](https://github.com/Omni-guides/Tuxborn/blob/main/afterinstall.md).  Users of non-Deck handheld devices should go here for our [handheld performance guide](https://github.com/Omni-guides/Tuxborn/wiki/Other-PC-Handhelds).
 
+---
+
 ### Troubleshooting
 
 #### Common Issues

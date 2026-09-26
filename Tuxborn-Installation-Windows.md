@@ -251,6 +251,22 @@ If you need to change resolution or frame rate limits, these settings are locate
 
 ---
 
+### Windows Handhelds - Additional Information
+
+To start you need to open your vendor software (e.g. armoury crate, legion space or msi center) and make sure you have it set to the native resolution, this to prevent any issues with wabbajack. After this you will need to exit Full screen experience and go into full windows, to do this hold down the key you use to open the xbox overlay. The click on the windows desktop option at the bottom of the bottom of the multitask bar.
+
+Follow the rest of the [Windows Install Guide](https://github.com/Omni-guides/Tuxborn/wiki/Tuxborn-Installation-Windows/_edit#install-tuxborn-on-windows-with-wabbajack) as normal.
+
+Now that you have the list installed we need a shortcut for it that you can use from within the Full screen experience, this can be done one of two ways. You can either add on to the XBOX app or to Steam.
+
+XBOX: Open the XBOX app and go to the library tab, on the right you will find a plus - click on that. Choose the browse option, go to your Tuxborn install and select the ModOrganizer.exe. If you want to add a custom icon you can do so, right click on Tuxborn shortcut in your xbox library and go down to edit. In the SteamIcons directory that is a part of your Tuxborn install you can find a icon for it called grid-square.
+
+Steam: Open Steam on go to your library, in the bottom left the is a plus - click on that. Add a non-steam game -> choose the browse option, go to your Tuxborn install and select the ModOrganizer.exe. If you want to add a custom icon you can do so, right click on Tuxborn shortcut in your library and go down to properties. In the menu that opens go to customize, you can find images for it SteamIcons folder that is a part of your Tuxborn install.
+
+If everything went well you should now have a completed install of Tuxborn, but before you start your play through you should go [here for some additional Post-Install details](https://github.com/Omni-guides/Tuxborn/blob/main/afterinstall.md).  Users of non-Deck handheld devices should go here for our [handheld performance guide](https://github.com/Omni-guides/Tuxborn/wiki/Other-PC-Handhelds).
+
+---
+
 ### Troubleshooting
 
 #### Common Issues

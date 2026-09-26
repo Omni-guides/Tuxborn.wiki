@@ -383,7 +383,7 @@ Once you are 100% happy that everything is working as intended and you have no c
 
 <img src="https://github.com/Omni-guides/Tuxborn/blob/main/images/ModlistGuides/Tuxborn/Shared/jackify-add-mo2-skip.png" width="800">
 
-*Screenshot: Steam Launch Options with moshortcut entry added after %command%*
+*Screenshot: Add an moshortcut:// for Tuxborn via Jackify*
 
 If you want to make changes to the modlist or MO2, simply open Jackify again, and click the "Remove MO2 Skip" button in the same location.
 

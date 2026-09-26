@@ -10,7 +10,7 @@ Settings you should do on an OS level
 - TDP/Watt, this is the power limit of the main processors aka the CPU and GPU.
 - Vram, for systems with 16gb shared pool you should set it to 4gb. For systems with 24gb or more you should use 8gb.  
 
-Setting these two together with the resolution of the game is important to get the performance you want when running the game. To help you get started with that, we made this overview of resolution, watts and framerates.
+Setting these three together with the resolution of the game is important to get the performance you want when running the game. To help you get started with that, we made this overview of resolution, watts and framerates.
 
 _Disclaimer: This is based on testing with Xbox Ally X and Steam Deck, both running SteamOS - performance for other chips is based from there._
 

@@ -1,4 +1,4 @@
-Modding in any way shape or form will break rule 11 with Tuxborn, anything you break is on you and if you need help stick to #modlist-modifications channel, and not the support channels of Tuxborn. The same is true if you want to know how to remove something. If you are new to modding or new to MO2, look at the guides in the github wiki. What you find on the page is some info and tips on how Tuxborn is put together and how that is related to Rule 11.
+Modding in any way shape or form will break rule 11 with Tuxborn, anything you break is on you and if you need help stick to #modlist-modifications channel, and not the support channels of Tuxborn. The same is true if you want to know how to remove something. If you are new to modding or new to MO2, look at the guides in the GitHub wiki. What you find on the page is some info and tips on how Tuxborn is put together and how that is related to Rule 11.
 
 ## MO2 Profiles
 
@@ -6,7 +6,7 @@ Profiles are one of the unsung heroes of using MO2, make good use of them. Never
 
 ## Xedit 
 
-You need to know how to use this, it's not that hard it just looks wat more intimidating then it's. Go back a page on the wiki, the guids linked there will help you start. If you are unsure if you did it corectly you can ask in the discord. 
+You need to know how to use this, it's not that hard it just looks way more intimidating then it is. Go back a page on the wiki, the guides linked there will help you start. If you are unsure if you did it correctly you can ask in the discord. 
 
 ## World map 
 
@@ -24,7 +24,7 @@ Remove the no kill move esp from blade and blunt.
 
 When you have made major changes to a worldspace or added a new one, if you want to. Another easier option is disabling grass caching if you PC can handle it, only way to know is to try and see (see: https://www.nexusmods.com/skyrimspecialedition/mods/42161).
 
-## INI settings keep reseting
+## INI settings keep resetting
 
 Yes that is normal, a DLL is changing the settings to hit an FPS target. Disable FPS Stabilizer to 'fix' this.
 
@@ -32,10 +32,10 @@ Yes that is normal, a DLL is changing the settings to hit an FPS target. Disable
 
 For keyboard: Powerattack MCM does powerattack, TK Dodge MCM does dodge, Dual Wield Parrying SKSE handle the extra block key. With a controller this is also true, but you will need to make or find a controlmap.txt. This is a pain and needs you to edit all the input codes by hand, if you make error with your game will CTD.
 
-## Changing npc overhauls
+## Changing NPC overhauls
 
-You NEED to use xedit for this, place your new mod below the other npc mods on the left/right. Open xedit and fix any conflict that this mod needs.
+You NEED to use xedit for this, place your new mod below the other NPC mods on the left/right. Open xedit and fix any conflict that this mod needs.
 
-## Removing Static Skill Leveling and Experience 
+## Removing Static Skill Levelling and Experience 
 
-You can for safely remove these mods from your loadorder, as long as you don't do this on a running save. 
+You can for safely remove these mods from your load order, as long as you don't do this on a running save. 

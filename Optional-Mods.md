@@ -5,6 +5,7 @@
 **Tuxborn Combat Controller Keys:** Controller button mapping for the MCO profiles. Disable if you are playing on Keyboard and Mouse.  
 
 **Combat Keyboard Keys:** Keyboard button mapping for the MCO profiles. Disable if you are playing on controller.  
+
 **Small HUD:** Makes the HUD smaller in scale.  
 
 **Lower Render Resolution:** An optional mod that lowers the render scaling to 0.75 to help with performance on handhelds that have 1080p and higher screen resolutions.  

@@ -14,6 +14,7 @@ If you'd like to know about Tuxborn's content and any and all questions about wh
 * [Omni](https://github.com/Omni-guides) - Linux/Steam Deck compatibility and Guide creator
 * [Annathepiper](https://github.com/annathepiper) - Community helper for Steam Deck and wiki writer
 * TSP - Community helper for PC
+* Gen - Community helper
 
 ### Tuxborn team Ko-fi pages
 

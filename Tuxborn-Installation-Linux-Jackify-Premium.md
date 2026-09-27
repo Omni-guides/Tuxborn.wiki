@@ -11,6 +11,13 @@
 
 **This is the recommended method for Linux/Steam Deck users with Nexus Premium.** Jackify provides fully automated installation from start to finish, with native Linux performance and automatic Steam integration.
 
+There are two versions of the list you can install, both versions can be found in the Gallery of Wabbajack/Jackify: 
+
+* The Full Tuxborn package - this comes with every profile that Tuxborn offers. 
+* A "Deck/Low only" package - A much smaller install size, this version only includes the mods required for the Deck profiles (e.g does not include the large textures mods that are not used for these profiles).
+
+**There is no difference in terms of game content between the two.**
+
 > [!NOTE]
 > **Don't have Nexus Premium?** See the [Non-Premium guide](Tuxborn-Installation-Linux-Jackify-NonPremium)  -  Jackify supports non-premium accounts, with a manual download step for each mod file.
 

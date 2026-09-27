@@ -11,6 +11,13 @@
 
 This guide covers installing Tuxborn on Linux and Steam Deck without Nexus Premium. Unlike Nexus Premium, which allows Jackify to download everything automatically, Non-Premium users must manually click to download each mod archive. Jackify opens browser tabs to the correct Nexus page for each file - you click "Manual Download", and Jackify watches for completed downloads, validates them, and automatically opens the next set of tabs to download the next mods. Once all downloads are complete, Jackify continues the rest of the install automatically.
 
+There are two versions of the list you can install, both versions can be found in the Gallery of Wabbajack/Jackify: 
+
+* The Full Tuxborn package - this comes with every profile that Tuxborn offers. 
+* A "Deck/Low only" package - A much smaller install size, this version only includes the mods required for the Deck profiles (e.g does not include the large textures mods that are not used for these profiles).
+
+**There is no difference in terms of game content between the two.**
+
 > [!NOTE]
 > **Have Nexus Premium?** See the [Premium guide](Tuxborn-Installation-Linux-Jackify-Premium) for a fully automated, hands-off installation.
 

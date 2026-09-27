@@ -11,6 +11,13 @@
 
 Welcome to the Tuxborn installation guide! Tuxborn is a comprehensive Skyrim Anniversary Edition modlist designed for Windows, Linux and Steam Deck. This guide will help you choose the right installation method for your system.
 
+There are two versions of the list you can install, both versions can be found in the Gallery of Wabbajack/Jackify: 
+
+* The Full Tuxborn package - this comes with every profile that Tuxborn offers. 
+* A "Deck/Low only" package - A much smaller install size, this version only includes the mods required for the Deck profiles (e.g does not include the large textures mods that are not used for these profiles).
+
+**There is no difference in terms of game content between the two.**
+
 ### Prerequisites
 
 Before you begin, ensure you have:

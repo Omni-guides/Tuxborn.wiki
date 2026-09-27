@@ -13,10 +13,22 @@ This guide covers installing Tuxborn on Windows using the standard Wabbajack app
 
 ### Prerequisites
 
+There are two versions of the list you can install, both versions can be found in the Gallery of Wabbajack/Jackify: 
+
+* The Full Tuxborn package - this comes with every profile that Tuxborn offers. 
+* A "Deck/Low only" package - A much smaller install size, this version only includes the mods required for the Deck profiles (e.g does not include the large textures mods that are not used for these profiles).
+
+**There is no difference in terms of game content between the two.**
+
+### Prerequisites
+
+Before you begin, ensure you have:
+
 - **Windows 10/11**
-- **Skyrim Special Edition** installed and launched at least once (to download all Creation Club content)
-- **~344GB** of free disk space (includes both installation and downloads - downloads can be deleted after installation)
-- **Nexus Mods account** (Premium strongly recommended)
+- **Skyrim Anniversary Edition** on Steam (other platforms and Family Sharing are not supported) installed and launched at least once (to download all Creation Club content)
+- **Full Package ~450GB** of free disk space (includes both installation and downloads - downloads can be deleted after installation)
+- **Low/Deck-only package ~340GB** of free disk space (includes both installation and downloads - downloads can be deleted after installation)
+- **Nexus Mods account** (Premium strongly recommended for automated downloads)
 - Install [Visual C++ x64](https://aka.ms/vs/17/release/vc_redist.x64.exe) & [.Net Runtime v5desktop x64](https://dotnet.microsoft.com/download/dotnet/5.0/runtime) – these are required to run Wabbajack.
 
 ---

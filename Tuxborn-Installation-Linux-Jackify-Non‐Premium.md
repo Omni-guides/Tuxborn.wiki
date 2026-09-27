@@ -26,7 +26,8 @@ There are two versions of the list you can install, both versions can be found i
 - **Linux system or Steam Deck** (SteamOS, Fedora, Arch, Ubuntu, etc.)
 - **Nexus Mods account** (non-premium is fully supported)
 - **Skyrim Special Edition** installed in Steam and launched at least once (to download all Creation Club content)
-- **~344GB** of free disk space (includes both installation and downloads - downloads can be deleted after installation)
+- **Full Package ~450GB** of free disk space (includes both installation and downloads - downloads can be deleted after installation)
+- **Low/Deck-only package ~340GB** of free disk space (includes both installation and downloads - downloads can be deleted after installation)
 - Downloads can be stored on a different drive/SDCard than Tuxborn is being installed to
 - **Jackify application** installed ([Download from Nexus Mods](https://www.nexusmods.com/site/mods/1427))
 - **Protontricks** installed - see [Installing Additional Tools](Installing-Additional-Tools#installing-protontricks)

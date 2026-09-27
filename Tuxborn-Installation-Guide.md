@@ -23,7 +23,8 @@ There are two versions of the list you can install, both versions can be found i
 Before you begin, ensure you have:
 
 - **Skyrim Anniversary Edition** on Steam (other platforms and Family Sharing are not supported) installed and launched at least once (to download all Creation Club content)
-- **~344GB** of free disk space (includes both installation and downloads - downloads can be deleted after installation)
+- **Full Package ~450GB** of free disk space (includes both installation and downloads - downloads can be deleted after installation)
+- ** Low/Deck-only package ~340GB of free disk space (includes both installation and downloads - downloads can be deleted after installation)
 - **Nexus Mods account** (Premium strongly recommended for automated downloads)
 - **Steam Deck/Linux**: Desktop mode access
 

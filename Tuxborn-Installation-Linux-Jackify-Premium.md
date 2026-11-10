@@ -30,7 +30,7 @@ There are two versions of the list you can install, both versions can be found i
 - **Low/Deck-only package ~340GB** of free disk space (includes both installation and downloads - downloads can be deleted after installation)
 - Downloads can be stored on a different drive/SDCard than Tuxborn is being installed to
 - **Steam installed and configured**
-- **Proton** available in Steam (version can be selected in Jackify settings. GE Proton 10-14 recommended)
+- **Proton** available in Steam (version can be selected in Jackify settings. GE Proton 10-34 recommended)
 - **Protontricks** installed - see [Installing Additional Tools](Installing-Additional-Tools#installing-protontricks)
 
 ---

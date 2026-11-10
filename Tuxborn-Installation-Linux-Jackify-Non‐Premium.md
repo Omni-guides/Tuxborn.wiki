@@ -31,7 +31,7 @@ There are two versions of the list you can install, both versions can be found i
 - Downloads can be stored on a different drive/SDCard than Tuxborn is being installed to
 - **Jackify application** installed ([Download from Nexus Mods](https://www.nexusmods.com/site/mods/1427))
 - **Protontricks** installed - see [Installing Additional Tools](Installing-Additional-Tools#installing-protontricks)
-- **Proton** available in Steam (version can be selected in Jackify settings. GE Proton 10-14 recommended)(Installing-Additional-Tools#installing-ge-proton)
+- **Proton** available in Steam (version can be selected in Jackify settings. GE Proton 10-34 recommended)(Installing-Additional-Tools#installing-ge-proton)
 - **Steam installed and configured**
 
 ---
